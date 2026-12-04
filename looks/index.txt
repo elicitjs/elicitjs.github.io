@@ -1,0 +1,243 @@
+1:"$Sreact.fragment"
+2:I[5317,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"ThemeProvider"]
+3:I[9390,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"TooltipProvider"]
+4:I[9630,[],""]
+5:I[1380,[],""]
+6:I[1316,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","2669","static/chunks/app/looks/page-4da5695f576b6c03.js"],"DocShell"]
+7:I[5871,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","2669","static/chunks/app/looks/page-4da5695f576b6c03.js"],"ApiReference"]
+14:I[5718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/d4a43e33d110158a.css","style"]
+0:{"P":null,"b":"SoLLz5Dd9NPaOhqxio4x5","p":"","c":["","looks",""],"i":false,"f":[[["",{"children":["looks",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/d4a43e33d110158a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["looks",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Looks"}],"\n",["$","p",null,{"className":"lead","children":["A ",["$","strong",null,{"children":"look"}]," changes how the finished chart is drawn: by hand with ",["$","code",null,{"className":"inline","children":"looks.rough()"}],", or through a shader with ",["$","code",null,{"className":"inline","children":"looks.sketch()"}],", ",["$","code",null,{"className":"inline","children":"looks.cartoon()"}],", ",["$","code",null,{"className":"inline","children":"looks.halftone()"}]," and ",["$","code",null,{"className":"inline","children":"looks.custom()"}],". Set them in ",["$","code",null,{"className":"inline","children":"looks: [...]"}]," on the ",["$","code",null,{"className":"inline","children":"Elicit"}]," spec. A look changes no data, scale or gesture. Looks are experimental, so their names and options may change."]}],"\n",["$","$L7",null,{"entries":[{"name":"looks (on Elicit) · experimental","json":["looks.rough","looks.sketch","looks.cartoon","looks.halftone","looks.custom"],"summary":["Import ",["$","code",null,{"className":"inline","children":"looks"}]," from ",["$","code",null,{"className":"inline","children":"elicitjs"}]," and pass in the chart’s ",["$","code",null,{"className":"inline","children":"looks: [...]"}],". A look changes how the chart is drawn and nothing else. ",["$","code",null,{"className":"inline","children":"rough"}]," draws in both renderers; the others are shaders and need ",["$","code",null,{"className":"inline","children":"CanvasRenderer"}],"."],"signatures":["looks.rough({ scope?, roughness?, fill?, seed? }) → Look","looks.sketch({ scope?, amount?, grain?, seed? }) → Look","looks.cartoon({ scope?, levels?, outline?, ink? }) → Look","looks.halftone({ scope?, size?, angle? }) → Look","looks.custom(fragment, { scope?, uniforms?, seed? }) → Look"],"options":[{"name":"scope","type":"'marks' | 'frame'","default":"'marks'","desc":"What the look covers: the marks that draw data, or the whole chart."},{"name":"rough.roughness","type":"number","default":"1","desc":"How far the pen strays, 0 to 3. 0 draws true lines."},{"name":"rough.fill","type":"'hachure' | 'solid'","default":"'hachure'","desc":"How a mark's fill is drawn: hatched with lines, or filled."},{"name":"rough.seed / sketch.seed / custom.seed","type":"number","default":"1","desc":"$L8"},{"name":"sketch.amount","type":"number","default":"1.2","desc":"How far lines wobble, 0 to 2."},{"name":"sketch.grain","type":"number","default":"0.25","desc":"The strength of the pencil grain, 0 to 1."},{"name":"cartoon.levels","type":"number","default":"4","desc":"Steps of colour per channel, 2 to 16."},{"name":"cartoon.outline","type":"number","default":"1","desc":"The strength of the ink line, 0 to 1."},{"name":"cartoon.ink","type":"string","default":"near-black","desc":"The ink line's colour."},{"name":"halftone.size","type":"number","default":"5","desc":"The distance between dots in px, 2 to 40."},{"name":"halftone.angle","type":"number","default":"30","desc":"The angle of the dot screen, in degrees."},{"name":"custom fragment","type":"string","default":"—","desc":"$L9"},{"name":"custom.uniforms","type":"{ [name]: number | number[] }","default":"—","desc":"$La"}]}]}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11"]}],null,"$L12"]}],{},null,false]},null,false]},null,false],"$L13",false]],"m":"$undefined","G":["$14",[]],"s":false,"S":true}
+15:I[5587,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","2669","static/chunks/app/looks/page-4da5695f576b6c03.js"],""]
+16:I[2155,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","2669","static/chunks/app/looks/page-4da5695f576b6c03.js"],"Example"]
+20:I[887,[],"OutletBoundary"]
+22:I[3766,[],"AsyncMetadataOutlet"]
+24:I[887,[],"ViewportBoundary"]
+26:I[887,[],"MetadataBoundary"]
+27:"$Sreact.suspense"
+8:["Picks the randomness. The same seed draws the same chart. A custom shader reads it as ",["$","code",null,{"className":"inline","children":"u_seed"}],"."]
+9:["GLSL ES 1.00 source that defines ",["$","code",null,{"className":"inline","children":"vec4 look(vec2 uv)"}],"."]
+a:["Numbers the fragment reads by name. A number is a ",["$","code",null,{"className":"inline","children":"float"}],"; two to four numbers are a ",["$","code",null,{"className":"inline","children":"vec2"}],", ",["$","code",null,{"className":"inline","children":"vec3"}]," or ",["$","code",null,{"className":"inline","children":"vec4"}],"."]
+b:["$","section",null,{"id":"rough","children":[["$","h2",null,{"className":"section","children":"Drawn by hand"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"looks.rough()"}]," redraws each shape with a pen that wobbles. Lines are drawn twice, corners overshoot, and a mark's fill is hatched. It draws in both ",["$","$L15",null,{"href":"/renderers","children":"renderers"}],"."],"className":"intro"}],["$","p",".1",{"children":["Each shape keeps its true outline for the pointer, so a drag grabs a bar where it sits. ",["$","code",null,{"className":"inline","children":"roughness"}]," sets how far the pen strays, from 0 to 3. ",["$","code",null,{"className":"inline","children":"fill: \"solid\""}]," fills a mark with colour in place of hatching. ",["$","code",null,{"className":"inline","children":"seed"}]," picks another hand, and the same seed draws the same chart every time."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L16",".2",{"code":"const chart = Elicit({\n  width: 380, height: 260,\n  margins: { top: 14, right: 14, bottom: 26, left: 30 },\n  looks: [looks.rough()],\n  data: [\n    { x: \"A\", y: 20 }, { x: \"B\", y: 45 },\n    { x: \"C\", y: 30 }, { x: \"D\", y: 60 },\n  ],\n  schema: {\n    x: { type: \"categorical\", domain: [\"A\", \"B\", \"C\", \"D\"] },\n    y: { type: \"quantitative\", domain: [0, 100] },\n  },\n  marks: [\n    barY({\n      channels: {\n        x: { field: \"x\" },\n        y: { field: \"y\", edit: move() },\n        fill: { field: \"x\" },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A hand-drawn bar chart","blurb":"looks: [looks.rough()]. The bars are hatched and their edges wobble; the drag still reads each bar's true shape.","try":[["$","b",null,{"children":"Drag"}]," a bar up or down."]}]]}]]}]
+c:["$","section",null,{"id":"scope","children":[["$","h2",null,{"className":"section","children":"What a look covers"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"scope"}]," is ",["$","code",null,{"className":"inline","children":"\"marks\""}]," by default: the look covers the marks that draw data, and axes, labels, legends and guides stay as drawn. ",["$","code",null,{"className":"inline","children":"scope: \"frame\""}]," covers the whole chart."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"looks.rough()"}]," leaves text as it is in either scope. A shader look with ",["$","code",null,{"className":"inline","children":"scope: \"frame\""}]," runs over text too, so tick labels wobble or break into dots."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L16",".2",{"code":"const points = d3.range(11).map((t) => ({ t, v: 30 + 40 * Math.sin(t / 2) + t * 2 }));\nconst chart = Elicit({\n  width: 380, height: 260,\n  margins: { top: 14, right: 14, bottom: 26, left: 30 },\n  // \"frame\" redraws the axes too. Text stays as it is.\n  looks: [looks.rough({ scope: \"frame\", fill: \"solid\", roughness: 1.5 })],\n  data: points,\n  schema: {\n    t: { type: \"quantitative\", domain: [0, 10] },\n    v: { type: \"quantitative\", domain: [0, 100] },\n  },\n  marks: [\n    lineY({ strokeWidth: 2, curve: \"catmullRom\", channels: { x: { field: \"t\" }, y: { field: \"v\" } } }),\n    point({ size: 6, channels: { x: { field: \"t\" }, y: { field: \"v\", edit: move() } } }),\n  ],\n});\nmount(chart.dom());\n","title":"The whole frame","blurb":"scope: \"frame\" redraws the axis lines and ticks with the marks. fill: \"solid\" fills the dots.","try":[["$","b",null,{"children":"Drag"}]," a dot. The line follows, redrawn."]}]]}]]}]
+d:["$","section",null,{"id":"shaders","children":[["$","h2",null,{"className":"section","children":"Shader looks"}],[["$","p",".0",{"children":["A shader look runs over the chart's pixels once it is painted. It needs the canvas renderer, so set ",["$","code",null,{"className":"inline","children":"renderer: \"canvas\""}],". Under SVG the chart draws without the look and logs a warning."],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"looks.sketch()"}]," wobbles and doubles every line and gives fills a pencil grain. ",["$","code",null,{"className":"inline","children":"amount"}]," sets the wobble, from 0 to 2, and ",["$","code",null,{"className":"inline","children":"grain"}]," the grain, from 0 to 1."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"looks.cartoon()"}]," flattens colour into ",["$","code",null,{"className":"inline","children":"levels"}]," steps and inks an ",["$","code",null,{"className":"inline","children":"outline"}]," where colour changes, in the colour ",["$","code",null,{"className":"inline","children":"ink"}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"looks.halftone()"}]," redraws the chart as dots ",["$","code",null,{"className":"inline","children":"size"}]," px apart, on a screen turned by ",["$","code",null,{"className":"inline","children":"angle"}]," degrees."]}],"\n"]}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"sketch"}]," and ",["$","code",null,{"className":"inline","children":"cartoon"}]," move a pixel by less than 4px, so a mark is drawn where the pointer hits it. So does ",["$","code",null,{"className":"inline","children":"halftone"}]," up to a ",["$","code",null,{"className":"inline","children":"size"}]," of about 5.7. At a larger ",["$","code",null,{"className":"inline","children":"size"}],", a dot can sit more than 4px from its mark, which is further than a press reaches."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L16",".3",{"code":"const chart = Elicit({\n  width: 380, height: 260,\n  renderer: \"canvas\",\n  margins: { top: 14, right: 14, bottom: 26, left: 30 },\n  looks: [looks.sketch()],\n  data: [\n    { x: \"A\", y: 20 }, { x: \"B\", y: 45 },\n    { x: \"C\", y: 30 }, { x: \"D\", y: 60 },\n  ],\n  schema: {\n    x: { type: \"categorical\", domain: [\"A\", \"B\", \"C\", \"D\"] },\n    y: { type: \"quantitative\", domain: [0, 100] },\n  },\n  marks: [\n    barY({\n      channels: {\n        x: { field: \"x\" },\n        y: { field: \"y\", edit: move() },\n        fill: { field: \"x\" },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Sketch","blurb":"looks.sketch() on canvas: wobbling edges and a pencil grain.","try":[["$","b",null,{"children":"Drag"}]," a bar."]}],["$","$L16",".4",{"code":"const chart = Elicit({\n  width: 380, height: 260,\n  renderer: \"canvas\",\n  margins: { top: 14, right: 14, bottom: 26, left: 30 },\n  looks: [looks.cartoon()],\n  data: [\n    { x: \"A\", y: 20 }, { x: \"B\", y: 45 },\n    { x: \"C\", y: 30 }, { x: \"D\", y: 60 },\n  ],\n  schema: {\n    x: { type: \"categorical\", domain: [\"A\", \"B\", \"C\", \"D\"] },\n    y: { type: \"quantitative\", domain: [0, 100] },\n  },\n  marks: [\n    barY({\n      channels: {\n        x: { field: \"x\" },\n        y: { field: \"y\", edit: move() },\n        fill: { field: \"x\" },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Cartoon","blurb":"looks.cartoon(): flat colour and an ink line.","try":[["$","b",null,{"children":"Drag"}]," a bar."]}],["$","$L16",".5",{"code":"const chart = Elicit({\n  width: 380, height: 260,\n  renderer: \"canvas\",\n  margins: { top: 14, right: 14, bottom: 26, left: 30 },\n  looks: [looks.halftone()],\n  data: [\n    { x: \"A\", y: 20 }, { x: \"B\", y: 45 },\n    { x: \"C\", y: 30 }, { x: \"D\", y: 60 },\n  ],\n  schema: {\n    x: { type: \"categorical\", domain: [\"A\", \"B\", \"C\", \"D\"] },\n    y: { type: \"quantitative\", domain: [0, 100] },\n  },\n  marks: [\n    barY({\n      channels: {\n        x: { field: \"x\" },\n        y: { field: \"y\", edit: move() },\n        fill: { field: \"x\" },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Halftone","blurb":"looks.halftone(): the marks as a screen of dots. The axes are outside the default scope.","try":"$L17"}]]}]]}]
+e:["$","section",null,{"id":"custom","children":[["$","h2",null,{"className":"section","children":"Your own shader"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"looks.custom(fragment, options)"}]," runs your GLSL. ",["$","code",null,{"className":"inline","children":"fragment"}]," is GLSL ES 1.00 source that defines ",["$","code",null,{"className":"inline","children":"vec4 look(vec2 uv)"}],", which returns the pixel at ",["$","code",null,{"className":"inline","children":"uv"}],". Colour is premultiplied by alpha, both in the frame you read and in the pixel you return."],"className":"intro"}],["$","p",".1",{"children":"A fragment can read and call:","className":"intro"}],["$","div",".2",{"className":"api-table-wrap","children":["$","table",null,{"className":"api-table","children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"Name"}],["$","th",null,{"children":"Type"}],["$","th",null,{"children":"What it is"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"u_frame"}]}],["$","td",null,{"children":["$","code",null,{"children":"sampler2D"}]}],["$","td",null,{"children":"The painted chart."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"u_resolution"}]}],["$","td",null,{"children":["$","code",null,{"children":"vec2"}]}],["$","td",null,{"children":"The frame's size in device px."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"u_pixelRatio"}]}],["$","td",null,{"children":["$","code",null,{"children":"float"}]}],["$","td",null,{"children":"Device px per chart px."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"u_seed"}]}],["$","td",null,{"children":["$","code",null,{"children":"float"}]}],["$","td",null,{"children":["The ",["$","code",null,{"children":"seed"}]," option."]}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"chartPx(uv)"}]}],["$","td",null,{"children":["$","code",null,{"children":"vec2"}]}],["$","td",null,{"children":["A ",["$","code",null,{"children":"uv"}]," as chart px, whose origin is the top-left corner."]}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"toUv(px)"}]}],["$","td",null,{"children":["$","code",null,{"children":"vec2"}]}],["$","td",null,{"children":["Chart px as a ",["$","code",null,{"children":"uv"}],"."]}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"hash(p)"}]}],["$","td",null,{"children":["$","code",null,{"children":"float"}]}],["$","td",null,{"children":["Noise from 0 to 1 at a ",["$","code",null,{"children":"vec2"}],", a new value at every point."]}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"noise(p)"}]}],["$","td",null,{"children":["$","code",null,{"children":"float"}]}],["$","td",null,{"children":["Noise from 0 to 1 at a ",["$","code",null,{"children":"vec2"}],", smooth between whole numbers."]}]]}]]}]]}]}],["$","p",".3",{"children":[["$","code",null,{"className":"inline","children":"uniforms"}]," passes your own numbers under their own names: a number arrives as a ",["$","code",null,{"className":"inline","children":"float"}],", and two to four numbers as a ",["$","code",null,{"className":"inline","children":"vec2"}],", ",["$","code",null,{"className":"inline","children":"vec3"}]," or ",["$","code",null,{"className":"inline","children":"vec4"}],"."],"className":"intro"}],["$","p",".4",{"children":"A fragment that fails to compile is skipped, and the compiler's error is logged. A shader that moves pixels further than 4px draws a mark away from where the pointer hits it.","className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L16",".5",{"code":"// `look` returns the pixel at uv. This one shifts each row sideways and tints it.\nconst wave = `\nvec4 look(vec2 uv) {\n  vec2 p = chartPx(uv);\n  p.x += sin(p.y / 9.0) * strength;\n  vec4 c = texture2D(u_frame, toUv(p));\n  return vec4(mix(c.rgb, tint * c.a, 0.3), c.a);\n}`;\nconst chart = Elicit({\n  width: 380, height: 260,\n  renderer: \"canvas\",\n  margins: { top: 14, right: 14, bottom: 26, left: 30 },\n  looks: [looks.custom(wave, { uniforms: { strength: 2.5, tint: [1, 0.3, 0.6] } })],\n  data: [\n    { x: \"A\", y: 20 }, { x: \"B\", y: 45 },\n    { x: \"C\", y: 30 }, { x: \"D\", y: 60 },\n  ],\n  schema: {\n    x: { type: \"categorical\", domain: [\"A\", \"B\", \"C\", \"D\"] },\n    y: { type: \"quantitative\", domain: [0, 100] },\n  },\n  marks: [\n    barY({\n      channels: {\n        x: { field: \"x\" },\n        y: { field: \"y\", edit: move() },\n        fill: { field: \"x\" },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A custom shader","blurb":"looks.custom(fragment, { uniforms }). The fragment shifts each row sideways by its strength uniform and mixes in its tint.","try":"$L18"}]]}]]}]
+f:["$","section",null,{"id":"order","children":[["$","h2",null,{"className":"section","children":"Several looks"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"looks.rough()"}]," runs first. Shader looks with ",["$","code",null,{"className":"inline","children":"scope: \"marks\""}]," run next, in list order, and shader looks with ",["$","code",null,{"className":"inline","children":"scope: \"frame\""}]," run last, in list order."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L16",".1",{"code":"const chart = Elicit({\n  width: 380, height: 260,\n  renderer: \"canvas\",\n  margins: { top: 14, right: 14, bottom: 26, left: 30 },\n  looks: [\n    looks.rough({ scope: \"frame\" }),\n    looks.sketch({ scope: \"frame\", amount: 0.5, grain: 0.4 }),\n  ],\n  data: [\n    { x: \"A\", y: 20 }, { x: \"B\", y: 45 },\n    { x: \"C\", y: 30 }, { x: \"D\", y: 60 },\n  ],\n  schema: {\n    x: { type: \"categorical\", domain: [\"A\", \"B\", \"C\", \"D\"] },\n    y: { type: \"quantitative\", domain: [0, 100] },\n  },\n  marks: [\n    barY({\n      channels: {\n        x: { field: \"x\" },\n        y: { field: \"y\", edit: move() },\n        fill: { field: \"x\" },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Rough, then sketch","blurb":"The shapes are redrawn by hand, then the frame takes a light wobble and a pencil grain.","try":[["$","b",null,{"children":"Drag"}]," a bar."]}]]}]]}]
+19:T715,const chart = Elicit({
+  width: 340, height: 340,
+  // Every part is redrawn by hand, and each still takes its own drag.
+  looks: [looks.rough({ fill: "solid", roughness: 1.6 })],
+  margins: { top: 12, right: 12, bottom: 12, left: 12 },
+  data: [ {
+    curve: 0.7, smirk: 0.5,
+    aperture: 0.6, squint: 0.2, browH: 0.5, browT: 0.4,
+  } ],
+  schema: {
+    curve:    { type: "quantitative", domain: [0, 1] },
+    smirk:    { type: "quantitative", domain: [0, 1] },
+    aperture: { type: "quantitative", domain: [0, 1] },
+    squint:   { type: "quantitative", domain: [0, 1] },
+    browH:    { type: "quantitative", domain: [0, 1] },
+    browT:    { type: "quantitative", domain: [0, 1] },
+  },
+  marks: [
+    face({
+      channels: {
+        // The mouth is one part, so one drag drives both of its params: the
+        // vertical component bends it, the horizontal one tilts it into a smirk.
+        mouthCurve: { field: "curve", edit: slide({ axis: "y", increase: "up" }) },
+        mouthAsym:  { field: "smirk", edit: slide({ axis: "x", increase: "right" }) },
+        // Each eye is one ellipse: rx opens it, ry squints it. Horizontal and
+        // vertical drag, so one gesture on an eye reads as reshaping it.
+        eyeScale:  { field: "aperture", edit: slide({ axis: "x", increase: "right" }) },
+        eyeSquint: { field: "squint",   edit: slide({ axis: "y", increase: "down" }) },
+        // Each brow is one tick: height is where it SITS — a positional channel in
+        // the face's frame, so `move()` inverts straight back through it — and tilt
+        // is a magnitude, so it slides.
+        browHeight: { field: "browH", edit: move({ channels: ["y"] }) },
+        browTilt:   { field: "browT", edit: slide({ axis: "x", increase: "right" }) },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+1a:T6c5,const chart = Elicit({
+  width: 340, height: 340,
+  renderer: "canvas",
+  looks: [looks.cartoon()],
+  margins: { top: 12, right: 12, bottom: 12, left: 12 },
+  data: [ {
+    curve: 0.7, smirk: 0.5,
+    aperture: 0.6, squint: 0.2, browH: 0.5, browT: 0.4,
+  } ],
+  schema: {
+    curve:    { type: "quantitative", domain: [0, 1] },
+    smirk:    { type: "quantitative", domain: [0, 1] },
+    aperture: { type: "quantitative", domain: [0, 1] },
+    squint:   { type: "quantitative", domain: [0, 1] },
+    browH:    { type: "quantitative", domain: [0, 1] },
+    browT:    { type: "quantitative", domain: [0, 1] },
+  },
+  marks: [
+    face({
+      channels: {
+        // The mouth is one part, so one drag drives both of its params: the
+        // vertical component bends it, the horizontal one tilts it into a smirk.
+        mouthCurve: { field: "curve", edit: slide({ axis: "y", increase: "up" }) },
+        mouthAsym:  { field: "smirk", edit: slide({ axis: "x", increase: "right" }) },
+        // Each eye is one ellipse: rx opens it, ry squints it. Horizontal and
+        // vertical drag, so one gesture on an eye reads as reshaping it.
+        eyeScale:  { field: "aperture", edit: slide({ axis: "x", increase: "right" }) },
+        eyeSquint: { field: "squint",   edit: slide({ axis: "y", increase: "down" }) },
+        // Each brow is one tick: height is where it SITS — a positional channel in
+        // the face's frame, so `move()` inverts straight back through it — and tilt
+        // is a magnitude, so it slides.
+        browHeight: { field: "browH", edit: move({ channels: ["y"] }) },
+        browTilt:   { field: "browT", edit: slide({ axis: "x", increase: "right" }) },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+10:["$","section",null,{"id":"glyphs","children":[["$","h2",null,{"className":"section","children":"Faces, emoji and glyphs"}],[["$","p",".0",{"children":["A look covers a glyph part by part, and each part keeps its own edit. ",["$","code",null,{"className":"inline","children":"looks.rough()"}]," redraws shapes, so it reaches a ",["$","$L15",null,{"href":"/marks/face","children":["$","code",null,{"className":"inline","children":"face"}]}]," and a ",["$","$L15",null,{"href":"/marks/composite","children":["$","code",null,{"className":"inline","children":"composite"}]}]," glyph, such as the plant from the ",["$","$L15",null,{"href":"/case-studies/glyphs","children":"glyph case study"}],". An emoji from a ",["$","$L15",null,{"href":"/marks/symbol","children":["$","code",null,{"className":"inline","children":"symbol"}]}]," channel is text, so ",["$","code",null,{"className":"inline","children":"looks.rough()"}]," leaves it as drawn and a shader look reaches it."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L16",".1",{"code":"$19","title":"A face, by hand","blurb":"looks.rough({ fill: \"solid\", roughness: 1.6 }) over a face. The head, eyes, brows and mouth are each redrawn.","try":[["$","b",null,{"children":"Drag"}]," the mouth, an eye or a brow."]}],["$","$L16",".2",{"code":"$1a","title":"A face, as a cartoon","blurb":"The same face on canvas under looks.cartoon(): flat colour and an ink line round every part.","try":"$L1b"}],"$L1c","$L1d","$L1e","$L1f"]}]]}]
+11:["$","section",null,{"id":"limits","children":[["$","h2",null,{"className":"section","children":"Limits"}],[["$","ul",".0",{"children":["\n",["$","li",null,{"children":["A shader look reads the chart's pixels. A chart that draws ",["$","$L15",null,{"href":"/marks/geo","children":["$","code",null,{"className":"inline","children":"geoTile()"}]}]," tiles from a server without CORS headers draws without its shader looks and logs a warning."]}],"\n",["$","li",null,{"children":"A browser with no WebGL draws the chart without its shader looks and logs a warning."}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"looks.rough()"}]," leaves text and images as drawn."]}],"\n"]}]],null]}]
+12:["$","$L20",null,{"children":["$L21",["$","$L22",null,{"promise":"$@23"}]]}]
+13:["$","$1","h",{"children":[null,[["$","$L24",null,{"children":"$L25"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L26",null,{"children":["$","div",null,{"hidden":true,"children":["$","$27",null,{"fallback":null,"children":"$L28"}]}]}]]}]
+17:[["$","b",null,{"children":"Drag"}]," a bar."]
+18:[["$","b",null,{"children":"Edit"}]," ",["$","code",null,{"className":"inline","children":"strength"}]," or ",["$","code",null,{"className":"inline","children":"tint"}]," in the code."]
+1b:[["$","b",null,{"children":"Drag"}]," the mouth, an eye or a brow."]
+1c:["$","$L16",".3",{"code":"const chart = Elicit({\n  width: 380, height: 250,\n  renderer: \"canvas\",\n  // An emoji is text, which only a shader look reaches.\n  looks: [looks.cartoon()],\n  margins: { top: 16, right: 16, bottom: 30, left: 64 },\n  data: [\n    { day: \"Mon\", mood: \"ok\" },   { day: \"Tue\", mood: \"good\" },\n    { day: \"Wed\", mood: \"bad\" },  { day: \"Thu\", mood: \"good\" },\n    { day: \"Fri\", mood: \"great\" },\n  ],\n  schema: {\n    day:  { type: \"categorical\", domain: [\"Mon\",\"Tue\",\"Wed\",\"Thu\",\"Fri\"] },\n    mood: { type: \"ordinal\", domain: [\"bad\",\"ok\",\"good\",\"great\"] },\n  },\n  marks: [\n    point({\n      size: 15,\n      channels: {\n        x: { field: \"day\" },\n        y: { field: \"mood\" },\n        symbol: {\n          field: \"mood\",\n          scale: { range: [\"😢\",\"😐\",\"🙂\",\"😄\"] },\n          edit: cycle(),\n        },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Emoji, inked","blurb":"looks.cartoon() over emoji symbols. The axes are outside the default scope and stay as drawn.","try":[["$","b",null,{"children":"Click"}]," an emoji to cycle its mood."]}]
+1d:["$","$L16",".4",{"code":"const chart = Elicit({\n  width: 380, height: 250,\n  renderer: \"canvas\",\n  looks: [looks.sketch({ amount: 2, grain: 0.5 })],\n  margins: { top: 16, right: 16, bottom: 30, left: 64 },\n  data: [\n    { day: \"Mon\", mood: \"ok\" },   { day: \"Tue\", mood: \"good\" },\n    { day: \"Wed\", mood: \"bad\" },  { day: \"Thu\", mood: \"good\" },\n    { day: \"Fri\", mood: \"great\" },\n  ],\n  schema: {\n    day:  { type: \"categorical\", domain: [\"Mon\",\"Tue\",\"Wed\",\"Thu\",\"Fri\"] },\n    mood: { type: \"ordinal\", domain: [\"bad\",\"ok\",\"good\",\"great\"] },\n  },\n  marks: [\n    point({\n      size: 15,\n      channels: {\n        x: { field: \"day\" },\n        y: { field: \"mood\" },\n        symbol: {\n          field: \"mood\",\n          scale: { range: [\"😢\",\"😐\",\"🙂\",\"😄\"] },\n          edit: cycle(),\n        },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Emoji, sketched","blurb":"looks.sketch({ amount: 2, grain: 0.5 }): the emoji wobble and take a pencil grain.","try":[["$","b",null,{"children":"Click"}]," an emoji to cycle its mood."]}]
+29:Ta2b,const chart = Elicit({
+  width: 320, height: 340,
+  looks: [looks.rough()],
+  margins: { top: 10, right: 10, bottom: 10, left: 10 },
+  // How is your week going? Three answers, one plant.
+  data: [{ energy: 0.5, joy: 0.4, support: 0.5 }],
+  schema: {
+    energy:  { type: "quantitative", domain: [0, 1] },   // how tall it grows
+    joy:     { type: "quantitative", domain: [0, 1] },   // how big it blooms
+    support: { type: "quantitative", domain: [0, 1] },   // how full its leaves are
+  },
+  marks: [
+    // Every part is placed in the glyph's own units: x and y run from -1 to 1, y up.
+    composite({
+      channels: { size: { value: 150 } },
+      parts: [
+        // The stem's top is `energy`; the flower below sits on the same field
+        // and range, so the two always meet.
+        ruleX({ channels: {
+          x: { frame: 0 }, y1: { frame: -0.55 },
+          y2: { field: "energy", frame: [-0.15, 0.65] },
+          stroke: { value: "#4d7c0f" }, strokeWidth: { value: 6 },
+        } }),
+        // Two leaves. A leaf's centre and its width both read `support`, so its
+        // inner edge stays on the stem as it grows.
+        ellipse({ channels: {
+          x: { field: "support", frame: [-0.08, -0.3] }, y: { frame: -0.3 },
+          rx: { field: "support", frame: [0.06, 0.28],
+                edit: slide({ axis: "x", increase: "left" }) },
+          ry: { frame: 0.07 }, angle: { value: -25 },
+          fill: { value: "#65a30d" },
+        } }),
+        ellipse({ channels: {
+          x: { field: "support", frame: [0.08, 0.3] }, y: { frame: -0.3 },
+          rx: { field: "support", frame: [0.06, 0.28],
+                edit: slide({ axis: "x", increase: "right" }) },
+          ry: { frame: 0.07 }, angle: { value: 25 },
+          fill: { value: "#65a30d" },
+        } }),
+        // The pot.
+        rect({ channels: {
+          x1: { frame: -0.3 }, x2: { frame: 0.3 }, y1: { frame: -0.95 }, y2: { frame: -0.55 },
+          fill: { value: "#b45309" },
+        } }),
+        // The flower: drag it up or down to set `energy`, sideways to set `joy`.
+        point({ channels: {
+          y: { field: "energy", frame: [-0.15, 0.65], edit: move({ channels: ["y"] }) },
+          size: { field: "joy", frame: [0.08, 0.3],
+                  edit: slide({ axis: "x", increase: "right" }) },
+          fill: { value: "#db2777" },
+        } }),
+        point({ channels: {
+          y: { field: "energy", frame: [-0.15, 0.65] },
+          size: { field: "joy", frame: [0.03, 0.11] },
+          fill: { value: "#fde047" },
+        } }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+1e:["$","$L16",".5",{"code":"$29","title":"A plant, hatched","blurb":"The plant glyph from the glyph case study under looks.rough(). Hatching is see-through, so the stem shows behind the flower.","try":[["$","b",null,{"children":"Drag"}]," the flower up, down or sideways, or a leaf outwards."]}]
+2a:Ta4f,const chart = Elicit({
+  width: 320, height: 340,
+  renderer: "canvas",
+  looks: [looks.halftone({ size: 4 })],
+  margins: { top: 10, right: 10, bottom: 10, left: 10 },
+  // How is your week going? Three answers, one plant.
+  data: [{ energy: 0.5, joy: 0.4, support: 0.5 }],
+  schema: {
+    energy:  { type: "quantitative", domain: [0, 1] },   // how tall it grows
+    joy:     { type: "quantitative", domain: [0, 1] },   // how big it blooms
+    support: { type: "quantitative", domain: [0, 1] },   // how full its leaves are
+  },
+  marks: [
+    // Every part is placed in the glyph's own units: x and y run from -1 to 1, y up.
+    composite({
+      channels: { size: { value: 150 } },
+      parts: [
+        // The stem's top is `energy`; the flower below sits on the same field
+        // and range, so the two always meet.
+        ruleX({ channels: {
+          x: { frame: 0 }, y1: { frame: -0.55 },
+          y2: { field: "energy", frame: [-0.15, 0.65] },
+          stroke: { value: "#4d7c0f" }, strokeWidth: { value: 6 },
+        } }),
+        // Two leaves. A leaf's centre and its width both read `support`, so its
+        // inner edge stays on the stem as it grows.
+        ellipse({ channels: {
+          x: { field: "support", frame: [-0.08, -0.3] }, y: { frame: -0.3 },
+          rx: { field: "support", frame: [0.06, 0.28],
+                edit: slide({ axis: "x", increase: "left" }) },
+          ry: { frame: 0.07 }, angle: { value: -25 },
+          fill: { value: "#65a30d" },
+        } }),
+        ellipse({ channels: {
+          x: { field: "support", frame: [0.08, 0.3] }, y: { frame: -0.3 },
+          rx: { field: "support", frame: [0.06, 0.28],
+                edit: slide({ axis: "x", increase: "right" }) },
+          ry: { frame: 0.07 }, angle: { value: 25 },
+          fill: { value: "#65a30d" },
+        } }),
+        // The pot.
+        rect({ channels: {
+          x1: { frame: -0.3 }, x2: { frame: 0.3 }, y1: { frame: -0.95 }, y2: { frame: -0.55 },
+          fill: { value: "#b45309" },
+        } }),
+        // The flower: drag it up or down to set `energy`, sideways to set `joy`.
+        point({ channels: {
+          y: { field: "energy", frame: [-0.15, 0.65], edit: move({ channels: ["y"] }) },
+          size: { field: "joy", frame: [0.08, 0.3],
+                  edit: slide({ axis: "x", increase: "right" }) },
+          fill: { value: "#db2777" },
+        } }),
+        point({ channels: {
+          y: { field: "energy", frame: [-0.15, 0.65] },
+          size: { field: "joy", frame: [0.03, 0.11] },
+          fill: { value: "#fde047" },
+        } }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+1f:["$","$L16",".6",{"code":"$2a","title":"A plant, in dots","blurb":"The same plant on canvas under looks.halftone({ size: 4 }).","try":[["$","b",null,{"children":"Drag"}]," the flower or a leaf."]}]
+25:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+21:null
+23:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+28:"$23:metadata"

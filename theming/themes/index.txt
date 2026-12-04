@@ -1,0 +1,236 @@
+1:"$Sreact.fragment"
+2:I[5317,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"ThemeProvider"]
+3:I[9390,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"TooltipProvider"]
+4:I[9630,[],""]
+5:I[1380,[],""]
+6:I[1316,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","634","static/chunks/app/theming/themes/page-21221eadcf3f2dd1.js"],"DocShell"]
+7:I[5587,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","634","static/chunks/app/theming/themes/page-21221eadcf3f2dd1.js"],""]
+13:I[5718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/d4a43e33d110158a.css","style"]
+0:{"P":null,"b":"SoLLz5Dd9NPaOhqxio4x5","p":"","c":["","theming","themes",""],"i":false,"f":[[["",{"children":["theming",{"children":["themes",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/d4a43e33d110158a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["theming",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["themes",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Named themes"}],"\n",["$","p",null,{"className":"lead","children":["A ",["$","strong",null,{"children":"named theme"}]," restyles a whole chart from one word: ",["$","code",null,{"className":"inline","children":"theme: \"nyt\""}],". There are twenty. Fourteen are the house styles of ",["$","a",null,{"href":"https://github.com/microsoft/flint-chart","children":"Flint"}],", Microsoft's chart grammar, transcribed from its presets. ",["$","code",null,{"className":"inline","children":"default"}],", ",["$","code",null,{"className":"inline","children":"survey"}],", ",["$","code",null,{"className":"inline","children":"surveyBlocks"}],", ",["$","code",null,{"className":"inline","children":"surveyLines"}],", ",["$","code",null,{"className":"inline","children":"dark"}]," and ",["$","code",null,{"className":"inline","children":"dd"}]," are Elicit.js's own. The three survey themes also set the ",["$","$L7",null,{"href":"/widgets#designs","children":"design"}]," the widgets are drawn in. Each is a partial ",["$","$L7",null,{"href":"/theming","children":"theme"}],", so a chart can start from one and change any token."]}],"\n",["$","section",null,{"id":"by-name","children":[["$","h2",null,{"className":"section","children":"Using a named theme"}],[["$","p",".0",{"children":["Pass the name as ",["$","code",null,{"className":"inline","children":"theme"}],", or the object from ",["$","code",null,{"className":"inline","children":"themes"}],". ",["$","code",null,{"className":"inline","children":"theme: \"nyt\""}]," and ",["$","code",null,{"className":"inline","children":"theme: themes.nyt"}]," are the same. ",["$","code",null,{"className":"inline","children":"setTheme(\"nyt\")"}]," makes it the default for every chart built afterwards."],"className":"intro"}],["$","p",".1",{"children":"A named theme sets the surface, the ink and palettes, the fonts of the labels and the title, which axes draw a spine and ticks, which get gridlines, the zero line, the band padding, corner radii, line widths, point size, and the colour of the hover and selection outline. Anything you place yourself stays where you put it.","className":"intro"}]],"$L8"]}],"\n","$L9","\n","$La","\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10"]}],null,"$L11"]}],{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+14:I[2155,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","634","static/chunks/app/theming/themes/page-21221eadcf3f2dd1.js"],"Example"]
+1c:I[887,[],"OutletBoundary"]
+1e:I[3766,[],"AsyncMetadataOutlet"]
+20:I[887,[],"ViewportBoundary"]
+22:I[887,[],"MetadataBoundary"]
+23:"$Sreact.suspense"
+15:T421,// A built-in theme by NAME. `theme: themes.nyt` is the same thing.
+const chart = Elicit({
+  width: 480, height: 300,
+  theme: "nyt",
+  title: "Where will unemployment go next?",
+  subtitle: "Rate, %. Drag the dots after 2024 to your forecast.",
+  caption: "Up to 2024 is observed; the rest is yours.",
+  context: (d) => d.year <= 2024,
+  data: [
+    { year: 2020, rate: 8.1 }, { year: 2021, rate: 5.4 }, { year: 2022, rate: 3.6 },
+    { year: 2023, rate: 3.6 }, { year: 2024, rate: 4.0 },
+    { year: 2025, rate: 4.2 }, { year: 2026, rate: 4.4 }, { year: 2027, rate: 4.5 },
+  ],
+  schema: {
+    year: { type: "quantitative", domain: [2020, 2027] },
+    rate: { type: "quantitative", domain: [0, 10] },
+  },
+  // Ticks clear of the corner, where the two axes' end labels would meet.
+  axes: { x: { tickFormat: "d", tickValues: [2021, 2023, 2025, 2027] } },
+  marks: [
+    lineY({ channels: { x: { field: "year" }, y: { field: "rate" } } }),
+    point({ channels: { x: { field: "year" }, y: { field: "rate", edit: move() } } }),
+  ],
+});
+mount(chart.dom());
+8:["$","div",null,{"className":"grid","children":[["$","$L14",".2",{"code":"$15","title":"theme: \"nyt\"","blurb":"A serif headline over sans-serif labels, no value-axis spine, a quiet grid and a rule at zero.","try":"drag a dot after 2024."}]]}]
+16:T467,// One chart, drawn under each theme. Only `theme` changes.
+const chart = (theme) => Elicit({
+  width: 320, height: 240, theme,
+  title: theme,
+  subtitle: "Chance of each outcome, %",
+  data: [
+    { outcome: "Rain", who: "You", p: 40 }, { outcome: "Rain", who: "Experts", p: 55 },
+    { outcome: "Sun", who: "You", p: 35 }, { outcome: "Sun", who: "Experts", p: 30 },
+    { outcome: "Snow", who: "You", p: 25 }, { outcome: "Snow", who: "Experts", p: 15 },
+  ],
+  schema: {
+    outcome: { type: "categorical", domain: ["Rain", "Sun", "Snow"] },
+    who: { type: "categorical", domain: ["You", "Experts"] },
+    p: { type: "quantitative", domain: [0, 60] },
+  },
+  marks: [
+    barY({
+      channels: {
+        x: { field: "outcome" }, xOffset: { field: "who" },
+        y: { field: "p", edit: move() },
+        fill: { field: "who", legend: { anchor: "top", title: false } },
+      },
+    }),
+  ],
+});
+const row = document.createElement("div");
+row.style.cssText = "display:flex;flex-wrap:wrap;gap:20px;max-width:680px";
+for (const name of ["nyt", "economist", "bbc", "datawrapper"]) row.append(chart(name).dom());
+mount(row);
+9:["$","section",null,{"id":"newsroom","children":[["$","h2",null,{"className":"section","children":"Newsroom"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"nyt"}],", ",["$","code",null,{"className":"inline","children":"economist"}],", ",["$","code",null,{"className":"inline","children":"bbc"}]," and ",["$","code",null,{"className":"inline","children":"datawrapper"}]," are editorial styles. They drop the value-axis spine and ticks, keep a light value grid, and draw a rule at zero. ",["$","code",null,{"className":"inline","children":"nyt"}]," sets its headline in Georgia. ",["$","code",null,{"className":"inline","children":"economist"}]," uses a blue-grey grid and tighter bars. ",["$","code",null,{"className":"inline","children":"bbc"}]," uses large type, a four-colour palette and a heavy zero rule. ",["$","code",null,{"className":"inline","children":"datawrapper"}]," uses Roboto and a light solid grid."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L14",".1",{"code":"$16","title":"nyt · economist · bbc · datawrapper","blurb":"The same grouped bar chart under each newsroom theme.","try":"drag any bar — every theme keeps the same gesture."}]]}]]}]
+17:T45b,// One chart, drawn under each theme. Only `theme` changes.
+const chart = (theme) => Elicit({
+  width: 320, height: 240, theme,
+  title: theme,
+  subtitle: "Chance of each outcome, %",
+  data: [
+    { outcome: "Rain", who: "You", p: 40 }, { outcome: "Rain", who: "Experts", p: 55 },
+    { outcome: "Sun", who: "You", p: 35 }, { outcome: "Sun", who: "Experts", p: 30 },
+    { outcome: "Snow", who: "You", p: 25 }, { outcome: "Snow", who: "Experts", p: 15 },
+  ],
+  schema: {
+    outcome: { type: "categorical", domain: ["Rain", "Sun", "Snow"] },
+    who: { type: "categorical", domain: ["You", "Experts"] },
+    p: { type: "quantitative", domain: [0, 60] },
+  },
+  marks: [
+    barY({
+      channels: {
+        x: { field: "outcome" }, xOffset: { field: "who" },
+        y: { field: "p", edit: move() },
+        fill: { field: "who", legend: { anchor: "top", title: false } },
+      },
+    }),
+  ],
+});
+const row = document.createElement("div");
+row.style.cssText = "display:flex;flex-wrap:wrap;gap:20px;max-width:680px";
+for (const name of ["swiss", "nature", "deStijl"]) row.append(chart(name).dom());
+mount(row);
+a:["$","section",null,{"id":"print","children":[["$","h2",null,{"className":"section","children":"Print and science"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"swiss"}]," is the International Typographic Style: warm paper, black spines, short outward ticks on the value axis, one signal red. ",["$","code",null,{"className":"inline","children":"nature"}]," is the journal figure: black Arial, full spines with long ticks, no gridlines, and the Okabe–Ito colours. ",["$","code",null,{"className":"inline","children":"deStijl"}]," uses red, yellow and blue on off-white, heavy black value gridlines, and an italic Futura title."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L14",".1",{"code":"$17","title":"swiss · nature · deStijl","blurb":"Typographic, scientific and Neo-Plastic.","try":"drag a bar."}]]}]]}]
+18:T464,// One chart, drawn under each theme. Only `theme` changes.
+const chart = (theme) => Elicit({
+  width: 320, height: 240, theme,
+  title: theme,
+  subtitle: "Chance of each outcome, %",
+  data: [
+    { outcome: "Rain", who: "You", p: 40 }, { outcome: "Rain", who: "Experts", p: 55 },
+    { outcome: "Sun", who: "You", p: 35 }, { outcome: "Sun", who: "Experts", p: 30 },
+    { outcome: "Snow", who: "You", p: 25 }, { outcome: "Snow", who: "Experts", p: 15 },
+  ],
+  schema: {
+    outcome: { type: "categorical", domain: ["Rain", "Sun", "Snow"] },
+    who: { type: "categorical", domain: ["You", "Experts"] },
+    p: { type: "quantitative", domain: [0, 60] },
+  },
+  marks: [
+    barY({
+      channels: {
+        x: { field: "outcome" }, xOffset: { field: "who" },
+        y: { field: "p", edit: move() },
+        fill: { field: "who", legend: { anchor: "top", title: false } },
+      },
+    }),
+  ],
+});
+const row = document.createElement("div");
+row.style.cssText = "display:flex;flex-wrap:wrap;gap:20px;max-width:680px";
+for (const name of ["mckinsey", "powerbiLight", "powerbi"]) row.append(chart(name).dom());
+mount(row);
+b:["$","section",null,{"id":"business","children":[["$","h2",null,{"className":"section","children":"Business"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"mckinsey"}]," draws no axes and no gridlines, a near-black primary over electric blues, and a baseline. ",["$","code",null,{"className":"inline","children":"powerbiLight"}]," and ",["$","code",null,{"className":"inline","children":"powerbi"}]," are the dashboard tile on a white and a near-black canvas: Segoe UI, a quiet grid, bars rounded by 3px. The dark tile's sequential ramp runs from dim to bright, so a higher value is brighter."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L14",".1",{"code":"$18","title":"mckinsey · powerbiLight · powerbi","blurb":"Consulting deck and dashboard tiles.","try":"drag a bar."}]]}]]}]
+19:T452,// One chart, drawn under each theme. Only `theme` changes.
+const chart = (theme) => Elicit({
+  width: 320, height: 240, theme,
+  title: theme,
+  subtitle: "Chance of each outcome, %",
+  data: [
+    { outcome: "Rain", who: "You", p: 40 }, { outcome: "Rain", who: "Experts", p: 55 },
+    { outcome: "Sun", who: "You", p: 35 }, { outcome: "Sun", who: "Experts", p: 30 },
+    { outcome: "Snow", who: "You", p: 25 }, { outcome: "Snow", who: "Experts", p: 15 },
+  ],
+  schema: {
+    outcome: { type: "categorical", domain: ["Rain", "Sun", "Snow"] },
+    who: { type: "categorical", domain: ["You", "Experts"] },
+    p: { type: "quantitative", domain: [0, 60] },
+  },
+  marks: [
+    barY({
+      channels: {
+        x: { field: "outcome" }, xOffset: { field: "who" },
+        y: { field: "p", edit: move() },
+        fill: { field: "who", legend: { anchor: "top", title: false } },
+      },
+    }),
+  ],
+});
+const row = document.createElement("div");
+row.style.cssText = "display:flex;flex-wrap:wrap;gap:20px;max-width:680px";
+for (const name of ["apple", "material"]) row.append(chart(name).dom());
+mount(row);
+c:["$","section",null,{"id":"product","children":[["$","h2",null,{"className":"section","children":"Product interfaces"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"apple"}]," uses the system colours, no spines or ticks, a hairline grid and bars rounded by 4px. ",["$","code",null,{"className":"inline","children":"material"}]," is Material Design 3: a purple-led tonal palette, Google Sans and Roboto, outline-variant gridlines, rounded bars and round legend chips."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L14",".1",{"code":"$19","title":"apple · material","blurb":"Quiet app-interface charts.","try":"drag a bar."}]]}]]}]
+1a:T44f,// One chart, drawn under each theme. Only `theme` changes.
+const chart = (theme) => Elicit({
+  width: 320, height: 240, theme,
+  title: theme,
+  subtitle: "Chance of each outcome, %",
+  data: [
+    { outcome: "Rain", who: "You", p: 40 }, { outcome: "Rain", who: "Experts", p: 55 },
+    { outcome: "Sun", who: "You", p: 35 }, { outcome: "Sun", who: "Experts", p: 30 },
+    { outcome: "Snow", who: "You", p: 25 }, { outcome: "Snow", who: "Experts", p: 15 },
+  ],
+  schema: {
+    outcome: { type: "categorical", domain: ["Rain", "Sun", "Snow"] },
+    who: { type: "categorical", domain: ["You", "Experts"] },
+    p: { type: "quantitative", domain: [0, 60] },
+  },
+  marks: [
+    barY({
+      channels: {
+        x: { field: "outcome" }, xOffset: { field: "who" },
+        y: { field: "p", edit: move() },
+        fill: { field: "who", legend: { anchor: "top", title: false } },
+      },
+    }),
+  ],
+});
+const row = document.createElement("div");
+row.style.cssText = "display:flex;flex-wrap:wrap;gap:20px;max-width:680px";
+for (const name of ["pop", "cartoon"]) row.append(chart(name).dom());
+mount(row);
+d:["$","section",null,{"id":"playful","children":[["$","h2",null,{"className":"section","children":"Playful"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"pop"}]," extends ",["$","code",null,{"className":"inline","children":"swiss"}],": process colours on yellow, heavy black spines, thick outlines on every filled mark, oversized points and Arial Black. ",["$","code",null,{"className":"inline","children":"cartoon"}]," uses cream paper, a comic typeface, dark outlines, rounded bars, chunky lines and a dashed grid."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L14",".1",{"code":"$1a","title":"pop · cartoon","blurb":"Heavy outlines and loud colour.","try":"drag a bar."}]]}]]}]
+1b:T4f4,// One chart, drawn under each theme. Only `theme` changes.
+const chart = (name) => Elicit({
+  width: 320, height: 240,
+  // The dark surface needs light categories; the others keep the site palette.
+  theme: name === "dark" ? { extends: "dark", palette: ["#50AEB7", "#F2B94B"] } : name,
+  title: name,
+  subtitle: "Chance of each outcome, %",
+  data: [
+    { outcome: "Rain", who: "You", p: 40 }, { outcome: "Rain", who: "Experts", p: 55 },
+    { outcome: "Sun", who: "You", p: 35 }, { outcome: "Sun", who: "Experts", p: 30 },
+    { outcome: "Snow", who: "You", p: 25 }, { outcome: "Snow", who: "Experts", p: 15 },
+  ],
+  schema: {
+    outcome: { type: "categorical", domain: ["Rain", "Sun", "Snow"] },
+    who: { type: "categorical", domain: ["You", "Experts"] },
+    p: { type: "quantitative", domain: [0, 60] },
+  },
+  marks: [
+    barY({
+      channels: {
+        x: { field: "outcome" }, xOffset: { field: "who" },
+        y: { field: "p", edit: move() },
+        fill: { field: "who", legend: { anchor: "top", title: false } },
+      },
+    }),
+  ],
+});
+const row = document.createElement("div");
+row.style.cssText = "display:flex;flex-wrap:wrap;gap:20px;max-width:680px";
+for (const name of ["dd", "survey", "dark"]) row.append(chart(name).dom());
+mount(row);
+e:["$","section",null,{"id":"own","children":[["$","h2",null,{"className":"section","children":"Elicit.js's own"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"default"}]," is the built-in look. ",["$","code",null,{"className":"inline","children":"survey"}]," restyles the ",["$","$L7",null,{"href":"/widgets","children":"survey widgets"}]," with an indigo accent and Inter. ",["$","code",null,{"className":"inline","children":"dark"}]," paints its own slate surface, so it reads on a dark page with no host CSS. ",["$","code",null,{"className":"inline","children":"dd"}]," is the Data & Dialogue Lab theme: the lab's teal as the ink, its blue for handles and answers, then coral, gold, violet, leaf and rose for categories. Shapes carry no stroke, and a stroke that does appear is the same hue a step darker. Every chart on this site is drawn with it."],"className":"intro"}],["$","p",".1",{"children":["The palette is also available as colour schemes: ",["$","code",null,{"className":"inline","children":"scheme: \"dd\""}]," for categories, ",["$","code",null,{"className":"inline","children":"\"ddramp\""}]," for a sequential channel and ",["$","code",null,{"className":"inline","children":"\"dddiverging\""}]," for a diverging one."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L14",".2",{"code":"$1b","title":"dd · survey · dark","blurb":"Elicit.js's own looks, side by side.","try":"drag a bar."}]]}]]}]
+f:["$","section",null,{"id":"extends","children":[["$","h2",null,{"className":"section","children":"Extending a theme"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"extends"}]," starts a partial theme from a named one, and the rest of the object deep-merges over it. The name comes from Flint. Use it to keep a house style and change its colour, a radius or a font."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L14",".1",{"code":"// Start from a named theme and change what you need. `extends` names the base;\n// the rest deep-merges over it.\nconst chart = Elicit({\n  width: 420, height: 260,\n  theme: {\n    extends: \"swiss\",\n    ink: \"#2B5D87\",                      // Swiss blue instead of signal red\n    marks: { bar: { cornerRadius: 2 } },\n    title: { fontStyle: \"italic\" },\n  },\n  title: \"Budget split\",\n  subtitle: \"Drag each bar to your estimate, %\",\n  data: [{ line: \"Staff\", v: 45 }, { line: \"Rent\", v: 25 }, { line: \"Tools\", v: 30 }],\n  schema: {\n    line: { type: \"categorical\", domain: [\"Staff\", \"Rent\", \"Tools\"] },\n    v: { type: \"quantitative\", domain: [0, 60] },\n  },\n  marks: [barY({ channels: { x: { field: \"line\" }, y: { field: \"v\", edit: move() } } })],\n});\nmount(chart.dom());\n","title":"{ extends: \"swiss\", … }","blurb":"Swiss, with a blue ink, rounded bars and an italic title.","try":"drag a bar."}]]}]]}]
+10:["$","section",null,{"id":"flint","children":[["$","h2",null,{"className":"section","children":"What carries over from Flint"}],[["$","p",".0",{"children":["Each preset keeps Flint's colours, font stacks, weights and proportions. Flint's ",["$","code",null,{"className":"inline","children":"bandFraction"}]," becomes ",["$","code",null,{"className":"inline","children":"bandPadding"}]," (one minus it), a point's area becomes a radius, and its presence words become tokens: ",["$","code",null,{"className":"inline","children":"omit"}]," turns a spine off or sets ",["$","code",null,{"className":"inline","children":"tickSize: 0"}],", and a value-axis grid becomes ",["$","code",null,{"className":"inline","children":"grid.show: \"continuous\""}],". Flint names type sizes with tokens (",["$","code",null,{"className":"inline","children":"text.100"}]," to ",["$","code",null,{"className":"inline","children":"text.500"}],"), which these themes set as 11 to 24 px."],"className":"intro"}],["$","p",".1",{"children":["Some parts of a Flint theme are layout, which Elicit.js leaves to the spec: data labels on marks, series names at line ends, a value axis on the right, and furniture such as The Economist's red tab or the BBC's footer rule. Draw those with marks and ",["$","$L7",null,{"href":"/guides","children":"guides"}]," where you need them."],"className":"intro"}],["$","p",".2",{"children":["Flint is MIT-licensed. Its theme specification is at ",["$","a",null,{"href":"https://github.com/microsoft/flint-chart/blob/main/docs/theme-spec.md","children":"docs/theme-spec.md"}],", and its theme gallery at ",["$","a",null,{"href":"https://microsoft.github.io/flint-chart/#/themes","children":"microsoft.github.io/flint-chart"}],"."],"className":"intro"}]],null]}]
+11:["$","$L1c",null,{"children":["$L1d",["$","$L1e",null,{"promise":"$@1f"}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L20",null,{"children":"$L21"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L22",null,{"children":["$","div",null,{"hidden":true,"children":["$","$23",null,{"fallback":null,"children":"$L24"}]}]}]]}]
+21:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+1d:null
+1f:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+24:"$1f:metadata"

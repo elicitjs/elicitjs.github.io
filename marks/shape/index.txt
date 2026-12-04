@@ -1,0 +1,162 @@
+1:"$Sreact.fragment"
+2:I[5317,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"ThemeProvider"]
+3:I[9390,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"TooltipProvider"]
+4:I[9630,[],""]
+5:I[1380,[],""]
+6:I[1316,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","7565","static/chunks/app/marks/shape/page-4da5695f576b6c03.js"],"DocShell"]
+7:I[5871,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","7565","static/chunks/app/marks/shape/page-4da5695f576b6c03.js"],"ApiReference"]
+17:I[5718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/d4a43e33d110158a.css","style"]
+0:{"P":null,"b":"SoLLz5Dd9NPaOhqxio4x5","p":"","c":["","marks","shape",""],"i":false,"f":[[["",{"children":["marks",{"children":["shape",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/d4a43e33d110158a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["shape",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Shape"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"shape()"}]," draws one SVG path per row, centred at its ",["$","code",null,{"className":"inline","children":"x"}],"/",["$","code",null,{"className":"inline","children":"y"}]," — a named shape, a pictogram, any path you write. The shape comes from the ",["$","code",null,{"className":"inline","children":"symbol"}]," channel. ",["$","code",null,{"className":"inline","children":"size"}]," is the radius of the box it fits, and ",["$","code",null,{"className":"inline","children":"angle"}]," turns it in place. It takes every universal edit, as ",["$","code",null,{"className":"inline","children":"point"}]," does."]}],"\n",["$","$L7",null,{"entries":[{"name":"shape(options)","json":["plot.shape"],"summary":["One SVG path per row, centred at ",["$","code",null,{"className":"inline","children":"x"}],"/",["$","code",null,{"className":"inline","children":"y"}],". The shape comes from the ",["$","code",null,{"className":"inline","children":"symbol"}]," channel. It takes every universal edit, is picked inside its body, and declares a node box for a ",["$","a",null,{"href":"/marks/network","children":"network"}],"."],"signatures":["shape({ channels, symbol, edits, id, table, tip }) → Mark"],"options":[{"name":"symbol","type":"string | (d, i, data) => string","default":"'circle'","desc":["Shorthand for a constant ",["$","code",null,{"className":"inline","children":"symbol"}]," channel: a shape name, an SVG path, or a function of the row returning either. A string that is neither draws a circle and logs a warning."]},{"name":"image","type":"string | (d) => string | ChannelSpec","default":"—","desc":["The shape's background image: a URL painted inside each shape in place of the fill. Takes ",["$","code",null,{"className":"inline","children":"fit"}],", ","$L8"," and ","$L9"," as channel params, as in CSS. See ","$La","."]},{"name":"channels","type":"object","default":"{}","desc":"$Lb"},{"name":"edits","type":"Edit[]","default":"—","desc":"$Lc"},{"name":"fill, stroke, size, angle, …","type":"style","default":"fill: theme ink","desc":"Shorthands for constant channels."}],"channels":[{"name":"x / y","type":"linear | point","desc":"The shape's centre. Omitted, it sits at the middle of the plot on that axis."},{"name":"symbol","type":"ordinal","desc":"$Ld"},{"name":"size","type":"linear","desc":"$Le"},{"name":"angle","type":"linear","desc":"$Lf"},{"name":"fill / stroke / strokeWidth / strokeDash / opacity","type":"const | field","desc":"Paint, as on any mark."},{"name":"ports","type":"true | sides | { out, in }","desc":"$L10"}]}]}],"\n","$L11","\n","$L12","\n","$L13","\n","$L14"]}],null,"$L15"]}],{},null,false]},null,false]},null,false]},null,false],"$L16",false]],"m":"$undefined","G":["$17",[]],"s":false,"S":true}
+18:I[2155,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","7565","static/chunks/app/marks/shape/page-4da5695f576b6c03.js"],"Example"]
+1b:I[5587,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","7565","static/chunks/app/marks/shape/page-4da5695f576b6c03.js"],""]
+1d:I[887,[],"OutletBoundary"]
+1f:I[3766,[],"AsyncMetadataOutlet"]
+21:I[887,[],"ViewportBoundary"]
+23:I[887,[],"MetadataBoundary"]
+24:"$Sreact.suspense"
+8:["$","code",null,{"className":"inline","children":"position"}]
+9:["$","code",null,{"className":"inline","children":"repeat"}]
+a:["$","a",null,{"href":"/marks/image#settings","children":"Image"}]
+b:["Channel map — see ",["$","b",null,{"children":"Channels"}],"."]
+c:["Mark-level edits. ",["$","code",null,{"className":"inline","children":"move"}],", ",["$","code",null,{"className":"inline","children":"resize"}],", ",["$","code",null,{"className":"inline","children":"rotate"}]," and the rest work as on ",["$","code",null,{"className":"inline","children":"point"}],"."]
+d:["The shape per row. A field maps onto the named shapes ",["$","code",null,{"className":"inline","children":"circle"}],", ",["$","code",null,{"className":"inline","children":"square"}],", ",["$","code",null,{"className":"inline","children":"triangle"}],", ",["$","code",null,{"className":"inline","children":"diamond"}],", ",["$","code",null,{"className":"inline","children":"star"}],", ",["$","code",null,{"className":"inline","children":"cross"}],", ",["$","code",null,{"className":"inline","children":"wye"}]," by default, or onto ",["$","code",null,{"className":"inline","children":"scale: { range: [...] }"}]," — names or SVG path strings. Default ",["$","code",null,{"className":"inline","children":"circle"}],"."]
+e:["The radius of the box the shape fits, in px (default 6). Pair with ",["$","code",null,{"className":"inline","children":"resize()"}]," to drag it."]
+f:["Rotation in degrees, counter-clockwise from east, about the shape’s centre. Pair with ",["$","code",null,{"className":"inline","children":"rotate({ pick: 'direct', pivot: 'mark', fold: false })"}],"."]
+10:["Where links may meet the shape’s box in a network. Pair with ",["$","code",null,{"className":"inline","children":"edit.network.connect()"}],"."]
+11:["$","section",null,{"id":"named","children":[["$","h2",null,{"className":"section","children":"Named shapes by category"}],[["$","p",".0",{"children":["Put a categorical field on ",["$","code",null,{"className":"inline","children":"symbol"}]," and each category takes a named shape: ",["$","code",null,{"className":"inline","children":"circle"}],", ",["$","code",null,{"className":"inline","children":"square"}],", ",["$","code",null,{"className":"inline","children":"triangle"}],", ",["$","code",null,{"className":"inline","children":"diamond"}],", ",["$","code",null,{"className":"inline","children":"star"}],", ",["$","code",null,{"className":"inline","children":"cross"}],", ",["$","code",null,{"className":"inline","children":"wye"}],", in that order. ",["$","code",null,{"className":"inline","children":"legends: true"}]," keys each category with its shape."],"className":"intro"}],["$","p",".1",{"children":"You can grab a shape anywhere inside its outline.","className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L18",".2",{"code":"const chart = Elicit({\n  width: 440, height: 280,\n  margins: { top: 16, right: 16, bottom: 32, left: 36 },\n  legends: true,\n  schema: {\n    x: { type: \"quantitative\", domain: [0, 100] },\n    y: { type: \"quantitative\", domain: [0, 100] },\n    kind: { type: \"categorical\", domain: [\"oak\", \"pine\", \"birch\", \"maple\"] },\n  },\n  data: [\n    { x: 18, y: 30, kind: \"oak\" },   { x: 30, y: 72, kind: \"pine\" },\n    { x: 46, y: 48, kind: \"birch\" }, { x: 62, y: 80, kind: \"maple\" },\n    { x: 74, y: 26, kind: \"oak\" },   { x: 86, y: 58, kind: \"pine\" },\n  ],\n  marks: [\n    shape({\n      size: 9, fill: \"#1B3F60\",\n      channels: {\n        x: { field: \"x\" },\n        y: { field: \"y\" },\n        // Each category takes a named shape: circle, square, triangle, diamond, …\n        symbol: { field: \"kind\", edit: cycle() },\n      },\n      edits: [move({ channels: [\"x\", \"y\"] })],\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Trees by species","blurb":"symbol on a categorical field maps each species to a named shape; the legend keys them.","try":[["$","b",null,{"children":"Drag"}]," a shape to move it · ",["$","b",null,{"children":"click"}]," one to cycle its species."]}]]}]]}]
+19:T455,// Hand-written SVG paths, one per category. Any coordinates work:
+// each path is fitted to a box of radius `size` around its row's x/y.
+const house = "M0 10 L10 0 L20 10 L17 10 L17 20 L3 20 L3 10 Z";
+const car = "M1 12 L4 6 L16 6 L19 12 L19 16 L1 16 Z M4 16 A2 2 0 0 0 8 16 Z M12 16 A2 2 0 0 0 16 16 Z";
+const heart = "M10 18 L2.5 10 A5 5 0 0 1 10 4.5 A5 5 0 0 1 17.5 10 Z";
+
+const chart = Elicit({
+  width: 380, height: 260,
+  margins: { top: 20, right: 16, bottom: 32, left: 36 },
+  schema: {
+    need: { type: "categorical", domain: ["housing", "transport", "health"] },
+    priority: { type: "quantitative", domain: [0, 10] },
+  },
+  data: [
+    { need: "housing", priority: 7 },
+    { need: "transport", priority: 4 },
+    { need: "health", priority: 8 },
+  ],
+  marks: [
+    shape({
+      size: 16,
+      channels: {
+        x: { field: "need" },
+        y: { field: "priority", edit: move() },
+        symbol: { field: "need", scale: { range: [house, car, heart] } },
+        fill: { field: "need", scale: { range: ["#4e79a7", "#f28e2b", "#e15759"] } },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+12:["$","section",null,{"id":"pictograms","children":[["$","h2",null,{"className":"section","children":"Pictograms from SVG paths"}],[["$","p",".0",{"children":["Give ",["$","code",null,{"className":"inline","children":"symbol"}]," a ",["$","code",null,{"className":"inline","children":"scale: { range: [...] }"}]," of SVG path strings, and each category draws its own pictogram. A path can use any coordinates. It is fitted to the box of radius ",["$","code",null,{"className":"inline","children":"size"}]," around its row's position."],"className":"intro"}],["$","p",".1",{"children":["The elicited value is the category. The path encodes it, as a colour does on ",["$","code",null,{"className":"inline","children":"fill"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L18",".2",{"code":"$19","title":"Rank three needs","blurb":"A path per category on the symbol scale; move() on y sets each priority.","try":[["$","b",null,{"children":"Drag"}]," a pictogram up or down to set its priority."]}]]}]]}]
+1a:T4dd,// Wind at three stations: drag an arrow to turn it, Shift-drag to set its speed.
+const arrow = "M0 7 L12 7 L12 2 L20 10 L12 18 L12 13 L0 13 Z";   // points right (0°)
+
+const chart = Elicit({
+  width: 400, height: 260,
+  margins: { top: 16, right: 16, bottom: 32, left: 36 },
+  schema: {
+    x: { type: "quantitative", domain: [0, 100] },
+    y: { type: "quantitative", domain: [0, 100] },
+    dir: { type: "quantitative", domain: [0, 360] },
+    speed: { type: "quantitative", domain: [0, 30] },
+  },
+  data: [
+    { x: 22, y: 62, dir: 30, speed: 12 },
+    { x: 52, y: 34, dir: 120, speed: 20 },
+    { x: 80, y: 70, dir: 300, speed: 6 },
+  ],
+  constraints: [clamp({ field: "speed", min: 2, max: 30 })],
+  marks: [
+    shape({
+      symbol: arrow,
+      fill: "#50AEB7",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        // Degrees, counter-clockwise from east.
+        angle: {
+          field: "dir",
+          scale: { range: [0, 360] },
+          edit: rotate({ pick: "direct", pivot: "mark", fold: false, when: when.noShift }),
+        },
+        size: { field: "speed", scale: { range: [4, 28] } },
+      },
+      edits: [resize({ channel: "size", when: when.shift })],
+    }),
+  ],
+});
+mount(chart.dom());
+13:["$","section",null,{"id":"path","children":[["$","h2",null,{"className":"section","children":"One path for every row"}],[["$","p",".0",{"children":["The ",["$","code",null,{"className":"inline","children":"symbol"}]," shorthand sets one shape for every row: a name, an SVG path, or ",["$","code",null,{"className":"inline","children":"(d, i, data) => string"}]," for a shape chosen per row. It defaults to ",["$","code",null,{"className":"inline","children":"\"circle\""}],". A string that is neither a name nor a readable path draws a circle and logs a warning."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"angle"}]," rotates the shape in degrees, counter-clockwise from east. ",["$","code",null,{"className":"inline","children":"rotate()"}]," on ",["$","code",null,{"className":"inline","children":"angle"}]," turns it about its centre, and ",["$","code",null,{"className":"inline","children":"resize()"}]," on ",["$","code",null,{"className":"inline","children":"size"}]," grows it. Both read the same drag, so ",["$","code",null,{"className":"inline","children":"when"}]," separates them: with ",["$","code",null,{"className":"inline","children":"when.noShift"}]," and ",["$","code",null,{"className":"inline","children":"when.shift"}],", a plain drag turns an arrow and Shift-drag sets its speed."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L18",".2",{"code":"$1a","title":"Wind arrows","blurb":"symbol sets one arrow for every row; rotate() writes dir and resize() writes speed.","try":[["$","b",null,{"children":"Drag"}]," around an arrow to turn it · ",["$","b",null,{"children":"Shift-drag"}]," outward to make it longer."]}]]}]]}]
+1c:T67a,const chart = Elicit({
+  width: 460, height: 280,
+  margins: { top: 24, right: 24, bottom: 24, left: 24 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      stations: {
+        role: "nodes",
+        fields: {
+          id: { type: "categorical", key: true, open: true },
+          kind: { type: "categorical", domain: ["source", "relay", "sink"] },
+          x: { type: "quantitative", domain: [0, 100] },
+          y: { type: "quantitative", domain: [0, 100] },
+        },
+      },
+      feeds: {
+        role: "links",
+        directed: true,
+        fields: { source: { type: "ref" }, target: { type: "ref" } },
+      },
+    },
+  },
+  data: {
+    stations: [
+      { id: "a", kind: "source", x: 10, y: 50 },
+      { id: "b", kind: "relay", x: 40, y: 20 },
+      { id: "c", kind: "relay", x: 40, y: 80 },
+      { id: "d", kind: "relay", x: 68, y: 50 },
+      { id: "e", kind: "sink", x: 92, y: 50 },
+    ],
+    feeds: [
+      { source: "a", target: "b" },
+      { source: "a", target: "c" },
+      { source: "b", target: "d" },
+    ],
+  },
+  marks: [
+    link({ stroke: "#94A5B3", strokeWidth: 1.5, edits: [edit.network.rewire()] }),
+    shape({
+      size: 14,
+      channels: {
+        x: { field: "x", edit: move({ channels: ["x", "y"], mode: "relative" }) },
+        y: { field: "y" },
+        symbol: { field: "kind", scale: { range: ["triangle", "circle", "square"] } },
+        fill: { field: "kind", scale: { range: ["#7DB86B", "#50AEB7", "#EE7B5E"] } },
+        // Drag from a port to another station to link them.
+        ports: { value: true, edit: edit.network.connect() },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+14:["$","section",null,{"id":"network","children":[["$","h2",null,{"className":"section","children":"Shapes as network nodes"}],[["$","p",".0",{"children":["A shape declares its box, so it can be the node mark of a ",["$","$L1b",null,{"href":"/marks/network","children":"network"}],". Links meet the box's edges, and a ",["$","code",null,{"className":"inline","children":"ports"}]," channel puts connection points on them. On a shape turned by ",["$","code",null,{"className":"inline","children":"angle"}],", the edges and ports turn with it."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L18",".1",{"code":"$1c","title":"A supply network","blurb":"Each station is a shape by kind. ports with edit.network.connect() draws new links.","try":[["$","b",null,{"children":"Drag"}]," a station to move it · ",["$","b",null,{"children":"drag"}]," from a port to another station to link them · ",["$","b",null,{"children":"drag"}]," a link's end to rewire it."]}]]}]]}]
+15:["$","$L1d",null,{"children":["$L1e",["$","$L1f",null,{"promise":"$@20"}]]}]
+16:["$","$1","h",{"children":[null,[["$","$L21",null,{"children":"$L22"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L23",null,{"children":["$","div",null,{"hidden":true,"children":["$","$24",null,{"fallback":null,"children":"$L25"}]}]}]]}]
+22:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+1e:null
+20:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+25:"$20:metadata"

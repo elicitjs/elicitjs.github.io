@@ -1,0 +1,142 @@
+1:"$Sreact.fragment"
+2:I[5317,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"ThemeProvider"]
+3:I[9390,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"TooltipProvider"]
+4:I[9630,[],""]
+5:I[1380,[],""]
+6:I[1316,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","3081","static/chunks/app/case-studies/du-bois-spiral/page-21221eadcf3f2dd1.js"],"DocShell"]
+7:I[5587,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","3081","static/chunks/app/case-studies/du-bois-spiral/page-21221eadcf3f2dd1.js"],""]
+8:I[2155,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","3081","static/chunks/app/case-studies/du-bois-spiral/page-21221eadcf3f2dd1.js"],"Example"]
+e:I[5718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/d4a43e33d110158a.css","style"]
+9:T7b3,// ── This chart's route: a square coil ───────────────────────────────────
+// Right along the bottom, up, back left, down, and inward, a step at a time.
+// One lane: the corners are part of it, so every pixel of the coil holds value.
+const START = 130, W = 440, H = 140, STEP = 30;
+const baseY = (i) => 160 + i * 180;
+
+function routeOf(i) {
+  const dirs = [[1, 0], [0, -1], [-1, 0], [0, 1]];
+  let [x, y] = [START, baseY(i)];
+  let d = `M${x},${y}`;
+  for (let k = 0; ; k++) {
+    const len = k % 2 === 0 ? W - (k / 2) * STEP : H - ((k - 1) / 2) * STEP;
+    if (len <= STEP) break;
+    x += dirs[k % 4][0] * len;
+    y += dirs[k % 4][1] * len;
+    d += `L${x},${y}`;
+  }
+  return d;
+}
+
+const COLOURS = ["#c8243b", "#1f7a45"];
+
+const chart = Elicit({
+  width: 600, height: 370,
+  margins: { top: 0, right: 0, bottom: 0, left: 0 },
+  theme: { background: "#ecdcc6" },
+  // Religion of Black Americans, from Du Bois's chart.
+  data: [
+    { church: "Catholics",   members: 14517 },
+    { church: "Protestants", members: 2659460 },
+  ],
+  schema: {
+    church:  { type: "categorical" },
+    members: { type: "quantitative", domain: [0, 4000000] },
+  },
+  constraints: [snap({ step: 1 })],
+  marks: [
+    track({
+      path: (d, i) => routeOf(i),
+      channels: {
+        length: { field: "members", edit: move() },
+        stroke: { fn: (d, i) => COLOURS[i] }, strokeWidth: { value: 20 },
+      },
+    }),
+    text({ channels: {
+      x: { value: 14 }, y: { fn: (d, i) => baseY(i) },
+      text: { field: "church" },
+      textAnchor: { value: "start" }, fontSize: { value: 12 }, fill: { value: "#3b2f27" },
+    } }),
+    text({ channels: {
+      x: { value: START - 10 }, y: { fn: (d, i) => baseY(i) - 20 },
+      text: { fn: (d) => d.members.toLocaleString("en-US") },
+      textAnchor: { value: "end" }, fontSize: { value: 11 }, fill: { value: "#3b2f27" },
+    } }),
+  ],
+});
+mount(chart.dom());
+0:{"P":null,"b":"SoLLz5Dd9NPaOhqxio4x5","p":"","c":["","case-studies","du-bois-spiral",""],"i":false,"f":[[["",{"children":["case-studies",{"children":["du-bois-spiral",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/d4a43e33d110158a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["case-studies",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["du-bois-spiral",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Du Bois's coil and spiral"}],"\n",["$","p",null,{"className":"lead","children":["Two of Du Bois's charts for the 1900 Paris Exposition do not fold a bar back and forth: they wind it, into a square coil and into a spiral. A coil and a spiral are geometry, so each route is written in pixels in place of data units. The chart is the same ",["$","$L7",null,{"href":"/marks/track","children":["$","code",null,{"className":"inline","children":"track"}]}]," with ",["$","code",null,{"className":"inline","children":"move()"}]," on its ",["$","code",null,{"className":"inline","children":"length"}]," as on the ",["$","$L7",null,{"href":"/case-studies/du-bois-wrapped","children":"wrapped bars page"}],"; only the route changes. Every row's route holds the same length, so the rows share one scale."]}],"\n",["$","section",null,{"id":"religion","children":[["$","h2",null,{"className":"section","children":"A square coil"}],[["$","p",".0",{"children":"The route runs right along the bottom, up, back left and down, then turns inward one step and goes round again. Each side is one step shorter than the side before it on that axis. The route is one lane, so the corners hold value too, and every pixel of the coil holds about 1,750 people.","className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L8",".1",{"code":"$9","title":"Religion of Black Americans","blurb":"14,517 Catholics beside 2,659,460 Protestants. The Protestant bar coils inward to fit the page.","try":"$La"}]]}]]}],"\n","$Lb"]}],null,"$Lc"]}],{},null,false]},null,false]},null,false]},null,false],"$Ld",false]],"m":"$undefined","G":["$e",[]],"s":false,"S":true}
+10:I[887,[],"OutletBoundary"]
+12:I[3766,[],"AsyncMetadataOutlet"]
+14:I[887,[],"ViewportBoundary"]
+16:I[887,[],"MetadataBoundary"]
+17:"$Sreact.suspense"
+a:[["$","b",null,{"children":"Drag the end of the green coil"}]," to wind it further in · ",["$","b",null,{"children":"drag the end of the red bar"}]," along the coil to grow it."]
+f:T84c,// ── This chart's route: a spiral ────────────────────────────────────────
+// Each year starts at the top and runs clockwise. Its radius shrinks by six
+// bands a turn, so the turns of all six years nest without touching.
+const CX = 330, CY = 290, R0 = 230, BAND = 12, PITCH = 6 * BAND;
+// Every year's spiral is LENGTH px long, so the years share one scale.
+const MAX = 1600000, LENGTH = 1227;
+const radius = (i) => R0 - i * BAND;
+
+function routeOf(i) {
+  let d = "", run = 0, prev = null;
+  for (let deg = 0; run < LENGTH; deg += 3) {
+    const t = (deg * Math.PI) / 180, r = radius(i) - (PITCH * deg) / 360;
+    const p = [CX + r * Math.sin(t), CY - r * Math.cos(t)];
+    if (prev) run += Math.hypot(p[0] - prev[0], p[1] - prev[1]);
+    d += `${prev ? "L" : "M"}${p[0].toFixed(1)},${p[1].toFixed(1)}`;
+    prev = p;
+  }
+  return d;
+}
+
+const COLOURS = ["#e8a2a2", "#8e9fd3", "#b39b7d", "#f0b02c", "#d6ccb8", "#dc1f45"];
+
+const chart = Elicit({
+  width: 580, height: 540,
+  margins: { top: 0, right: 0, bottom: 0, left: 0 },
+  theme: { background: "#ecdcc6" },
+  // Assessed value of household and kitchen furniture owned by Black
+  // Georgians, in dollars.
+  data: [
+    { year: 1875, value: 21186 },
+    { year: 1880, value: 498532 },
+    { year: 1885, value: 736170 },
+    { year: 1890, value: 1173624 },
+    { year: 1895, value: 1322694 },
+    { year: 1899, value: 1434975 },
+  ],
+  schema: {
+    year:  { type: "ordinal" },
+    value: { type: "quantitative", domain: [0, MAX] },
+  },
+  constraints: [snap({ step: 1 })],
+  marks: [
+    track({
+      path: (d, i) => routeOf(i),
+      channels: {
+        length: { field: "value", edit: move() },
+        stroke: { fn: (d, i) => COLOURS[i] }, strokeWidth: { value: 9 },
+      },
+    }),
+    text({ channels: {
+      x: { value: CX - 12 }, y: { fn: (d, i) => CY - radius(i) },
+      text: { fn: (d) => `${d.year} — $${d.value.toLocaleString("en-US")}` },
+      textAnchor: { value: "end" }, fontSize: { value: 11 }, fill: { value: "#3b2f27" },
+    } }),
+  ],
+});
+mount(chart.dom());
+b:["$","section",null,{"id":"furniture","children":[["$","h2",null,{"className":"section","children":"A spiral"}],[["$","p",".0",{"children":"Each year starts at the top and runs clockwise. Its radius shrinks by six bands a turn, so the turns of all six years nest without touching. The value is the length of the spiral, so an outer turn holds more than an inner one. Each year's spiral is cut to the same length, which holds $1,600,000.","className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L8",".1",{"code":"$f","title":"Furniture owned by Black Georgians","blurb":"The assessed value of household and kitchen furniture, 1875 to 1899. Each year is a band of the spiral.","try":[["$","b",null,{"children":"Drag the end of a band"}]," to wind it further round · ",["$","b",null,{"children":"drag the short pink band"}]," at the top clockwise to grow 1875."]}]]}]]}]
+c:["$","$L10",null,{"children":["$L11",["$","$L12",null,{"promise":"$@13"}]]}]
+d:["$","$1","h",{"children":[null,[["$","$L14",null,{"children":"$L15"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L16",null,{"children":["$","div",null,{"hidden":true,"children":["$","$17",null,{"fallback":null,"children":"$L18"}]}]}]]}]
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+11:null
+13:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+18:"$13:metadata"

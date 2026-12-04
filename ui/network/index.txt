@@ -1,0 +1,111 @@
+1:"$Sreact.fragment"
+2:I[5317,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"ThemeProvider"]
+3:I[9390,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"TooltipProvider"]
+4:I[9630,[],""]
+5:I[1380,[],""]
+6:I[1316,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","9592","static/chunks/app/ui/network/page-4da5695f576b6c03.js"],"DocShell"]
+7:I[5587,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","9592","static/chunks/app/ui/network/page-4da5695f576b6c03.js"],""]
+8:I[5871,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","9592","static/chunks/app/ui/network/page-4da5695f576b6c03.js"],"ApiReference"]
+14:I[5718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/d4a43e33d110158a.css","style"]
+0:{"P":null,"b":"SoLLz5Dd9NPaOhqxio4x5","p":"","c":["","ui","network",""],"i":false,"f":[[["",{"children":["ui",{"children":["network",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/d4a43e33d110158a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["ui",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["network",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Network UI"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"ui.network()"}]," is the ",["$","$L7",null,{"href":"/ui","children":"UI layer"}]," for a node-link chart. Beside a port, ",["$","strong",null,{"children":"+"}]," adds a linked node and two more icons connect and detach. A link carries icons to reverse it, put a node on it, and remove it. A right-click menu covers the plane, the nodes and the links, and a node that sizes from data gets resize grips. Each piece appears where the spec names the edit behind it."]}],"\n",["$","$L8",null,{"entries":[{"name":"ui.network(options?)","json":false,"summary":["The UI a node-link chart needs, built from the edits its spec names. It works on a dataset with ",["$","code",null,{"className":"inline","children":"structure: \"network\""}],"; any other logs a warning."],"signatures":["ui.attach(chart, [ui.network()])","ui.network({ links: false, menu: { channel: \"stroke\" } })","ui.network({ edits: { unlink: \"cut\" } })"],"options":[{"name":"ports","type":"boolean","default":"true","desc":"Icons beside a port: + adds a node on that side, linked from this one; the link icon connects to a node already there; detach shows where a link is docked."},{"name":"links","type":"boolean","default":"true","desc":"Icons beside a link, where the pointer meets it: reverse, + to put a new node on it there, and remove."},{"name":"menu","type":"boolean | { channel }","default":"true","desc":["The right-click menu. ",["$","code",null,{"className":"inline","children":"channel"}]," names the node channel its categories come from; the default is a categorical ",["$","code",null,{"className":"inline","children":"fill"}],"."]},{"name":"resize","type":"boolean","default":"true","desc":"$L9"},{"name":"edits","type":"{ connect?, rewire?, reverse?, unlink?, remove?, create? }","default":"found by what each edit does","desc":"$La"}]}]}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11"]}],null,"$L12"]}],{},null,false]},null,false]},null,false]},null,false],"$L13",false]],"m":"$undefined","G":["$14",[]],"s":false,"S":true}
+15:I[2155,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","9592","static/chunks/app/ui/network/page-4da5695f576b6c03.js"],"Example"]
+18:I[887,[],"OutletBoundary"]
+1a:I[3766,[],"AsyncMetadataOutlet"]
+1c:I[887,[],"ViewportBoundary"]
+1e:I[887,[],"MetadataBoundary"]
+1f:"$Sreact.suspense"
+9:["Grips on a node mark that binds ",["$","code",null,{"className":"inline","children":"width"}]," or ",["$","code",null,{"className":"inline","children":"height"}]," to a field."]
+a:["The edit behind each action, by ",["$","code",null,{"className":"inline","children":"name"}],". ",["$","code",null,{"className":"inline","children":"unlink"}]," removes a link, ",["$","code",null,{"className":"inline","children":"remove"}]," a node and ",["$","code",null,{"className":"inline","children":"create"}]," adds a node."]
+16:Ta1b,const chart = Elicit({
+  width: 540, height: 380,
+  margins: { top: 28, right: 28, bottom: 28, left: 28 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      steps: {
+        role: "nodes",
+        fields: {
+          id: { type: "categorical", key: true, open: true },
+          label: { type: "categorical", open: true },
+          kind: { type: "categorical", domain: ["idea", "task", "risk"] },
+          w: { type: "quantitative", domain: [80, 240] },
+          x: { type: "quantitative", domain: [0, 100] },
+          y: { type: "quantitative", domain: [0, 100] },
+        },
+      },
+      flows: {
+        role: "links",
+        directed: true,
+        fields: {
+          source: { type: "ref" },
+          target: { type: "ref" },
+          fromSide: { type: "categorical", domain: ["top", "right", "bottom", "left"] },
+          toSide: { type: "categorical", domain: ["top", "right", "bottom", "left"] },
+        },
+      },
+    },
+  },
+  data: {
+    steps: [
+      { id: "s1", label: "Draft the question", kind: "idea", w: 130, x: 22, y: 80 },
+      { id: "s2", label: "Pilot it with five readers", kind: "task", w: 130, x: 74, y: 58 },
+      { id: "s3", label: "Nobody answers", kind: "risk", w: 110, x: 30, y: 20 },
+    ],
+    flows: [{ source: "s1", target: "s2", fromSide: "right", toSide: "left" }],
+  },
+  marks: [
+    link({
+      id: "flow",
+      stroke: "#94A5B3",
+      strokeWidth: 1.5,
+      channels: { sourceSide: { field: "fromSide" }, targetSide: { field: "toSide" } },
+      edits: [
+        edit.network.rewire({ name: "rewire" }),
+        // gesture: "commit" is a gesture no pointer makes: only the UI fires these.
+        edit.network.reverse({ name: "reverse", gesture: "commit" }),
+        remove({ name: "unlink", gesture: "commit" }),
+      ],
+    }),
+    sticker({
+      id: "note",
+      stroke: "rgba(70, 89, 107, 0.25)",
+      cornerRadius: 8,
+      edits: [
+        editText({ multiline: true }),
+        create({ name: "add", gesture: "commit", defaults: { label: "New note", w: 110 } }),
+        remove({ name: "delete", gesture: "commit" }),
+      ],
+      channels: {
+        x: { field: "x", edit: move({ channels: ["x", "y"], mode: "relative" }) },
+        y: { field: "y" },
+        text: { field: "label" },
+        fill: { field: "kind", scale: { range: ["#FBE6B0", "#C9E4F6", "#F8CCC6"] } },
+        width: { field: "w", scale: { range: [80, 240] } },
+        ports: { value: true, edit: edit.network.connect({ name: "link" }) },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+
+ui.attach(chart, [ui.network()]);
+b:["$","section",null,{"id":"board","children":[["$","h2",null,{"className":"section","children":"A flowchart with its UI"}],[["$","p",".0",{"children":["The spec below is an ordinary ",["$","$L7",null,{"href":"/marks/network","children":"network"}]," of ",["$","$L7",null,{"href":"/marks/sticker","children":"stickers"}]," with ",["$","$L7",null,{"href":"/marks/network#ports","children":"ports"}],". Every edit the UI drives has a ",["$","code",null,{"className":"inline","children":"name"}],". ",["$","code",null,{"className":"inline","children":"ui.attach(chart, [ui.network()])"}]," finds them by what they do."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L15",".1",{"code":"$16","title":"Notes, links and their icons","blurb":"Grow the board from a port's +, link and detach with the icons beside it, reverse a link, put a node on it or remove it from its icons, add and recolour notes from the menu, resize a note by its grips.","try":"$L17"}]]}]]}]
+c:["$","section",null,{"id":"ports","children":[["$","h2",null,{"className":"section","children":"Add, link and detach at a port"}],[["$","p",".0",{"children":"Bring the pointer to a port and up to three icons appear outside the node, on that side. The port they belong to is lit, with the rest of the node's ports.","className":"intro"}],["$","p",".1",{"children":[["$","strong",null,{"children":"+"}]," adds a node on that side and links this port to it. The new node takes this node's category and size, and sits one gap out from the side. Where another node is in the way, or the plot ends, it steps along the side to the nearest free spot. The node and its link are one undo step. Drag the ",["$","strong",null,{"children":"+"}]," to draw the link yourself: drop it on a node to link to that node, or on empty space to make the new node there."],"className":"intro"}],["$","p",".2",{"children":["The ",["$","strong",null,{"children":"link"}]," icon connects to a node that is already on the board. Drag it to the node, or click it and then click the node. The link follows the pointer until that second click, and Escape cancels. The icon shows only where a new link could land."],"className":"intro"}],["$","p",".3",{"children":["At a port that holds a link, the ",["$","strong",null,{"children":"detach"}]," icon takes it off. Drag the icon to re-point that end of the link to another node. Click it to remove the link. With several links at the port, the click lists them and you choose one."],"className":"intro"}]],null]}]
+d:["$","section",null,{"id":"links","children":[["$","h2",null,{"className":"section","children":"Reverse, split and remove a link"}],[["$","p",".0",{"children":["Bring the pointer to a link and its icons appear beside it, where the pointer met it. The link's ends are lit. Reverse swaps the link's direction, and each node keeps the port the link meets it at. ",["$","strong",null,{"children":"+"}]," puts a new node on the link where the pointer met it: the link now ends at the new node, and a new link runs on to where the old one went, at the same port. The new node takes the category and size of the node the link comes from, and the change is one undo step. The bin removes the link. The right-click menu on a link offers reverse and remove."],"className":"intro"}]],null]}]
+e:["$","section",null,{"id":"reach","children":[["$","h2",null,{"className":"section","children":"Reaching the icons"}],[["$","p",".0",{"children":"Icons stay while the pointer travels to them, and for a moment after it leaves what they belong to. One set shows at a time: near a port, the port's icons replace a link's.","className":"intro"}]],null]}]
+f:["$","section",null,{"id":"menu","children":[["$","h2",null,{"className":"section","children":"Add, recategorise and remove from the menu"}],[["$","p",".0",{"children":["Right-click empty space to add a node there. When the node mark binds ",["$","code",null,{"className":"inline","children":"fill"}]," to a categorical field, the menu lists the categories, and the new node takes the one you choose as a single undo step. Right-click a node to change its category or remove it. Removing a node removes its links."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"menu: { channel }"}]," names another channel for the categories, and ",["$","code",null,{"className":"inline","children":"menu: false"}]," leaves the menu out."],"className":"intro"}]],null]}]
+10:["$","section",null,{"id":"resize","children":[["$","h2",null,{"className":"section","children":"Resize a node"}],[["$","p",".0",{"children":["A node mark that binds ",["$","code",null,{"className":"inline","children":"width"}]," or ",["$","code",null,{"className":"inline","children":"height"}]," to a field gets ",["$","$L7",null,{"href":"/ui#handles","children":"resize grips"}],". A port sits in the middle of each side, so the grips take the corners below it."],"className":"intro"}]],null]}]
+11:["$","section",null,{"id":"needs","children":[["$","h2",null,{"className":"section","children":"What the spec declares"}],[["$","p",".0",{"children":["Each action needs one named edit. An action whose edit is missing is left out; an edit that is there with no ",["$","code",null,{"className":"inline","children":"name"}]," logs a warning."],"className":"intro"}],["$","p",".1",{"children":["| Action | Edit | Where it goes |\n| --- | --- | --- |\n| ",["$","strong",null,{"children":"+"}]," beside a port | ",["$","code",null,{"className":"inline","children":"edit.network.connect({ name })"}]," and ",["$","code",null,{"className":"inline","children":"create({ name })"}]," | the ",["$","code",null,{"className":"inline","children":"ports"}]," channel; the node mark |\n| Link icon beside a port | ",["$","code",null,{"className":"inline","children":"edit.network.connect({ name })"}]," | the node mark's ",["$","code",null,{"className":"inline","children":"ports"}]," channel |\n| Detach by dragging | ",["$","code",null,{"className":"inline","children":"edit.network.rewire({ name })"}]," | the ",["$","code",null,{"className":"inline","children":"link"}]," mark |\n| Detach by clicking, remove a link | ",["$","code",null,{"className":"inline","children":"remove({ name })"}]," | the ",["$","code",null,{"className":"inline","children":"link"}]," mark |\n| Reverse a link | ",["$","code",null,{"className":"inline","children":"edit.network.reverse({ name })"}]," | the ",["$","code",null,{"className":"inline","children":"link"}]," mark |\n| ",["$","strong",null,{"children":"+"}]," on a link | ",["$","code",null,{"className":"inline","children":"create({ name })"}],", ",["$","code",null,{"className":"inline","children":"edit.network.connect({ name })"}]," and ",["$","code",null,{"className":"inline","children":"edit.network.rewire({ name })"}]," | the node mark, its ",["$","code",null,{"className":"inline","children":"ports"}]," channel, the ",["$","code",null,{"className":"inline","children":"link"}]," mark |\n| Add a node | ",["$","code",null,{"className":"inline","children":"create({ name })"}]," | the node mark |\n| Remove a node | ",["$","code",null,{"className":"inline","children":"remove({ name })"}]," | the node mark |\n| A node's category | none | a categorical ",["$","code",null,{"className":"inline","children":"fill"}]," on the node mark |\n| Resize a node | none | a field on ",["$","code",null,{"className":"inline","children":"width"}]," or ",["$","code",null,{"className":"inline","children":"height"}]," |"],"className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"gesture: \"commit\""}]," on ",["$","code",null,{"className":"inline","children":"create"}],", ",["$","code",null,{"className":"inline","children":"remove"}]," and ",["$","code",null,{"className":"inline","children":"reverse"}]," keeps them for the UI, so a plain click on the board adds and removes nothing. ",["$","code",null,{"className":"inline","children":"ui.network({ edits: { connect, rewire, reverse, unlink, remove, create } })"}]," names an edit yourself where the chart has several of a kind."],"className":"intro"}]],null]}]
+12:["$","$L18",null,{"children":["$L19",["$","$L1a",null,{"promise":"$@1b"}]]}]
+13:["$","$1","h",{"children":[null,[["$","$L1c",null,{"children":"$L1d"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1e",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1f",null,{"fallback":null,"children":"$L20"}]}]}]]}]
+17:["Bring the pointer to the ",["$","b",null,{"children":"edge of a note"}],". ",["$","b",null,{"children":"Right-click"}]," the board, a note or a link."]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+19:null
+1b:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+20:"$1b:metadata"

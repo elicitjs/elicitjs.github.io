@@ -1,0 +1,215 @@
+1:"$Sreact.fragment"
+2:I[5317,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"ThemeProvider"]
+3:I[9390,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"TooltipProvider"]
+4:I[9630,[],""]
+5:I[1380,[],""]
+6:I[1316,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","1251","static/chunks/app/marks/trend/page-4da5695f576b6c03.js"],"DocShell"]
+7:I[5871,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","1251","static/chunks/app/marks/trend/page-4da5695f576b6c03.js"],"ApiReference"]
+17:I[5718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/d4a43e33d110158a.css","style"]
+0:{"P":null,"b":"SoLLz5Dd9NPaOhqxio4x5","p":"","c":["","marks","trend",""],"i":false,"f":[[["",{"children":["marks",{"children":["trend",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/d4a43e33d110158a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["trend",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Trend + Band"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"trend"}]," elicits a ",["$","strong",null,{"children":"parametric line"}]," from one row ",["$","code",null,{"className":"inline","children":"{ intercept, slope }"}],", drawn as ",["$","code",null,{"className":"inline","children":"y = intercept + slope·x"}]," across the plot. An intercept handle at ",["$","code",null,{"className":"inline","children":"anchor"}]," (",["$","code",null,{"className":"inline","children":"x = 0"}]," by default) moves the line up and down. A slope grip at each end rotates it about the anchor. ",["$","code",null,{"className":"inline","children":"trendBand"}]," draws the uncertainty around it: a range on the intercept, a range on the slope, and every line between them."]}],"\n",["$","$L7",null,{"entries":[{"name":"trend(options)","json":["plot.trend"],"summary":["Import ",["$","code",null,{"className":"inline","children":"plot"}]," from ",["$","code",null,{"className":"inline","children":"elicitjs"}],". A single-datum parametric line; the line itself is non-interactive and each handle is a draggable circle claimed by its own parameter."],"signatures":["trend({ channels, anchor, grip, probe, handles, handleSize, handleColor, id }) → Mark"],"options":[{"name":"anchor","type":"number","default":"0 (if in x domain), else the first domain end","desc":"x position of the intercept handle and the slope-rotation pivot. 0 is the classic y-intercept."},{"name":"grip","type":"\"end\" | \"probe\"","default":"\"end\"","desc":"Where the slope grips sit. end mounts a pair on the line's own ends, and a drag passes the line through the pointer — so it swings all the way round. probe pins one at x = probe, sliding vertically at that column, which caps the reachable slope at ySpan / (probe − anchor)."},{"name":"probe","type":"number","default":"the other x-domain end","desc":"The column a pinned slope grip sits at, under grip: \"probe\" only. Setting it under the default grip warns."},{"name":"handles","type":"boolean | \"hit\"","default":"true with an edit","desc":"Unset, the grips draw where an edit reaches the row. true always draws them, as ink on a trend with no edit. Turn them off with false when the line is driven from the plane. \"hit\" keeps them grabbable but invisible."},{"name":"handleSize","type":"number","default":"5","desc":"Handle circle radius."},{"name":"handleColor","type":"string","default":"the mark's fill","desc":"Handle circle paint."}],"channels":[{"name":"x, y","type":"field","desc":"The plot's AXES, not columns of the datum. Declare their domains in the schema."},{"name":"intercept","type":"field | datum","default":"field \"intercept\"","desc":"The line's value at x = 0. Unscaled — a parameter in its own units, projected through y."},{"name":"slope","type":"field | datum","default":"field \"slope\"","desc":"The line's slope, in y units per x unit. Unscaled. Pin either parameter with { datum: 0 } to make it a constant no edit can write."}],"returns":"$L8"},{"name":"trendBand(options)","json":["plot.trendBand"],"summary":"$L9","signatures":["trendBand({ channels, render, levels, samples, seed, sigma, distribution, anchor, grip, probe, handles, handleSize, handleColor, id }) → Mark"],"options":[{"name":"render","type":"\"region\" | \"gradient\" | \"samples\"","default":"\"region\"","desc":"One exact envelope polygon; nested envelopes stacked so the ink darkens toward the line; or individual sampled lines."},{"name":"levels","type":"number","default":"5","desc":"gradient only — how many nested envelopes. Their opacities compound to fillOpacity at the centre."},{"name":"samples","type":"number","default":"60","desc":"samples only — how many lines to draw from the family."},{"name":"seed","type":"number","default":"7","desc":"samples only — PRNG seed, so the fan is stable across re-renders."},{"name":"distribution","type":"\"normal\" | \"uniform\"","default":"\"normal\"","desc":"samples only — normal treats the bounds as a sigma-wide envelope; uniform spreads flat across them."},{"name":"sigma","type":"number","default":"1.96","desc":"The envelope half-width in standard deviations when sampling normally, so ~95% of draws land inside the band that was pointed at."},{"name":"grip","type":"\"end\" | \"probe\"","default":"\"end\"","desc":"As trend — end mounts the slopeSpread grips on the ends of the band's own upper edge, so opening the cone is not capped by how far one pinned column reaches."},{"name":"handles","type":"boolean | \"hit\"","default":"true with an edit","desc":"A grip on each spread: the intercept's at the anchor, the slope's on the upper edge (see grip). As on trend: unset, they draw where an edit reaches the row; false hides them; \"hit\" keeps them grabbable but invisible."},{"name":"handleSize","type":"number","default":"5","desc":"Handle circle radius."},{"name":"handleColor","type":"string","default":"theme","desc":"Handle circle paint."},{"name":"fillOpacity","type":"number","default":"0.18","desc":"region / gradient — the ink of the filled envelope. Gradient divides it across levels so the stack compounds back to it."},{"name":"strokeOpacity","type":"number","default":"0.15","desc":"samples — the ink of ONE line in the fan, so raising samples darkens the overlap and lowering this thins it back out."}],"channels":[{"name":"x, y, intercept, slope","desc":"As trend — the axes, and the line the band surrounds."},{"name":"interceptSpread, slopeSpread","type":"field","desc":"HALF-WIDTHS in the field's own units: the symmetric form, and what one pointer distance sets."},{"name":"intercept1 / intercept2, slope1 / slope2","type":"field","desc":"Explicit asymmetric ranges, the same 1/2 span spelling area and rect use. These win wherever both forms are declared."}],"returns":"$La"},{"name":"edit.trend.*","json":["edit.trend.intercept","edit.trend.slope","edit.trend.interceptSpread","edit.trend.slopeSpread"],"summary":"$Lb","signatures":["edit.trend.intercept({ anchor, probe, ...EditOptions }) → Edit","edit.trend.slope({ anchor, probe, ...EditOptions }) → Edit","edit.trend.interceptSpread({ anchor, probe, ...EditOptions }) → Edit","edit.trend.slopeSpread({ anchor, probe, ...EditOptions }) → Edit"],"options":[{"name":"anchor","type":"number","default":"the mark's anchor","desc":"The pivot: the x whose value a rotation holds, and where an intercept drag places the line."},{"name":"probe","type":"number","default":"the mark's probe","desc":"The x a PINNED handle drag measures at (one drawn under grip: \"probe\"). An end-mounted grip, and a gesture carrying no node at all (a plane or probe pick), use the pointer's own x instead, so the line follows the cursor."}],"returns":"$Lc"}]}],"\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14"]}],null,"$L15"]}],{},null,false]},null,false]},null,false]},null,false],"$L16",false]],"m":"$undefined","G":["$17",[]],"s":false,"S":true}
+18:I[5587,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","1251","static/chunks/app/marks/trend/page-4da5695f576b6c03.js"],""]
+19:I[2155,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","1251","static/chunks/app/marks/trend/page-4da5695f576b6c03.js"],"Example"]
+1f:I[887,[],"OutletBoundary"]
+21:I[3766,[],"AsyncMetadataOutlet"]
+23:I[887,[],"ViewportBoundary"]
+25:I[887,[],"MetadataBoundary"]
+26:"$Sreact.suspense"
+8:["A ",["$","b",null,{"children":"mark"}]," emitting the ",["$","code",null,{"className":"inline","children":"line"}]," (edge-to-edge through the plot) plus handle ",["$","code",null,{"className":"inline","children":"circle"}],"s tagged ",["$","code",null,{"className":"inline","children":"intercept"}]," / ",["$","code",null,{"className":"inline","children":"slope"}]," — one at the anchor, and one at each end of the line under the default grip. If the chart's ",["$","code",null,{"className":"inline","children":"axes"}]," is left unspecified, chart axes cross at the origin; state it explicitly with ",["$","code",null,{"className":"inline","children":["axes: ","{"," origin: true | false ","}"]}]," either way."]
+9:["Import ",["$","code",null,{"className":"inline","children":"plot"}]," from ",["$","code",null,{"className":"inline","children":"elicitjs"}],". The uncertainty around a parametric line: every line the belief’s ranges allow, drawn as one envelope, a stack of nested envelopes, or a fan of samples. Declares no edits of its own — put them on the mark the reader grabs."]
+a:["A ",["$","b",null,{"children":"mark"}]," emitting one ",["$","code",null,{"className":"inline","children":"path"}]," (region), ",["$","code",null,{"className":"inline","children":"levels"}]," paths (gradient), or ",["$","code",null,{"className":"inline","children":"samples"}]," ",["$","code",null,{"className":"inline","children":"line"}],"s — all inert and painted in the background layer — plus the optional spread handles."]
+b:["The trend-scoped edits. Each inverts the pointer through ",["$","code",null,{"className":"inline","children":"x"}],"/",["$","code",null,{"className":"inline","children":"y"}]," and solves for the parameter it owns, writing the column that parameter’s channel names. A pinned parameter is never written."]
+c:["An ",["$","b",null,{"children":"Edit"}]," with ",["$","code",null,{"className":"inline","children":"scope: \"trend\""}],", claiming the handle tagged with its own channel. ",["$","code",null,{"className":"inline","children":"trend()"}]," generates the first two for you; declare them yourself to restage them, retarget them, or drive them from the plane."]
+d:["$","section",null,{"id":"axes","children":[["$","h2",null,{"className":"section","children":"Its channels name the axes, not the columns"}],[["$","p",".0",{"children":["A trend's ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," channels name the plot's ",["$","strong",null,{"children":"axes"}],", not columns of its row. Declare their domains in the schema. Domains that span both sides of zero put the intercept in the middle of the frame."],"className":"intro"}],["$","p",".1",{"children":["When ",["$","code",null,{"className":"inline","children":"axes"}]," is unset, a chart with a trend crosses its axes at the origin. Set ",["$","code",null,{"className":"inline","children":"axes: { origin: true | false }"}]," to state the frame yourself. ",["$","code",null,{"className":"inline","children":"origin: false"}]," gives the ordinary left/bottom frame. See ",["$","$L18",null,{"href":"/marks/axes#global","children":"Axis, Grid & Rule"}],"."],"className":"intro"}]],null]}]
+e:["$","section",null,{"id":"not-creatable","children":[["$","h2",null,{"className":"section","children":"Trend can't be created by a gesture"}],[["$","p",".0",{"children":["A trend line is ",["$","strong",null,{"children":"parametric"}],". Its position comes from ",["$","code",null,{"className":"inline","children":"intercept"}]," and ",["$","code",null,{"className":"inline","children":"slope"}],", and a click has no ",["$","code",null,{"className":"inline","children":"x"}],"/",["$","code",null,{"className":"inline","children":"y"}]," to invert into them, so a plane ",["$","code",null,{"className":"inline","children":"create"}]," can't add one. See the ",["$","$L18",null,{"href":"/editing/existence#what-can-create","children":"create matrix"}],". Set a trend by editing its parameters."],"className":"intro"}]],null]}]
+f:["$","section",null,{"id":"inert","children":[["$","h2",null,{"className":"section","children":"Inert until an edit names the column"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"trend()"}]," with no edit draws the line without handles and writes nothing. Like every mark, it stays a view until an ",["$","code",null,{"className":"inline","children":"edit"}]," names the column a gesture sets: ",["$","code",null,{"className":"inline","children":"edit.trend.intercept()"}]," on the intercept channel, ",["$","code",null,{"className":"inline","children":"edit.trend.slope()"}]," on the slope channel. Set a stage on the edit, as elsewhere: ",["$","code",null,{"className":"inline","children":"edit.trend.slope({ stage: 1 })"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L19",".1",{"code":"const chart = Elicit({\n  width: 360, height: 260,\n  margins: { top: 16, right: 16, bottom: 28, left: 34 },\n  schema: {\n    x: { type: \"quantitative\", domain: [-10, 10] },\n    y: { type: \"quantitative\", domain: [-10, 10] },\n    intercept: { type: \"quantitative\" },\n    slope:     { type: \"quantitative\" },\n  },\n  data: [{ intercept: 2, slope: 0.5 }],\n  marks: [\n    // No edit anywhere: the line draws without handles, and nothing you do to\n    // it changes the data. A mark is a VIEW until an edit names the column a\n    // gesture writes — trend is no exception, and used to be.\n    trend({\n      channels: {\n        intercept: { field: \"intercept\" },\n        slope:     { field: \"slope\" },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"No edit, no writes","blurb":"The line draws without handles, and the data never moves.","try":"drag the line. Nothing changes."}]]}]]}]
+10:["$","section",null,{"id":"twostep","children":[["$","h2",null,{"className":"section","children":"Intercept, then slope"}],[["$","p",".0",{"children":"Stage 0: drag the intercept handle to set the level. Stage 1: drag either end grip to set the slope, rotating the line about the anchor.","className":"intro"}],["$","p",".1",{"children":["The parameters are channels. Rename a column with ",["$","code",null,{"className":"inline","children":"channels: { slope: { field: \"r\" } }"}],", or pin it to a constant with ",["$","code",null,{"className":"inline","children":"{ datum }"}],". They are unscaled: each stays in its own units and is projected through ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}],"."],"className":"intro"}],["$","p",".4",{"children":[["$","code",null,{"className":"inline","children":"axes"}]," moves only the axis spines. The handles follow ",["$","code",null,{"className":"inline","children":"anchor"}]," and ",["$","code",null,{"className":"inline","children":"probe"}],". ",["$","code",null,{"className":"inline","children":"anchor"}]," is 0 when 0 lies in the x domain, and the domain's start otherwise. Over a domain starting at 0 or above, that puts the intercept handle on a left/bottom y-axis. Pair it with ",["$","code",null,{"className":"inline","children":"grip: \"probe\""}]," for a single slope handle at the domain's far end. The default pair of grips would put one on top of the intercept handle."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L19",".2",{"code":"const chart = Elicit({\n  width: 360, height: 300,\n  margins: { top: 16, right: 16, bottom: 28, left: 34 },\n  schema: {\n    x: { type: \"quantitative\", domain: [-10, 10] },\n    y: { type: \"quantitative\", domain: [-10, 10] },\n    intercept: { type: \"quantitative\" },\n    slope:     { type: \"quantitative\" },\n  },\n  data: [{ intercept: 0, slope: 0.6 }],\n  marks: [\n    // A trend draws its line and two handles, but writes nothing until an edit\n    // names the column each handle sets. Staging goes on the edit, like any other:\n    // the intercept is live in stage 0, the slope in stage 1.\n    trend({\n      channels: {\n        intercept: { field: \"intercept\", edit: edit.trend.intercept({ stage: 0 }) },\n        slope:     { field: \"slope\",     edit: edit.trend.slope({ stage: 1 }) },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\nconst btn = document.createElement(\"button\");\nbtn.textContent = \"Next: set the slope\";\nbtn.style.marginTop = \"8px\";\nbtn.onclick = () => { chart.nextStage(); btn.disabled = true; };\nmount(btn);\n","title":"Trend line","blurb":"Axes cross at the origin automatically; the line runs edge-to-edge through the plot.","try":"drag the centre (intercept) dot; press Next; drag an end dot."}],["$","$L19",".3",{"code":"const chart = Elicit({\n  width: 360, height: 300,\n  margins: { top: 16, right: 16, bottom: 28, left: 34 },\n  schema: {\n    x: { type: \"quantitative\", domain: [-10, 10] },\n    y: { type: \"quantitative\", domain: [-10, 10] },\n    intercept: { type: \"quantitative\" },\n    slope:     { type: \"quantitative\" },\n  },\n  data: [{ intercept: 2, slope: 0.5 }],\n  marks: [\n    // Unstaged: both handles live at once. Each edit claims its own handle, so\n    // dragging the intercept never moves the slope and vice versa.\n    trend({\n      channels: {\n        intercept: { field: \"intercept\", edit: edit.trend.intercept() },\n        slope:     { field: \"slope\",     edit: edit.trend.slope() },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Both handles at once","blurb":"Omit the stages (default null) to leave both handles always active."}],"$L1a"]}]]}]
+1b:T44b,const chart = Elicit({
+  width: 340, height: 300,
+  margins: { top: 16, right: 16, bottom: 28, left: 40 },
+  schema: {
+    x: { type: "quantitative", domain: [-10, 10] },
+    y: { type: "quantitative", domain: [-10, 10] },
+    intercept: { type: "quantitative" },
+    slope:     { type: "quantitative" },
+  },
+  data: [{ intercept: 0, slope: 0.6 }],
+  // The slope grows without bound as the line approaches vertical. Bound it the
+  // same way you bound any other column.
+  constraints: [clamp({ field: "slope", min: -20, max: 20 })],
+  marks: [
+    trend({
+      channels: {
+        intercept: { field: "intercept", edit: edit.trend.intercept() },
+        slope:     { field: "slope",     edit: edit.trend.slope() },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+const out = document.createElement("div");
+out.style.cssText = "font:12px ui-monospace,monospace;margin-top:6px;color:#6F8294";
+const show = () => {
+  const d = chart.getData()[0] || {};
+  out.textContent = "intercept " + d.intercept.toFixed(2) +
+    "   slope " + d.slope.toFixed(2);
+};
+chart.on("change", show); show();
+mount(out);
+11:["$","section",null,{"id":"grip","children":[["$","h2",null,{"className":"section","children":"Rotating the line"}],[["$","p",".0",{"children":"The slope grips sit on the line’s ends. Dragging one passes the line through the pointer, so the line rotates a full turn: drag an end up and over the anchor, and the line swings past vertical and down the other side. Both ends carry the same edit, and each stays inside the plot at every angle.","className":"intro"}],["$","p",".1",{"children":["A vertical line has no slope. The gesture holds while the pointer is in the anchor’s column, and ",["$","code",null,{"className":"inline","children":"slope"}]," grows without bound as you approach it. Bound it with a ",["$","code",null,{"className":"inline","children":"clamp"}]," on the column, as for any field."],"className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"grip: \"probe\""}]," pins a single grip at ",["$","code",null,{"className":"inline","children":"x = probe"}]," instead, sliding vertically at that column. Reachable slope is then capped at ",["$","code",null,{"className":"inline","children":"ySpan / (probe − anchor)"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L19",".3",{"code":"$1b","title":"Swing it round","blurb":"Both parameters live, with slope clamped to ±20.","try":"drag an end dot up and across the middle of the plot — the line keeps turning."}]]}]]}]
+1c:T498,const chart = Elicit({
+  width: 360, height: 300,
+  margins: { top: 16, right: 16, bottom: 28, left: 34 },
+  schema: {
+    x: { type: "quantitative", domain: [-10, 10] },
+    y: { type: "quantitative", domain: [-10, 10] },
+    // The band's four elicited columns. Every column of the dataset belongs in
+    // the schema — that is the contract of what this chart elicits.
+    intercept: { type: "quantitative" },
+    slope:     { type: "quantitative" },
+    aSd:       { type: "quantitative" },
+    bSd:       { type: "quantitative" },
+  },
+  data: [{ intercept: 1, slope: 0.4, aSd: 1.5, bSd: 0.25 }],
+  marks: [
+    trendBand({
+      fill: "#50AEB7",
+      channels: {
+        interceptSpread: { field: "aSd" },
+        slopeSpread:     { field: "bSd" },
+      },
+    }),
+    // Drag either handle to move the line; the band above re-derives from the same
+    // two parameters, so it follows without carrying an edit of its own.
+    trend({
+      stroke: "#50AEB7",
+      channels: {
+        intercept: { field: "intercept", edit: edit.trend.intercept() },
+        slope:     { field: "slope",     edit: edit.trend.slope() },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+12:["$","section",null,{"id":"band","children":[["$","h2",null,{"className":"section","children":"The band around the line"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"trendBand"}]," takes the same two parameters plus a ",["$","strong",null,{"children":"spread"}]," on each: ",["$","code",null,{"className":"inline","children":"interceptSpread"}]," and ",["$","code",null,{"className":"inline","children":"slopeSpread"}],", half-widths in the field’s own units. It draws every line those ranges allow. The envelope is exact: piecewise linear, with one kink where ",["$","code",null,{"className":"inline","children":"x"}]," crosses zero and only the intercept range is left."],"className":"intro"}],["$","p",".1",{"children":["The two marks are views of one dataset. Put a plane or probe edit on the band or on the line, not both, or it runs twice per gesture. The band's spread channels take ",["$","code",null,{"className":"inline","children":"edit.trend.interceptSpread()"}]," and ",["$","code",null,{"className":"inline","children":"edit.trend.slopeSpread()"}],", shown below."],"className":"intro"}],["$","p",".3",{"children":["For an asymmetric band, name the ends instead: ",["$","code",null,{"className":"inline","children":"intercept1"}],"/",["$","code",null,{"className":"inline","children":"intercept2"}]," and ",["$","code",null,{"className":"inline","children":"slope1"}],"/",["$","code",null,{"className":"inline","children":"slope2"}],", the same ",["$","code",null,{"className":"inline","children":"1"}],"/",["$","code",null,{"className":"inline","children":"2"}]," spelling ",["$","$L18",null,{"href":"/marks/area#band","children":["$","code",null,{"className":"inline","children":"area"}]}]," and ",["$","code",null,{"className":"inline","children":"rect"}]," use. Where both forms are declared, the range form wins. Pair it with ",["$","code",null,{"className":"inline","children":"ordering"}]," to keep the ends in order."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L19",".2",{"code":"$1c","title":"A band around the line","blurb":"Every line whose intercept is within aSd and whose slope is within bSd."}],["$","$L19",".4",{"code":"const chart = Elicit({\n  width: 360, height: 300,\n  margins: { top: 16, right: 16, bottom: 28, left: 34 },\n  schema: {\n    x: { type: \"quantitative\", domain: [-10, 10] },\n    y: { type: \"quantitative\", domain: [-10, 10] },\n    intercept: { type: \"quantitative\" },\n    slope:     { type: \"quantitative\" },\n    aSd:       { type: \"quantitative\" },\n    bSd:       { type: \"quantitative\" },\n  },\n  data: [{ intercept: 1, slope: 0.4, aSd: 2, bSd: 0.3 }],\n  marks: [\n    // The band is a VIEW. It draws the spreads; the handles below write them.\n    trendBand({\n      fill: \"#8A78C0\",\n      channels: {\n        interceptSpread: { field: \"aSd\", edit: edit.trend.interceptSpread() },\n        slopeSpread:     { field: \"bSd\", edit: edit.trend.slopeSpread() },\n      },\n    }),\n    trend({\n      stroke: \"#8A78C0\",\n      channels: {\n        intercept: { field: \"intercept\", edit: edit.trend.intercept() },\n        slope:     { field: \"slope\",     edit: edit.trend.slope() },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Editing the band","blurb":"The spread edits put a grab on each spread: the intercept's at the anchor, the slope's on the ends of the band's upper edge.","try":"drag either band handle, then drag the line's own handles underneath."}]]}]]}]
+1d:T42f,const belief = [{ intercept: 1, slope: 0.4, aSd: 1.5, bSd: 0.25 }];
+const spreads = { interceptSpread: { field: "aSd" }, slopeSpread: { field: "bSd" } };
+const lineParams = {
+  intercept: { field: "intercept", edit: edit.trend.intercept() },
+  slope:     { field: "slope",     edit: edit.trend.slope() },
+};
+
+for (const render of ["region", "gradient", "samples"]) {
+  mount(Elicit({
+    width: 200, height: 170,
+    margins: { top: 10, right: 10, bottom: 22, left: 26 },
+    schema: {
+      x: { type: "quantitative", domain: [-10, 10] },
+      y: { type: "quantitative", domain: [-10, 10] },
+      intercept: { type: "quantitative" },
+      slope:     { type: "quantitative" },
+      aSd:       { type: "quantitative" },
+      bSd:       { type: "quantitative" },
+    },
+    data: belief,
+    marks: [
+      trendBand({ render, levels: 6, samples: 80, fill: "#1B3F60", stroke: "#1B3F60", channels: spreads }),
+      // Three renderings of the SAME belief, so all three share one edit set.
+      trend({ stroke: "#1B3F60", channels: lineParams }),
+    ],
+  }).dom());
+}
+13:["$","section",null,{"id":"render","children":[["$","h2",null,{"className":"section","children":"Three readings of one band"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"render"}]," sets how the family is drawn. ",["$","code",null,{"className":"inline","children":"region"}]," (the default) is one polygon: the exact envelope. ",["$","code",null,{"className":"inline","children":"gradient"}]," stacks ",["$","code",null,{"className":"inline","children":"levels"}]," nested envelopes, so the ink darkens toward the line. ",["$","code",null,{"className":"inline","children":"samples"}]," draws individual lines from the family. Its ",["$","code",null,{"className":"inline","children":"distribution"}]," is ",["$","code",null,{"className":"inline","children":"normal"}]," (the bounds are a ",["$","code",null,{"className":"inline","children":"sigma"}],"-wide envelope, so about 95% of draws land inside) or ",["$","code",null,{"className":"inline","children":"uniform"}]," (every line in the range equally likely)."],"className":"intro"}],["$","p",".1",{"children":["The filled forms use ",["$","code",null,{"className":"inline","children":"fillOpacity"}]," (default ",["$","code",null,{"className":"inline","children":"0.18"}],"). ",["$","code",null,{"className":"inline","children":"samples"}]," uses ",["$","code",null,{"className":"inline","children":"strokeOpacity"}]," (default ",["$","code",null,{"className":"inline","children":"0.15"}],") for each line, so the fan gets denser as you raise ",["$","code",null,{"className":"inline","children":"samples"}],". Lower ",["$","code",null,{"className":"inline","children":"strokeOpacity"}]," to thin it out."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L19",".2",{"code":"$1d","title":"region, gradient, samples","blurb":"One band, three renderings of the same answer."}]]}]]}]
+1e:T6ad,const chart = Elicit({
+  width: 300, height: 300,
+  margins: { top: 14, right: 14, bottom: 14, left: 14 },
+  axes: false,
+  schema: {
+    // Standardized units, matched on both axes, so a slope of 1 is a 45° line.
+    x: { type: "quantitative", domain: [-1, 1] },
+    y: { type: "quantitative", domain: [-1, 1] },
+    r:      { type: "quantitative", domain: [-1, 1], default: 0 },
+    spread: { type: "quantitative", domain: [0, 1],  default: 0 },
+  },
+  data: [{ r: 0, spread: 0 }],
+  // What makes it a CORRELATION rather than a free trend — declared, not baked in.
+  constraints: [
+    clamp({ field: "r",      min: -1, max: 1 }),
+    clamp({ field: "spread", min: 0,  max: 1 }),
+  ],
+  marks: [
+    trendBand({
+      render: "samples",
+      samples: 80,
+      channels: {
+        intercept:   { datum: 0 },       // pinned at the origin
+        slope:       { field: "r" },
+        slopeSpread: { field: "spread" },
+      },
+    }),
+    trend({
+      handles: false,
+      stroke: "#F2B94B",
+      strokeWidth: 5,
+      channels: {
+        intercept: { datum: 0 },
+        slope:       { field: "r",      edit: edit.trend.slope({ pick: "probe", stage: 0 }) },
+        slopeSpread: { field: "spread", edit: edit.trend.slopeSpread({ pick: "probe", stage: 1 }) },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+const out = document.createElement("div");
+out.style.cssText = "font:12px ui-monospace,monospace;margin-top:6px;color:#6F8294";
+const show = () => {
+  const d = chart.getData()[0] || {};
+  out.textContent = "stage " + chart.getStage() +
+    "  ·  r=" + (d.r ?? 0).toFixed(2) + "  spread=" + (d.spread ?? 0).toFixed(2);
+};
+chart.on("change", show); chart.on("stage", show); show();
+mount(out);
+14:["$","section",null,{"id":"correlation","children":[["$","h2",null,{"className":"section","children":"A correlation is a pinned trend"}],[["$","p",".0",{"children":["To elicit a correlation, pin the intercept at the origin and limit the slope to ",["$","code",null,{"className":"inline","children":"[-1, 1]"}],". Pin with a constant channel, ",["$","code",null,{"className":"inline","children":"intercept: { datum: 0 }"}],", which names no column, so no edit writes it. Limit with a ",["$","code",null,{"className":"inline","children":"clamp"}],"."],"className":"intro"}],["$","p",".1",{"children":["Stage 0 aims the line. Under ",["$","$L18",null,{"href":"/editing/probe","children":["$","code",null,{"className":"inline","children":"probe"}]}]," the line follows the pointer's ",["$","code",null,{"className":"inline","children":"x"}],", and a click sets it and advances. Stage 1 opens the band: ",["$","code",null,{"className":"inline","children":"slopeSpread"}]," is how far the line through the pointer tilts from the committed one, so the fan's edge sits under the cursor."],"className":"intro"}],["$","p",".2",{"children":["Both axes span ",["$","code",null,{"className":"inline","children":"[-1, 1]"}]," over a square plot, so the line's screen angle reads as ",["$","code",null,{"className":"inline","children":"r"}],". This interface ships as ",["$","$L18",null,{"href":"/widgets#linecone","children":["$","code",null,{"className":"inline","children":"widgets.lineCone"}]}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L19",".3",{"code":"$1e","title":"Line + Cone, from the general marks","blurb":"Two clicks: aim the line, then open the cone.","try":"move the mouse, click, move again, click."}]]}]]}]
+15:["$","$L1f",null,{"children":["$L20",["$","$L21",null,{"promise":"$@22"}]]}]
+16:["$","$1","h",{"children":[null,[["$","$L23",null,{"children":"$L24"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L25",null,{"children":["$","div",null,{"hidden":true,"children":["$","$26",null,{"fallback":null,"children":"$L27"}]}]}]]}]
+28:T55d,const chart = Elicit({
+  width: 360, height: 300,
+  margins: { top: 16, right: 16, bottom: 28, left: 34 },
+  // Without this, axes here would still cross at zero — a trend mark is
+  // present and axes was otherwise unspecified. origin: false states the
+  // ordinary left/bottom frame explicitly instead of leaving it inferred.
+  axes: { origin: false },
+  schema: {
+    // A domain that doesn't need to span negative values, so trend's default
+    // anchor (0, whenever 0 lies in the x domain — here that's the domain's
+    // own start) lands exactly where the y-axis is drawn, instead of
+    // floating mid-plot the way it would over a domain like [-10, 10].
+    x: { type: "quantitative", domain: [0, 20] },
+    y: { type: "quantitative", domain: [0, 20] },
+    intercept: { type: "quantitative" },
+    slope:     { type: "quantitative" },
+  },
+  data: [{ intercept: 2, slope: 0.5 }],
+  marks: [
+    trend({
+      // grip: "probe" mounts a single slope handle at the domain's far end.
+      // The default pair (grip: "end") would put its near-end grip on the
+      // same point as the intercept handle now that anchor sits at x = 0.
+      grip: "probe",
+      channels: {
+        intercept: { field: "intercept", edit: edit.trend.intercept() },
+        slope:     { field: "slope",     edit: edit.trend.slope() },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+1a:["$","$L19",".5",{"code":"$28","title":"Left/bottom frame","blurb":"axes: { origin: false }, plus a domain starting at 0 and grip: \"probe\" — the intercept handle sits on the y-axis, the one slope handle on the right edge."}]
+24:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+20:null
+22:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+27:"$22:metadata"

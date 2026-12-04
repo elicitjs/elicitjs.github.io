@@ -1,0 +1,482 @@
+1:"$Sreact.fragment"
+2:I[5317,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"ThemeProvider"]
+3:I[9390,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"TooltipProvider"]
+4:I[9630,[],""]
+5:I[1380,[],""]
+6:I[1316,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","6721","static/chunks/app/dataset/page-4da5695f576b6c03.js"],"DocShell"]
+7:I[5871,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","6721","static/chunks/app/dataset/page-4da5695f576b6c03.js"],"ApiReference"]
+28:I[5718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/d4a43e33d110158a.css","style"]
+0:{"P":null,"b":"SoLLz5Dd9NPaOhqxio4x5","p":"","c":["","dataset",""],"i":false,"f":[[["",{"children":["dataset",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/d4a43e33d110158a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["dataset",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Datasets & linked charts"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"Elicit.dataset(spec)"}]," makes a dataset: the rows, the schema, the constraints and the undo history. ",["$","code",null,{"className":"inline","children":"ds.chart(spec)"}]," draws it, and any number of charts can read and write one dataset: an edit in one chart redraws every other. ",["$","code",null,{"className":"inline","children":"Elicit(spec)"}]," is the one-call form, a dataset and one chart from one spec."]}],"\n",["$","$L7",null,{"entries":[{"name":"Elicit.dataset(spec)","json":["spec"],"summary":["A dataset that any number of charts read and write. It holds the rows, the schema, the dataset’s rules, the undo history and the selection. Make a chart over it with ",["$","code",null,{"className":"inline","children":"ds.chart(spec)"}],"."],"signatures":["Elicit.dataset({ schema, data?, constraints?, lock?, context?, onChange? }) → Dataset"],"options":[{"name":"schema","type":"Schema","default":"required","desc":["Each field’s type and domain. See ",["$","a",null,{"href":"/schema","children":"Data schema"}],"."]},{"name":"data","type":"Datum[] | Record<table, Datum[]>","default":"[]","desc":"The seed rows."},{"name":"constraints","type":"Constraint[]","default":"[]","desc":["Rules that gate and repair every edit from every chart, and every ",["$","code",null,{"className":"inline","children":"set"}],". See ",["$","a",null,{"href":"/constraints","children":"Constraints"}],"."]},{"name":"lock / context","type":"LockSpec / ContextSpec","default":"—","desc":["Read-only rows and reference rows, in every chart. See ",["$","a",null,{"href":"/editing/existence#seed","children":"Locked rows"}]," and ",["$","a",null,{"href":"/editing/existence#context","children":"Context rows"}],"."]},{"name":"onChange","type":"(data) => void","default":"—","desc":"Called once per commit, from any chart, with the committed data."}],"returns":["A ",["$","b",null,{"children":"Dataset"}],": ",["$","code",null,{"className":"inline","children":"chart"}],", ","$L8",", ","$L9",", ","$La",", ","$Lb",", ","$Lc",", ","$Ld"," / ","$Le"," / ","$Lf"," / ","$L10",", ","$L11",", ","$L12"," / ","$L13",", ","$L14"," and the ","$L15"," methods. See ","$L16"," for each."]},{"name":"ds.chart(spec)","json":["spec"],"summary":"$L17","signatures":["ds.chart({ marks, width?, height?, … }) → Chart","parent.append(chart.dom())"],"returns":"$L18"},{"name":"ds.set(field, value, options?)","json":false,"summary":"$L19","signatures":["ds.set(\"share\", 40)                      // row 0 of the primary table","ds.set(\"share\", \"40\", { index: 2 })      // stored as the number 40","ds.set(\"weight\", 3, { index: 0, table: \"links\" })"],"options":[{"name":"index","type":"number","default":"0","desc":"$L1a"},{"name":"table","type":"string","default":"the primary table","desc":"The table the row is in."}],"returns":"$L1b"},{"name":"ds.hover(row) / ds.getHover()","json":false,"summary":"$L1c","signatures":["ds.hover(2)                           // hover row 2 of the primary table","ds.hover({ table: \"links\", index: 0 }) // a row of another table","ds.hover(null)                        // clear it","ds.getHover()                         // 2, { table, index }, or null","ds.on(\"hover\", (row) => { … })"],"returns":"$L1d"}]}],"\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25"]}],null,"$L26"]}],{},null,false]},null,false]},null,false],"$L27",false]],"m":"$undefined","G":["$28",[]],"s":false,"S":true}
+29:I[3119,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","6721","static/chunks/app/dataset/page-4da5695f576b6c03.js"],"CodeBlock"]
+2a:I[2155,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","6721","static/chunks/app/dataset/page-4da5695f576b6c03.js"],"Example"]
+31:I[5587,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","6721","static/chunks/app/dataset/page-4da5695f576b6c03.js"],""]
+38:I[887,[],"OutletBoundary"]
+3a:I[3766,[],"AsyncMetadataOutlet"]
+3c:I[887,[],"ViewportBoundary"]
+3e:I[887,[],"MetadataBoundary"]
+3f:"$Sreact.suspense"
+8:["$","code",null,{"className":"inline","children":"getData"}]
+9:["$","code",null,{"className":"inline","children":"getSchema"}]
+a:["$","code",null,{"className":"inline","children":"setData"}]
+b:["$","code",null,{"className":"inline","children":"setDomain"}]
+c:["$","code",null,{"className":"inline","children":"set"}]
+d:["$","code",null,{"className":"inline","children":"undo"}]
+e:["$","code",null,{"className":"inline","children":"redo"}]
+f:["$","code",null,{"className":"inline","children":"canUndo"}]
+10:["$","code",null,{"className":"inline","children":"canRedo"}]
+11:["$","code",null,{"className":"inline","children":"transaction"}]
+12:["$","code",null,{"className":"inline","children":"hover"}]
+13:["$","code",null,{"className":"inline","children":"getHover"}]
+14:["$","code",null,{"className":"inline","children":"on(\"change\" | \"select\" | \"hover\")"}]
+15:["$","a",null,{"href":"/editing/selection","children":"selection"}]
+16:["$","a",null,{"href":"/start#api","children":"Getting started"}]
+17:["A chart over the dataset. It takes every spec key the dataset doesn’t: ",["$","code",null,{"className":"inline","children":"marks"}],", ",["$","code",null,{"className":"inline","children":"elements"}],", size, ",["$","code",null,{"className":"inline","children":"axes"}],", ",["$","code",null,{"className":"inline","children":"theme"}],", ",["$","code",null,{"className":"inline","children":"guides"}],", ",["$","code",null,{"className":"inline","children":"effects"}],", ",["$","code",null,{"className":"inline","children":"layout"}],", stages. Append ",["$","code",null,{"className":"inline","children":"chart.dom()"}]," to the page."]
+18:["A ",["$","b",null,{"children":"Chart"}],": ",["$","code",null,{"className":"inline","children":"dom()"}],", ",["$","code",null,{"className":"inline","children":"dataset"}],", ",["$","code",null,{"className":"inline","children":"control"}],", ",["$","code",null,{"className":"inline","children":"emit"}],", ",["$","code",null,{"className":"inline","children":"on(\"stage\" | \"render\" | \"destroy\")"}],", the ",["$","a",null,{"href":"/editing/probe#basics","children":"stage"}]," methods, the ",["$","a",null,{"href":"/editing/external-controls#reading","children":"read methods"}]," and ",["$","code",null,{"className":"inline","children":"destroy()"}],", plus the dataset’s methods."]
+19:["Write one cell from outside any chart. Runs the dataset’s constraints, then the lock. One undo step; fires ",["$","code",null,{"className":"inline","children":"change"}]," and redraws every chart. A value outside a closed categorical domain is refused with a warning; one outside a numeric or temporal domain is clamped to it."]
+1a:["The row, counted as ",["$","code",null,{"className":"inline","children":"getData()"}]," reports them: context rows left out."]
+1b:[["$","code",null,{"className":"inline","children":"true"}]," when it commits. ",["$","code",null,{"className":"inline","children":"false"}]," when a constraint rejects it, the row is locked or the value is unchanged, and, with a warning, for an undeclared field, an index out of range or a value the field’s type can’t hold."]
+1c:["The dataset’s hovered row, which every chart with a ",["$","a",null,{"href":"#hover","children":"linked hover"}]," shows. It is interface state: no ",["$","code",null,{"className":"inline","children":"change"}]," event and no undo step. A row is named as the ",["$","a",null,{"href":"/editing/selection","children":"selection"}]," names it: a row of the primary table by its index, a row of another table as ",["$","code",null,{"className":"inline","children":"{ table, index }"}],"."]
+1d:[["$","code",null,{"className":"inline","children":"hover"}]," returns ",["$","code",null,{"className":"inline","children":"true"}]," when the hovered row changed."]
+2b:T6b9,// Four outcomes for 100 patients. The counts always sum to 100.
+const outcomes = ["Recovers", "Improves", "No change", "Worse"];
+const ds = Elicit.dataset({
+  schema: {
+    cohort:  { type: "categorical",  domain: ["100 patients"] },
+    outcome: { type: "categorical",  domain: outcomes },
+    count:   { type: "quantitative", domain: [0, 100] },
+  },
+  data: [
+    { cohort: "100 patients", outcome: "Recovers",  count: 40 },
+    { cohort: "100 patients", outcome: "Improves",  count: 30 },
+    { cohort: "100 patients", outcome: "No change", count: 20 },
+    { cohort: "100 patients", outcome: "Worse",     count: 10 },
+  ],
+  constraints: [
+    clamp({ min: 0, field: "count" }),
+    maintainSum({ total: 100, field: "count", strategy: "redistribute" }),
+  ],
+});
+
+// One bar of 100. Drag the edge between two outcomes to trade one for the other.
+const split = ds.chart({
+  width: 440, height: 140,
+  margins: { top: 8, right: 16, bottom: 26, left: 16 },
+  axes: { y: false },
+  elements: [legendColor({ anchor: "top" })],
+  marks: [
+    barX({
+      channels: {
+        y:     { field: "cohort" },
+        x:     { field: "count" },
+        stack: { field: "outcome" },
+        fill:  { field: "outcome" },
+      },
+      edits: [edit.stack.edge()],
+    }),
+  ],
+});
+
+// The same counts as people. Paint a block to set how many land in it.
+const people = ds.chart({
+  width: 440, height: 170,
+  margins: { top: 8, right: 16, bottom: 26, left: 16 },
+  marks: [
+    waffleY({
+      multiple: 10,
+      channels: {
+        x:     { field: "outcome" },
+        count: { field: "count", edit: edit.waffle.fill() },
+        fill:  { field: "outcome" },
+      },
+    }),
+  ],
+});
+
+mount(split.dom());
+mount(people.dom());
+1e:["$","section",null,{"id":"linked","children":[["$","h2",null,{"className":"section","children":"Two charts, one dataset"}],[["$","p",".0",{"children":["Split the spec in two. ",["$","code",null,{"className":"inline","children":"Elicit.dataset"}]," takes ",["$","code",null,{"className":"inline","children":"schema"}],", ",["$","code",null,{"className":"inline","children":"data"}],", ",["$","code",null,{"className":"inline","children":"constraints"}],", ",["$","code",null,{"className":"inline","children":"lock"}],", ",["$","code",null,{"className":"inline","children":"context"}]," and ",["$","code",null,{"className":"inline","children":"onChange"}],". ",["$","code",null,{"className":"inline","children":"ds.chart"}]," takes everything else: ",["$","code",null,{"className":"inline","children":"marks"}],", size, ",["$","code",null,{"className":"inline","children":"axes"}],", ",["$","code",null,{"className":"inline","children":"theme"}],", ",["$","code",null,{"className":"inline","children":"guides"}],". A chart is a plain object, so append ",["$","code",null,{"className":"inline","children":"chart.dom()"}]," to the page."],"className":"intro"}],["$","$L29",".1",{"children":["$","code",null,{"className":"language-js","children":"const ds = Elicit.dataset({ schema, data, constraints });\nconst split = ds.chart({ marks: [barX({ … })] });\nconst people = ds.chart({ marks: [waffleY({ … })] });\ndocument.body.append(split.dom(), people.dom());\n"}]}],["$","p",".2",{"children":["Give each chart the gesture it is best at. Here one bar of 100 patients takes ",["$","code",null,{"className":"inline","children":"edit.stack.edge()"}],": drag the edge between two outcomes to trade one for the other. A waffle of the same counts takes ",["$","code",null,{"className":"inline","children":"edit.waffle.fill()"}],": paint a block to say how many people land in it. An edit in either chart commits to the dataset, and both charts redraw from the new rows. ",["$","code",null,{"className":"inline","children":"maintainSum"}]," keeps the total at 100 in both, because it is the dataset's."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2a",".3",{"code":"$2b","title":"Out of 100 patients","blurb":"The bar trades one outcome for its neighbour. The waffle sets one outcome's count, and maintainSum takes the difference from the others.","try":"$L2c"}]]}]]}]
+2d:T838,// Seven years, two columns to forecast.
+const ds = Elicit.dataset({
+  schema: {
+    year:         { type: "quantitative", domain: [2026, 2032] },
+    unemployment: { type: "quantitative", domain: [3, 8] },
+    inflation:    { type: "quantitative", domain: [1, 6] },
+  },
+  data: [
+    { year: 2026, unemployment: 7.4, inflation: 1.6 },
+    { year: 2027, unemployment: 6.6, inflation: 1.9 },
+    { year: 2028, unemployment: 5.8, inflation: 2.4 },
+    { year: 2029, unemployment: 5.1, inflation: 3.0 },
+    { year: 2030, unemployment: 4.6, inflation: 3.7 },
+    { year: 2031, unemployment: 4.3, inflation: 4.4 },
+    { year: 2032, unemployment: 4.1, inflation: 5.0 },
+  ],
+});
+
+// Sweep across a chart to draw one column over time.
+const overTime = (field, title, stroke) => ds.chart({
+  width: 440, height: 150,
+  margins: { top: 10, right: 16, bottom: 26, left: 44 },
+  axes: { x: { tickFormat: "d" }, y: { title } },
+  marks: [
+    lineY({
+      stroke, strokeWidth: 2.5,
+      channels: { x: { field: "year" }, y: { field, edit: move({ pick: "sweep" }) } },
+    }),
+  ],
+});
+
+// Both columns at once, one dot per year, joined in year order.
+// Drag a dot to set that year's unemployment and inflation together.
+const tradeOff = ds.chart({
+  width: 440, height: 260,
+  margins: { top: 14, right: 16, bottom: 34, left: 44 },
+  axes: { x: { title: "Unemployment (%)" }, y: { title: "Inflation (%)" } },
+  marks: [
+    path({
+      stroke: "#94A5B3", strokeWidth: 1.5,
+      channels: { x: { field: "unemployment" }, y: { field: "inflation" } },
+    }),
+    point({
+      fill: "#1B3F60", size: 6,
+      channels: { x: { field: "unemployment" }, y: { field: "inflation" } },
+      edits: [move({ channels: ["x", "y"] })],
+    }),
+    text({
+      dx: 10, dy: -8, fontSize: 11, textAnchor: "start", fill: "#46596B", format: "d",
+      channels: { x: { field: "unemployment" }, y: { field: "inflation" }, text: { field: "year" } },
+    }),
+  ],
+});
+
+mount(overTime("unemployment", "Unemployment (%)", "#50AEB7").dom());
+mount(overTime("inflation", "Inflation (%)", "#EE7B5E").dom());
+mount(tradeOff.dom());
+1f:["$","section",null,{"id":"share-a-column","children":[["$","h2",null,{"className":"section","children":"Three charts, two columns"}],[["$","p",".0",{"children":["A chart writes the columns its channels encode. Two line charts each draw one column over ",["$","code",null,{"className":"inline","children":"year"}],", and ",["$","code",null,{"className":"inline","children":"move({ pick: \"sweep\" })"}]," writes it as you sweep. A third chart plots ",["$","code",null,{"className":"inline","children":"unemployment"}]," against ",["$","code",null,{"className":"inline","children":"inflation"}],", one dot per year, joined by ",["$","code",null,{"className":"inline","children":"path"}]," in year order. ",["$","code",null,{"className":"inline","children":"move({ channels: [\"x\", \"y\"] })"}]," writes both columns of the dot you drag."],"className":"intro"}],["$","p",".1",{"children":"Draw the two lines over time and the third chart shows the trade-off they imply. Drag a year in the trade-off and both lines bend at that year.","className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2a",".2",{"code":"$2d","title":"Unemployment, inflation and the trade-off","blurb":"The lines write one column each. The scatter writes both.","try":[["$","b",null,{"children":"Sweep"}]," across a line chart, or ",["$","b",null,{"children":"drag"}]," a year in the scatter."]}]]}]]}]
+2e:T8c0,// A network: factors (nodes) and what causes what (links).
+const ds = Elicit.dataset({
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id:         { type: "categorical",  key: true, open: true },
+        x:          { type: "quantitative", domain: [0, 100] },
+        y:          { type: "quantitative", domain: [0, 100] },
+        importance: { type: "quantitative", domain: [0, 10], default: 5 },
+      },
+      links: {
+        role: "links",
+        directed: true,
+        fields: {
+          source: { type: "ref" },
+          target: { type: "ref" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "Interest rates", x: 16, y: 80, importance: 8 },
+      { id: "Migration",      x: 16, y: 20, importance: 5 },
+      { id: "New supply",     x: 50, y: 88, importance: 6 },
+      { id: "Speculation",    x: 50, y: 12, importance: 3 },
+      { id: "House prices",   x: 84, y: 50, importance: 9 },
+    ],
+    links: [
+      { source: "Interest rates", target: "House prices" },
+      { source: "Migration",      target: "House prices" },
+    ],
+  },
+});
+
+// Draw the structure. Drag a factor to move it, shift-drag from one to another
+// to say it causes it, click empty space to add a factor.
+const graph = ds.chart({
+  width: 440, height: 260,
+  margins: { top: 24, right: 44, bottom: 24, left: 44 },
+  axes: false,
+  marks: [
+    link({ inset: 3, stroke: "#94A5B3", strokeWidth: 1.5 }),
+    node({
+      fill: "#50AEB7",
+      channels: {
+        x:    { field: "x", edit: move({ channels: ["x", "y"], when: when.noShift }) },
+        y:    { field: "y" },
+        size: { field: "importance", scale: { range: [4, 16] } },
+        text: { field: "id" },
+      },
+      edits: [
+        edit.network.connect({ when: when.shift }),
+        create(),
+      ],
+    }),
+  ],
+});
+
+// Weigh each factor. The bars draw the nodes table.
+const weights = ds.chart({
+  width: 440, height: 200,
+  margins: { top: 10, right: 16, bottom: 30, left: 100 },
+  axes: { x: { title: "Importance" } },
+  marks: [
+    barX({
+      table: "nodes",
+      fill: "#50AEB7",
+      channels: { y: { field: "id" }, x: { field: "importance", edit: move() } },
+    }),
+  ],
+});
+
+mount(graph.dom());
+mount(weights.dom());
+20:["$","section",null,{"id":"tables","children":[["$","h2",null,{"className":"section","children":"One chart per table"}],[["$","p",".0",{"children":["A dataset with ",["$","code",null,{"className":"inline","children":"structure: \"network\""}]," holds two tables, ",["$","code",null,{"className":"inline","children":"nodes"}]," and ",["$","code",null,{"className":"inline","children":"links"}],". Each mark draws one table, and ",["$","code",null,{"className":"inline","children":"table:"}]," names it. Here a network chart draws both tables, and a bar chart draws ",["$","code",null,{"className":"inline","children":"nodes"}]," alone. Add a factor in the graph and it gets a bar. Its circle grows with the weight you give it."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"create()"}]," gives a new node the key ",["$","code",null,{"className":"inline","children":"\"Item 1\""}],", ",["$","code",null,{"className":"inline","children":"\"Item 2\""}]," and so on, and each new node starts at the ",["$","code",null,{"className":"inline","children":"default"}]," you declare for ",["$","code",null,{"className":"inline","children":"importance"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2a",".2",{"code":"$2e","title":"A causal map with weights","blurb":"The graph writes nodes and links. The bars write each node's importance.","try":"$L2f"}]]}]]}]
+30:T71a,// One row per Vancouver local area: its outline and your estimate.
+const guess = {
+  "Kitsilano": -3, "West Point Grey": -4, "Dunbar-Southlands": -3, "Kerrisdale": -5,
+  "Arbutus Ridge": -4, "Shaughnessy": -6, "Fairview": 1, "West End": 2,
+  "Downtown": 3, "South Cambie": 0, "Oakridge": -1, "Marpole": 2,
+  "Riley Park": 3, "Mount Pleasant": 5, "Strathcona": 7, "Grandview-Woodland": 6,
+  "Kensington-Cedar Cottage": 4, "Sunset": 3, "Victoria-Fraserview": 4,
+  "Hastings-Sunrise": 6, "Renfrew-Collingwood": 5, "Killarney": 4,
+};
+const areas = vancouver.features
+  .map((f) => ({ area: f.properties.name, geometry: f.geometry, change: guess[f.properties.name] ?? 0 }))
+  .sort((a, b) => a.area.localeCompare(b.area));
+
+const ds = Elicit.dataset({
+  schema: {
+    area:     { type: "categorical" },
+    geometry: { type: "categorical" },
+    change:   { type: "quantitative", domain: [-10, 10] },
+  },
+  data: areas,
+});
+
+const colour = { field: "change", scale: { type: "diverging", scheme: "dddiverging" } };
+
+// Set each estimate here.
+const bars = ds.chart({
+  width: 440, height: 400,
+  margins: { top: 10, right: 16, bottom: 30, left: 160 },
+  axes: { x: { title: "Rent change next year (%)" } },
+  marks: [
+    barX({
+      channels: {
+        y: { field: "area", scale: { reverse: true } },
+        x: { field: "change", edit: move() },
+        fill: colour,
+      },
+    }),
+  ],
+});
+
+// The map has no edits. It recolours on every change.
+const map = ds.chart({
+  width: 440, height: 300,
+  margins: { top: 8, right: 8, bottom: 8, left: 8 },
+  projection: { type: "mercator", domain: vancouver, inset: 6 },
+  marks: [
+    geoPolygon({
+      stroke: "#fff", strokeWidth: 1,
+      channels: { geometry: { field: "geometry", scale: null }, fill: colour },
+    }),
+  ],
+});
+
+mount(map.dom());
+mount(bars.dom());
+21:["$","section",null,{"id":"view","children":[["$","h2",null,{"className":"section","children":"A chart that only shows"}],[["$","p",".0",{"children":["A chart with no edits is a view. It redraws on every commit like any other chart. Here you set a rent estimate for each Vancouver local area on the bars, and the map shows where your estimates rise and fall. Both charts colour by ",["$","code",null,{"className":"inline","children":"change"}]," on a diverging scale, so a bar and its area share a colour."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2a",".1",{"code":"$30","title":"Rent change by local area","blurb":"The bars take move(). The map takes no edits.","try":[["$","b",null,{"children":"Drag"}]," a bar left or right. Its area on the map recolours."]}]]}]]}]
+32:T6e6,// Three shares that always sum to 100. The rule is the dataset's, so it holds
+// for a drag in either chart and for the slider below.
+const ds = Elicit.dataset({
+  schema: {
+    party: { type: "categorical",  domain: ["D", "R", "O"] },
+    share: { type: "quantitative", domain: [0, 100] },
+  },
+  data: [
+    { party: "D", share: 45 },
+    { party: "R", share: 40 },
+    { party: "O", share: 15 },
+  ],
+  constraints: [clamp({ min: 0, field: "share" }), maintainSum({ total: 100, strategy: "redistribute" })],
+});
+
+const pie = ds.chart({
+  width: 340, height: 200,
+  margins: { top: 10, right: 10, bottom: 10, left: 10 },
+  axes: false,
+  marks: [
+    arc({
+      outerRadius: 85,
+      channels: { theta: { field: "share" }, fill: { field: "party" } },
+    }),
+  ],
+});
+const bars = ds.chart({
+  width: 340, height: 180,
+  margins: { top: 10, right: 16, bottom: 28, left: 36 },
+  marks: [
+    barY({
+      channels: {
+        x: { field: "party" },
+        y: { field: "share", edit: move() },
+        fill: { field: "party" },
+      },
+    }),
+  ],
+});
+mount(pie.dom());
+mount(bars.dom());
+
+// A plain HTML slider. `ds.set` writes row 0's share; the constraints repair
+// the other rows, and both charts redraw.
+const label = document.createElement("label");
+label.style.cssText = "display:flex;gap:10px;align-items:center;margin-top:10px;font:13px system-ui";
+label.textContent = "D's share";
+const slider = document.createElement("input");
+slider.type = "range"; slider.min = 0; slider.max = 100; slider.step = 1;
+slider.oninput = () => ds.set("share", slider.value, { index: 0 });
+label.append(slider);
+mount(label);
+
+// A drag in either chart moves the slider too.
+const sync = () => { slider.value = ds.getData()[0].share; };
+ds.on("change", sync);
+sync();
+22:["$","section",null,{"id":"set","children":[["$","h2",null,{"className":"section","children":"Write from outside a chart"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"ds.set(field, value, { index, table })"}]," writes one cell from your own code: a slider, an input or a script. ",["$","code",null,{"className":"inline","children":"index"}]," counts the rows ",["$","code",null,{"className":"inline","children":"getData()"}]," reports, from 0, and defaults to 0. ",["$","code",null,{"className":"inline","children":"table"}]," defaults to the primary table. The value is stored as the field's type, so a slider's ",["$","code",null,{"className":"inline","children":"\"40\""}]," becomes the number ",["$","code",null,{"className":"inline","children":"40"}],"."],"className":"intro"}],["$","p",".1",{"children":["A value outside the field's declared domain follows one rule, for ",["$","code",null,{"className":"inline","children":"ds.set"}]," and for the ",["$","code",null,{"className":"inline","children":"set()"}]," and ",["$","code",null,{"className":"inline","children":"editText()"}]," edits. A closed categorical or ordinal domain refuses it and logs a warning. A numeric or temporal domain clamps it to its ends, as a drag does. An ",["$","code",null,{"className":"inline","children":"open"}]," domain takes it."],"className":"intro"}],["$","p",".2",{"children":["The write runs the dataset's constraints and then the lock, as an edit does. An edit's own ",["$","code",null,{"className":"inline","children":"constrain"}]," doesn't run, because no edit is involved. Each ",["$","code",null,{"className":"inline","children":"set"}]," is one undo step, fires ",["$","code",null,{"className":"inline","children":"change"}]," once and redraws every chart."],"className":"intro"}],["$","p",".3",{"children":[["$","code",null,{"className":"inline","children":"set"}]," returns ",["$","code",null,{"className":"inline","children":"true"}]," when it commits. It returns ",["$","code",null,{"className":"inline","children":"false"}]," when a constraint rejects the value, the row is locked or the value is unchanged. An undeclared field, an index out of range or a value the field's type can't hold also logs a warning."],"className":"intro"}],["$","p",".4",{"children":[["$","code",null,{"className":"inline","children":"set"}]," writes rows that exist. To add rows from code, call ",["$","code",null,{"className":"inline","children":"setData"}],", or replay a ",["$","code",null,{"className":"inline","children":"create"}]," gesture with ",["$","code",null,{"className":"inline","children":"chart.emit"}],". To drive a named edit through a chart's scales, use ",["$","$L31",null,{"href":"/editing/external-controls","children":["$","code",null,{"className":"inline","children":"chart.control"}]}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2a",".5",{"code":"$32","title":"A slider beside two charts","blurb":"The slider calls ds.set(\"share\", value, { index: 0 }). maintainSum repairs the other shares.","try":"$L33"}]]}]]}]
+34:T91a,// Up to eight places you expect to flood, and how deep.
+const ds = Elicit.dataset({
+  schema: {
+    id:    { type: "categorical",  key: true },
+    lon:   { type: "quantitative", domain: [-123.27, -123.02] },
+    lat:   { type: "quantitative", domain: [49.20, 49.32] },
+    depth: { type: "quantitative", domain: [0, 3], default: 0.5 },
+  },
+  data: [
+    { id: "Item 1", lon: -123.115, lat: 49.272, depth: 1.2 },
+    { id: "Item 2", lon: -123.130, lat: 49.206, depth: 0.8 },
+  ],
+  constraints: [count({ max: 8 })],
+});
+
+// Click the map to add a place. Drag a pin to move it.
+// Its circle grows with the depth you set below.
+const map = ds.chart({
+  width: 440, height: 300,
+  margins: { top: 8, right: 8, bottom: 8, left: 8 },
+  projection: { type: "mercator", domain: vancouver, inset: 6 },
+  marks: [
+    geoBasemap({ geojson: vancouver, fill: "#EDF7F8", stroke: "#6F8294", strokeWidth: 0.7 }),
+    geoPoint({
+      fill: "#2B5D87", fillOpacity: 0.7, stroke: "#fff", strokeWidth: 1.5,
+      channels: {
+        lon:  { field: "lon" },
+        lat:  { field: "lat" },
+        size: { field: "depth", scale: { range: [3, 18] } },
+      },
+      edits: [edit.geo.move(), edit.geo.create()],
+    }),
+    geoText({
+      dy: -14, fontSize: 11, fill: "#20555A",
+      channels: { lon: { field: "lon" }, lat: { field: "lat" }, text: { field: "id" } },
+    }),
+  ],
+});
+
+// Each place gets a bar as soon as it exists. Drag it to set the depth.
+const depths = ds.chart({
+  width: 440, height: 200,
+  margins: { top: 10, right: 16, bottom: 30, left: 56 },
+  axes: { x: { title: "Flood depth (m)" } },
+  marks: [
+    barX({
+      fill: "#2B5D87",
+      channels: { y: { field: "id" }, x: { field: "depth", edit: move() } },
+    }),
+  ],
+});
+
+mount(map.dom());
+mount(depths.dom());
+
+// One history for both charts.
+const controls = document.createElement("div");
+controls.style.cssText = "display:flex;gap:8px;margin-top:10px;font:12px system-ui";
+const undo = document.createElement("button");
+const redo = document.createElement("button");
+undo.textContent = "↶ Undo";
+redo.textContent = "↷ Redo";
+undo.onclick = () => ds.undo();
+redo.onclick = () => ds.redo();
+const sync = () => {
+  undo.disabled = !ds.canUndo();
+  redo.disabled = !ds.canRedo();
+};
+ds.on("change", sync);
+sync();
+controls.append(undo, redo);
+mount(controls);
+23:["$","section",null,{"id":"history","children":[["$","h2",null,{"className":"section","children":"One history, one selection"}],[["$","p",".0",{"children":["The undo history belongs to the dataset. A gesture in any chart is one step, and ",["$","code",null,{"className":"inline","children":"ds.undo()"}]," steps back the last gesture, whichever chart it happened in. ",["$","code",null,{"className":"inline","children":"setData"}]," clears the history."],"className":"intro"}],["$","p",".1",{"children":["Here you click the map to add a place you expect to flood, and its bar appears below. Drag the bar to set the depth, and the place's circle grows on the map. Undo steps back the depth, then the place, in both charts. ",["$","code",null,{"className":"inline","children":"count({ max: 8 })"}]," caps the number of places."],"className":"intro"}],["$","p",".3",{"children":["The selection belongs to the dataset too. Select a row in one chart and every chart outlines it. ",["$","code",null,{"className":"inline","children":"ds.on(\"select\")"}]," fires once per change. See ",["$","$L31",null,{"href":"/editing/selection","children":"Selection"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2a",".2",{"code":"$34","title":"Where it floods, and how deep","blurb":"The map writes lon and lat. The bars write depth. ds.undo() steps back either.","try":"$L35"}]]}]]}]
+36:T56e,// Six districts: what people pay, and what they earn.
+const ds = Elicit.dataset({
+  schema: {
+    district: { type: "categorical",  domain: ["Ash", "Birch", "Cedar", "Dale", "Elm", "Fern"] },
+    rent:     { type: "quantitative", domain: [0, 3000] },
+    income:   { type: "quantitative", domain: [0, 100] },
+  },
+  data: [
+    { district: "Ash",   rent: 2400, income: 82 },
+    { district: "Birch", rent: 1500, income: 48 },
+    { district: "Cedar", rent: 1900, income: 71 },
+    { district: "Dale",  rent: 900,  income: 35 },
+    { district: "Elm",   rent: 2100, income: 55 },
+    { district: "Fern",  rent: 1200, income: 62 },
+  ],
+});
+
+// Neither chart sets `effects`. Two charts on one dataset link their hover.
+const bars = ds.chart({
+  width: 440, height: 200,
+  margins: { top: 10, right: 16, bottom: 30, left: 44 },
+  axes: { y: { title: "Rent" } },
+  marks: [
+    bar({
+      fill: "#50AEB7",
+      channels: { x: { field: "district" }, y: { field: "rent", edit: move() } },
+    }),
+  ],
+});
+
+// A view-only chart takes part too.
+const scatter = ds.chart({
+  width: 440, height: 220,
+  margins: { top: 10, right: 16, bottom: 36, left: 44 },
+  axes: { x: { title: "Income" }, y: { title: "Rent" } },
+  marks: [
+    point({
+      fill: "#F4A259", size: 7,
+      channels: { x: { field: "income" }, y: { field: "rent" } },
+    }),
+  ],
+});
+
+mount(bars.dom());
+mount(scatter.dom());
+24:["$","section",null,{"id":"hover","children":[["$","h2",null,{"className":"section","children":"Linked hover"}],[["$","p",".0",{"children":"Charts on one dataset link their hover. Point at a row in one chart and every chart outlines that row and fades the others. A chart with no edits takes part: every mark that draws rows answers the pointer. Hover writes no data and adds no undo step.","className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"effects.hovered.link"}]," sets a chart's part in it. ",["$","code",null,{"className":"inline","children":"true"}]," sends the chart's hover and shows the others'. ",["$","code",null,{"className":"inline","children":"\"receive\""}]," shows the others' hover and sends none. ",["$","code",null,{"className":"inline","children":"false"}]," keeps hover inside the chart. The default is ",["$","code",null,{"className":"inline","children":"true"}]," when two or more charts draw the dataset."],"className":"intro"}],["$","$L29",".3",{"children":["$","code",null,{"className":"language-js","children":"ds.chart({ marks, effects: { hovered: { link: \"receive\" } } });\n"}]}],["$","p",".4",{"children":[["$","code",null,{"className":"inline","children":"effects.hovered.others"}]," styles the faded rows, and ",["$","code",null,{"className":"inline","children":"others: false"}]," keeps the outline alone. See ",["$","$L31",null,{"href":"/effects#mute","children":"Highlight and mute"}],"."],"className":"intro"}],["$","p",".5",{"children":[["$","code",null,{"className":"inline","children":"ds.getHover()"}]," returns the hovered row, and ",["$","code",null,{"className":"inline","children":"ds.on(\"hover\", cb)"}]," fires when it changes. A row of the primary table is its index; a row of another table is ",["$","code",null,{"className":"inline","children":"{ table, index }"}],", as in the selection. ",["$","code",null,{"className":"inline","children":"ds.hover(row)"}]," sets it from outside a chart, such as a table row beside the charts, in either form, and ",["$","code",null,{"className":"inline","children":"ds.hover(null)"}]," clears it."],"className":"intro"}],["$","p",".6",{"children":["For a highlight that stays, use the selection: ",["$","code",null,{"className":"inline","children":"edit.select()"}]," on the mark and ",["$","code",null,{"className":"inline","children":"effects: { selected: { others: { opacity: 0.25 } } }"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2a",".1",{"code":"$36","title":"Rent and income, by district","blurb":"Two charts, no effects in either spec. The bars are draggable and the dots are view-only.","try":"$L37"}]]}]]}]
+25:["$","section",null,{"id":"shared","children":[["$","h2",null,{"className":"section","children":"What each chart keeps"}],[["$","p",".0",{"children":"Every chart on a dataset shares:","className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":"the rows, the schema and its domains, so a zoom in one chart zooms every chart;"}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"constraints"}],", ",["$","code",null,{"className":"inline","children":"lock"}]," and ",["$","code",null,{"className":"inline","children":"context"}],";"]}],"\n",["$","li",null,{"children":["the undo history, the selection and the ",["$","a",null,{"href":"#hover","children":"linked hover"}],";"]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"onChange"}]," and ",["$","code",null,{"className":"inline","children":"on(\"change\")"}],", which fire once per commit, whichever chart made it."]}],"\n"]}],["$","p",".2",{"children":["Each chart keeps its own marks, size, ",["$","code",null,{"className":"inline","children":"theme"}],", ",["$","code",null,{"className":"inline","children":"guides"}],", ",["$","code",null,{"className":"inline","children":"effects"}]," and stages. ",["$","code",null,{"className":"inline","children":"chart.on(\"stage\")"}]," and the stage methods are the chart's own. ",["$","code",null,{"className":"inline","children":"chart.control"}]," and ",["$","code",null,{"className":"inline","children":"chart.emit"}]," replay a gesture on that chart, through its edits and its scales."],"className":"intro"}],["$","p",".3",{"children":["A chart also carries the dataset's methods, so ",["$","code",null,{"className":"inline","children":"chart.getData()"}]," and ",["$","code",null,{"className":"inline","children":"chart.undo()"}]," work on a chart from ",["$","code",null,{"className":"inline","children":"Elicit(spec)"}],". ",["$","code",null,{"className":"inline","children":"chart.dataset"}]," is the dataset itself. A dataset key passed to ",["$","code",null,{"className":"inline","children":"ds.chart()"}],", such as ",["$","code",null,{"className":"inline","children":"constraints"}],", is ignored with a warning that points to ",["$","code",null,{"className":"inline","children":"Elicit.dataset"}],"."],"className":"intro"}],["$","p",".4",{"children":[["$","code",null,{"className":"inline","children":"chart.destroy()"}]," detaches one chart. The other charts keep working, and the dataset keeps its rows and history."],"className":"intro"}],["$","p",".5",{"children":["A chart draws the dataset's rows as they are. A ",["$","a",null,{"href":"#view","children":"view"}]," shows the same rows another way. To show a summary of them, such as a histogram of another chart's points, compute it in a ",["$","code",null,{"className":"inline","children":"change"}]," listener and give it a dataset of its own."],"className":"intro"}],["$","p",".6",{"children":["A ",["$","$L31",null,{"href":"/marks/hierarchy","children":"hierarchy"}]," fits its node boxes in one chart's pixels: the chart where the last gesture happened, or, for seed data, ",["$","code",null,{"className":"inline","children":"setData"}]," and ",["$","code",null,{"className":"inline","children":"set"}],", the first chart that draws the boxes. Other charts draw the stored boxes as they are."],"className":"intro"}]],null]}]
+26:["$","$L38",null,{"children":["$L39",["$","$L3a",null,{"promise":"$@3b"}]]}]
+27:["$","$1","h",{"children":[null,[["$","$L3c",null,{"children":"$L3d"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L3e",null,{"children":["$","div",null,{"hidden":true,"children":["$","$3f",null,{"fallback":null,"children":"$L40"}]}]}]]}]
+2c:[["$","b",null,{"children":"Drag"}]," an edge in the bar, or ",["$","b",null,{"children":"paint"}]," a block of people. The other chart follows."]
+2f:[["$","b",null,{"children":"Shift-drag"}]," from one factor to another to add a cause. ",["$","b",null,{"children":"Click"}]," empty space to add a factor. ",["$","b",null,{"children":"Drag"}]," a bar to weigh it."]
+33:[["$","b",null,{"children":"Move"}]," the slider, or ",["$","b",null,{"children":"drag"}]," a bar. The pie, the bars and the slider stay in step."]
+35:[["$","b",null,{"children":"Click"}]," the map to add a place, ",["$","b",null,{"children":"drag"}]," its bar, then press ",["$","b",null,{"children":"Undo"}]," twice."]
+37:[["$","b",null,{"children":"Hover"}]," a bar or a dot. The same district lights up in the other chart."]
+3d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+39:null
+3b:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+40:"$3b:metadata"

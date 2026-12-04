@@ -1,0 +1,108 @@
+1:"$Sreact.fragment"
+2:I[5317,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"ThemeProvider"]
+3:I[9390,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"TooltipProvider"]
+4:I[9630,[],""]
+5:I[1380,[],""]
+6:I[1316,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","9798","static/chunks/app/marks/ellipse/page-4da5695f576b6c03.js"],"DocShell"]
+7:I[5871,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","9798","static/chunks/app/marks/ellipse/page-4da5695f576b6c03.js"],"ApiReference"]
+10:I[5718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/d4a43e33d110158a.css","style"]
+0:{"P":null,"b":"SoLLz5Dd9NPaOhqxio4x5","p":"","c":["","marks","ellipse",""],"i":false,"f":[[["",{"children":["marks",{"children":["ellipse",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/d4a43e33d110158a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["ellipse",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Ellipse"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"ellipse"}]," draws a dot with two radii, ",["$","code",null,{"className":"inline","children":"rx"}]," and ",["$","code",null,{"className":"inline","children":"ry"}],". Each is its own channel, with its own field and its own edit, so one mark elicits two numbers. ",["$","code",null,{"className":"inline","children":"size"}]," sets any radius you leave unset."]}],"\n",["$","$L7",null,{"entries":[{"name":"ellipse(options)","json":["plot.ellipse"],"summary":["Import ",["$","code",null,{"className":"inline","children":"plot"}]," from ",["$","code",null,{"className":"inline","children":"elicitjs"}],". A dot with ",["$","b",null,{"children":"two independent radii"}],". ",["$","code",null,{"className":"inline","children":"point"}]," has one ",["$","code",null,{"className":"inline","children":"size"}]," channel because a circle has one radius; splitting it into ",["$","code",null,{"className":"inline","children":"rx"}]," and ",["$","code",null,{"className":"inline","children":"ry"}]," means each can carry its own field and its own edit — two elicited numbers in one shape."],"signatures":["ellipse({ channels, edits, id }) → Mark"],"options":[{"name":"channels","type":"Channels","default":"{}","desc":"x, y, rx, ry, angle plus the standard style channels."},{"name":"image","type":"string | (d) => string | ChannelSpec","default":"—","desc":["The shape's background image: a URL painted inside each shape in place of the fill. Takes ",["$","code",null,{"className":"inline","children":"fit"}],", ",["$","code",null,{"className":"inline","children":"position"}]," and ",["$","code",null,{"className":"inline","children":"repeat"}]," as channel params, as in CSS. See ",["$","a",null,{"href":"/marks/image#settings","children":"Image"}],"."]},{"name":"size","type":"number | ChannelSpec","default":"5","desc":"The fallback for whichever radius is not otherwise named, so ellipse({ size: 6 }) is a circle."},{"name":"fill, stroke, …","type":"style","default":"theme ink","desc":"The standard style surface, same as every mark."}],"channels":[{"name":"x, y","type":"linear | band | point","desc":"The centre. A missing channel parks it at the centre of that dimension."},{"name":"rx","type":"size","desc":"$L8"},{"name":"ry","type":"size","desc":"$L9"},{"name":"angle","type":"linear","desc":"Tilt in math degrees about the centre. A rotated ellipse is hit-tested in its own frame, so it stays grabbable where it is drawn."}],"returns":"$La"}]}],"\n","$Lb","\n","$Lc","\n","$Ld"]}],null,"$Le"]}],{},null,false]},null,false]},null,false]},null,false],"$Lf",false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[2155,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","9798","static/chunks/app/marks/ellipse/page-4da5695f576b6c03.js"],"Example"]
+13:I[5587,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","9798","static/chunks/app/marks/ellipse/page-4da5695f576b6c03.js"],""]
+15:I[887,[],"OutletBoundary"]
+17:I[3766,[],"AsyncMetadataOutlet"]
+19:I[887,[],"ViewportBoundary"]
+1b:I[887,[],"MetadataBoundary"]
+1c:"$Sreact.suspense"
+8:["Horizontal radius in px (default range ",["$","code",null,{"className":"inline","children":"[3, 18]"}],"). Natural edit: ",["$","code",null,{"className":"inline","children":["slide(","{"," axis: 'x' ","}",")"]}],"."]
+9:["Vertical radius in px. Natural edit: ",["$","code",null,{"className":"inline","children":["slide(","{"," axis: 'y' ","}",")"]}],". Both fall back to ",["$","code",null,{"className":"inline","children":"size"}],"."]
+a:["A ",["$","b",null,{"children":"mark"}]," emitting one ",["$","code",null,{"className":"inline","children":"ellipse"}]," node per datum."]
+12:T5ee,const chart = Elicit({
+  width: 480, height: 320,
+  margins: { top: 20, right: 24, bottom: 40, left: 44 },
+  axes: { x: {}, y: {} },
+  data: [
+    { region: "North", cost: 30, benefit: 62, costSd: 8,  benefitSd: 16 },
+    { region: "South", cost: 66, benefit: 34, costSd: 17, benefitSd: 6 },
+  ],
+  schema: {
+    cost:      { type: "quantitative", domain: [0, 100] },
+    benefit:   { type: "quantitative", domain: [0, 100] },
+    costSd:    { type: "quantitative", domain: [2, 30] },
+    benefitSd: { type: "quantitative", domain: [2, 30] },
+    region:    { type: "categorical", domain: ["North", "South"] },
+  },
+  marks: [
+    // One blob per region: the CENTRE is the estimate, the two RADII are two
+    // separate uncertainties. A circle could only say "how unsure overall"; two
+    // radii let a reader say they are confident about cost and vague about benefit.
+    // Both edits sit on one mark, so a single diagonal drag reshapes the blob —
+    // that is the point of rx and ry being independent channels.
+    ellipse({
+      channels: {
+        x: { field: "cost" },
+        y: { field: "benefit" },
+        rx: { field: "costSd",    scale: { range: [6, 64] },
+              edit: slide({ axis: "x", increase: "right" }) },
+        ry: { field: "benefitSd", scale: { range: [6, 64] },
+              edit: slide({ axis: "y", increase: "down" }) },
+        fill: { field: "region" },
+        fillOpacity: { value: 0.35 },
+        stroke: { field: "region" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+b:["$","section",null,{"id":"uncertainty","children":[["$","h2",null,{"className":"section","children":"Two uncertainties, one blob"}],[["$","p",".0",{"children":"Use an ellipse for an estimate with per-axis uncertainty. The centre is the estimate, and each radius is the uncertainty along its axis.","className":"intro"}],["$","p",".1",{"children":["Both radius edits are on the same mark, so one diagonal drag reshapes the blob. ",["$","code",null,{"className":"inline","children":"slide({ axis: 'x' })"}]," and ",["$","code",null,{"className":"inline","children":"slide({ axis: 'y' })"}]," read different components of the drag, so they work together."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L11",".2",{"code":"$12","title":"Cost × benefit, with per-axis spread","blurb":"rx and ry are separate fields; drag a blob sideways to widen it, up or down to flatten it.","try":[["$","b",null,{"children":"Drag"}]," a blob sideways (cost spread) or vertically (benefit spread)."]}]]}]]}]
+14:T554,const chart = Elicit({
+  width: 420, height: 320,
+  margins: { top: 20, right: 24, bottom: 40, left: 44 },
+  axes: { x: {}, y: {} },
+  data: [ { cost: 40, benefit: 55, sd: 14 } ],
+  schema: {
+    cost:    { type: "quantitative", domain: [0, 100] },
+    benefit: { type: "quantitative", domain: [0, 100] },
+    sd:      { type: "quantitative", domain: [2, 30] },
+  },
+  marks: [
+    // Two edits that both read a raw drag can't share one mark — one gesture would
+    // fire both. Give them one mark each: the blob resizes, the dot at its centre
+    // moves. Direct-pick routes a gesture to the mark you touched, so there is
+    // nothing to arbitrate.
+    composite({
+      id: "blob",
+      parts: [
+        ellipse({ channels: {
+          x: { field: "cost" },
+          y: { field: "benefit" },
+          rx: { field: "sd", scale: { range: [6, 64] },
+                edit: slide({ axis: "x", increase: "right" }) },
+          ry: { field: "sd", scale: { range: [6, 64] } },
+          fill: { value: "#50AEB7" }, fillOpacity: { value: 0.28 },
+          stroke: { value: "#37919B" },
+        } }),
+        point({ channels: {
+          x: { field: "cost", edit: move({ channels: ["x", "y"] }) },
+          y: { field: "benefit" },
+          size: { value: 5 },
+          fill: { value: "#20555A" },
+        } }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+c:["$","section",null,{"id":"movable","children":[["$","h2",null,{"className":"section","children":"Moving it as well"}],[["$","p",".0",{"children":["Two edits that read the same component of a drag conflict on one mark: a ",["$","code",null,{"className":"inline","children":"move()"}]," on the centre and a radius ",["$","code",null,{"className":"inline","children":"slide"}]," would both fire. Gate one with ",["$","code",null,{"className":"inline","children":"when"}]," (for example ",["$","code",null,{"className":"inline","children":"when.shift"}],", as on ",["$","$L13",null,{"href":"/marks/shape#path","children":"Shape"}],"), or give each its own mark in a ",["$","$L13",null,{"href":"/marks/composite","children":"composite"}],": an ",["$","code",null,{"className":"inline","children":"ellipse"}]," that resizes, and a ",["$","code",null,{"className":"inline","children":"point"}]," at its centre that moves. Direct pick sends each drag to the mark you touched."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L11",".1",{"code":"$14","title":"A blob you can move and resize","blurb":"The ellipse carries the radius edit; a small centre dot carries the move. Two marks, two gestures, one row.","try":[["$","b",null,{"children":"Drag the dot"}]," to move the blob · ",["$","b",null,{"children":"drag the blob"}]," to resize it."]}]]}]]}]
+d:["$","section",null,{"id":"glyphs","children":[["$","h2",null,{"className":"section","children":"Inside a glyph"}],[["$","p",".0",{"children":["A ",["$","$L13",null,{"href":"/marks/face","children":"face"}]," draws its eyes with ",["$","code",null,{"className":"inline","children":"ellipse"}],": an ",["$","code",null,{"className":"inline","children":"rx"}]," that opens and an ",["$","code",null,{"className":"inline","children":"ry"}]," that squints, both set as fractions of the glyph's frame so they scale with the head. See ",["$","$L13",null,{"href":"/marks/composite#box","children":"composite"}]," for how a mark places itself in a glyph's local coordinates."],"className":"intro"}]],null]}]
+e:["$","$L15",null,{"children":["$L16",["$","$L17",null,{"promise":"$@18"}]]}]
+f:["$","$1","h",{"children":[null,[["$","$L19",null,{"children":"$L1a"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1b",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1c",null,{"fallback":null,"children":"$L1d"}]}]}]]}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+16:null
+18:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+1d:"$18:metadata"

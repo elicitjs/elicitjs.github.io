@@ -1,0 +1,244 @@
+1:"$Sreact.fragment"
+2:I[5317,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"ThemeProvider"]
+3:I[9390,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7177","static/chunks/app/layout-3e1495a66032a5d6.js"],"TooltipProvider"]
+4:I[9630,[],""]
+5:I[1380,[],""]
+6:I[1316,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","8123","static/chunks/app/marks/sticker/page-4da5695f576b6c03.js"],"DocShell"]
+7:I[5871,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","8123","static/chunks/app/marks/sticker/page-4da5695f576b6c03.js"],"ApiReference"]
+26:I[5718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/d4a43e33d110158a.css","style"]
+0:{"P":null,"b":"SoLLz5Dd9NPaOhqxio4x5","p":"","c":["","marks","sticker",""],"i":false,"f":[[["",{"children":["marks",{"children":["sticker",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/d4a43e33d110158a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["sticker",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Sticker"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"sticker()"}]," draws a rounded box with text inside and ",["$","strong",null,{"children":"sizes the box to the text"}],". A long note wraps at ",["$","code",null,{"className":"inline","children":"maxWidth"}]," and grows taller. Add ",["$","code",null,{"className":"inline","children":"editText({ multiline: true })"}]," to double-click and type into it. It is a preset over ",["$","code",null,{"className":"inline","children":"composite"}],", made of a ",["$","code",null,{"className":"inline","children":"rect"}]," and a ",["$","code",null,{"className":"inline","children":"text"}],", so every channel, scale, edit and constraint works as on other marks."]}],"\n",["$","$L7",null,{"entries":[{"name":"sticker(options)","json":["plot.sticker"],"summary":["Import ",["$","code",null,{"className":"inline","children":"plot"}]," from ",["$","code",null,{"className":"inline","children":"elicitjs"}],". A rounded box with text inside, sized by the text. A preset over"," ",["$","code",null,{"className":"inline","children":"composite"}],", so it desugars into an ordinary"," ",["$","code",null,{"className":"inline","children":"rect"}]," and ",["$","code",null,{"className":"inline","children":"text"}],"."],"signatures":["sticker({ channels, padding, cornerRadius, maxWidth, minWidth, minHeight, lineHeight, fontFamily, format, table, edits, id }) → Mark[]"],"options":[{"name":"channels","type":"object","default":"{}","desc":[["$","code",null,{"className":"inline","children":"x"}],"/",["$","code",null,{"className":"inline","children":"y"}]," place the box and are shared by both parts. ",["$","code",null,{"className":"inline","children":"text"}]," is the string it holds. Label channels (",["$","code",null,{"className":"inline","children":"fontSize"}],","," ",["$","code",null,{"className":"inline","children":"textAnchor"}],", ","$L8",","," ","$L9",") go to the text; every other channel (","$La",", ","$Lb",","," ","$Lc",", ","$Ld",") goes to the box. ","$Le"," and"," ","$Lf"," pin a dimension and turn auto-sizing off for that axis; a pinned ","$L10"," is also the width the text wraps at, so a note resized narrower re-flows and grows taller."]},{"name":"padding","type":"number","default":"10","desc":"$L11"},{"name":"cornerRadius","type":"number","default":"6","desc":"$L12"},{"name":"maxWidth","type":"number","default":"160","desc":"$L13"},{"name":"minWidth","type":"number","default":"60","desc":"$L14"},{"name":"minHeight","type":"number","default":"0","desc":"$L15"},{"name":"lineHeight","type":"number","default":"1.35 × fontSize","desc":"$L16"},{"name":"fontSize","type":"number","default":"13","desc":"$L17"},{"name":"fontFamily","type":"string","default":"the theme’s font","desc":"$L18"},{"name":"format","type":"string | fn","default":"String","desc":"$L19"}],"returns":"$L1a"},{"name":"editText(options)","json":["edit.editText"],"summary":"$L1b","signatures":["editText({ multiline, channels, when, stage }) → Edit"],"options":[{"name":"multiline","type":"boolean","default":"false","desc":"$L1c"},{"name":"channels","type":"string[]","default":"[\"text\"]","desc":"$L1d"}]}]}],"\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23"]}],null,"$L24"]}],{},null,false]},null,false]},null,false]},null,false],"$L25",false]],"m":"$undefined","G":["$26",[]],"s":false,"S":true}
+27:I[3119,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","8123","static/chunks/app/marks/sticker/page-4da5695f576b6c03.js"],"CodeBlock"]
+28:I[5587,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","8123","static/chunks/app/marks/sticker/page-4da5695f576b6c03.js"],""]
+29:I[2155,["7349","static/chunks/7349-dfd06ad74e57e7df.js","7549","static/chunks/7549-9152f0d87dfbbeb9.js","507","static/chunks/507-0218b3737b7c23fb.js","1548","static/chunks/1548-fe99c35a5f31188f.js","1316","static/chunks/1316-59f054ac04efa2b9.js","6628","static/chunks/6628-0518c60a842fd7cf.js","849","static/chunks/849-5457839d7d3c57c2.js","6999","static/chunks/6999-8f6942e358378400.js","8123","static/chunks/app/marks/sticker/page-4da5695f576b6c03.js"],"Example"]
+2f:I[887,[],"OutletBoundary"]
+31:I[3766,[],"AsyncMetadataOutlet"]
+33:I[887,[],"ViewportBoundary"]
+35:I[887,[],"MetadataBoundary"]
+36:"$Sreact.suspense"
+8:["$","code",null,{"className":"inline","children":"dx"}]
+9:["$","code",null,{"className":"inline","children":"dy"}]
+a:["$","code",null,{"className":"inline","children":"fill"}]
+b:["$","code",null,{"className":"inline","children":"stroke"}]
+c:["$","code",null,{"className":"inline","children":"opacity"}]
+d:["$","code",null,{"className":"inline","children":"angle"}]
+e:["$","code",null,{"className":"inline","children":"width"}]
+f:["$","code",null,{"className":"inline","children":"height"}]
+10:["$","code",null,{"className":"inline","children":"width"}]
+11:"Space between the text and the box’s edge, in px."
+12:["Corner radius in px. Set ",["$","code",null,{"className":"inline","children":"0"}]," for square corners."]
+13:["The box stops growing here and the text wraps instead. Also the wrap width, so a long note gets taller rather than wider. A ",["$","code",null,{"className":"inline","children":"width"}]," ","channel replaces it on both counts."]
+14:"Keeps an empty or one-word note from collapsing to nothing."
+15:"A floor for the box’s height, in px."
+16:"Baseline step between wrapped lines, in px."
+17:["Used to measure as well as to draw, so the box matches what is painted. A"," ",["$","code",null,{"className":"inline","children":"fontSize"}]," channel still reaches the label, but the box is measured at this value."]
+18:"Measured with, when your page font differs from the theme’s."
+19:["Display formatter for the ",["$","code",null,{"className":"inline","children":"text"}]," channel: a d3-format string, or ",["$","code",null,{"className":"inline","children":["(v) =",">"," string"]}],". Display-only — the column stays raw, so"," ",["$","code",null,{"className":"inline","children":"editText"}]," still writes the real value."]
+1a:["Carries no edits of its own, like every mark. Put"," ",["$","code",null,{"className":"inline","children":["move(","{ channels: [\"x\", \"y\"], mode: \"relative\" }",")"]}]," on"," ",["$","code",null,{"className":"inline","children":"x"}]," and"," ",["$","code",null,{"className":"inline","children":["editText(","{ multiline: true }",")"]}]," in"," ",["$","code",null,{"className":"inline","children":"edits"}],". Both land on the box: you drag and double-click the note, not its letters. Prefer"," ",["$","code",null,{"className":"inline","children":"mode: \"relative\""}]," — an absolute move puts the box’s centre at the pointer, which snaps a note you grabbed by its corner."]
+1b:["Write a typed string back into the ",["$","code",null,{"className":"inline","children":"text"}]," channel’s field. Double-click opens an editor over the mark; Enter or clicking away commits, Escape cancels."]
+1c:["Use a textarea, in which Enter inserts a newline and Cmd/Ctrl+Enter commits. Pair it with ",["$","code",null,{"className":"inline","children":"sticker"}],", whose text wraps."]
+1d:"Which channel’s field to write. The default is right almost always."
+1e:["$","section",null,{"id":"sizing","children":[["$","h2",null,{"className":"section","children":"Sizing"}],[["$","p",".0",{"children":["The box is measured from the ",["$","code",null,{"className":"inline","children":"text"}]," channel string, at the ",["$","code",null,{"className":"inline","children":"fontSize"}]," and ",["$","code",null,{"className":"inline","children":"fontFamily"}]," it is drawn in, plus ",["$","code",null,{"className":"inline","children":"padding"}]," on every side."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"maxWidth"}]," is both the ceiling and the wrap width. A longer note breaks onto more lines and the box gets taller. ",["$","code",null,{"className":"inline","children":"minWidth"}]," keeps a one-word note from collapsing."],"className":"intro"}],["$","p",".2",{"children":["State a ",["$","code",null,{"className":"inline","children":"width"}]," or ",["$","code",null,{"className":"inline","children":"height"}]," channel to pin that dimension instead:"],"className":"intro"}],["$","$L27",".3",{"children":["$","code",null,{"className":"language-js","children":"sticker({ channels: { width: { value: 120 }, text: { field: \"note\" } } })\n"}]}],["$","p",".4",{"children":["Auto-sizing stops for that axis only, so a pinned width still lets height follow the wrapped text. Size from the row with ",["$","code",null,{"className":"inline","children":"{ fn }"}],", or read a column of pixel widths with ",["$","code",null,{"className":"inline","children":"{ field: \"w\", scale: null }"}],"."],"className":"intro"}],["$","p",".5",{"children":["A pinned ",["$","code",null,{"className":"inline","children":"width"}]," is also the wrap width, in place of ",["$","code",null,{"className":"inline","children":"maxWidth"}],". Narrow a note and the text re-flows; with height still auto-sized, the box grows taller to fit."],"className":"intro"}]],null]}]
+2a:T461,const chart = Elicit({
+  width: 460, height: 300,
+  margins: { top: 20, right: 20, bottom: 20, left: 20 },
+  axes: false,
+  schema: {
+    note: { type: "categorical", open: true },
+    w: { type: "quantitative", domain: [70, 260] },
+    x: { type: "quantitative", domain: [0, 100] },
+    y: { type: "quantitative", domain: [0, 100] },
+  },
+  data: [
+    { note: "Shift-drag my edge sideways. The text re-wraps to whatever width I end up.", w: 170, x: 32, y: 62 },
+    { note: "Narrow notes get taller.", w: 100, x: 72, y: 28 },
+  ],
+  marks: [
+    sticker({
+      fill: "#EBD6AD",
+      stroke: "rgba(70, 89, 107, 0.13)",
+      maxWidth: 260,
+      edits: [editText({ multiline: true })],
+      channels: {
+        x: {
+          field: "x",
+          edit: move({ channels: ["x", "y"], mode: "relative", when: when.noShift }),
+        },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: { range: [70, 260] },
+          edit: slide({ axis: "x", increase: "right", extent: 95, when: when.shift }),
+        },
+        text: { field: "note" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+1f:["$","section",null,{"id":"resizing","children":[["$","h2",null,{"className":"section","children":"Resizing"}],[["$","p",".0",{"children":["Bind ",["$","code",null,{"className":"inline","children":"width"}]," to a field and give it an edit to make a resize handle. The channel is in pixels, so give it a ",["$","code",null,{"className":"inline","children":"range"}]," that matches the field's domain. The column then holds the box's width directly:"],"className":"intro"}],["$","$L27",".1",{"children":["$","code",null,{"className":"language-js","children":"width: {\n  field: \"w\",\n  scale: { range: [70, 260] },\n  edit: slide({ axis: \"x\", increase: \"right\", extent: 95, when: when.shift }),\n}\n"}]}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"slide"}]," changes the value by how far you drag, so the box stays put when you press it. ",["$","code",null,{"className":"inline","children":"extent"}]," is the drag distance that sweeps the whole domain. The box grows about its centre, so an ",["$","code",null,{"className":"inline","children":"extent"}]," of half the domain's span (",["$","code",null,{"className":"inline","children":"95"}]," for a 190-wide domain) keeps the dragged edge under the pointer."],"className":"intro"}],["$","p",".3",{"children":["For grips on the note's sides, attach ",["$","$L28",null,{"href":"/ui#handles","children":["$","code",null,{"className":"inline","children":"ui.handles()"}]}]," to the chart. A grip moves its own side and holds the other still, and the ",["$","code",null,{"className":"inline","children":"width"}]," channel needs no edit."],"className":"intro"}],["$","p",".4",{"children":["A ",["$","code",null,{"className":"inline","children":"move"}]," on ",["$","code",null,{"className":"inline","children":"x"}]," and a ",["$","code",null,{"className":"inline","children":"slide"}]," on ",["$","code",null,{"className":"inline","children":"width"}]," both read horizontal travel. Gate them with ",["$","code",null,{"className":"inline","children":"when.shift"}]," and ",["$","code",null,{"className":"inline","children":"when.noShift"}]," so each gets its own gesture."],"className":"intro"}],["$","p",".5",{"children":["Pin ",["$","code",null,{"className":"inline","children":"height"}]," the same way for a fixed-size card. Leave it off and height keeps following the text."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L29",".6",{"code":"$2a","title":"Resizable notes","blurb":"Drag the width, and the text re-wraps to fit.","try":[["$","b",null,{"children":"Shift-drag"}]," a note sideways to resize it — the text re-wraps and the box gets taller as it narrows. ",["$","b",null,{"children":"Drag"}]," without Shift to move it, and"," ",["$","b",null,{"children":"double-click"}]," to retype."]}]]}]]}]
+20:["$","section",null,{"id":"typing","children":[["$","h2",null,{"className":"section","children":"Typing"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"editText()"}]," writes what you type back into the ",["$","code",null,{"className":"inline","children":"text"}]," channel's field. Put it in ",["$","code",null,{"className":"inline","children":"edits"}],":"],"className":"intro"}],["$","$L27",".1",{"children":["$","code",null,{"className":"language-js","children":"sticker({\n  edits: [editText({ multiline: true })],\n  channels: { x: { field: \"x\" }, y: { field: \"y\" }, text: { field: \"note\" } },\n})\n"}]}],["$","p",".2",{"children":["Double-click a note to open an editor filling the box. ",["$","code",null,{"className":"inline","children":"multiline: true"}]," makes it a textarea: Enter inserts a newline, and Cmd/Ctrl+Enter or clicking away commits. Escape cancels either way. Without it you get a single-line field where Enter commits."],"className":"intro"}],["$","p",".3",{"children":"Drag or double-click anywhere on the box, including the gaps between words.","className":"intro"}],["$","p",".4",{"children":["Typing needs the SVG renderer. Under ",["$","code",null,{"className":"inline","children":"CanvasRenderer"}]," a sticker draws and drags only."],"className":"intro"}]],null]}]
+2b:T47c,const chart = Elicit({
+  width: 460, height: 300,
+  margins: { top: 20, right: 20, bottom: 20, left: 20 },
+  axes: false,
+  schema: {
+    note: { type: "categorical", open: true },
+    tone: { type: "categorical", domain: ["#EBD6AD", "#C2DEBA", "#EDF7F8"] },
+    x: { type: "quantitative", domain: [0, 100] },
+    y: { type: "quantitative", domain: [0, 100] },
+  },
+  data: [
+    { note: "Drag me", tone: "#EBD6AD", x: 25, y: 75 },
+    { note: "Double-click to rewrite. Long notes wrap and the box grows.", tone: "#C2DEBA", x: 70, y: 45 },
+    { note: "Click empty space for a new one", tone: "#EDF7F8", x: 25, y: 22 },
+  ],
+  marks: [
+    sticker({
+      stroke: "rgba(70, 89, 107, 0.13)",
+      maxWidth: 140,
+      edits: [
+        editText({ multiline: true }),
+        create({ defaults: { note: "New note", tone: "#EBD6AD" } }),
+        remove({ when: when.alt }),
+      ],
+      channels: {
+        x: { field: "x", edit: move({ channels: ["x", "y"], mode: "relative" }) },
+        y: { field: "y" },
+        text: { field: "note" },
+        fill: { field: "tone", scale: null, edit: cycle() },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+21:["$","section",null,{"id":"editing","children":[["$","h2",null,{"className":"section","children":"Editing a board"}],[["$","p",".0",{"children":"The universal edits do the rest:","className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"move({ channels: [\"x\", \"y\"], mode: \"relative\" })"}]," on ",["$","code",null,{"className":"inline","children":"x"}]," drags a note. Use ",["$","code",null,{"className":"inline","children":"mode: \"relative\""}]," on anything with area: it moves by how far you drag and keeps the grab point under the pointer. The default ",["$","code",null,{"className":"inline","children":"\"absolute\""}]," puts the note's centre at the pointer, so a big box jumps when you press it."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"create()"}]," in ",["$","code",null,{"className":"inline","children":"edits"}]," mints one where you click. Give it ",["$","code",null,{"className":"inline","children":"defaults"}]," so a new note arrives with a colour and a placeholder."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"remove({ when: when.alt })"}]," deletes the note under the pointer."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"cycle()"}]," on ",["$","code",null,{"className":"inline","children":"fill"}]," steps through the colours in that field's domain."]}],"\n"]}]],["$","div",null,{"className":"grid","children":[["$","$L29",".2",{"code":"$2b","title":"Sticky notes","blurb":"Boxes sized by what you type.","try":[["$","b",null,{"children":"Drag"}]," a note. ",["$","b",null,{"children":"Double-click"}]," one and type — Enter makes a new line, Cmd/Ctrl+Enter commits, and the box resizes. ",["$","b",null,{"children":"Click"}]," a note to recolour it,",["$","b",null,{"children":"click"}]," empty space to add one, and ",["$","b",null,{"children":"Alt-click"}]," to delete."]}]]}]]}]
+2c:T998,const chart = Elicit({
+  width: 520, height: 360,
+  margins: { top: 24, right: 24, bottom: 24, left: 24 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      steps: {
+        role: "nodes",
+        fields: {
+          id: { type: "categorical", key: true, open: true },
+          label: { type: "categorical", open: true },
+          x: { type: "quantitative", domain: [0, 100] },
+          y: { type: "quantitative", domain: [0, 100] },
+        },
+      },
+      flows: {
+        role: "links",
+        directed: true,
+        fields: {
+          source: { type: "ref" },
+          target: { type: "ref" },
+          kind: { type: "categorical", domain: ["orthogonal", "bezier"] },
+          // The edge each end meets, or null to slide along the box.
+          fromSide: { type: "categorical", domain: ["top", "right", "bottom", "left"] },
+          toSide: { type: "categorical", domain: ["top", "right", "bottom", "left"] },
+        },
+      },
+    },
+  },
+  data: {
+    steps: [
+      { id: "s1", label: "Draft the question", x: 22, y: 82 },
+      { id: "s2", label: "Pilot it with five readers", x: 74, y: 60 },
+      { id: "s3", label: "Ship", x: 30, y: 18 },
+    ],
+    flows: [
+      { source: "s1", target: "s2", kind: "orthogonal" },
+      { source: "s2", target: "s1", kind: "orthogonal" },
+      { source: "s2", target: "s3", kind: "bezier" },
+    ],
+  },
+  marks: [
+    link({
+      stroke: "#94A5B3",
+      strokeWidth: 1.5,
+      channels: {
+        curve: { field: "kind" },
+        sourceSide: { field: "fromSide" },
+        targetSide: { field: "toSide" },
+      },
+      edits: [
+        edit.network.rewire(),
+        edit.network.reverse({ when: when.alt }),
+        cycle({ channels: ["curve"], when: when.noAlt }),
+      ],
+    }),
+    sticker({
+      fill: "#F9F4EC",
+      stroke: "#C99128",
+      maxWidth: 130,
+      cornerRadius: 8,
+      edits: [
+        editText({ multiline: true }),
+        create({ defaults: { label: "New step" } }),
+        remove({ when: when.alt }),
+      ],
+      channels: {
+        x: { field: "x", edit: move({ channels: ["x", "y"], mode: "relative" }) },
+        y: { field: "y" },
+        text: { field: "label" },
+        // A dot on each edge, shown when you hover a box: drag from one to connect.
+        ports: {
+          value: true,
+          edit: edit.network.connect({ defaults: { kind: "orthogonal" } }),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+22:["$","section",null,{"id":"diagram","children":[["$","h2",null,{"className":"section","children":"Diagram board"}],[["$","p",".0",{"children":["A diagram board is a ",["$","code",null,{"className":"inline","children":"network"}]," schema with a ",["$","code",null,{"className":"inline","children":"sticker"}]," over the nodes and a ",["$","code",null,{"className":"inline","children":"link"}]," over the links. List ",["$","code",null,{"className":"inline","children":"link()"}]," first so connectors sit behind the boxes."],"className":"intro"}],["$","p",".1",{"children":["With ",["$","code",null,{"className":"inline","children":"curve: \"orthogonal\""}],", each connector leaves a box at a right angle from one of its edges. It docks to the sticker's measured box and routes around any note in the way. See ",["$","$L28",null,{"href":"/marks/network#routing","children":"where a link meets a node"}],"."],"className":"intro"}],["$","p",".2",{"children":["Give the sticker a ",["$","code",null,{"className":"inline","children":"ports"}]," channel with ",["$","code",null,{"className":"inline","children":"edit.network.connect()"}]," on it. Hover a box and a port appears on each edge. Drag from one to another box to connect them; drop on a port to pin that end, or on the box to connect at its facing port. The ",["$","code",null,{"className":"inline","children":"link"}]," mark's ",["$","code",null,{"className":"inline","children":"sourceSide"}]," and ",["$","code",null,{"className":"inline","children":"targetSide"}]," channels name the columns the sides are written to — see ",["$","$L28",null,{"href":"/marks/network#ports","children":"Ports"}],". Dragging a box's body still moves it."],"className":"intro"}],["$","p",".3",{"children":[["$","code",null,{"className":"inline","children":"edit.network.rewire()"}]," on the link puts a handle on each end while you hover it: drag one to another box to reconnect, or into space to disconnect. Deleting a box drops its connectors, because a link must name a node that exists."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L29",".4",{"code":"$2c","title":"Flowchart","blurb":"Boxes you type into, connectors you drag, flip and restyle.","try":"$L2d"}]]}]]}]
+2e:T42a,const chart = Elicit({
+  width: 480, height: 320,
+  margins: { top: 24, right: 16, bottom: 30, left: 16 },
+  axes: { x: {}, y: false },
+  schema: {
+    note: { type: "categorical", open: true },
+    lane: { type: "categorical", domain: ["Now", "Next", "Later"] },
+    rank: { type: "quantitative", domain: [0, 100] },
+  },
+  data: [
+    { note: "Measure the text", lane: "Now", rank: 80 },
+    { note: "Wrap long notes", lane: "Now", rank: 40 },
+    { note: "Resize a note by its edge", lane: "Next", rank: 65 },
+    { note: "Wire notes together", lane: "Later", rank: 55 },
+  ],
+  marks: [
+    grid({ channel: "x" }),
+    sticker({
+      fill: "#ECF3F9",
+      stroke: "#1D4467",
+      maxWidth: 120,
+      edits: [
+        editText({ multiline: true }),
+        create({ defaults: { note: "New card" } }),
+        remove({ when: when.alt }),
+      ],
+      channels: {
+        x: { field: "lane", edit: move({ channels: ["x", "y"], mode: "relative" }) },
+        y: { field: "rank" },
+        text: { field: "note" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+23:["$","section",null,{"id":"lanes","children":[["$","h2",null,{"className":"section","children":"Notes on a scale"}],[["$","p",".0",{"children":["A sticker is placed through the same scales as any mark. Point ",["$","code",null,{"className":"inline","children":"x"}]," at a categorical field and the notes sit in columns. ",["$","code",null,{"className":"inline","children":"move"}]," inverts the drag through that band scale, so dropping a note in another column writes the new category into the row."],"className":"intro"}],["$","p",".1",{"children":["The lane a note ends in is the answer. ",["$","code",null,{"className":"inline","children":"getData()"}]," returns it as ",["$","code",null,{"className":"inline","children":"lane"}],". Sort within a lane by pointing ",["$","code",null,{"className":"inline","children":"y"}]," at a quantitative field, as here with ",["$","code",null,{"className":"inline","children":"rank"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L29",".2",{"code":"$2e","title":"Lanes","blurb":"A band scale on x, so a drag re-files a card.","try":[["$","b",null,{"children":"Drag"}]," a card into another lane — it snaps to the column and the row’s"," ",["$","code",null,{"className":"inline","children":"lane"}]," changes. ",["$","b",null,{"children":"Double-click"}]," to retype, ",["$","b",null,{"children":"click"}]," empty space to add a card, and ",["$","b",null,{"children":"Alt-click"}]," to delete."]}]]}]]}]
+24:["$","$L2f",null,{"children":["$L30",["$","$L31",null,{"promise":"$@32"}]]}]
+25:["$","$1","h",{"children":[null,[["$","$L33",null,{"children":"$L34"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L35",null,{"children":["$","div",null,{"hidden":true,"children":["$","$36",null,{"fallback":null,"children":"$L37"}]}]}]]}]
+2d:[["$","b",null,{"children":"Double-click"}]," a box and type — Enter makes a new line, Cmd/Ctrl+Enter commits, and the box grows to fit. ",["$","b",null,{"children":"Hover"}]," a box and ",["$","b",null,{"children":"drag"}]," from one of its ports to another box to connect them; drop on a port to pin that end, or on the box to connect at its facing port. ",["$","b",null,{"children":"Hover"}]," a connector and drag its end to reconnect it, or into space to remove it. ",["$","b",null,{"children":"Drag"}]," a box around another and watch its connectors follow. ",["$","b",null,{"children":"Click"}]," a connector to switch it between an elbow and a curve, and ",["$","b",null,{"children":"Alt-click"}]," one to reverse it. ",["$","b",null,{"children":"Click"}]," empty space for a new box, and ",["$","b",null,{"children":"Alt-click"}]," a box to delete it — its connectors go too."]
+34:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+30:null
+32:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+37:"$32:metadata"
