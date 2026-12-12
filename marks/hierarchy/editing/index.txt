@@ -1,0 +1,225 @@
+1:"$Sreact.fragment"
+2:I[64997,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"ThemeProvider"]
+3:I[14757,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"TooltipProvider"]
+4:I[99630,[],""]
+5:I[1380,[],""]
+6:I[41316,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","5620","static/chunks/app/marks/hierarchy/editing/page-40cf5a3c541721fc.js"],"DocShell"]
+7:I[45871,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","5620","static/chunks/app/marks/hierarchy/editing/page-40cf5a3c541721fc.js"],"ApiReference"]
+12:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/627223e3347194f2.css","style"]
+0:{"P":null,"b":"pvt1IjrW0eTCyFN4-fwzv","p":"","c":["","marks","hierarchy","editing",""],"i":false,"f":[[["",{"children":["marks",{"children":["hierarchy",{"children":["editing",{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/627223e3347194f2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["hierarchy",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["editing",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Editing a hierarchy"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"edit.hierarchy.nest()"}]," drops a node into a container or out of one, and ",["$","code",null,{"className":"inline","children":"move"}]," carries a container with its contents. ",["$","code",null,{"className":"inline","children":"create"}]," adds a node to the container it is made in, and ",["$","code",null,{"className":"inline","children":"remove"}]," takes a container with its contents. Containment is stored as rows, so ",["$","code",null,{"className":"inline","children":"getData()"}]," and ",["$","code",null,{"className":"inline","children":"setData"}]," read and write it like any other data."]}],"\n",["$","$L7",null,{"entries":[{"name":"edit.hierarchy.nest(options)","json":["edit.hierarchy.nest"],"summary":["Drop a node into the container under the pointer, or out of one. Put it on the mark you drag, beside a ",["$","code",null,{"className":"inline","children":"move"}],"."],"signatures":["edit.hierarchy.nest({ defaults, when }) → Edit"],"options":[{"name":"defaults","type":"object","default":"{}","desc":"Values for any further columns of the nesting row it writes."}]}]}],"\n",["$","section",null,{"id":"gestures","children":[["$","h2",null,{"className":"section","children":"Dragging in and out"}],[["$","p",".0",{"children":["Put ",["$","code",null,{"className":"inline","children":"edit.hierarchy.nest()"}]," on the mark you drag, beside ",["$","code",null,{"className":"inline","children":"move({ mode: \"relative\" })"}],". The move carries the node. On release, the node joins the innermost container under the pointer. Released over no container, it leaves the one it was in."],"className":"intro"}],"$L8","$L9","$La","$Lb","$Lc"],"$Ld"]}],"\n","$Le","\n","$Lf"]}],null,"$L10"]}],{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+13:I[42155,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","5620","static/chunks/app/marks/hierarchy/editing/page-40cf5a3c541721fc.js"],"Example"]
+15:I[65587,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","5620","static/chunks/app/marks/hierarchy/editing/page-40cf5a3c541721fc.js"],""]
+16:I[83119,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","5620","static/chunks/app/marks/hierarchy/editing/page-40cf5a3c541721fc.js"],"CodeBlock"]
+19:I[30887,[],"OutletBoundary"]
+1b:I[13766,[],"AsyncMetadataOutlet"]
+1d:I[30887,[],"ViewportBoundary"]
+1f:I[30887,[],"MetadataBoundary"]
+20:"$Sreact.suspense"
+8:["$","p",".1",{"children":["While you drag, the chart shows what a release would do. The container the node would join is outlined and grows to hold it. The container it came from keeps its size while the pointer is inside it, and shrinks once the pointer leaves. Other nodes move out of the way when ",["$","code",null,{"className":"inline","children":"layout.dodge()"}]," or a slot layout is active. The data changes on release. Style the outline with the ",["$","code",null,{"className":"inline","children":"target"}]," state of ",["$","code",null,{"className":"inline","children":"effects"}],"."],"className":"intro"}]
+9:["$","p",".2",{"children":["A container stays where it is when you drag a node past it or out of it. Released against a container's edge, the node you dropped moves clear of it when ",["$","code",null,{"className":"inline","children":"layout.dodge()"}]," is active."],"className":"intro"}]
+a:["$","p",".3",{"children":["The layout eases to its new place. Nodes make room first and a container resizes after them. The node you drag stays on the pointer. Set the time with ",["$","code",null,{"className":"inline","children":"motion: { duration }"}]," on the spec, in milliseconds, or ",["$","code",null,{"className":"inline","children":"motion: false"}]," to draw each change at once. Motion is off when the reader's system asks for reduced motion."],"className":"intro"}]
+b:["$","p",".4",{"children":["The same ",["$","code",null,{"className":"inline","children":"move"}]," moves a container, and its contents travel with it."],"className":"intro"}]
+c:["$","p",".5",{"children":["Rules about which nodes may go where, maximum depth, or how many children a container may hold belong in ",["$","code",null,{"className":"inline","children":"constraints.contain(...)"}]," (or ",["$","code",null,{"className":"inline","children":"constraints.custom"}]," on ",["$","code",null,{"className":"inline","children":"table: \"nesting\""}],"). A drop a rule refuses shows no outline and leaves the data unchanged."],"className":"intro"}]
+14:Ta22,const chart = Elicit({
+  width: 520, height: 340,
+  margins: { top: 20, right: 16, bottom: 16, left: 16 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        label: { type: "categorical", open: true },
+        kind: { type: "categorical", domain: ["phase", "task"] },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        w: { type: "quantitative", domain: [0, 600], default: 130 },
+        h: { type: "quantitative", domain: [0, 400], default: 80 },
+      },
+      nesting: {
+        nesting: true,
+        fields: {
+          child: { type: "child" },
+          parent: { type: "parent" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "p1", label: "Phase 1 (max 3)", kind: "phase", x: 25, y: 58, w: 130, h: 80 },
+      { id: "p2", label: "Phase 2 (max 3)", kind: "phase", x: 75, y: 58, w: 130, h: 80 },
+      { id: "t1", label: "Scope", kind: "task", x: 18, y: 68, w: 70, h: 26 },
+      { id: "t2", label: "Budget", kind: "task", x: 32, y: 56, w: 70, h: 26 },
+      { id: "t3", label: "Hire", kind: "task", x: 20, y: 44, w: 70, h: 26 },
+      { id: "t4", label: "Launch", kind: "task", x: 75, y: 58, w: 70, h: 26 },
+      { id: "t5", label: "Review", kind: "task", x: 50, y: 12, w: 70, h: 26 },
+    ],
+    nesting: [
+      { child: "t1", parent: "p1" },
+      { child: "t2", parent: "p1" },
+      { child: "t3", parent: "p1" },
+      { child: "t4", parent: "p2" },
+    ],
+  },
+  constraints: [
+    // Only phases hold tasks, and each phase holds at most three.
+    constraints.contain({
+      parent: (d) => d.kind === "phase",
+      child: (d) => d.kind === "task",
+      maxChildren: 3,
+    }),
+  ],
+  layout: [
+    layout.hierarchy.contain({ padding: 12, fit: true }),
+    layout.dodge(),
+  ],
+  marks: [
+    rect({
+      cornerRadius: 6,
+      stroke: "#46596B",
+      edits: [
+        move({ channels: ["x", "y"], mode: "relative" }),
+        edit.hierarchy.nest(),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: { field: "w", scale: null },
+        height: { field: "h", scale: null },
+        fill: { fn: (d) => (d.kind === "phase" ? "#F9EEEC" : "#F6D5CB") },
+      },
+    }),
+    text({
+      fontSize: 11,
+      fill: "#C0563A",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        dy: { fn: (d) => (d.kind === "phase" ? -d.h / 2 - 8 : 0) },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+d:["$","div",null,{"className":"grid","children":[["$","$L13",".6",{"code":"$14","title":"A limit on each container","blurb":"constraints.contain({ parent, child, maxChildren: 3 }) — three tasks per phase.","try":[["$","b",null,{"children":"Drag"}]," Review into Phase 1: it is full, so nothing lights up. ",["$","b",null,{"children":"Drag"}]," it into Phase 2 instead."]}]]}]
+e:["$","section",null,{"id":"add-remove","children":[["$","h2",null,{"className":"section","children":"Adding and removing nodes"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"create"}]," on a node mark mints a node at a point. In a chart that draws containers, a point inside a container puts the new node in it, in the same undo step. The node lands as a drop there would: in the innermost container under the point that ",["$","code",null,{"className":"inline","children":"constraints.contain"}]," lets hold it. In an arranged container it takes the slot at that point, so a point at the foot of a column adds it last. A node no container there may hold is made at the top level."],"className":"intro"}],["$","p",".1",{"children":["This holds however the ",["$","code",null,{"className":"inline","children":"create"}]," fires: a click, ",["$","$L15",null,{"href":"/editing/external-controls#how","children":["$","code",null,{"className":"inline","children":"chart.control(name).emit({ type: \"commit\", x, y })"}]}],", or an icon or menu row of the ",["$","$L15",null,{"href":"/marks/hierarchy/ui","children":"UI layer"}],"."],"className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"remove"}]," on a node removes everything inside it, at every depth, with the nesting rows and the links that name them. It is one undo step, and constraints judge the whole removal. A ",["$","$L15",null,{"href":"/editing/existence#seed","children":"locked"}]," node inside refuses it: nothing is removed, and the console logs a warning."],"className":"intro"}],["$","p",".3",{"children":[["$","code",null,{"className":"inline","children":"remove({ children: \"keep\" })"}]," keeps what the node holds instead. Its children move up to its parent and take its place there, or become top-level nodes when it has none. The links of the removed node go with it. It is one undo step, and the nesting table's constraints and lock judge the move: if they refuse it, nothing is removed."],"className":"intro"}]],null]}]
+17:Td19,const el = Elicit({
+  width: 520, height: 320,
+  margins: { top: 20, right: 16, bottom: 16, left: 16 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        label: { type: "categorical", open: true },
+        kind: { type: "categorical", domain: ["group", "note"] },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        w: { type: "quantitative", domain: [0, 600], default: 130 },
+        h: { type: "quantitative", domain: [0, 400], default: 80 },
+      },
+      nesting: {
+        nesting: true,
+        fields: {
+          child: { type: "child" },
+          parent: { type: "parent" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "g1", label: "Group A", kind: "group", x: 25, y: 55, w: 130, h: 80 },
+      { id: "g2", label: "Group B", kind: "group", x: 75, y: 55, w: 130, h: 80 },
+      { id: "n1", label: "One", kind: "note", x: 20, y: 62, w: 70, h: 26 },
+      { id: "n2", label: "Two", kind: "note", x: 30, y: 46, w: 70, h: 26 },
+    ],
+    nesting: [
+      { child: "n1", parent: "g1" },
+      { child: "n2", parent: "g1" },
+    ],
+  },
+  constraints: [
+    constraints.contain({ parent: (d) => d.kind === "group" }),
+  ],
+  layout: [
+    layout.hierarchy.contain({ padding: 12, fit: true }),
+    layout.dodge(),
+  ],
+  marks: [
+    rect({
+      cornerRadius: 6,
+      stroke: "#46596B",
+      edits: [
+        move({ channels: ["x", "y"], mode: "relative" }),
+        edit.hierarchy.nest(),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: { field: "w", scale: null },
+        height: { field: "h", scale: null },
+        fill: { fn: (d) => (d.kind === "group" ? "#EDF7F8" : "#C2DEBA") },
+      },
+    }),
+    text({
+      fontSize: 11,
+      fill: "#3F7F87",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        dy: { fn: (d) => (d.kind === "group" ? -d.h / 2 - 8 : 0) },
+      },
+    }),
+  ],
+});
+mount(el.dom());
+
+// What a program (or a model) does: read the tables, write them back.
+const button = (label, run) => {
+  const b = document.createElement("button");
+  b.textContent = label;
+  b.style.cssText = "margin: 0 6px 8px 0; padding: 4px 10px; font: 12px system-ui; cursor: pointer;";
+  b.onclick = run;
+  return b;
+};
+const toolbar = document.createElement("div");
+let minted = 0;
+toolbar.append(
+  // Re-parent by rewriting the nesting rows. No sizes or positions are sent.
+  button("Move everything to Group B", () => {
+    const data = el.getData();
+    el.setData({
+      ...data,
+      nesting: data.nodes.filter((d) => d.kind === "note").map((d) => ({ child: d.id, parent: "g2" })),
+    });
+  }),
+  // A new node with no x/y: it is placed inside the group it joins.
+  button("Add a note to Group A", () => {
+    const data = el.getData();
+    const id = "new" + ++minted;
+    el.setData({
+      nodes: [...data.nodes, { id, label: "Added " + minted, kind: "note", x: null, y: null, w: 70, h: 26 }],
+      nesting: [...data.nesting, { child: id, parent: "g1" }],
+    });
+  }),
+  button("Ungroup all", () => el.setData({ ...el.getData(), nesting: [] })),
+);
+if (el.dom().parentNode) el.dom().parentNode.insertBefore(toolbar, el.dom());
+f:["$","section",null,{"id":"external","children":[["$","h2",null,{"className":"section","children":"Reading and setting from outside"}],[["$","p",".0",{"children":["Containment is stored as rows, so your code reads and writes it like any other data. ",["$","code",null,{"className":"inline","children":"getData()"}]," returns the nesting rows and each container's fitted size."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"setData"}]," takes the same shape. Change the nesting rows and every container re-fits. A node sent with no ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," is placed inside the container it joins, clear of the nodes already there. In an arranged container it takes the last slot."],"className":"intro"}],["$","$L16",".2",{"children":["$","code",null,{"className":"language-js","children":"const data = chart.getData();\nchart.setData({ ...data, nesting: [...data.nesting, { child: \"n4\", parent: \"g2\" }] });\n"}]}]],["$","div",null,{"className":"grid","children":[["$","$L13",".3",{"code":"$17","title":"Set from outside","blurb":"Each button calls setData with new nesting rows; no sizes are sent.","try":"$L18"}]]}]]}]
+10:["$","$L19",null,{"children":["$L1a",["$","$L1b",null,{"promise":"$@1c"}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L1d",null,{"children":"$L1e"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1f",null,{"children":["$","div",null,{"hidden":true,"children":["$","$20",null,{"fallback":null,"children":"$L21"}]}]}]]}]
+18:[["$","b",null,{"children":"Click"}]," the buttons, then ",["$","b",null,{"children":"drag"}]," a note. Both write the same tables."]
+1e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+1a:null
+1c:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+21:"$1c:metadata"

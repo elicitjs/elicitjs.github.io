@@ -1,0 +1,1365 @@
+1:"$Sreact.fragment"
+2:I[64997,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"ThemeProvider"]
+3:I[14757,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"TooltipProvider"]
+4:I[99630,[],""]
+5:I[1380,[],""]
+6:I[41316,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","1077","static/chunks/app/diagrams/page-d5e22586bcb3564c.js"],"DocShell"]
+7:I[65587,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","1077","static/chunks/app/diagrams/page-d5e22586bcb3564c.js"],""]
+15:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/627223e3347194f2.css","style"]
+0:{"P":null,"b":"pvt1IjrW0eTCyFN4-fwzv","p":"","c":["","diagrams",""],"i":false,"f":[[["",{"children":["diagrams",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/627223e3347194f2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["diagrams",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Diagrams"}],"\n",["$","p",null,{"className":"lead","children":["Seven diagrams to start from. Each is a ",["$","$L7",null,{"href":"/structure","children":"network"}],": a nodes table and a links table, plus a nesting table where boxes hold other boxes. Every gesture, icon and menu row writes those rows, so ",["$","code",null,{"className":"inline","children":"getData()"}]," returns the diagram as data. Copy one, then change its rows, colours and edits."]}],"\n",["$","p",null,{"children":["A flowchart, a data model and a kanban are also ",["$","$L7",null,{"href":"/widgets/diagrams","children":"widgets"}],", built from a list of steps, tables or cards with their controls ready."]}],"\n",["$","p",null,{"children":["All seven share one look: 1.5 px strokes, one accent colour, and dark text on light boxes in both themes. Node positions are columns you seed, so each diagram opens as drawn and keeps what a person moves. To place nodes by their links instead, see ",["$","$L7",null,{"href":"/marks/network/layouts","children":"Network layouts"}],"."]}],"\n",["$","p",null,{"children":["Each diagram grows from icons beside its boxes and a right-click menu, both from the ",["$","$L7",null,{"href":"/ui","children":"UI layer"}],". An icon or a menu row fires an edit the spec declares and names. An edit with ",["$","code",null,{"className":"inline","children":"gesture: \"commit\""}]," answers no pointer, so only the UI fires it. A row made inside a box joins it: a ",["$","code",null,{"className":"inline","children":"create"}]," fired at a point inside a container nests the new row there, and ",["$","code",null,{"className":"inline","children":"remove"}]," on a box removes the rows inside it. Each is one undo step. See ",["$","$L7",null,{"href":"/marks/hierarchy/editing#add-remove","children":"Adding and removing nodes"}],"."]}],"\n",["$","section",null,{"id":"flowchart","children":[["$","h2",null,{"className":"section","children":"A flowchart"}],["$L8","$L9","$La","$Lb"],"$Lc"]}],"\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12"]}],null,"$L13"]}],{},null,false]},null,false]},null,false],"$L14",false]],"m":"$undefined","G":["$15",[]],"s":false,"S":true}
+16:I[42155,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","1077","static/chunks/app/diagrams/page-d5e22586bcb3564c.js"],"Example"]
+25:I[30887,[],"OutletBoundary"]
+27:I[13766,[],"AsyncMetadataOutlet"]
+29:I[30887,[],"ViewportBoundary"]
+2b:I[30887,[],"MetadataBoundary"]
+2c:"$Sreact.suspense"
+8:["$","p",".0",{"children":["A flowchart is one ",["$","code",null,{"className":"inline","children":"steps"}]," table drawn by three marks, each with ",["$","code",null,{"className":"inline","children":"where"}]," on the ",["$","code",null,{"className":"inline","children":"kind"}]," column. A ",["$","code",null,{"className":"inline","children":"sticker"}]," draws the start and end, and another draws each step, which grows to fit its text. A ",["$","code",null,{"className":"inline","children":"composite"}]," draws each decision: a diamond ",["$","code",null,{"className":"inline","children":"shape"}]," with its question in a ",["$","code",null,{"className":"inline","children":"text"}]," part. Links meet the diamond’s points, since a link ends on the outline its node draws."],"className":"intro"}]
+9:["$","p",".1",{"children":["The ",["$","code",null,{"className":"inline","children":"flows"}]," table has ",["$","code",null,{"className":"inline","children":"fromSide"}]," and ",["$","code",null,{"className":"inline","children":"toSide"}]," columns, named on the link’s ",["$","code",null,{"className":"inline","children":"sourceSide"}]," and ",["$","code",null,{"className":"inline","children":"targetSide"}]," channels, so a decision’s ",["$","em",null,{"children":"no"}]," leaves by its right point. ",["$","code",null,{"className":"inline","children":"curve: \"orthogonal\""}]," routes each link at right angles round the steps in its way. See ",["$","$L7",null,{"href":"/marks/network/ports","children":"Ports and routing"}],"."],"className":"intro"}]
+a:["$","p",".3",{"children":"How it is made:","className":"intro"}]
+b:["$","ul",".4",{"children":["\n",["$","li",null,{"children":["The ",["$","strong",null,{"children":"+"}]," at a port, the link and detach icons, and the icons on a link come from ",["$","$L7",null,{"href":"/marks/network/ui#ports","children":["$","code",null,{"className":"inline","children":"ui.network"}]}],". They fire the named ",["$","code",null,{"className":"inline","children":"edit.network.connect"}]," on the step mark, ",["$","code",null,{"className":"inline","children":"create"}]," (",["$","code",null,{"className":"inline","children":"\"addStep\""}],"), ",["$","code",null,{"className":"inline","children":"edit.network.rewire"}],", ",["$","code",null,{"className":"inline","children":"edit.network.reverse"}]," and ",["$","code",null,{"className":"inline","children":"remove"}]," (",["$","code",null,{"className":"inline","children":"\"unlink\""}],")."]}],"\n",["$","li",null,{"children":["The menu is ",["$","$L7",null,{"href":"/ui#menu","children":["$","code",null,{"className":"inline","children":"ui.contextMenu"}]}],": each row names an edit, ",["$","code",null,{"className":"inline","children":"\"addStep\""}],", ",["$","code",null,{"className":"inline","children":"\"addDecision\""}],", ",["$","code",null,{"className":"inline","children":"\"reverse\""}]," or a ",["$","code",null,{"className":"inline","children":"remove"}],"."]}],"\n",["$","li",null,{"children":["A branch’s label is the link’s ",["$","code",null,{"className":"inline","children":"text"}]," channel with ",["$","code",null,{"className":"inline","children":"editText()"}],". See ",["$","$L7",null,{"href":"/marks/network/links#labels","children":"Link labels"}],"."]}],"\n"]}]
+17:T1927,const terminal = (d) => d.kind === "terminal";
+const step = (d) => d.kind === "step";
+const decision = (d) => d.kind === "decision";
+const move2d = move({ channels: ["x", "y"], mode: "relative" });
+
+const chart = Elicit({
+  width: 600, height: 560,
+  margins: { top: 16, right: 16, bottom: 16, left: 16 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      steps: {
+        role: "nodes",
+        fields: {
+          id: { type: "categorical", key: true, open: true },
+          label: { type: "categorical", open: true },
+          kind: { type: "categorical", domain: ["terminal", "step", "decision"] },
+          x: { type: "quantitative", domain: [0, 100] },
+          y: { type: "quantitative", domain: [0, 100] },
+        },
+      },
+      flows: {
+        role: "links",
+        directed: true,
+        fields: {
+          source: { type: "source" },
+          target: { type: "target" },
+          label: { type: "categorical", open: true },
+          // The side each end leaves or meets, or null to face the other step.
+          fromSide: { type: "categorical", domain: ["top", "right", "bottom", "left"] },
+          toSide: { type: "categorical", domain: ["top", "right", "bottom", "left"] },
+        },
+      },
+    },
+  },
+  data: {
+    steps: [
+      { id: "start", label: "Order placed", kind: "terminal", x: 30, y: 95 },
+      { id: "stock", label: "In stock?", kind: "decision", x: 30, y: 78 },
+      { id: "supplier", label: "Order from supplier", kind: "step", x: 73, y: 78 },
+      { id: "pack", label: "Pack the order", kind: "step", x: 30, y: 58 },
+      { id: "address", label: "Address valid?", kind: "decision", x: 30, y: 40.5 },
+      { id: "contact", label: "Ask the customer", kind: "step", x: 73, y: 40.5 },
+      { id: "ship", label: "Ship it", kind: "step", x: 30, y: 21 },
+      { id: "end", label: "Delivered", kind: "terminal", x: 30, y: 7 },
+    ],
+    flows: [
+      { source: "start", target: "stock", label: "", fromSide: null, toSide: null },
+      { source: "stock", target: "pack", label: "yes", fromSide: "bottom", toSide: null },
+      { source: "stock", target: "supplier", label: "no", fromSide: "right", toSide: null },
+      { source: "supplier", target: "pack", label: "", fromSide: "bottom", toSide: "right" },
+      { source: "pack", target: "address", label: "", fromSide: null, toSide: null },
+      { source: "address", target: "ship", label: "yes", fromSide: "bottom", toSide: null },
+      { source: "address", target: "contact", label: "no", fromSide: "right", toSide: null },
+      { source: "contact", target: "pack", label: "", fromSide: "top", toSide: "right" },
+      { source: "ship", target: "end", label: "", fromSide: null, toSide: null },
+    ],
+  },
+  marks: [
+    // Right angles round the steps, a label on each branch.
+    link({
+      id: "flow",
+      curve: "orthogonal",
+      cornerRadius: 6,
+      stroke: "#64748B",
+      strokeWidth: 1.5,
+      fill: "#334155",
+      fontSize: 11,
+      labelBackground: "#F1F5F9",
+      labelRadius: 6,
+      labelPadding: 4,
+      labelOpacity: 1,
+      channels: {
+        text: { field: "label" },
+        sourceSide: { field: "fromSide" },
+        targetSide: { field: "toSide" },
+      },
+      edits: [
+        edit.network.rewire({ name: "rewire" }),
+        editText(),
+        // gesture: "commit" is a gesture no pointer makes: only the UI fires these.
+        edit.network.reverse({ name: "reverse", gesture: "commit" }),
+        remove({ name: "unlink", gesture: "commit" }),
+      ],
+    }),
+    // Start and end: a pill.
+    sticker({
+      where: terminal,
+      fill: "#CCFBF1",
+      stroke: "#0F766E",
+      fontSize: 12,
+      padding: 10,
+      cornerRadius: 18,
+      minWidth: 120,
+      edits: [editText()],
+      channels: {
+        x: { field: "x", edit: move2d },
+        y: { field: "y" },
+        text: { field: "label" },
+        ports: { value: true, edit: edit.network.connect({ name: "linkTerminal", defaults: { label: "" } }) },
+      },
+    }),
+    // A step: a box you type in.
+    sticker({
+      id: "step",
+      where: step,
+      fill: "#FFFFFF",
+      stroke: "#94A3B8",
+      fontSize: 12,
+      padding: 10,
+      cornerRadius: 6,
+      minWidth: 140,
+      maxWidth: 150,
+      edits: [
+        editText({ multiline: true }),
+        create({ name: "addStep", gesture: "commit", defaults: { label: "New step", kind: "step" } }),
+        remove({ name: "removeStep", gesture: "commit" }),
+      ],
+      channels: {
+        x: { field: "x", edit: move2d },
+        y: { field: "y" },
+        text: { field: "label" },
+        ports: { value: true, edit: edit.network.connect({ name: "link", defaults: { label: "" } }) },
+      },
+    }),
+    // A decision: a diamond with its question inside. Links meet its points.
+    composite({
+      id: "decision",
+      where: decision,
+      channels: { x: { field: "x" }, y: { field: "y" } },
+      parts: [
+        shape({
+          symbol: "M -1 0 L 0 -0.55 L 1 0 L 0 0.55 Z",
+          size: 64,
+          fill: "#FEF3C7",
+          stroke: "#B45309",
+          strokeWidth: 1.5,
+          // Its question is typed on the diamond, so a drag on the text still moves it.
+          edits: [
+            editText(),
+            create({ name: "addDecision", gesture: "commit", defaults: { label: "Yes or no?", kind: "decision" } }),
+            remove({ name: "removeDecision", gesture: "commit" }),
+          ],
+          channels: {
+            x: { field: "x", edit: move2d },
+            text: { field: "label" },
+            ports: { value: true, edit: edit.network.connect({ name: "linkDecision", defaults: { label: "yes" } }) },
+          },
+        }),
+        text({ fontSize: 12, fill: "#78350F", channels: { text: { field: "label" } } }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+
+ui.attach(chart, [
+  // + at a step's port adds a linked step; the icons on a link reverse it, put
+  // a step on it or remove it.
+  ui.network({ edits: { connect: "link", create: "addStep", remove: "removeStep" }, menu: false }),
+  ui.contextMenu({
+    items: [
+      { edit: "addStep", label: "Add a step" },
+      { edit: "addDecision", label: "Add a decision" },
+      { edit: "reverse", label: "Reverse", icon: "swap" },
+      { edit: "unlink", label: "Remove link" },
+      { edit: "removeStep", label: "Remove step" },
+      { edit: "removeDecision", label: "Remove decision" },
+    ],
+  }),
+], { motion: true });
+c:["$","div",null,{"className":"grid","children":[["$","$L16",".2",{"code":"$17","title":"A flowchart","blurb":"Three marks over one steps table, picked by kind. Grow it from a step's ports, and label each branch by typing on it.","tall":true,"try":"$L18"}]]}]
+19:T2546,const entity = (d) => d.kind === "table";
+const field = (d) => d.kind === "field";
+const keyColor = (d) => (d.key === "PK" ? "#B45309" : d.key === "FK" ? "#2563EB" : "#94A3B8");
+const drag = move({ channels: ["x", "y"], mode: "relative" });
+
+const chart = Elicit({
+  width: 600, height: 560,
+  margins: { top: 16, right: 16, bottom: 16, left: 16 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        kind: { type: "categorical", domain: ["table", "field"] },
+        name: { type: "categorical", open: true },
+        type: { type: "categorical", open: true },
+        key: { type: "categorical", domain: ["PK", "FK", ""] },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        // A table with no fields is 28px tall: its name.
+        w: { type: "quantitative", domain: [0, 600], default: 150 },
+        h: { type: "quantitative", domain: [0, 600], default: 28 },
+      },
+      // Each field row sits inside its table.
+      nesting: {
+        nesting: true,
+        fields: { child: { type: "child" }, parent: { type: "parent" } },
+      },
+      // A relationship joins two field rows. Each end says how many rows
+      // it stands for, as a marker name.
+      links: {
+        directed: true,
+        fields: {
+          source: { type: "source" },
+          target: { type: "target" },
+          label: { type: "categorical", open: true },
+          sourceEnd: { type: "categorical", domain: ["one", "onlyOne", "zeroOrOne"] },
+          targetEnd: { type: "categorical", domain: ["many", "oneOrMany", "zeroOrMany"] },
+        },
+      },
+    },
+  },
+  // No table has a position: the layered layout places them. Each field row
+  // finds its place in its table.
+  data: {
+    nodes: [
+      { id: "users", kind: "table", name: "users", w: 150, h: 40 },
+      { id: "users.id", kind: "field", name: "id", type: "int", key: "PK", w: 150, h: 22 },
+      { id: "users.email", kind: "field", name: "email", type: "text", key: "", w: 150, h: 22 },
+      { id: "users.name", kind: "field", name: "name", type: "text", key: "", w: 150, h: 22 },
+      { id: "orders", kind: "table", name: "orders", w: 150, h: 40 },
+      { id: "orders.id", kind: "field", name: "id", type: "int", key: "PK", w: 150, h: 22 },
+      { id: "orders.user_id", kind: "field", name: "user_id", type: "int", key: "FK", w: 150, h: 22 },
+      { id: "orders.product_id", kind: "field", name: "product_id", type: "int", key: "FK", w: 164, h: 22 },
+      { id: "orders.placed", kind: "field", name: "placed", type: "timestamp", key: "", w: 164, h: 22 },
+      { id: "orders.total", kind: "field", name: "total", type: "numeric", key: "", w: 150, h: 22 },
+      { id: "products", kind: "table", name: "products", w: 150, h: 40 },
+      { id: "products.id", kind: "field", name: "id", type: "int", key: "PK", w: 150, h: 22 },
+      { id: "products.seller_id", kind: "field", name: "seller_id", type: "int", key: "FK", w: 150, h: 22 },
+      { id: "products.sku", kind: "field", name: "sku", type: "text", key: "", w: 150, h: 22 },
+      { id: "products.price", kind: "field", name: "price", type: "numeric", key: "", w: 150, h: 22 },
+    ],
+    nesting: [
+      "users.id", "users.email", "users.name",
+      "orders.id", "orders.user_id", "orders.product_id", "orders.placed", "orders.total",
+      "products.id", "products.seller_id", "products.sku", "products.price",
+    ].map((child) => ({ child, parent: child.split(".")[0] })),
+    links: [
+      { source: "users.id", target: "orders.user_id", label: "places", sourceEnd: "onlyOne", targetEnd: "zeroOrMany" },
+      { source: "products.id", target: "orders.product_id", label: "appears in", sourceEnd: "onlyOne", targetEnd: "zeroOrMany" },
+      { source: "users.id", target: "products.seller_id", label: "sells", sourceEnd: "onlyOne", targetEnd: "zeroOrMany" },
+    ],
+  },
+  // Only a table holds rows, and only a field goes in one.
+  constraints: [constraints.contain({ parent: entity, child: field })],
+  layout: [
+    // A table fits its rows, with room at the top for its name.
+    layout.hierarchy.contain({ where: entity, padding: { top: 28, right: 0, bottom: 0, left: 0 }, fit: true }),
+    // Its rows stack with no gap, each as wide as the table.
+    layout.column({ gap: 0, stretch: true }),
+    // The tables are placed by the links between their fields.
+    layout.network.layered({ table: "links", where: entity, direction: "down", gap: 32, rankGap: 40 }),
+    // A table that grows pushes the one below it away.
+    layout.dodge({ gap: 24, where: entity, in: "roots" }),
+  ],
+  marks: [
+    // The table: a box you drag by its name. Its rows come with it.
+    rect({
+      id: "table",
+      where: entity,
+      cornerRadius: 6,
+      fill: "#FFFFFF",
+      stroke: "#46596B",
+      edits: [
+        drag,
+        // gesture: "commit" is a gesture no pointer makes: only the UI fires these.
+        create({ name: "addTable", gesture: "commit", defaults: { kind: "table", name: "table" } }),
+        // Removing a table removes its fields, and their relationships.
+        remove({ name: "removeTable", gesture: "commit" }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: { field: "w", scale: null },
+        height: { field: "h", scale: null },
+      },
+    }),
+    // Its name: drag the table by it, or double-click it to rename the table.
+    text({
+      where: entity,
+      fontSize: 12,
+      fontWeight: 600,
+      fill: "#20414F",
+      dy: (d) => -d.h / 2 + 15,
+      edits: [drag, editText()],
+      channels: { x: { field: "x" }, y: { field: "y" }, text: { field: "name" } },
+    }),
+    // A field row: a key badge, its name and its type. Links meet it on its
+    // left or right side, which is its table's wall. Drag from a side to
+    // another field to add a relationship.
+    composite({
+      id: "field",
+      where: field,
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        ports: {
+          value: ["left", "right"],
+          edit: edit.network.connect({
+            table: "links",
+            defaults: { label: "", sourceEnd: "onlyOne", targetEnd: "zeroOrMany" },
+          }),
+        },
+      },
+      parts: [
+        rect({
+          id: "field/row",
+          fill: "#F7F9FB",
+          stroke: "#E2E8F0",
+          // Drag a field to reorder it, or into another table.
+          edits: [
+            drag,
+            edit.hierarchy.nest(),
+            // A field made inside a table joins it.
+            create({ name: "addField", gesture: "commit", defaults: { kind: "field", name: "field", type: "text", key: "", h: 22 } }),
+            remove({ name: "removeField", gesture: "commit" }),
+          ],
+          channels: { width: { field: "w", scale: null }, height: { field: "h", scale: null } },
+        }),
+        text({
+          fontSize: 9, fontWeight: 700, fill: keyColor, textAnchor: "middle",
+          dx: (d) => -d.w / 2 + 15,
+          channels: { text: { field: "key" } },
+        }),
+        text({
+          fontSize: 11, fill: "#1E293B", textAnchor: "start",
+          dx: (d) => -d.w / 2 + 30,
+          edits: [editText()],
+          channels: { text: { field: "name" } },
+        }),
+        text({
+          fontSize: 10, fill: "#64748B", textAnchor: "end",
+          dx: (d) => d.w / 2 - 8,
+          edits: [editText()],
+          channels: { text: { field: "type" } },
+        }),
+      ],
+    }),
+    // A relationship: right angles between the two fields. Each end draws the
+    // crow's foot its column names.
+    link({
+      id: "relationship",
+      table: "links",
+      curve: "orthogonal",
+      arrow: "both",
+      stroke: "#7C3AED",
+      strokeWidth: 1.5,
+      fontSize: 10,
+      labelBackground: "#EDE9FE",
+      labelRadius: 8,
+      labelPadding: 4,
+      fill: "#5B21B6",
+      channels: {
+        text: { field: "label" },
+        sourceArrow: { field: "sourceEnd" },
+        targetArrow: { field: "targetEnd" },
+      },
+      edits: [
+        edit.network.rewire(),
+        editText(),
+        remove({ name: "unlink", gesture: "commit" }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+
+// A new field, made just inside the foot of the table: it joins the table as
+// its last row.
+const addField = (table) => chart.control("addField").emit({ type: "commit", x: table.center.x, y: table.box.y + table.box.height - 4 });
+
+ui.attach(chart, [
+  // Beside a table: + at its foot adds a field; the bin removes the table.
+  ui.actions({ on: { mark: "table" }, placement: "bottom", items: [{ icon: "plus", label: "Add a field", onClick: addField }] }),
+  ui.actions({ on: { mark: "table" }, items: [{ edit: "removeTable", icon: "trash", label: "Remove table", tone: "danger" }] }),
+  // Beside a relationship: remove it.
+  ui.actions({ on: { mark: "relationship" }, items: [{ edit: "unlink", icon: "trash", label: "Remove relationship" }] }),
+  ui.contextMenu({
+    items: [
+      { edit: "addTable", label: "Add a table" },
+      // A marker channel has no scale, so the entry lists its values.
+      { channel: "sourceArrow", mark: "relationship", label: "One end", values: ["one", "onlyOne", "zeroOrOne"] },
+      { channel: "targetArrow", mark: "relationship", label: "Many end", values: ["many", "oneOrMany", "zeroOrMany"] },
+      { edit: "removeField", label: "Remove field" },
+      { edit: "unlink", label: "Remove relationship" },
+    ],
+  }),
+], { motion: true });
+d:["$","section",null,{"id":"data-model","children":[["$","h2",null,{"className":"section","children":"A data model"}],[["$","p",".0",{"children":["Each table is a container row, and each field is a row nested in it. ",["$","code",null,{"className":"inline","children":"layout.column({ stretch: true })"}]," stacks the fields at the width of their table, and ",["$","code",null,{"className":"inline","children":"layout.network.layered"}]," places the tables by the links between their fields. ",["$","code",null,{"className":"inline","children":"layout.dodge({ where: entity, in: \"roots\" })"}]," pushes a table aside when the one above it grows. ",["$","$L7",null,{"href":"/marks/hierarchy/arrange#lists","children":"Lists inside nodes"}]," builds it step by step."],"className":"intro"}],["$","p",".1",{"children":["Each field has ports on its left and right with ",["$","code",null,{"className":"inline","children":"edit.network.connect"}],", so a relationship starts at a field. Its ",["$","code",null,{"className":"inline","children":"defaults"}]," give a new link a crow’s foot at each end, and each end’s crow’s foot comes from a column. See ",["$","$L7",null,{"href":"/marks/network/links#markers","children":"Markers"}],"."],"className":"intro"}],["$","p",".3",{"children":"How it is made:","className":"intro"}],["$","ul",".4",{"children":["\n",["$","li",null,{"children":["The ",["$","strong",null,{"children":"+"}]," under a table is ",["$","$L7",null,{"href":"/ui#actions","children":["$","code",null,{"className":"inline","children":"ui.actions"}]}]," with ",["$","code",null,{"className":"inline","children":"placement: \"bottom\""}],". It fires ",["$","code",null,{"className":"inline","children":"create"}]," (",["$","code",null,{"className":"inline","children":"\"addField\""}],") through ",["$","$L7",null,{"href":"/editing/external-controls#how","children":["$","code",null,{"className":"inline","children":"chart.control"}]}]," at a point just inside the table’s foot, so the field joins the table as its last row. ",["$","code",null,{"className":"inline","children":"constraints.contain({ parent: entity, child: field })"}]," lets only a table take it."]}],"\n",["$","li",null,{"children":["The bin beside a table names the table’s ",["$","code",null,{"className":"inline","children":"remove"}],", which removes its fields too. A relationship goes with its field."]}],"\n",["$","li",null,{"children":["The menu is ",["$","$L7",null,{"href":"/ui#menu-rows","children":["$","code",null,{"className":"inline","children":"ui.contextMenu"}]}],". ",["$","code",null,{"className":"inline","children":"\"addTable\""}]," adds a table. A row naming the ",["$","code",null,{"className":"inline","children":"sourceArrow"}]," or ",["$","code",null,{"className":"inline","children":"targetArrow"}]," channel lists the marker names to pick from."]}],"\n",["$","li",null,{"children":["Each name and type is a ",["$","code",null,{"className":"inline","children":"text"}]," part with ",["$","code",null,{"className":"inline","children":"editText()"}],". See ",["$","$L7",null,{"href":"/marks/text#editing","children":"Editing labels"}],"."]}],"\n"]}]],["$","div",null,{"className":"grid","children":[["$","$L16",".2",{"code":"$19","title":"A data model","blurb":"Fields nested in tables, stacked by layout.column({ stretch: true }). Add a field from a table's +, and the table grows by one row.","tall":true,"try":"$L1a"}]]}]]}]
+1b:T1f7d,const group = (d) => d.kind === "group";
+const box = (d) => d.kind !== "group";
+const move2d = move({ channels: ["x", "y"], mode: "relative" });
+
+const chart = Elicit({
+  width: 600, height: 360,
+  margins: { top: 12, right: 12, bottom: 12, left: 12 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        kind: { type: "categorical", domain: ["group", "service"] },
+        title: { type: "categorical", open: true },
+        sub: { type: "categorical", open: true },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        w: { type: "quantitative", domain: [0, 600], default: 150 },
+        h: { type: "quantitative", domain: [0, 600], default: 80 },
+      },
+      // Each service sits in its group.
+      nesting: {
+        nesting: true,
+        fields: { child: { type: "child" }, parent: { type: "parent" } },
+      },
+      // A call from one box, or a whole group, to another.
+      links: {
+        directed: true,
+        fields: {
+          source: { type: "source" },
+          target: { type: "target" },
+          label: { type: "categorical", open: true },
+        },
+      },
+    },
+  },
+  // Each group is placed by its top-left corner; it grows right and down to fit.
+  data: {
+    nodes: [
+      { id: "clients", kind: "group", title: "Clients", x: 12.85, y: 75.32, w: 148, h: 80 },
+      { id: "web", kind: "service", title: "Web app", sub: "React", w: 124, h: 44 },
+      { id: "mobile", kind: "service", title: "Mobile app", sub: "iOS and Android", w: 124, h: 44 },
+      { id: "backend", kind: "group", title: "Backend", x: 50, y: 83.32, w: 148, h: 80 },
+      { id: "auth", kind: "service", title: "Auth", sub: "Sessions, tokens", w: 124, h: 44 },
+      { id: "orders", kind: "service", title: "Orders", sub: "REST service", w: 124, h: 44 },
+      { id: "payments", kind: "service", title: "Payments", sub: "gRPC service", w: 124, h: 44 },
+      { id: "data", kind: "group", title: "Data", x: 87.15, y: 83.32, w: 148, h: 80 },
+      { id: "redis", kind: "service", title: "Redis", sub: "Cache", w: 124, h: 44 },
+      { id: "postgres", kind: "service", title: "Postgres", sub: "Orders, users", w: 124, h: 44 },
+      { id: "kafka", kind: "service", title: "Kafka", sub: "Event log", w: 124, h: 44 },
+    ],
+    nesting: [
+      { child: "web", parent: "clients" },
+      { child: "mobile", parent: "clients" },
+      { child: "auth", parent: "backend" },
+      { child: "orders", parent: "backend" },
+      { child: "payments", parent: "backend" },
+      { child: "redis", parent: "data" },
+      { child: "postgres", parent: "data" },
+      { child: "kafka", parent: "data" },
+    ],
+    links: [
+      { source: "clients", target: "backend", label: "HTTPS" },
+      { source: "auth", target: "redis", label: "sessions" },
+      { source: "orders", target: "postgres", label: "SQL" },
+      { source: "payments", target: "kafka", label: "events" },
+    ],
+  },
+  constraints: [
+    // Only a group holds services.
+    constraints.contain({ parent: group }),
+  ],
+  layout: [
+    // A group fits its services, with room at the top for its name.
+    layout.hierarchy.contain({ where: group, padding: { top: 30, right: 12, bottom: 12, left: 12 }, fit: true }),
+    // Its services stack, each as wide as the widest.
+    layout.column({ gap: 10, stretch: true }),
+  ],
+  marks: [
+    // A group: a tinted box you drag by its name. Its services come with it.
+    // The box and its name are parts of one glyph, so the icons and the menu
+    // on either are the group's.
+    composite({
+      id: "group",
+      where: group,
+      channels: { x: { field: "x" }, y: { field: "y" } },
+      parts: [
+        rect({
+          id: "group/box",
+          cornerRadius: 10,
+          fill: "#EEF2F7",
+          stroke: "#CBD5E1",
+          edits: [
+            move2d,
+            // gesture: "commit" is a gesture no pointer makes: only the UI fires these.
+            create({ name: "addGroup", gesture: "commit", defaults: { kind: "group", title: "Group", sub: "" } }),
+            // Removing a group removes its services, and their calls.
+            remove({ name: "removeGroup", gesture: "commit" }),
+          ],
+          channels: {
+            x: { field: "x" },
+            width: { field: "w", scale: null },
+            height: { field: "h", scale: null },
+            // A link may start or end at a whole group, on its sides: its foot is the +'s.
+            ports: { value: ["left", "right"], edit: edit.network.connect({ table: "links", defaults: { label: "" } }) },
+          },
+        }),
+        // Its name: drag the group by it, or double-click it to rename the group.
+        text({
+          fontSize: 11,
+          fontWeight: 600,
+          fill: "#475569",
+          textAnchor: "start",
+          dx: (d) => -d.w / 2 + 12,
+          dy: (d) => -d.h / 2 + 17,
+          edits: [move2d, editText()],
+          channels: { text: { field: "title" } },
+        }),
+      ],
+    }),
+    // A service: a card with a name and a line under it. Drag it to another group.
+    composite({
+      id: "service",
+      where: box,
+      channels: { x: { field: "x" }, y: { field: "y" } },
+      parts: [
+        rect({
+          cornerRadius: 6,
+          fill: "#FFFFFF",
+          stroke: "#94A3B8",
+          edits: [
+            move2d,
+            edit.hierarchy.nest(),
+            editText(),
+            // A service made inside a group joins it.
+            create({ name: "addService", gesture: "commit", defaults: { kind: "service", title: "Service", sub: "What it does", w: 124, h: 44 } }),
+            remove({ name: "removeService", gesture: "commit" }),
+          ],
+          channels: {
+            x: { field: "x" },
+            width: { field: "w", scale: null },
+            height: { field: "h", scale: null },
+            text: { field: "title" },
+            ports: { value: true, edit: edit.network.connect({ table: "links", defaults: { label: "" } }) },
+          },
+        }),
+        text({ fontSize: 12, fontWeight: 600, fill: "#0F172A", dy: -7, channels: { text: { field: "title" } } }),
+        text({ fontSize: 10, fill: "#64748B", dy: 9, channels: { text: { field: "sub" } } }),
+      ],
+    }),
+    // A call: right angles between the boxes, its protocol on it.
+    link({
+      id: "call",
+      table: "links",
+      curve: "orthogonal",
+      cornerRadius: 6,
+      stroke: "#2563EB",
+      strokeWidth: 1.5,
+      fill: "#1D4ED8",
+      fontSize: 10,
+      labelBackground: "#DBEAFE",
+      labelRadius: 6,
+      labelPadding: 4,
+      labelOpacity: 1,
+      channels: { text: { field: "label" } },
+      edits: [edit.network.rewire(), editText(), remove({ name: "unlink", gesture: "commit" })],
+    }),
+  ],
+});
+mount(chart.dom());
+
+// A new service, made just inside the foot of the group: it joins the group
+// in the last place.
+const addService = (group) => chart.control("addService").emit({ type: "commit", x: group.center.x, y: group.box.y + group.box.height - 6 });
+
+ui.attach(chart, [
+  // Beside a group: + at its foot adds a service; the bin removes the group.
+  ui.actions({ on: { mark: "group/box" }, placement: "bottom", items: [{ icon: "plus", label: "Add a service", onClick: addService }] }),
+  ui.actions({ on: { mark: "group/box" }, items: [{ edit: "removeGroup", icon: "trash", label: "Remove group", tone: "danger" }] }),
+  // Beside a call: remove it.
+  ui.actions({ on: { mark: "call" }, items: [{ edit: "unlink", icon: "trash", label: "Remove call" }] }),
+  ui.contextMenu({
+    items: [
+      { edit: "addGroup", label: "Add a group" },
+      // On a group: a service where you clicked, inside the group.
+      { label: "Add a service", icon: "plus", on: { mark: "group" }, onSelect: ({ point }) => chart.control("addService").emit({ type: "commit", ...point }) },
+      { edit: "removeService", label: "Remove service" },
+      { edit: "unlink", label: "Remove call" },
+    ],
+  }),
+], { motion: true });
+e:["$","section",null,{"id":"architecture","children":[["$","h2",null,{"className":"section","children":"An architecture diagram"}],[["$","p",".0",{"children":["Services sit in groups. ",["$","code",null,{"className":"inline","children":"layout.hierarchy.contain({ where, fit: true })"}]," sizes each group to its services, and ",["$","code",null,{"className":"inline","children":"layout.column({ stretch: true })"}]," stacks them at one width. ",["$","code",null,{"className":"inline","children":"constraints.contain"}]," lets only a group hold others. ",["$","code",null,{"className":"inline","children":"edit.hierarchy.nest"}]," on a service moves it into the group you drop it in."],"className":"intro"}],["$","p",".1",{"children":["A link joins two services or two groups: here the clients call the backend as a whole. Each link’s label is its protocol. The ",["$","code",null,{"className":"inline","children":"link"}]," mark comes last in ",["$","code",null,{"className":"inline","children":"marks"}],", so it paints over the groups."],"className":"intro"}],["$","p",".3",{"children":"How it is made:","className":"intro"}],["$","ul",".4",{"children":["\n",["$","li",null,{"children":["The group is a ",["$","code",null,{"className":"inline","children":"composite"}]," of its box and its title, so the icons and the menu on either belong to the group. ",["$","$L7",null,{"href":"/ui#actions","children":["$","code",null,{"className":"inline","children":"ui.actions"}]}]," on the box part, ",["$","code",null,{"className":"inline","children":"\"group/box\""}],", draws ",["$","strong",null,{"children":"+"}]," under it and a bin beside it."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"+"}]," fires ",["$","code",null,{"className":"inline","children":"create"}]," (",["$","code",null,{"className":"inline","children":"\"addService\""}],") just inside the group’s foot, so the service joins the group. The bin names the group’s ",["$","code",null,{"className":"inline","children":"remove"}],", which removes its services and their calls."]}],"\n",["$","li",null,{"children":["The menu is ",["$","$L7",null,{"href":"/ui#menu-rows","children":["$","code",null,{"className":"inline","children":"ui.contextMenu"}]}],", with ",["$","code",null,{"className":"inline","children":"\"addGroup\""}],", an ",["$","code",null,{"className":"inline","children":"onSelect"}]," row that fires ",["$","code",null,{"className":"inline","children":"\"addService\""}]," at the point you clicked in a group, and the ",["$","code",null,{"className":"inline","children":"remove"}]," edits."]}],"\n"]}]],["$","div",null,{"className":"grid","children":[["$","$L16",".2",{"code":"$1b","title":"An architecture diagram","blurb":"Services nested in groups. Each group fits its services, and links join services or whole groups.","tall":true,"try":"$L1c"}]]}]]}]
+1d:T2b1d,const box = (d) => d.kind === "node";
+const input = (d) => d.kind === "in";
+const output = (d) => d.kind === "out";
+const param = (d) => d.kind === "param";
+const drag = move({ channels: ["x", "y"], mode: "relative" });
+
+// A socket: a dot on the row's edge, where its wires meet it.
+const socket = (dx) => text({ text: "●", fontSize: 11, fill: "#F59E0B", dx });
+
+const chart = Elicit({
+  width: 600, height: 360,
+  margins: { top: 12, right: 12, bottom: 12, left: 12 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        kind: { type: "categorical", domain: ["node", "in", "out", "param"] },
+        name: { type: "categorical", open: true },
+        value: { type: "categorical", open: true },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        w: { type: "quantitative", domain: [0, 600], default: 150 },
+        h: { type: "quantitative", domain: [0, 600], default: 60 },
+      },
+      // Each input, output and setting is a row inside its node.
+      nesting: {
+        nesting: true,
+        fields: { child: { type: "child" }, parent: { type: "parent" } },
+      },
+      // A wire runs from an output row to an input row.
+      wires: {
+        directed: true,
+        fields: { source: { type: "source" }, target: { type: "target" } },
+      },
+    },
+  },
+  // Each node is placed by its top-left corner; it grows down to fit its rows.
+  data: {
+    nodes: [
+      { id: "csv", kind: "node", name: "Read CSV", x: 13, y: 70.23, w: 150, h: 60 },
+      { id: "csv.file", kind: "param", name: "file", value: "sales.csv", w: 150, h: 26 },
+      { id: "csv.table", kind: "out", name: "table", w: 150, h: 26 },
+      { id: "filter", kind: "node", name: "Filter", x: 50, y: 88.13, w: 150, h: 60 },
+      { id: "filter.in", kind: "in", name: "table", w: 150, h: 26 },
+      { id: "filter.where", kind: "param", name: "where", value: "region = EU", w: 150, h: 26 },
+      { id: "filter.out", kind: "out", name: "rows", w: 150, h: 26 },
+      { id: "mean", kind: "node", name: "Mean", x: 50, y: 43.47, w: 150, h: 60 },
+      { id: "mean.in", kind: "in", name: "values", w: 150, h: 26 },
+      { id: "mean.out", kind: "out", name: "mean", w: 150, h: 26 },
+      { id: "plot", kind: "node", name: "Plot", x: 87, y: 64.29, w: 150, h: 60 },
+      { id: "plot.data", kind: "in", name: "data", w: 150, h: 26 },
+      { id: "plot.rule", kind: "in", name: "rule at", w: 150, h: 26 },
+      { id: "plot.mark", kind: "param", name: "mark", value: "bar", w: 150, h: 26 },
+    ],
+    nesting: [
+      "csv.file", "csv.table",
+      "filter.in", "filter.where", "filter.out",
+      "mean.in", "mean.out",
+      "plot.data", "plot.rule", "plot.mark",
+    ].map((child) => ({ child, parent: child.split(".")[0] })),
+    wires: [
+      { source: "csv.table", target: "filter.in" },
+      { source: "csv.table", target: "mean.in" },
+      { source: "filter.out", target: "plot.data" },
+      { source: "mean.out", target: "plot.rule" },
+    ],
+  },
+  constraints: [
+    // An input takes one wire.
+    constraints.unique({ table: "wires", field: "target" }),
+    // Only a node holds rows.
+    constraints.contain({ parent: box }),
+  ],
+  layout: [
+    // A node fits its rows, with room at the top for its name.
+    layout.hierarchy.contain({ where: box, padding: { top: 32, right: 0, bottom: 6, left: 0 }, fit: true }),
+    layout.column({ gap: 0, stretch: true }),
+  ],
+  marks: [
+    // A node: a dark card you drag by its name. Its rows come with it. The
+    // card and its name are parts of one glyph, so the icons and the menu on
+    // either are the node's.
+    composite({
+      id: "node",
+      where: box,
+      channels: { x: { field: "x" }, y: { field: "y" } },
+      parts: [
+        rect({
+          id: "node/card",
+          cornerRadius: 8,
+          fill: "#1E293B",
+          stroke: "#334155",
+          edits: [
+            drag,
+            // gesture: "commit" is a gesture no pointer makes: only the UI fires these.
+            create({ name: "addFilter", gesture: "commit", defaults: { kind: "node", name: "Filter" } }),
+            create({ name: "addMean", gesture: "commit", defaults: { kind: "node", name: "Mean" } }),
+            // Removing a node removes its rows, and their wires.
+            remove({ name: "removeNode", gesture: "commit" }),
+          ],
+          channels: { width: { field: "w", scale: null }, height: { field: "h", scale: null } },
+        }),
+        text({
+          fontSize: 12,
+          fontWeight: 600,
+          fill: "#F8FAFC",
+          textAnchor: "start",
+          dx: (d) => -d.w / 2 + 12,
+          dy: (d) => -d.h / 2 + 17,
+          edits: [drag, editText()],
+          channels: { text: { field: "name" } },
+        }),
+      ],
+    }),
+    // A wire leaves an output's right side and meets an input's left side.
+    // gap: 0 keeps every wire of a socket on its dot.
+    link({
+      table: "wires",
+      curve: "bezier",
+      arrow: "none",
+      gap: 0,
+      stroke: "#F59E0B",
+      strokeWidth: 1.5,
+      // Unplug a wire at its input. An output keeps its socket free, so you can
+      // drag another wire out of it.
+      edits: [edit.network.rewire({ channels: ["target"] })],
+    }),
+    // An input: a socket on its left edge. Drop a wire on it. Drag the row to
+    // move it up or down, or to another node; double-click it to rename it.
+    composite({
+      id: "input",
+      where: input,
+      channels: { x: { field: "x" }, y: { field: "y" } },
+      parts: [
+        rect({
+          fill: "transparent",
+          // A row made inside a node joins it.
+          edits: [
+            drag,
+            edit.hierarchy.nest(),
+            editText(),
+            create({ name: "addInput", gesture: "commit", defaults: { kind: "in", name: "input", h: 26 } }),
+            remove({ name: "removeInput", gesture: "commit" }),
+          ],
+          channels: {
+            width: { field: "w", scale: null },
+            height: { field: "h", scale: null },
+            text: { field: "name" },
+            ports: { value: { in: ["left"] }, edit: edit.network.connect({ table: "wires" }) },
+          },
+        }),
+        socket((d) => -d.w / 2),
+        text({ fontSize: 11, fill: "#CBD5E1", textAnchor: "start", dx: (d) => -d.w / 2 + 14, channels: { text: { field: "name" } } }),
+      ],
+    }),
+    // An output: a socket on its right edge. Drag from it to an input.
+    composite({
+      id: "output",
+      where: output,
+      channels: { x: { field: "x" }, y: { field: "y" } },
+      parts: [
+        rect({
+          fill: "transparent",
+          edits: [
+            drag,
+            edit.hierarchy.nest(),
+            editText(),
+            create({ name: "addOutput", gesture: "commit", defaults: { kind: "out", name: "output", h: 26 } }),
+            remove({ name: "removeOutput", gesture: "commit" }),
+          ],
+          channels: {
+            width: { field: "w", scale: null },
+            height: { field: "h", scale: null },
+            text: { field: "name" },
+            ports: { value: { out: ["right"] }, edit: edit.network.connect({ table: "wires" }) },
+          },
+        }),
+        socket((d) => d.w / 2),
+        text({ fontSize: 11, fill: "#CBD5E1", textAnchor: "end", dx: (d) => d.w / 2 - 14, channels: { text: { field: "name" } } }),
+      ],
+    }),
+    // A setting: a field with its name, and a value you double-click to type.
+    composite({
+      id: "setting",
+      where: param,
+      channels: { x: { field: "x" }, y: { field: "y" } },
+      parts: [
+        rect({
+          fill: "transparent",
+          edits: [
+            drag,
+            edit.hierarchy.nest(),
+            create({ name: "addSetting", gesture: "commit", defaults: { kind: "param", name: "where", value: "x > 0", h: 26 } }),
+            remove({ name: "removeSetting", gesture: "commit" }),
+          ],
+          channels: { width: { field: "w", scale: null }, height: { field: "h", scale: null } },
+        }),
+        rect({
+          fill: "#0F172A",
+          stroke: "#334155",
+          cornerRadius: 4,
+          channels: { width: { value: 130 }, height: { value: 20 } },
+        }),
+        text({ fontSize: 11, fill: "#94A3B8", textAnchor: "start", dx: -57, channels: { text: { field: "name" } } }),
+        text({
+          fontSize: 11,
+          fill: "#F8FAFC",
+          textAnchor: "end",
+          dx: 57,
+          edits: [editText()],
+          channels: { text: { field: "value" } },
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+
+// A new row, made inside the node: it joins it. An input goes under the title,
+// above the other rows; any other row under them all.
+const ADD = { in: "addInput", out: "addOutput", param: "addSetting" };
+const addRow = (node, kind) => {
+  const card = chart.scene({ mark: "node/card", index: node })[0].box;
+  const y = kind === "in" ? card.y + 33 : card.y + card.height - 4;
+  chart.control(ADD[kind]).emit({ type: "commit", x: card.x + card.width / 2, y });
+};
+
+// The palette: each kind of node and the rows it starts with, as one undo step.
+const PALETTE = {
+  addFilter: [["in", "table"], ["param", "where"], ["out", "rows"]],
+  addMean: [["in", "values"], ["out", "mean"]],
+};
+const addNode = (kind, at) => {
+  const end = chart.transaction();
+  chart.control(kind).emit({ type: "commit", ...at });
+  const node = chart.getData().nodes.length - 1;
+  for (const [row, name] of PALETTE[kind]) {
+    addRow(node, row);
+    chart.set("name", name, { index: chart.getData().nodes.length - 1, table: "nodes" });
+  }
+  end();
+};
+
+ui.attach(chart, [
+  // Beside a node: + at its foot adds an input; the bin removes the node.
+  ui.actions({
+    on: { mark: "node/card" },
+    placement: "bottom",
+    items: [{ icon: "plus", label: "Add an input", onClick: (node) => addRow(node.index, "in") }],
+  }),
+  ui.actions({ on: { mark: "node/card" }, items: [{ edit: "removeNode", icon: "trash", label: "Remove node", tone: "danger" }] }),
+  ui.contextMenu({
+    items: [
+      // On empty space: the palette.
+      { heading: "Add a node", on: "plane" },
+      { label: "Filter", icon: "plus", on: "plane", onSelect: ({ point }) => addNode("addFilter", point) },
+      { label: "Mean", icon: "plus", on: "plane", onSelect: ({ point }) => addNode("addMean", point) },
+      // On a node: add a row of each kind.
+      { label: "Add an input", icon: "plus", on: { mark: "node" }, onSelect: ({ view }) => addRow(view.index, "in") },
+      { label: "Add an output", icon: "plus", on: { mark: "node" }, onSelect: ({ view }) => addRow(view.index, "out") },
+      { label: "Add a setting", icon: "plus", on: { mark: "node" }, onSelect: ({ view }) => addRow(view.index, "param") },
+      // On a row: remove it.
+      { edit: "removeInput", label: "Remove input" },
+      { edit: "removeOutput", label: "Remove output" },
+      { edit: "removeSetting", label: "Remove setting" },
+    ],
+  }),
+], { motion: true });
+f:["$","section",null,{"id":"node-editor","children":[["$","h2",null,{"className":"section","children":"A node editor"}],[["$","p",".0",{"children":["Each node lists its inputs, outputs and settings as rows nested in it, and a wire joins an output row to an input row. The ",["$","code",null,{"className":"inline","children":"wires"}]," table is directed, and ",["$","code",null,{"className":"inline","children":"ports: { value: { out: [\"right\"] } }"}]," on an output and ",["$","code",null,{"className":"inline","children":"{ in: [\"left\"] }"}]," on an input make each wire run from an output to an input. A setting row draws its value in a field you type in."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"constraints.unique({ table: \"wires\", field: \"target\" })"}]," lets an input take one wire. ",["$","code",null,{"className":"inline","children":"edit.network.rewire({ channels: [\"target\"] })"}]," unplugs a wire at its input only, so a drag from an output always starts a new wire."],"className":"intro"}],["$","p",".3",{"children":"How it is made:","className":"intro"}],["$","ul",".4",{"children":["\n",["$","li",null,{"children":["Each kind of row has its own ",["$","code",null,{"className":"inline","children":"create"}],", on the mark that draws it. ",["$","strong",null,{"children":"+"}]," and the menu fire it at a point inside the node: under the title for an input, at the foot for an output or a setting."]}],"\n",["$","li",null,{"children":["The palette is two ",["$","code",null,{"className":"inline","children":"onSelect"}]," rows of ",["$","$L7",null,{"href":"/ui#menu-rows","children":["$","code",null,{"className":"inline","children":"ui.contextMenu"}]}]," with ",["$","code",null,{"className":"inline","children":"on: \"plane\""}],". Each fires the node’s ",["$","code",null,{"className":"inline","children":"create"}],", then adds its starting rows, in one transaction."]}],"\n",["$","li",null,{"children":["The bin is ",["$","$L7",null,{"href":"/ui#actions","children":["$","code",null,{"className":"inline","children":"ui.actions"}]}]," naming the node’s ",["$","code",null,{"className":"inline","children":"remove"}],", which removes its rows and their wires."]}],"\n"]}]],["$","div",null,{"className":"grid","children":[["$","$L16",".2",{"code":"$1d","title":"A node editor","blurb":"Inputs, outputs and settings are rows in each node. Add a node from the menu's palette, and a row from a node's + or menu.","tall":true,"try":"$L1e"}]]}]]}]
+1f:T1f4c,const group = (d) => d.kind === "group";
+const state = (d) => d.kind === "state";
+const initial = (d) => d.kind === "initial";
+const final = (d) => d.kind === "final";
+const move2d = move({ channels: ["x", "y"], mode: "relative" });
+
+const chart = Elicit({
+  width: 600, height: 340,
+  margins: { top: 12, right: 12, bottom: 12, left: 12 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        kind: { type: "categorical", domain: ["initial", "state", "group", "final"] },
+        label: { type: "categorical", open: true },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        w: { type: "quantitative", domain: [0, 600], default: 120 },
+        h: { type: "quantitative", domain: [0, 600], default: 80 },
+      },
+      // A state inside a state.
+      nesting: {
+        nesting: true,
+        fields: { child: { type: "child" }, parent: { type: "parent" } },
+      },
+      // An event moves the machine from one state to another, or back to itself.
+      transitions: {
+        directed: true,
+        selfLoops: true,
+        fields: {
+          source: { type: "source" },
+          target: { type: "target" },
+          event: { type: "categorical", open: true },
+          // The side an end leaves or meets, or null to face the other state.
+          fromSide: { type: "categorical", domain: ["top", "right", "bottom", "left"] },
+          toSide: { type: "categorical", domain: ["top", "right", "bottom", "left"] },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "init", kind: "initial", label: "", x: 4.2, y: 61.69 },
+      { id: "idle", kind: "state", label: "Idle", x: 26, y: 61.69 },
+      { id: "off", kind: "final", label: "", x: 26, y: 32.04 },
+      { id: "active", kind: "group", label: "Active", x: 70, y: 64.15, w: 120, h: 80 },
+      { id: "playing", kind: "state", label: "Playing", x: 57.3, y: 49.96 },
+      { id: "paused", kind: "state", label: "Paused", x: 57.3, y: 81.63 },
+      { id: "buffering", kind: "state", label: "Buffering", x: 85.1, y: 49.96 },
+    ],
+    nesting: [
+      { child: "playing", parent: "active" },
+      { child: "paused", parent: "active" },
+      { child: "buffering", parent: "active" },
+    ],
+    transitions: [
+      { source: "init", target: "idle", event: "" },
+      { source: "idle", target: "playing", event: "play" },
+      { source: "playing", target: "paused", event: "pause" },
+      { source: "paused", target: "playing", event: "resume" },
+      { source: "playing", target: "buffering", event: "stall" },
+      { source: "buffering", target: "playing", event: "ready" },
+      { source: "playing", target: "playing", event: "seek" },
+      // From the group's edge: stop leaves whichever state inside is current.
+      { source: "active", target: "idle", event: "stop" },
+      { source: "idle", target: "off", event: "quit" },
+    ],
+  },
+  constraints: [
+    constraints.contain({ parent: group }),
+  ],
+  layout: [
+    // The group fits its states, with room at the top for its name.
+    layout.hierarchy.contain({ where: group, padding: { top: 30, right: 20, bottom: 56, left: 20 }, fit: true }),
+  ],
+  marks: [
+    // A composite state: its box and its name are parts of one glyph, so the
+    // icons and the menu on either are the group's.
+    composite({
+      id: "group",
+      where: group,
+      channels: { x: { field: "x" }, y: { field: "y" } },
+      parts: [
+        rect({
+          id: "group/box",
+          cornerRadius: 16,
+          fill: "#FFF1F2",
+          stroke: "#FDA4AF",
+          edits: [
+            move2d,
+            // gesture: "commit" is a gesture no pointer makes: only the UI fires these.
+            create({ name: "addGroup", gesture: "commit", defaults: { kind: "group", label: "Composite" } }),
+            // Removing a composite removes the states inside it, and their transitions.
+            remove({ name: "removeGroup", gesture: "commit" }),
+          ],
+          channels: { width: { field: "w", scale: null }, height: { field: "h", scale: null } },
+        }),
+        // Its name: drag the group by it, or double-click it to rename the group.
+        text({
+          fontSize: 11,
+          fontWeight: 600,
+          fill: "#9F1239",
+          textAnchor: "start",
+          dx: (d) => -d.w / 2 + 16,
+          dy: (d) => -d.h / 2 + 17,
+          edits: [move2d, editText()],
+          channels: { text: { field: "label" } },
+        }),
+      ],
+    }),
+    // A state: a rounded box you type in. Drag it into or out of Active.
+    sticker({
+      id: "state",
+      where: state,
+      fill: "#FFFFFF",
+      stroke: "#E11D48",
+      strokeWidth: 1.5,
+      fontSize: 12,
+      padding: 9,
+      cornerRadius: 14,
+      minWidth: 84,
+      edits: [
+        move2d,
+        edit.hierarchy.nest(),
+        editText(),
+        // A state made inside a composite joins it.
+        create({ name: "addState", gesture: "commit", defaults: { kind: "state", label: "New state" } }),
+        remove({ name: "removeState", gesture: "commit" }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        ports: { value: true, edit: edit.network.connect({ name: "link", table: "transitions", defaults: { event: "event" } }) },
+      },
+    }),
+    // Where the machine starts: a dot.
+    point({
+      where: initial,
+      size: 7,
+      fill: "#9F1239",
+      channels: { x: { field: "x", edit: move2d }, y: { field: "y" } },
+    }),
+    // Where it ends: a dot in a ring.
+    composite({
+      where: final,
+      channels: { x: { field: "x" }, y: { field: "y" } },
+      parts: [
+        point({ size: 10, fill: "#FFFFFF", stroke: "#9F1239", strokeWidth: 1.5, channels: { x: { field: "x", edit: move2d } } }),
+        point({ size: 5.5, fill: "#9F1239" }),
+      ],
+    }),
+    // A transition: a straight or bowed line, its event on it.
+    link({
+      table: "transitions",
+      curve: "bezier",
+      dock: "side",
+      gap: 26,
+      stroke: "#64748B",
+      strokeWidth: 1.5,
+      fill: "#334155",
+      fontSize: 11,
+      labelBackground: "#FFFFFF",
+      labelRadius: 6,
+      labelPadding: 3,
+      labelOpacity: 1,
+      channels: {
+        text: { field: "event" },
+        sourceSide: { field: "fromSide" },
+        targetSide: { field: "toSide" },
+      },
+      edits: [
+        edit.network.rewire({ name: "rewire" }),
+        editText(),
+        edit.network.reverse({ name: "reverse", gesture: "commit" }),
+        remove({ name: "unlink", gesture: "commit" }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+
+// A new state, made just inside the foot of a composite: it joins it.
+const addInside = (group) => chart.control("addState").emit({ type: "commit", x: group.center.x, y: group.box.y + group.box.height - 20 });
+
+ui.attach(chart, [
+  // + at a state's port adds a state and a transition to it. A transition's
+  // icons reverse it, put a state on it or remove it.
+  ui.network({ edits: { create: "addState", remove: "removeState" }, menu: false }),
+  // Beside a composite: + at its foot adds a state inside; the bin removes it.
+  ui.actions({ on: { mark: "group/box" }, placement: "bottom", items: [{ icon: "plus", label: "Add a state inside", onClick: addInside }] }),
+  ui.actions({ on: { mark: "group/box" }, items: [{ edit: "removeGroup", icon: "trash", label: "Remove composite", tone: "danger" }] }),
+  ui.contextMenu({
+    items: [
+      { edit: "addState", label: "Add a state" },
+      { edit: "addGroup", label: "Add a composite state" },
+      { label: "Add a state here", icon: "plus", on: { mark: "group" }, onSelect: ({ point }) => chart.control("addState").emit({ type: "commit", ...point }) },
+      { edit: "reverse", label: "Reverse", icon: "swap" },
+      { edit: "unlink", label: "Remove transition" },
+      { edit: "removeState", label: "Remove state" },
+    ],
+  }),
+], { motion: true });
+10:["$","section",null,{"id":"statechart","children":[["$","h2",null,{"className":"section","children":"A statechart"}],[["$","p",".0",{"children":["States nest in a composite state, drawn as a container. A transition’s ",["$","code",null,{"className":"inline","children":"event"}]," column is its label. A link from the container, ",["$","code",null,{"className":"inline","children":"stop"}],", leaves every state inside it."],"className":"intro"}],["$","p",".1",{"children":["The links table has ",["$","code",null,{"className":"inline","children":"selfLoops: true"}],", so a state may lead back to itself. ",["$","code",null,{"className":"inline","children":"curve: \"bezier\""}]," with ",["$","code",null,{"className":"inline","children":"dock: \"side\""}]," keeps the two transitions between a pair apart. A loop takes the side of its state with the most room, here below it and clear of the container’s title. See ",["$","$L7",null,{"href":"/marks/network/links#curves","children":"Curves"}],"."],"className":"intro"}],["$","p",".3",{"children":"How it is made:","className":"intro"}],["$","ul",".4",{"children":["\n",["$","li",null,{"children":[["$","$L7",null,{"href":"/marks/network/ui","children":["$","code",null,{"className":"inline","children":"ui.network"}]}]," draws the icons at a state’s ports and on a transition, from the named ",["$","code",null,{"className":"inline","children":"connect"}],", ",["$","code",null,{"className":"inline","children":"create"}],", ",["$","code",null,{"className":"inline","children":"rewire"}],", ",["$","code",null,{"className":"inline","children":"reverse"}]," and ",["$","code",null,{"className":"inline","children":"remove"}]," edits."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"+"}]," under the container and the bin beside it are ",["$","$L7",null,{"href":"/ui#actions","children":["$","code",null,{"className":"inline","children":"ui.actions"}]}]," on ",["$","code",null,{"className":"inline","children":"\"group/box\""}],". ",["$","strong",null,{"children":"+"}]," fires ",["$","code",null,{"className":"inline","children":"\"addState\""}]," at a point inside the container, so the state joins it. The bin names the container’s ",["$","code",null,{"className":"inline","children":"remove"}],", which removes the states inside it."]}],"\n",["$","li",null,{"children":["The menu is ",["$","$L7",null,{"href":"/ui#menu","children":["$","code",null,{"className":"inline","children":"ui.contextMenu"}]}],"."]}],"\n"]}]],["$","div",null,{"className":"grid","children":[["$","$L16",".2",{"code":"$1f","title":"A statechart","blurb":"States nested in a composite state. Transitions are curved links labelled with their event, and seek is a self-loop.","tall":true,"try":"$L20"}]]}]]}]
+21:T16aa,const lane = (d) => d.kind === "lane";
+const header = (d) => d.kind === "header";
+const step = (d) => d.kind === "step";
+
+const chart = Elicit({
+  width: 600, height: 300,
+  margins: { top: 12, right: 12, bottom: 12, left: 12 },
+  axes: false,
+  // The lanes and their headers are the frame: only the steps move.
+  lock: (d, i, table) => table === "nodes" && d.kind !== "step",
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        kind: { type: "categorical", domain: ["header", "lane", "step"] },
+        label: { type: "categorical", open: true },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        w: { type: "quantitative", domain: [0, 600] },
+        h: { type: "quantitative", domain: [0, 400] },
+      },
+      // Which lane each step is in: who does it.
+      nesting: {
+        nesting: true,
+        fields: { child: { type: "child" }, parent: { type: "parent" } },
+      },
+      flows: {
+        directed: true,
+        fields: { source: { type: "source" }, target: { type: "target" } },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "h1", kind: "header", label: "Customer", x: 8.33, y: 83.33, w: 96, h: 92 },
+      { id: "h2", kind: "header", label: "Support", x: 8.33, y: 50, w: 96, h: 92 },
+      { id: "h3", kind: "header", label: "Engineering", x: 8.33, y: 16.67, w: 96, h: 92 },
+      { id: "customer", kind: "lane", label: "", x: 58.33, y: 83.33, w: 480, h: 92 },
+      { id: "support", kind: "lane", label: "", x: 58.33, y: 50, w: 480, h: 92 },
+      { id: "eng", kind: "lane", label: "", x: 58.33, y: 16.67, w: 480, h: 92 },
+      { id: "report", kind: "step", label: "Report a bug", x: 25, y: 83.33 },
+      { id: "triage", kind: "step", label: "Triage", x: 41.67, y: 50 },
+      { id: "fix", kind: "step", label: "Fix and test", x: 58.33, y: 16.67 },
+      { id: "tell", kind: "step", label: "Tell the customer", x: 75, y: 50 },
+      { id: "confirm", kind: "step", label: "Confirm the fix", x: 91.67, y: 83.33 },
+    ],
+    nesting: [
+      { child: "report", parent: "customer" },
+      { child: "triage", parent: "support" },
+      { child: "fix", parent: "eng" },
+      { child: "tell", parent: "support" },
+      { child: "confirm", parent: "customer" },
+    ],
+    flows: [
+      { source: "report", target: "triage" },
+      { source: "triage", target: "fix" },
+      { source: "fix", target: "tell" },
+      { source: "tell", target: "confirm" },
+    ],
+  },
+  constraints: [
+    // A step goes in a lane.
+    constraints.contain({ parent: lane, child: step }),
+  ],
+  layout: [
+    // No `fit`: each lane keeps its size, and its steps stay inside it.
+    layout.hierarchy.contain({ padding: 8 }),
+    // Steps in a lane keep apart. The lanes tile the plot, so they take no part.
+    layout.dodge({ gap: 12, in: "containers" }),
+  ],
+  marks: [
+    rect({
+      id: "lane",
+      where: lane,
+      fill: "#FFFFFF",
+      stroke: "#E2E8F0",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: { field: "w", scale: null },
+        height: { field: "h", scale: null },
+      },
+    }),
+    // A lane's header: who does the steps in it.
+    rect({
+      where: header,
+      fill: "#F1F5F9",
+      stroke: "#E2E8F0",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: { field: "w", scale: null },
+        height: { field: "h", scale: null },
+      },
+    }),
+    text({
+      where: header,
+      fontSize: 11,
+      fontWeight: 600,
+      fill: "#334155",
+      // Above the middle, clear of the + beside it.
+      dy: -18,
+      channels: { x: { field: "x" }, y: { field: "y" }, text: { field: "label" } },
+    }),
+    // A step: drag it to another lane to hand it to someone else.
+    sticker({
+      where: step,
+      fill: "#ECFDF5",
+      stroke: "#059669",
+      fontSize: 11,
+      padding: 8,
+      cornerRadius: 6,
+      minWidth: 84,
+      maxWidth: 84,
+      minHeight: 44,
+      edits: [
+        move({ channels: ["x", "y"], mode: "relative" }),
+        edit.hierarchy.nest(),
+        editText({ multiline: true }),
+        // gesture: "commit" is a gesture no pointer makes: only the UI fires these.
+        // A step made inside a lane joins it.
+        create({ name: "addStep", gesture: "commit", defaults: { kind: "step", label: "New step" } }),
+        remove({ name: "removeStep", gesture: "commit" }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        ports: { value: true, edit: edit.network.connect({ table: "flows" }) },
+      },
+    }),
+    link({
+      id: "flow",
+      table: "flows",
+      curve: "orthogonal",
+      cornerRadius: 6,
+      stroke: "#64748B",
+      strokeWidth: 1.5,
+      edits: [edit.network.rewire(), remove({ name: "unlink", gesture: "commit" })],
+    }),
+  ],
+});
+mount(chart.dom());
+
+// A new step at a point in a lane: it joins the lane.
+const addStep = (at) => chart.control("addStep").emit({ type: "commit", ...at });
+
+ui.attach(chart, [
+  // Beside a lane's header: + adds a step at the start of the lane.
+  ui.actions({
+    on: { mark: "lane" },
+    placement: "left",
+    items: [{ icon: "plus", label: "Add a step", onClick: (lane) => addStep({ x: lane.box.x + 60, y: lane.center.y }) }],
+  }),
+  // Beside a flow: remove it.
+  ui.actions({ on: { mark: "flow" }, items: [{ edit: "unlink", icon: "trash", label: "Remove flow" }] }),
+  ui.contextMenu({
+    items: [
+      { label: "Add a step here", icon: "plus", on: { mark: "lane" }, onSelect: ({ point }) => addStep(point) },
+      { edit: "removeStep", label: "Remove step" },
+      { edit: "unlink", label: "Remove flow" },
+    ],
+  }),
+], { motion: true });
+11:["$","section",null,{"id":"swimlanes","children":[["$","h2",null,{"className":"section","children":"Swimlanes"}],[["$","p",".0",{"children":["Each lane is a container row, and each step nests in the lane of the team that does it. ",["$","code",null,{"className":"inline","children":"constraints.contain({ parent: lane, child: step })"}]," lets only a lane hold a step. The dataset’s ",["$","code",null,{"className":"inline","children":"lock"}]," keeps the lanes and their headers in place. ",["$","code",null,{"className":"inline","children":"layout.dodge({ in: \"containers\" })"}]," moves a step off any step it lands on in its lane."],"className":"intro"}],["$","p",".1",{"children":"A link crosses the walls of the containers that hold its two ends, so a flow joins two steps in neighbouring lanes. A flow between two lanes further apart crosses the lanes between them, and keeps off the steps they hold. Order the lanes by who hands work to whom.","className":"intro"}],["$","p",".2",{"children":["A step here is free in x and y inside its lane, and a lane can hold steps one above another. To keep every step on its lane’s line, see ",["$","a",null,{"href":"#swimlanes-band","children":"Swimlanes on a band scale"}],"."],"className":"intro"}],["$","p",".4",{"children":"How it is made:","className":"intro"}],["$","ul",".5",{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"+"}]," is ",["$","$L7",null,{"href":"/ui#actions","children":["$","code",null,{"className":"inline","children":"ui.actions"}]}]," on the lane with ",["$","code",null,{"className":"inline","children":"placement: \"left\""}],". It fires ",["$","code",null,{"className":"inline","children":"create"}]," (",["$","code",null,{"className":"inline","children":"\"addStep\""}],") at a point inside the lane, so the step joins it."]}],"\n",["$","li",null,{"children":["The menu is ",["$","$L7",null,{"href":"/ui#menu-rows","children":["$","code",null,{"className":"inline","children":"ui.contextMenu"}]}],". Its ",["$","em",null,{"children":"Add a step here"}]," row is an ",["$","code",null,{"className":"inline","children":"onSelect"}]," that adds the step at the point you clicked."]}],"\n"]}]],["$","div",null,{"className":"grid","children":[["$","$L16",".3",{"code":"$21","title":"Swimlanes","blurb":"Steps nested in locked lanes. Drag a step into another lane to hand it to that team.","tall":true,"try":"$L22"}]]}]]}]
+23:Td9c,const chart = Elicit({
+  width: 600, height: 300,
+  margins: { top: 12, right: 12, bottom: 12, left: 100 },
+  // The y axis names the lanes.
+  axes: { x: false, y: { line: false, tickSize: 0, fontSize: 11 } },
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        label: { type: "categorical", open: true },
+        // Who does the step. The lanes are this column's domain, top lane first.
+        lane: { type: "categorical", domain: ["Customer", "Support", "Engineering"] },
+        x: { type: "quantitative", domain: [0, 100] },
+      },
+      flows: {
+        directed: true,
+        fields: { source: { type: "source" }, target: { type: "target" } },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "report", label: "Report a bug", lane: "Customer", x: 10 },
+      { id: "triage", label: "Triage", lane: "Support", x: 30 },
+      { id: "fix", label: "Fix and test", lane: "Engineering", x: 50 },
+      { id: "tell", label: "Tell the customer", lane: "Support", x: 70 },
+      { id: "confirm", label: "Confirm the fix", lane: "Customer", x: 90 },
+    ],
+    flows: [
+      { source: "report", target: "triage" },
+      { source: "triage", target: "fix" },
+      { source: "fix", target: "tell" },
+      { source: "tell", target: "confirm" },
+    ],
+  },
+  constraints: [
+    // Steps in one lane keep 20 apart on x: a step's width and a gap.
+    constraints.spacing({ field: "x", min: 20, series: "lane" }),
+  ],
+  marks: [
+    // A line between lanes: the y grid, at the edge of each band.
+    grid({ channel: "y", bandPosition: 0 }),
+    // A step sits on its lane's band. Drag it across a line to hand it over.
+    sticker({
+      id: "step",
+      fill: "#ECFDF5",
+      stroke: "#059669",
+      fontSize: 11,
+      padding: 8,
+      cornerRadius: 6,
+      minWidth: 84,
+      maxWidth: 84,
+      minHeight: 44,
+      edits: [
+        move({ channels: ["x", "y"], mode: "relative" }),
+        editText({ multiline: true }),
+        // gesture: "commit" is a gesture no pointer makes: only the UI fires these.
+        // A step made at a point takes the lane under it.
+        create({ name: "addStep", gesture: "commit", defaults: { label: "New step" } }),
+        remove({ name: "removeStep", gesture: "commit" }),
+      ],
+      channels: {
+        x: { field: "x" },
+        // Lanes fill the plot, and the first lane is at the top.
+        y: { field: "lane", scale: { padding: 0, reverse: true } },
+        text: { field: "label" },
+        ports: { value: true, edit: edit.network.connect({ table: "flows" }) },
+      },
+    }),
+    link({
+      id: "flow",
+      table: "flows",
+      curve: "orthogonal",
+      cornerRadius: 6,
+      stroke: "#64748B",
+      strokeWidth: 1.5,
+      edits: [edit.network.rewire(), remove({ name: "unlink", gesture: "commit" })],
+    }),
+  ],
+});
+mount(chart.dom());
+
+ui.attach(chart, [
+  // Beside a flow: remove it.
+  ui.actions({ on: { mark: "flow" }, items: [{ edit: "unlink", icon: "trash", label: "Remove flow" }] }),
+  ui.contextMenu({
+    items: [
+      // On the board: a new step where you clicked, in the lane under the pointer.
+      {
+        label: "Add a step here", icon: "plus", on: "plane",
+        onSelect: ({ point }) => chart.control("addStep").emit({ type: "commit", ...point }),
+      },
+      { edit: "removeStep", label: "Remove step" },
+      { edit: "unlink", label: "Remove flow" },
+    ],
+  }),
+], { motion: true });
+12:["$","section",null,{"id":"swimlanes-band","children":[["$","h2",null,{"className":"section","children":"Swimlanes on a band scale"}],[["$","p",".0",{"children":["Here the lane is a column. Each step row has a ",["$","code",null,{"className":"inline","children":"lane"}],", and ",["$","code",null,{"className":"inline","children":"y: { field: \"lane\" }"}]," puts it on a band scale, so a step sits on its lane’s centre line. ",["$","code",null,{"className":"inline","children":"move"}]," inverts a drag through that scale: drop a step in another lane and its ",["$","code",null,{"className":"inline","children":"lane"}]," changes. ",["$","code",null,{"className":"inline","children":"create"}]," inverts a point the same way, so a new step takes the lane under the pointer. See ",["$","$L7",null,{"href":"/marks/sticker#lanes","children":"Notes on a scale"}],"."],"className":"intro"}],["$","p",".1",{"children":["The lanes are the column’s domain. On the ",["$","code",null,{"className":"inline","children":"y"}]," channel, ",["$","code",null,{"className":"inline","children":"scale: { padding: 0, reverse: true }"}]," makes the bands fill the plot and puts the first lane at the top. The y axis names the lanes, and ",["$","code",null,{"className":"inline","children":"grid({ channel: \"y\", bandPosition: 0 })"}]," draws a line at the edge of each band. ",["$","code",null,{"className":"inline","children":"constraints.spacing({ field: \"x\", min: 20, series: \"lane\" })"}]," keeps the steps of one lane apart, with ",["$","code",null,{"className":"inline","children":"min"}]," in the units of ",["$","code",null,{"className":"inline","children":"x"}],"."],"className":"intro"}],["$","p",".2",{"children":["Choose between the two by what ",["$","code",null,{"className":"inline","children":"getData()"}]," should return. With lanes as containers, the nodes table holds the lanes and headers beside the steps, and a nesting row names each step’s lane. On a band scale the nodes table holds only steps, and each row names its lane."],"className":"intro"}],["$","p",".4",{"children":"How it is made:","className":"intro"}],["$","ul",".5",{"children":["\n",["$","li",null,{"children":["The menu is ",["$","$L7",null,{"href":"/ui#menu-rows","children":["$","code",null,{"className":"inline","children":"ui.contextMenu"}]}],". Its ",["$","em",null,{"children":"Add a step here"}]," row has ",["$","code",null,{"className":"inline","children":"on: \"plane\""}]," and an ",["$","code",null,{"className":"inline","children":"onSelect"}]," that fires ",["$","code",null,{"className":"inline","children":"create"}]," (",["$","code",null,{"className":"inline","children":"\"addStep\""}],") at the point you clicked."]}],"\n",["$","li",null,{"children":["The bin beside a flow is ",["$","$L7",null,{"href":"/ui#actions","children":["$","code",null,{"className":"inline","children":"ui.actions"}]}]," on the flow. It names the flow’s ",["$","code",null,{"className":"inline","children":"remove"}]," (",["$","code",null,{"className":"inline","children":"\"unlink\""}],")."]}],"\n"]}]],["$","div",null,{"className":"grid","children":[["$","$L16",".3",{"code":"$23","title":"Swimlanes on a band scale","blurb":"The lane is a column on a band scale. Drag a step across a line to hand it to that team.","tall":true,"try":"$L24"}]]}]]}]
+13:["$","$L25",null,{"children":["$L26",["$","$L27",null,{"promise":"$@28"}]]}]
+14:["$","$1","h",{"children":[null,[["$","$L29",null,{"children":"$L2a"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L2b",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2c",null,{"fallback":null,"children":"$L2d"}]}]}]]}]
+18:["Bring the pointer to a step’s edge and click ",["$","b",null,{"children":"+"}]," to add a linked step. ",["$","b",null,{"children":"Right-click"}]," the board to add a step or a decision. ",["$","b",null,{"children":"Drag"}]," from a port to link two nodes, or a link’s end to another node. ",["$","b",null,{"children":"Double-click"}]," a node or a link to type. ",["$","b",null,{"children":"Right-click"}]," a node or a link to remove it."]
+1a:["Hover a table and click ",["$","b",null,{"children":"+"}]," under it to add a field. ",["$","b",null,{"children":"Double-click"}]," a field’s name or type, or a table’s name, to type. ",["$","b",null,{"children":"Drag"}]," from a field’s port to another field to relate them. ",["$","b",null,{"children":"Right-click"}]," a relationship to change its ends. ",["$","b",null,{"children":"Right-click"}]," the board to add a table. ",["$","b",null,{"children":"Drag"}]," a field to reorder it, or a table by its name. Click the bin beside a table to remove it with its fields."]
+1c:["Hover a group and click ",["$","b",null,{"children":"+"}]," under it to add a service. ",["$","b",null,{"children":"Right-click"}]," the board to add a group. ",["$","b",null,{"children":"Drag"}]," a service into another group. ",["$","b",null,{"children":"Drag"}]," from a port to link two services or two groups. ",["$","b",null,{"children":"Double-click"}]," a name or a label to type. ",["$","b",null,{"children":"Right-click"}]," a service or a link to remove it, or click the bin beside a group."]
+1e:[["$","b",null,{"children":"Right-click"}]," the board and pick ",["$","b",null,{"children":"Filter"}]," or ",["$","b",null,{"children":"Mean"}]," to add a node with its rows. Hover a node and click ",["$","b",null,{"children":"+"}]," under it to add an input. ",["$","b",null,{"children":"Right-click"}]," a node to add an output or a setting, or a row to remove it. ",["$","b",null,{"children":"Drag"}]," from an output’s socket to an input, or a wire’s input end away to unplug it. ",["$","b",null,{"children":"Double-click"}]," a name or a setting’s value to type. Click the bin beside a node to remove it."]
+20:["Bring the pointer to a state’s edge and click ",["$","b",null,{"children":"+"}]," to add a state with a transition to it. Hover the container and click ",["$","b",null,{"children":"+"}]," under it to add a state inside. ",["$","b",null,{"children":"Right-click"}]," the board to add a state or a composite state. ",["$","b",null,{"children":"Drag"}]," a state into or out of the container. ",["$","b",null,{"children":"Drag"}]," from a port to add a transition. ",["$","b",null,{"children":"Double-click"}]," a state or an event to rename it. ",["$","b",null,{"children":"Right-click"}]," a state or a transition to remove it."]
+22:["Hover a lane and click ",["$","b",null,{"children":"+"}]," beside its header to add a step. ",["$","b",null,{"children":"Right-click"}]," a lane to add a step where you clicked. ",["$","b",null,{"children":"Drag"}]," a step into another lane. ",["$","b",null,{"children":"Drag"}]," from a port to link two steps. ",["$","b",null,{"children":"Double-click"}]," a step to type. ",["$","b",null,{"children":"Right-click"}]," a step or a flow to remove it."]
+24:[["$","b",null,{"children":"Drag"}]," a step into another lane. ",["$","b",null,{"children":"Right-click"}]," a lane to add a step there. ",["$","b",null,{"children":"Drag"}]," from a port to link two steps. ",["$","b",null,{"children":"Double-click"}]," a step to type. ",["$","b",null,{"children":"Right-click"}]," a step or a flow to remove it."]
+2a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+26:null
+28:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+2d:"$28:metadata"

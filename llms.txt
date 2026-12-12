@@ -1,0 +1,134 @@
+# Elicit.js
+
+> Elicit.js is a grammar for visual elicitation: declarative charts that people edit to tell you what they think. Each gesture maps back through the chart's scales and writes the dataset.
+
+Install with `npm install elicitjs` (ESM-only, `d3` v7 as a peer dependency). Elicit.js 0.7.0-alpha.0 is alpha: expect breaking changes before 1.0.
+
+Every page below is also served as Markdown at its `.md` URL. Examples name keywords bare (`barY`, `move()`) and call the docs' `mount(node)`: destructure the keywords from `plot`, `edit`, `elements` or `constraints`, and append `chart.dom()` to your page.
+
+## Start
+
+- [Intro](https://elicitjs.github.io/index.md): Elicit.js is a grammar for visual elicitation.
+- [Getting started](https://elicitjs.github.io/start.md): Install Elicit.js, build an elicitation interface with `Elicit(spec)`, make it editable by putting an `edit` on a channel, and read the answer back through `onChange`.
+- [Coding agents](https://elicitjs.github.io/start/agents.md): An agent can ask you with a chart instead of a question in words.
+- [Core concepts](https://elicitjs.github.io/concepts.md): The model behind every elicitation interface: a dataset, marks that encode it, and edits that write it back.
+
+## Data
+
+- [Data schema](https://elicitjs.github.io/schema.md): A `schema` declares the output dataset: each field's type, domain, and creation default.
+- [Structure: networks and hierarchies](https://elicitjs.github.io/structure.md): A dataset’s `structure` says which tables it holds.
+- [Scales & channels](https://elicitjs.github.io/scales.md): A data type says what a field *is*: `quantitative`, `categorical`, `ordinal`, `boolean` or `temporal`.
+- [Constraints](https://elicitjs.github.io/constraints.md): A constraint is a rule over the dataset, so it applies to every edit on every mark.
+- [Layout](https://elicitjs.github.io/layout.md): A layout settles marks in pixel space after an edit commits, then writes the settled positions and sizes back into the dataset.
+- [Datasets & linked charts](https://elicitjs.github.io/dataset.md): `Elicit.dataset(spec)` makes a dataset: the rows, the schema, the constraints and the undo history.
+
+## Marks
+
+- [Bar](https://elicitjs.github.io/marks/bar.md): `bar` draws one rectangle per row: a categorical band on one axis, and a value on the other, drawn as length from a baseline or as a span (`x1`/`x2`, `y1`/`y2`).
+- [Rect](https://elicitjs.github.io/marks/rect.md): `rect` draws a rectangle whose extent on each axis resolves separately: a span (`x1`/`x2`, `y1`/`y2`), a fixed pixel size (`width`/`height`) centred on an anchor, a categorical band, or a baseline→value length.
+- [Tick](https://elicitjs.github.io/marks/tick.md): `tick` draws a line at a value on one axis, spanning the other axis.
+- [Point & Dot](https://elicitjs.github.io/marks/point.md): `point` draws one dot per row at `x`/`y`, for scatter plots and creatable points.
+- [Line](https://elicitjs.github.io/marks/line.md): `line` draws a connected path through ordered points, with a draggable handle on each point once the line carries an edit.
+- [Area](https://elicitjs.github.io/marks/area.md): `area` fills the region under a series.
+- [Text](https://elicitjs.github.io/marks/text.md): `text` draws one label per row at (`x`, `y`).
+- [Symbol & Emoji](https://elicitjs.github.io/marks/symbol.md): The `symbol` channel maps a category to a glyph, an emoji or a unicode shape, as `fill` maps a category to a colour.
+- [Shape (pictograms)](https://elicitjs.github.io/marks/shape.md): `shape()` draws one SVG path per row, centred at its `x`/`y` — a named shape, a pictogram, any path you write.
+- [Track (length along a route)](https://elicitjs.github.io/marks/track.md): `track()` draws a value as a length along a route: a bar that wraps, coils or curls round a circle.
+- [Image](https://elicitjs.github.io/marks/image.md): Pictures work as they do in CSS.
+- [Ellipse](https://elicitjs.github.io/marks/ellipse.md): `ellipse` draws a dot with two radii, `rx` and `ry`.
+- [Curve](https://elicitjs.github.io/marks/curve.md): `curve` draws a segment bowed off its chord.
+- [Arc · Pie · Donut](https://elicitjs.github.io/marks/arc.md): `arc` and `donut` draw pie and donut slices.
+- [Waffle](https://elicitjs.github.io/marks/waffle.md): A waffle shows a quantity per category as a block of countable cells.
+- [Stacked dots](https://elicitjs.github.io/marks/dotstack.md): `dotStack` draws a dot histogram: each row is one token, and tokens in the same slot stack into a countable column.
+- [Trend + Band](https://elicitjs.github.io/marks/trend.md): `trend` elicits a parametric line from one row `{ intercept, slope }`, drawn as `y = intercept + slope·x` across the plot.
+- [Needle](https://elicitjs.github.io/marks/needle.md): `needle` draws a pointer for a gauge or dial: one shape, a round hub at the pivot that tapers to the tip.
+- [Composite & glyph boxes](https://elicitjs.github.io/marks/composite.md): A composite is a glyph: a group of ordinary marks, its `parts`, over the same rows of the dataset.
+- [Face (emotion)](https://elicitjs.github.io/marks/face.md): `face()` encodes a row's fields as a face.
+- [Sticker](https://elicitjs.github.io/marks/sticker.md): `sticker()` draws a rounded box with text inside and sizes the box to the text.
+- [Axis, Grid & Rule](https://elicitjs.github.io/marks/axes.md): Axes and gridlines are chart elements: they draw a scale, not data.
+- [Radial axis](https://elicitjs.github.io/marks/axis-radial.md): `axisRadial()` draws the `theta` scale as a radial axis: an arc spine, ticks, labels, and optional coloured bands for categories.
+- [Legend](https://elicitjs.github.io/marks/legend.md): A legend is a key for one encoding: a field on a non-positional channel such as `fill`, `size` or `symbol`.
+
+## Network
+
+- [Network (nodes & links)](https://elicitjs.github.io/marks/network.md): A network is two tables, nodes and the links between them, declared with `structure: "network"`.
+- [Network types](https://elicitjs.github.io/marks/network/types.md): A links table states facts about its links: `directed`, `multi`, `selfLoops` and `tree`.
+- [Drawing nodes](https://elicitjs.github.io/marks/network/drawing.md): `node()` draws a network’s nodes as dots with labels, and any other mark that draws a shape can draw them too, a `face` among them.
+- [Drawing links](https://elicitjs.github.io/marks/network/links.md): `link()` draws one line per row of a links table, between the two nodes the row references.
+- [Ports and routing](https://elicitjs.github.io/marks/network/ports.md): A link meets the outline its node mark draws.
+- [Editing a network](https://elicitjs.github.io/marks/network/editing.md): `edit.network.connect`, `rewire` and `reverse` build a network’s topology: they add a link, move its ends and swap them.
+- [Network layouts](https://elicitjs.github.io/marks/network/layouts.md): `layout.network.layered`, `tree` and `force` place a network’s nodes from its links.
+- [Network UI](https://elicitjs.github.io/marks/network/ui.md): `ui.network()` is the UI layer for a node-link chart.
+
+## Hierarchy
+
+- [Hierarchy (nested nodes)](https://elicitjs.github.io/marks/hierarchy.md): A hierarchy is nodes that sit inside each other.
+- [Containers](https://elicitjs.github.io/marks/hierarchy/containers.md): `constraints.contain` decides which nodes may hold others.
+- [Arranging contents](https://elicitjs.github.io/marks/hierarchy/arrange.md): An arrangement rule in `layout` places a container’s contents.
+- [Editing a hierarchy](https://elicitjs.github.io/marks/hierarchy/editing.md): `edit.hierarchy.nest()` drops a node into a container or out of one, and `move` carries a container with its contents.
+- [Folding](https://elicitjs.github.io/marks/hierarchy/fold.md): A `fold` channel on the node mark folds a container to a small box and opens it again.
+- [Hierarchy UI](https://elicitjs.github.io/marks/hierarchy/ui.md): The UI layer drives a hierarchy’s edits from icons and a menu.
+
+## Geo
+
+- [Geo: projections and basemaps](https://elicitjs.github.io/marks/geo.md): Geo marks place rows by longitude and latitude through a chart-level `projection`, instead of x/y scales.
+- [Points and labels](https://elicitjs.github.io/marks/geo/points.md): `geoPoint` places a dot and `geoText` a label at each row’s `lon` and `lat`.
+- [Lines and areas](https://elicitjs.github.io/marks/geo/shapes.md): `geoLine` and `geoPolygon` draw paths and regions over a map, from GeoJSON or from rows of `lon` and `lat`, and `geoRect` draws a box by its edges.
+
+## Walkthroughs
+
+- [Diagrams: flowcharts, data models and more](https://elicitjs.github.io/diagrams.md): Seven diagrams to start from.
+- [Face, plant, hourglass](https://elicitjs.github.io/case-studies/glyphs.md): Three elicitation interfaces built from existing marks and edits: a face whose colour you slide, a plant you grow, and an hourglass you fill.
+- [Du Bois's wrapped bars](https://elicitjs.github.io/case-studies/du-bois-wrapped.md): W.
+- [Du Bois's coil and spiral](https://elicitjs.github.io/case-studies/du-bois-spiral.md): Two of Du Bois's charts for the 1900 Paris Exposition do not fold a bar back and forth: they wind it, into a square coil and into a spiral.
+
+## Editing
+
+- [Overview](https://elicitjs.github.io/editing.md): An edit writes a gesture back to the data, through the same scale that encodes it.
+- [Gestures](https://elicitjs.github.io/editing/gestures.md): A transform maps input to a channel's value through that channel's scale.
+- [Paths & sweeps](https://elicitjs.github.io/editing/sweep.md): Some edits work on a whole line or stack rather than one row.
+- [Handles](https://elicitjs.github.io/editing/handles.md): Handles are grab targets on continuous shapes: curves, envelopes, partition seams and interval spans.
+- [Adding, removing & locking rows](https://elicitjs.github.io/editing/existence.md): These edits add and remove rows.
+- [Selection](https://elicitjs.github.io/editing/selection.md): The selection is the set of rows currently picked.
+- [Probe & stages](https://elicitjs.github.io/editing/probe.md): `pick: "probe"` previews an edit before it commits.
+- [Axes and view: rescale, zoom & pan](https://elicitjs.github.io/editing/axis.md): An axis with an `edit` rewrites the field's domain on the schema, where a mark edit rewrites a datum.
+- [Legend pickers](https://elicitjs.github.io/editing/legend.md): A legend can take input as well as label a scale.
+- [History & undo](https://elicitjs.github.io/editing/history.md): `chart.undo()` and `chart.redo()` step back and forward one gesture at a time.
+- [External controls](https://elicitjs.github.io/editing/external-controls.md): Drive a chart from a control outside it: an input, a `<select>`, a slider, a rotate icon or a plain function.
+
+## UI layer
+
+- [Menus, icons & handles](https://elicitjs.github.io/ui.md): `ui.attach(chart, parts)` lays menus, icon buttons and handles over a chart you have already made.
+
+## Appearance
+
+- [Theming & style](https://elicitjs.github.io/theming.md): The theme holds every default colour, font and affordance token.
+- [Named themes](https://elicitjs.github.io/theming/themes.md): A named theme restyles a whole chart from one word: `theme: "nyt"`.
+- [Looks (experimental)](https://elicitjs.github.io/looks.md): A look changes how the finished chart is drawn: by hand with `looks.rough()`, or through a shader with `looks.sketch()`, `looks.cartoon()`, `looks.halftone()` and `looks.custom()`.
+- [Hover & selection effects](https://elicitjs.github.io/effects.md): An effect is how a mark looks while something happens to its row: the pointer is over it, it is selected, a drag holds it.
+- [Guides & tooltips](https://elicitjs.github.io/guides.md): A guide draws the rule and the state: what a gesture is allowed to do, and what is left to do.
+- [Responsive sizing](https://elicitjs.github.io/sizing.md): By default an interface draws at the exact `width` / `height` you give it, in pixels (600×400 if unset).
+- [Mobile & touch](https://elicitjs.github.io/mobile.md): Every chart works with a finger as well as a mouse.
+
+## Widgets
+
+- [Survey instruments](https://elicitjs.github.io/widgets.md): Widgets are ready-made elicitation interfaces for survey questions.
+- [Diagrams](https://elicitjs.github.io/widgets/diagrams.md): The board and diagram widgets build a kanban, a flowchart, a data model, a concept map, a causal map, a decision tree, a card sort or a whiteboard from a list of cards, steps, tables or notes.
+
+## Advanced & reference
+
+- [JSON specs](https://elicitjs.github.io/json.md): A JSON spec describes a chart as data, with the same keywords and options as the JavaScript API.
+- [Warnings](https://elicitjs.github.io/warnings.md): Elicit.js warns when a spec asks for something the chart cannot do, and the chart still draws.
+- [Renderers (SVG · Canvas)](https://elicitjs.github.io/renderers.md): A mark produces plain-data scene nodes: a circle at `cx,cy`, a rect, a path.
+- [Custom marks (Authoring SDK)](https://elicitjs.github.io/authoring.md): Extend Elicit.js with new marks, edits and gestures.
+- [Mark & element contracts](https://elicitjs.github.io/concepts/contracts.md): What every factory is for: its kind, whether create and remove apply, and what you grab.
+- [API index](https://elicitjs.github.io/api.md): Every keyword Elicit.js exports, by namespace, with its own options and the page that documents it.
+
+## Agents
+
+- [Using Elicit.js with coding agents](https://elicitjs.github.io/start/agents.md): the agent skill, the MCP server and these Markdown files.
+- Skill: `node_modules/elicitjs/skills/elicit/SKILL.md` ships with the npm package and matches the installed version. Install it with `npx skills add elicitjs/elicitjs --skill elicit`.
+
+## Optional
+
+- [Full documentation](https://elicitjs.github.io/llms-full.txt): every page above as one Markdown file, in this order.

@@ -1,0 +1,325 @@
+1:"$Sreact.fragment"
+2:I[64997,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"ThemeProvider"]
+3:I[14757,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"TooltipProvider"]
+4:I[99630,[],""]
+5:I[1380,[],""]
+6:I[41316,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","6724","static/chunks/app/marks/network/links/page-40cf5a3c541721fc.js"],"DocShell"]
+7:I[45871,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","6724","static/chunks/app/marks/network/links/page-40cf5a3c541721fc.js"],"ApiReference"]
+39:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/627223e3347194f2.css","style"]
+0:{"P":null,"b":"pvt1IjrW0eTCyFN4-fwzv","p":"","c":["","marks","network","links",""],"i":false,"f":[[["",{"children":["marks",{"children":["network",{"children":["links",{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/627223e3347194f2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["network",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["links",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Drawing links"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"link()"}]," draws one line per row of a links table, between the two nodes the row references. ",["$","code",null,{"className":"inline","children":"curve"}]," sets the line’s shape, ",["$","code",null,{"className":"inline","children":"arrow"}],", ",["$","code",null,{"className":"inline","children":"sourceArrow"}]," and ",["$","code",null,{"className":"inline","children":"targetArrow"}]," its ends, and the link row’s own columns drive its style and its label."]}],"\n",["$","$L7",null,{"entries":[{"name":"link(options)","json":["plot.link"],"summary":["Import ",["$","code",null,{"className":"inline","children":"plot"}]," from ",["$","code",null,{"className":"inline","children":"elicitjs"}],". One line per row of the links table, drawn between the two nodes it references."],"signatures":["link({ channels, curve, curvature, spread, arrow, sourceArrow, targetArrow, arrowSize, inset, sourceInset, targetInset, loopRadius, cornerRadius, sourceSide, targetSide, sourceOffset, targetOffset, dock, gap, labelBackground, labelPadding, labelRadius, labelOpacity, format, handles, handleSize, handleColor, table, edits, id }) → Mark"],"options":[{"name":"channels","type":"object","default":"{}","desc":["All optional. The links table’s schema names the two ends, so no channel does."," ",["$","code",null,{"className":"inline","children":"x"}],"/",["$","code",null,{"className":"inline","children":"y"}]," say how a ",["$","em",null,{"children":"node"}]," is positioned (default: the node table’s ","$L8"," and"," ","$L9","). ","$La"," draws a label on the path. ","$Lb",", ","$Lc",","," ","$Ld",", ","$Le"," and"," ","$Lf"," take a column, so one mark can draw several kinds of connector. Style channels (","$L10",", ","$L11",","," ","$L12",", ","$L13",") read the link row."," ","$L14","/","$L15"," ","and ","$L16","/","$L17"," ","with a ","$L18"," name the columns a connection writes its sides and places to."]},{"name":"curve","type":"\"line\" | \"step\" | \"stepBefore\" | \"stepAfter\" | \"orthogonal\" | \"arc\" | \"bezier\"","default":"\"line\"","desc":"$L19"},{"name":"curvature","type":"number | \"auto\"","default":"\"auto\"","desc":"$L1a"},{"name":"spread","type":"number","default":"0.16","desc":"$L1b"},{"name":"arrow","type":"\"auto\" | \"none\" | \"target\" | \"source\" | \"both\"","default":"\"auto\"","desc":"$L1c"},{"name":"sourceArrow / targetArrow","type":"\"triangle\" | \"open\" | \"dot\" | \"circle\" | \"diamond\" | \"bar\" | \"one\" | \"onlyOne\" | \"zeroOrOne\" | \"many\" | \"oneOrMany\" | \"zeroOrMany\"","default":"\"triangle\"","desc":"$L1d"},{"name":"arrowSize","type":"number","default":"8","desc":"$L1e"},{"name":"loopRadius","type":"number","default":"22","desc":"$L1f"},{"name":"inset","type":"number","default":"0","desc":"$L20"},{"name":"cornerRadius","type":"number","default":"8","desc":"$L21"},{"name":"sourceSide","type":"\"auto\" | \"top\" | \"right\" | \"bottom\" | \"left\"","default":"\"auto\"","desc":"$L22"},{"name":"sourceOffset","type":"number | channel","default":"unset","desc":"$L23"},{"name":"dock","type":"\"auto\" | \"side\" | \"slide\" | channel","default":"\"auto\"","desc":"$L24"},{"name":"gap","type":"number","default":"10","desc":"$L25"},{"name":"labelBackground","type":"boolean | string","default":"true","desc":"$L26"},{"name":"labelOpacity","type":"number","default":"0.9","desc":"$L27"},{"name":"labelPadding","type":"number","default":"3","desc":"$L28"},{"name":"labelRadius","type":"number","default":"3","desc":"$L29"},{"name":"sourceInset / targetInset","type":"number","default":"inset","desc":"$L2a"},{"name":"targetOffset","type":"number | channel","default":"unset","desc":"$L2b"},{"name":"targetSide","type":"\"auto\" | \"top\" | \"right\" | \"bottom\" | \"left\"","default":"\"auto\"","desc":"$L2c"},{"name":"format","type":"string | fn","default":"String","desc":"$L2d"},{"name":"handles","type":"boolean | 'hit'","default":"true","desc":"$L2e"},{"name":"handleSize","type":"number","default":"5","desc":"Pixel radius of each endpoint grip."},{"name":"handleColor","type":"string","default":"theme","desc":"$L2f"},{"name":"table","type":"string","default":"the only links table","desc":"$L30"}]}]}],"\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36"]}],null,"$L37"]}],{},null,false]},null,false]},null,false]},null,false]},null,false],"$L38",false]],"m":"$undefined","G":["$39",[]],"s":false,"S":true}
+3a:I[65587,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","6724","static/chunks/app/marks/network/links/page-40cf5a3c541721fc.js"],""]
+3b:I[83119,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","6724","static/chunks/app/marks/network/links/page-40cf5a3c541721fc.js"],"CodeBlock"]
+3d:I[42155,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","6724","static/chunks/app/marks/network/links/page-40cf5a3c541721fc.js"],"Example"]
+43:I[30887,[],"OutletBoundary"]
+45:I[13766,[],"AsyncMetadataOutlet"]
+47:I[30887,[],"ViewportBoundary"]
+49:I[30887,[],"MetadataBoundary"]
+4a:"$Sreact.suspense"
+8:["$","code",null,{"className":"inline","children":"x"}]
+9:["$","code",null,{"className":"inline","children":"y"}]
+a:["$","code",null,{"className":"inline","children":"text"}]
+b:["$","code",null,{"className":"inline","children":"curve"}]
+c:["$","code",null,{"className":"inline","children":"arrow"}]
+d:["$","code",null,{"className":"inline","children":"sourceArrow"}]
+e:["$","code",null,{"className":"inline","children":"targetArrow"}]
+f:["$","code",null,{"className":"inline","children":"arrowSize"}]
+10:["$","code",null,{"className":"inline","children":"stroke"}]
+11:["$","code",null,{"className":"inline","children":"strokeWidth"}]
+12:["$","code",null,{"className":"inline","children":"strokeDash"}]
+13:["$","code",null,{"className":"inline","children":"opacity"}]
+14:["$","code",null,{"className":"inline","children":"sourceSide"}]
+15:["$","code",null,{"className":"inline","children":"targetSide"}]
+16:["$","code",null,{"className":"inline","children":"sourceOffset"}]
+17:["$","code",null,{"className":"inline","children":"targetOffset"}]
+18:["$","code",null,{"className":"inline","children":"field"}]
+19:["The connector’s shape. ",["$","code",null,{"className":"inline","children":"step"}]," and its two variants are right-angled elbows drawn between node centres; ",["$","code",null,{"className":"inline","children":"orthogonal"}],"is the flowchart elbow, docked to each node’s box edge."," ",["$","code",null,{"className":"inline","children":"arc"}]," is a quadratic bow and"," ",["$","code",null,{"className":"inline","children":"bezier"}]," a cubic with square tangents. A link whose source and target are the same node draws a loop whatever you set here."]
+1a:["How far a link bows, as a fraction of its length."," ",["$","code",null,{"className":"inline","children":"\"auto\""}]," reads it off the data: links sharing a pair of nodes fan apart, and a pair joined by one link stays straight. A number bows every link by that amount."]
+1b:["The gap between adjacent links of one pair under"," ",["$","code",null,{"className":"inline","children":"curvature: \"auto\""}],"."]
+1c:["Which ends carry a marker. ",["$","code",null,{"className":"inline","children":"\"auto\""}]," draws one at the target end when the links table declares"," ",["$","code",null,{"className":"inline","children":"directed: true"}],", and none otherwise."," ",["$","code",null,{"className":"inline","children":"true"}]," and ",["$","code",null,{"className":"inline","children":"false"}]," ","are accepted for ",["$","code",null,{"className":"inline","children":"\"target\""}]," and"," ",["$","code",null,{"className":"inline","children":"\"none\""}],"."]
+1d:["The marker an end draws, where ",["$","code",null,{"className":"inline","children":"arrow"}]," puts one. Reads per row; as a channel, from a categorical column whose values are marker names. An unknown name logs a warning and draws a triangle. See"," ",["$","a",null,{"href":"#markers","children":"Arrowheads and markers"}],"."]
+1e:"A marker’s size in px: a triangle’s length and width. Every marker is drawn on it. Reads per row. The line stops where a solid marker begins, so the tip touches the node’s outline."
+1f:"How far a self-loop reaches out from its node, in px. More loops on one node take other edges, then nest."
+20:["The connection buffer: how far from a node’s outline a link stops, in px, along the link’s own direction there."," ",["$","code",null,{"className":"inline","children":"sourceInset"}]," and"," ",["$","code",null,{"className":"inline","children":"targetInset"}]," set each end separately. An end at a port touches the port. With no node mark, it is measured from the node’s position."]
+21:["Rounds the turns of a ",["$","code",null,{"className":"inline","children":"\"orthogonal\""}]," connector, in px. ",["$","code",null,{"className":"inline","children":"0"}]," draws square corners."]
+22:["Which side the connector leaves the source node by."," ",["$","code",null,{"className":"inline","children":"\"auto\""}]," (the default) leaves it unpinned: it meets the facing port, or a node without ports as"," ",["$","code",null,{"className":"inline","children":"dock"}]," says. A named side pins it there."," ",["$","code",null,{"className":"inline","children":"targetSide"}]," does the same for the other end. Both read per row like ",["$","code",null,{"className":"inline","children":"curve"}],". As a channel with a"," ",["$","code",null,{"className":"inline","children":"field"}],", the column is also what"," ",["$","code",null,{"className":"inline","children":"connect"}]," and ",["$","code",null,{"className":"inline","children":"rewire"}]," ","write."]
+23:["Where along its side the source end sits, as a fraction of the side from its middle, ",["$","code",null,{"className":"inline","children":"-0.5"}]," to ",["$","code",null,{"className":"inline","children":"0.5"}]," ","(the corners); the node’s outline stops it at its edge. Positive runs clockwise around the box. Unset, ends sharing a side spread"," ",["$","code",null,{"className":"inline","children":"gap"}]," px apart."," ",["$","code",null,{"className":"inline","children":"targetOffset"}]," does the same for the other end. Both read per row like a side, and neither writes to the dataset."]
+24:["How an unpinned end meets a node without ports."," ",["$","code",null,{"className":"inline","children":"\"side\""}],": on the side facing the other node."," ",["$","code",null,{"className":"inline","children":"\"slide\""}],": on the outline, where the line toward the other end leaves it. ",["$","code",null,{"className":"inline","children":"\"auto\""}]," is"," ",["$","code",null,{"className":"inline","children":"\"side\""}]," for ",["$","code",null,{"className":"inline","children":"\"orthogonal\""}]," ","and ",["$","code",null,{"className":"inline","children":"\"slide\""}]," for the other curves. Reads per row like ",["$","code",null,{"className":"inline","children":"curve"}],"; see"," ",["$","a",null,{"href":"/marks/network/ports#routing","children":"Where a link meets a node"}],"."]
+25:["The space kept between links, in px. Ends sharing a side of a node spread this far apart, ordered so they don’t cross by the node, and parallel legs of"," ",["$","code",null,{"className":"inline","children":"\"orthogonal\""}]," links run this far apart."," ",["$","code",null,{"className":"inline","children":"0"}]," puts them on one line."]
+26:["A plate behind ",["$","code",null,{"className":"inline","children":"channels.text"}],", so a label sitting on its own connector stays readable."," ",["$","code",null,{"className":"inline","children":"true"}]," uses the theme’s backdrop, which reads as a gap in the line; a colour string sets it outright;"," ",["$","code",null,{"className":"inline","children":"false"}]," draws the text alone."]
+27:"The plate’s fill opacity — lower it to let the connector show through."
+28:"Space between the label and the plate’s edge, in px."
+29:"The plate’s corner radius, in px."
+2a:["Override ",["$","code",null,{"className":"inline","children":"inset"}]," for one end only."]
+2b:["Where along its side the target end sits; see ",["$","code",null,{"className":"inline","children":"sourceOffset"}],"."]
+2c:["Which side the connector enters the target node by; see ",["$","code",null,{"className":"inline","children":"sourceSide"}],"."]
+2d:["Display formatter for ",["$","code",null,{"className":"inline","children":"channels.text"}],": a d3-format string, or ",["$","code",null,{"className":"inline","children":["(v) =",">"," string"]}],". It formats the label; the column keeps its value."]
+2e:["Endpoint grips, drawn where a channel carries an edit. ",["$","code",null,{"className":"inline","children":"'hit'"}]," keeps the grip grabbable and invisible."]
+2f:["Grip fill. Defaults to the theme’s ",["$","code",null,{"className":"inline","children":"handle"}]," colour."]
+30:["Which links table to draw, by name. A dataset with one needs no"," ",["$","code",null,{"className":"inline","children":"table"}],", whatever you called it. With several, a nesting table among them, a ",["$","code",null,{"className":"inline","children":"link"}]," that names none warns and draws nothing."]
+31:["$","section",null,{"id":"curves","children":[["$","h2",null,{"className":"section","children":"Connector styles"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"curve"}]," sets a link's shape:"],"className":"intro"}],["$","div",".1",{"className":"api-table-wrap","children":["$","table",null,{"className":"api-table","children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":["$","code",null,{"children":"curve"}]}],["$","th",null,{"children":"shape"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"\"line\""}]}],["$","td",null,{"children":"straight segment (the default)"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"\"step\""}]}],["$","td",null,{"children":"right-angled elbow, turning midway"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":[["$","code",null,{"children":"\"stepBefore\""}]," / ",["$","code",null,{"children":"\"stepAfter\""}]]}],["$","td",null,{"children":"elbow turning at the source / at the target"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"\"orthogonal\""}]}],["$","td",null,{"children":"elbow that leaves each node square out of one of its edges"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"\"arc\""}]}],["$","td",null,{"children":"quadratic bow to one side"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"\"bezier\""}]}],["$","td",null,{"children":"cubic with square tangents"}]]}]]}]]}]}],["$","p",".2",{"children":["The ",["$","code",null,{"className":"inline","children":"\"step\""}]," kinds turn on the straight line between two node positions. ",["$","code",null,{"className":"inline","children":"\"orthogonal\""}]," leaves and arrives perpendicular to an edge of the node's shape, and routes round the nodes in its way; see ",["$","$L3a",null,{"href":"/marks/network/ports#orthogonal","children":"Orthogonal routing"}],". ",["$","code",null,{"className":"inline","children":"cornerRadius"}]," rounds its turns (default ",["$","code",null,{"className":"inline","children":"8"}],"; ",["$","code",null,{"className":"inline","children":"0"}]," is square)."],"className":"intro"}],["$","p",".3",{"children":["Give ",["$","code",null,{"className":"inline","children":"curve"}]," a column to mix shapes in one mark:"],"className":"intro"}],["$","$L3b",".4",{"children":["$","code",null,{"className":"language-js","children":"link({ channels: { curve: { field: \"kind\" } } })\n"}]}],["$","p",".5",{"children":["Any column works, or ",["$","code",null,{"className":"inline","children":"{ fn: d => … }"}]," to map one. ",["$","code",null,{"className":"inline","children":"arrow"}]," reads a column the same way, so one field can drive both shape and arrowheads. Each marker sits on its end along the line's own direction there, on every curve."],"className":"intro"}],["$","p",".6",{"children":[["$","code",null,{"className":"inline","children":"curvature"}]," sets how far a link bows. The default, ",["$","code",null,{"className":"inline","children":"\"auto\""}],", fans out links that share a pair of nodes and keeps a lone link straight. On a directed network every link bows to the same side of its direction, so ",["$","code",null,{"className":"inline","children":"a → b"}]," and ",["$","code",null,{"className":"inline","children":"b → a"}]," separate. Pass a number to bow every link equally, and ",["$","code",null,{"className":"inline","children":"spread"}]," to change the gap ",["$","code",null,{"className":"inline","children":"\"auto\""}]," leaves between siblings."],"className":"intro"}],["$","p",".7",{"children":["Under ",["$","code",null,{"className":"inline","children":"\"auto\""}],", a lone ",["$","code",null,{"className":"inline","children":"\"arc\""}]," draws straight. A ",["$","code",null,{"className":"inline","children":"\"line\""}]," with curvature draws as an arc, so links sharing a pair fan apart on a plain ",["$","code",null,{"className":"inline","children":"link()"}],"."],"className":"intro"}],["$","p",".8",{"children":["A link whose source and target are the same node draws a loop; see ",["$","$L3a",null,{"href":"/marks/network/types#multi","children":"Parallel links and loops"}],"."],"className":"intro"}],["$","p",".9",{"children":["A ",["$","code",null,{"className":"inline","children":"click"}]," edit such as ",["$","code",null,{"className":"inline","children":"reverse"}]," or ",["$","code",null,{"className":"inline","children":"remove"}]," responds anywhere along the line."],"className":"intro"}]],"$L3c"]}]
+3e:T6a4,// Every marker name, one link each: six arrowheads, then the crow's foot ends.
+const names = [
+  "triangle", "open", "dot", "circle", "diamond", "bar",
+  "one", "onlyOne", "zeroOrOne", "many", "oneOrMany", "zeroOrMany",
+];
+
+const chart = Elicit({
+  width: 520, height: 280,
+  margins: { top: 20, right: 20, bottom: 20, left: 20 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+      },
+      links: {
+        fields: {
+          source: { type: "source" },
+          target: { type: "target" },
+          end: { type: "categorical", domain: names },
+        },
+      },
+    },
+  },
+  // Two columns of six. Each link runs left to right into a small block.
+  data: {
+    nodes: names.flatMap((name, i) => {
+      const x = i < 6 ? 0 : 56;
+      const y = 95 - (i % 6) * 18;
+      return [
+        { id: name + ".from", x: x + 2, y },
+        { id: name, x: x + 40, y },
+      ];
+    }),
+    links: names.map((name) => ({ source: name + ".from", target: name, end: name })),
+  },
+  marks: [
+    link({
+      arrow: "target",
+      arrowSize: 10,
+      strokeWidth: 1.5,
+      fontSize: 11,
+      channels: {
+        targetArrow: { field: "end" },
+        text: { field: "end" },
+      },
+    }),
+    rect({
+      fill: "#E2E8F0",
+      stroke: "#64748B",
+      cornerRadius: 2,
+      channels: {
+        x: { field: "x", edit: move({ channels: ["x", "y"] }) },
+        y: { field: "y" },
+        width: { value: 10 },
+        height: { value: 26 },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+32:["$","section",null,{"id":"markers","children":[["$","h2",null,{"className":"section","children":"Arrowheads and markers"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"arrow"}]," says which ends carry a marker: ",["$","code",null,{"className":"inline","children":"\"target\""}],", ",["$","code",null,{"className":"inline","children":"\"source\""}],", ",["$","code",null,{"className":"inline","children":"\"both\""}]," or ",["$","code",null,{"className":"inline","children":"\"none\""}],". ",["$","code",null,{"className":"inline","children":"\"auto\""}]," (the default) puts one at the target end when the links table is ",["$","code",null,{"className":"inline","children":"directed: true"}],"."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"sourceArrow"}]," and ",["$","code",null,{"className":"inline","children":"targetArrow"}]," name the marker each end draws (default ",["$","code",null,{"className":"inline","children":"\"triangle\""}],"):"],"className":"intro"}],["$","div",".2",{"className":"api-table-wrap","children":["$","table",null,{"className":"api-table","children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"name"}],["$","th",null,{"children":"marker"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"\"triangle\""}]}],["$","td",null,{"children":"a filled arrowhead"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"\"open\""}]}],["$","td",null,{"children":"an open V"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":[["$","code",null,{"children":"\"dot\""}]," / ",["$","code",null,{"children":"\"circle\""}]]}],["$","td",null,{"children":"a filled / a hollow circle"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"\"diamond\""}]}],["$","td",null,{"children":"a filled diamond"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"children":"\"bar\""}]}],["$","td",null,{"children":"a bar across the line, against the node"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":[["$","code",null,{"children":"\"one\""}]," / ",["$","code",null,{"children":"\"onlyOne\""}]," / ",["$","code",null,{"children":"\"zeroOrOne\""}]]}],["$","td",null,{"children":"crow’s foot ends: one bar, two bars, a ring and a bar"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":[["$","code",null,{"children":"\"many\""}]," / ",["$","code",null,{"children":"\"oneOrMany\""}]," / ",["$","code",null,{"children":"\"zeroOrMany\""}]]}],["$","td",null,{"children":"crow’s foot ends: a foot, a bar and a foot, a ring and a foot"}]]}]]}]]}]}],["$","p",".3",{"children":"A crow’s foot reads from the node out: the symbol against the node is the most rows (a bar is one, a foot is many), the one further out the fewest (a ring is zero, a bar is one).","className":"intro"}],["$","p",".4",{"children":["Both read per row, like ",["$","code",null,{"className":"inline","children":"curve"}],". To read them from the data, give the links table a categorical column whose domain is marker names, and name it on the channel with no scale:"],"className":"intro"}],["$","$L3b",".5",{"children":["$","code",null,{"className":"language-js","children":"links: { fields: { source: { type: \"source\" }, target: { type: \"target\" },\n  end: { type: \"categorical\", domain: [\"one\", \"many\"] } } }\n\nlink({ arrow: \"target\", channels: { targetArrow: { field: \"end\" } } })\n"}]}],["$","p",".6",{"children":["An unknown name logs a warning and draws a triangle. ",["$","code",null,{"className":"inline","children":"arrowSize"}]," sets the marker’s size in px (default ",["$","code",null,{"className":"inline","children":"8"}],"), and reads per row too. Every marker is drawn on that one size, so a triangle and a crow’s foot match. The line stops where a solid marker begins and runs on under a crow’s foot, and the marker’s tip touches the node’s outline."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L3d",".7",{"code":"$3e","title":"Markers","blurb":"One link() mark, an end column driving targetArrow, at arrowSize: 10.","try":"$L3f"}]]}]]}]
+40:T64d,const chart = Elicit({
+  width: 460, height: 290,
+  margins: { top: 24, right: 24, bottom: 24, left: 24 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      people: {
+        role: "nodes",
+        fields: {
+          id: { type: "categorical", key: true, open: true },
+          name: { type: "categorical", open: true },
+          x: { type: "quantitative", domain: [0, 100] },
+          y: { type: "quantitative", domain: [0, 100] },
+        },
+      },
+      ties: {
+        role: "links",
+        fields: {
+          source: { type: "source" },
+          target: { type: "target" },
+          note: { type: "categorical", open: true },
+          trust: { type: "quantitative", domain: [0, 1] },
+        },
+      },
+    },
+  },
+  data: {
+    people: [
+      { id: "a", name: "Ana", x: 18, y: 70 },
+      { id: "b", name: "Ben", x: 80, y: 72 },
+      { id: "c", name: "Cleo", x: 50, y: 20 },
+    ],
+    ties: [
+      { source: "a", target: "b", note: "worked together", trust: 0.9 },
+      { source: "b", target: "c", note: "met once", trust: 0.25 },
+    ],
+  },
+  marks: [
+    link({
+      inset: 3,
+      fontSize: 11,
+      channels: {
+        strokeWidth: { field: "trust", scale: { range: [1, 6] } },
+        stroke: { field: "trust", scale: { scheme: "ddramp" } },
+        text: { field: "note" },
+      },
+      edits: [editText()],
+    }),
+    node({
+      size: 10,
+      fill: "#20555A",
+      channels: {
+        x: { field: "x", edit: move({ channels: ["x", "y"] }) },
+        y: { field: "y" },
+        text: { field: "name" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+33:["$","section",null,{"id":"attributes","children":[["$","h2",null,{"className":"section","children":"Link attributes"}],[["$","p",".0",{"children":["A link row is a row like any other. Give the links table columns, then encode them on ",["$","code",null,{"className":"inline","children":"link()"}],"'s style channels or edit them with ",["$","code",null,{"className":"inline","children":"set"}],", ",["$","code",null,{"className":"inline","children":"cycle"}]," and ",["$","code",null,{"className":"inline","children":"editText"}],"."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"stroke"}]," and ",["$","code",null,{"className":"inline","children":"strokeWidth"}]," paint the connector and its markers. ",["$","code",null,{"className":"inline","children":"strokeDash"}]," dashes the connector: a dash string such as ",["$","code",null,{"className":"inline","children":"\"4 2\""}],", or a categorical column, which takes a dash pattern per value. ",["$","code",null,{"className":"inline","children":"opacity"}]," fades the whole link. Each takes a constant, a column or a ",["$","code",null,{"className":"inline","children":"{ fn }"}],", as on any mark:"],"className":"intro"}],["$","$L3b",".2",{"children":["$","code",null,{"className":"language-js","children":"link({\n  channels: {\n    strokeWidth: { field: \"trust\", scale: { range: [1, 6] } },\n    strokeDash: { field: \"kind\" },\n  },\n})\n"}]}]],["$","div",null,{"className":"grid","children":[["$","$L3d",".3",{"code":"$40","title":"Link attributes","blurb":"A link's own columns drive its width, its colour and its label.","try":[["$","b",null,{"children":"Double-click"}]," a connector to retype its label. ",["$","b",null,{"children":"Drag"}]," a name to move it — the connectors and their labels follow."]}]]}]]}]
+34:["$","section",null,{"id":"labels","children":[["$","h2",null,{"className":"section","children":"Labels"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"channels.text"}]," draws a label on the connector. ",["$","code",null,{"className":"inline","children":"fill"}]," paints it (default: the theme's ink), and ",["$","code",null,{"className":"inline","children":"format"}]," formats it for display while the column keeps its value. The label takes ",["$","code",null,{"className":"inline","children":"editText()"}]," as a ",["$","code",null,{"className":"inline","children":"text"}]," mark does: double-click anywhere along the connector to open the editor, as in ",["$","a",null,{"href":"#attributes","children":"Link attributes"}]," above."],"className":"intro"}],["$","p",".1",{"children":"A label sits on its connector’s longest straight stretch, a level one first, since it reads along it. It keeps clear of nodes, markers, other labels and the other links’ lines, sliding along its connector to find room. Along its own line it keeps a few px more from a marker, so a plate never touches a crow’s foot. Where there is none, it sits at the connector’s middle.","className":"intro"}],["$","p",".2",{"children":["A plate behind the label masks the line, so the label reads as a gap in it. ",["$","code",null,{"className":"inline","children":"labelBackground"}]," sets it: ",["$","code",null,{"className":"inline","children":"true"}]," (the default) uses the theme's backdrop, a colour string any other plate, and ",["$","code",null,{"className":"inline","children":"false"}]," draws the text alone. On a theme with a transparent backdrop, ",["$","code",null,{"className":"inline","children":"true"}]," uses the theme's ",["$","code",null,{"className":"inline","children":"handleStroke"}],", the colour it sets for the page behind a handle. A hollow marker, such as ",["$","code",null,{"className":"inline","children":"circle"}]," or the ring of ",["$","code",null,{"className":"inline","children":"zeroOrMany"}],", is filled with the same colour:"],"className":"intro"}],["$","$L3b",".3",{"children":["$","code",null,{"className":"language-js","children":"link({ labelBackground: \"#EDE9FE\", labelRadius: 8, channels: { text: { field: \"note\" } } })\n"}]}],["$","p",".4",{"children":[["$","code",null,{"className":"inline","children":"labelOpacity"}]," (default ",["$","code",null,{"className":"inline","children":"0.9"}],") sets how much of the connector shows through. ",["$","code",null,{"className":"inline","children":"labelPadding"}]," and ",["$","code",null,{"className":"inline","children":"labelRadius"}]," size the plate."],"className":"intro"}]],null]}]
+41:T65a,const chart = Elicit({
+  width: 460, height: 300,
+  margins: { top: 20, right: 20, bottom: 20, left: 20 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      steps: {
+        role: "nodes",
+        fields: {
+          id: { type: "categorical", key: true, open: true },
+          x: { type: "quantitative", domain: [0, 100] },
+          y: { type: "quantitative", domain: [0, 100] },
+        },
+      },
+      flows: {
+        role: "links",
+        directed: true,
+        fields: { source: { type: "source" }, target: { type: "target" } },
+      },
+    },
+  },
+  data: {
+    steps: [
+      { id: "Plan", x: 18, y: 50 },
+      { id: "Build", x: 78, y: 86 },
+      { id: "Test", x: 78, y: 50 },
+      { id: "Ship", x: 78, y: 14 },
+    ],
+    flows: [
+      { source: "Plan", target: "Build" },
+      { source: "Plan", target: "Test" },
+      { source: "Plan", target: "Ship" },
+      { source: "Build", target: "Test" },
+    ],
+  },
+  marks: [
+    link({
+      motion: true,
+      curve: "bezier",
+      // Each end sits on the side that faces the other node.
+      dock: "side",
+      // Ends sharing a side sit 14px apart.
+      gap: 14,
+      // Stop 3px short of the outline.
+      inset: 3,
+      stroke: "#7A8B99",
+      strokeWidth: 1.5,
+    }),
+    sticker({
+      fill: "#EDF7F8",
+      stroke: "#37919B",
+      cornerRadius: 6,
+      channels: {
+        x: { field: "x", edit: move({ channels: ["x", "y"], mode: "relative" }) },
+        y: { field: "y" },
+        width: { value: 84 },
+        height: { value: 40 },
+        text: { field: "id" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+35:["$","section",null,{"id":"ends","children":[["$","h2",null,{"className":"section","children":"Where a link meets its node"}],[["$","p",".0",{"children":["A link meets the outline its node mark draws, and a marker’s tip touches it. ",["$","code",null,{"className":"inline","children":"inset"}]," stops the link short of the outline, in px (default ",["$","code",null,{"className":"inline","children":"0"}],"); ",["$","code",null,{"className":"inline","children":"sourceInset"}]," and ",["$","code",null,{"className":"inline","children":"targetInset"}]," set each end."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"dock"}]," sets where an end sits on a node without ports: ",["$","code",null,{"className":"inline","children":"\"slide\""}]," where the line toward the other end leaves the outline, ",["$","code",null,{"className":"inline","children":"\"side\""}]," on the side that faces the other node. The default, ",["$","code",null,{"className":"inline","children":"\"auto\""}],", is ",["$","code",null,{"className":"inline","children":"\"side\""}]," for an ",["$","code",null,{"className":"inline","children":"\"orthogonal\""}]," curve and ",["$","code",null,{"className":"inline","children":"\"slide\""}]," for every other. Ends sharing a side spread ",["$","code",null,{"className":"inline","children":"gap"}]," px apart (default ",["$","code",null,{"className":"inline","children":"10"}],"), ordered so they don’t cross by the node."],"className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"sourceSide"}]," and ",["$","code",null,{"className":"inline","children":"targetSide"}]," pin an end to ",["$","code",null,{"className":"inline","children":"\"top\""}],", ",["$","code",null,{"className":"inline","children":"\"right\""}],", ",["$","code",null,{"className":"inline","children":"\"bottom\""}]," or ",["$","code",null,{"className":"inline","children":"\"left\""}],", and ",["$","code",null,{"className":"inline","children":"sourceOffset"}]," and ",["$","code",null,{"className":"inline","children":"targetOffset"}]," place it along that side. Ports, recording sides in the data and placing ends by hand are on ",["$","$L3a",null,{"href":"/marks/network/ports#routing","children":"Ports and routing"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L3d",".3",{"code":"$41","title":"Ends on the facing side","blurb":"Stickers, and bezier links with dock: \"side\" and gap: 14.","try":"$L42"}]]}]]}]
+36:["$","section",null,{"id":"motion","children":[["$","h2",null,{"className":"section","children":"Motion"}],[["$","p",".0",{"children":["With ",["$","code",null,{"className":"inline","children":"motion: true"}]," on the link, a link that changes shape eases into the new one in about 140 ms, its markers and label carried with it: a new ",["$","code",null,{"className":"inline","children":"curve"}],", an end moving to another side, an orthogonal route gaining or losing a turn. The node in your hand and the end you drag follow the pointer at once; only the change of shape eases. The examples in ",["$","a",null,{"href":"#curves","children":"Connector styles"}]," and ",["$","a",null,{"href":"#ends","children":"Where a link meets its node"}]," set it: click a connector in the first to watch one change."],"className":"intro"}]],null]}]
+37:["$","$L43",null,{"children":["$L44",["$","$L45",null,{"promise":"$@46"}]]}]
+38:["$","$1","h",{"children":[null,[["$","$L47",null,{"children":"$L48"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L49",null,{"children":["$","div",null,{"hidden":true,"children":["$","$4a",null,{"fallback":null,"children":"$L4b"}]}]}]]}]
+4c:T732,const chart = Elicit({
+  width: 460, height: 330,
+  margins: { top: 18, right: 34, bottom: 18, left: 34 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+      },
+      links: {
+        source: { type: "source" },
+        target: { type: "target" },
+        kind: {
+          type: "categorical",
+          domain: ["line", "step", "stepBefore", "stepAfter", "orthogonal", "arc", "bezier"],
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "l1", x: 6, y: 92 }, { id: "r1", x: 94, y: 82 },
+      { id: "l2", x: 6, y: 73 }, { id: "r2", x: 94, y: 63 },
+      { id: "l3", x: 6, y: 54 }, { id: "r3", x: 94, y: 44 },
+      { id: "l4", x: 6, y: 35 }, { id: "r4", x: 94, y: 25 },
+      { id: "l5", x: 6, y: 16 }, { id: "r5", x: 94, y: 6 },
+    ],
+    links: [
+      { source: "l1", target: "r1", kind: "step" },
+      { source: "l2", target: "r2", kind: "stepBefore" },
+      { source: "l3", target: "r3", kind: "stepAfter" },
+      { source: "l4", target: "r4", kind: "arc" },
+      { source: "l5", target: "r5", kind: "bezier" },
+    ],
+  },
+  marks: [
+    link({
+      motion: true,
+      inset: 4,
+      stroke: "#50AEB7",
+      strokeWidth: 2,
+      // A fixed bow. These links share no pair of nodes, so "auto" would leave
+      // every one of them flat — including the arc, whose only parameter this is.
+      curvature: 0.1,
+      fontSize: 11,
+      channels: {
+        curve: { field: "kind" },
+        text: { field: "kind" },
+      },
+      edits: [cycle({ channels: ["curve"] })],
+    }),
+    point({ size: 4, fill: "#94A5B3", channels: { x: { field: "x" }, y: { field: "y" } } }),
+  ],
+});
+mount(chart.dom());
+3c:["$","div",null,{"className":"grid","children":[["$","$L3d",".a",{"code":"$4c","title":"Connector shapes","blurb":"One link() mark, a kind column driving curve, at a fixed curvature: 0.1.","try":[["$","b",null,{"children":"Click"}]," a connector to step it to the next shape in the"," ",["$","code",null,{"className":"inline","children":"kind"}]," domain. The label is the column, so it changes with it — and stepping one to ",["$","code",null,{"className":"inline","children":"line"}]," draws an arc, since this mark sets a curvature."]}]]}]
+3f:[["$","b",null,{"children":"Drag"}]," a block to turn a link: its marker turns with it."]
+42:[["$","b",null,{"children":"Drag"}]," ",["$","i",null,{"children":"Test"}]," above ",["$","i",null,{"children":"Plan"}],": its link moves from ",["$","i",null,{"children":"Plan"}],"’s right side to its top. ",["$","b",null,{"children":"Drag"}]," ",["$","i",null,{"children":"Build"}]," below ",["$","i",null,{"children":"Test"}]," and the ends on"," ",["$","i",null,{"children":"Plan"}],"’s right side spread to make room."]
+48:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+44:null
+46:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+4b:"$46:metadata"

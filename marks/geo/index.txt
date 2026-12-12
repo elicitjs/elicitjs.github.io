@@ -1,0 +1,393 @@
+1:"$Sreact.fragment"
+2:I[64997,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"ThemeProvider"]
+3:I[14757,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"TooltipProvider"]
+4:I[99630,[],""]
+5:I[1380,[],""]
+6:I[41316,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","5673","static/chunks/app/marks/geo/page-40cf5a3c541721fc.js"],"DocShell"]
+7:I[45871,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","5673","static/chunks/app/marks/geo/page-40cf5a3c541721fc.js"],"ApiReference"]
+13:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/627223e3347194f2.css","style"]
+0:{"P":null,"b":"pvt1IjrW0eTCyFN4-fwzv","p":"","c":["","marks","geo",""],"i":false,"f":[[["",{"children":["marks",{"children":["geo",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/627223e3347194f2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["geo",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Geo"}],"\n",["$","p",null,{"className":"lead","children":["Geo marks place rows by longitude and latitude through a chart-level ",["$","code",null,{"className":"inline","children":"projection"}],", instead of x/y scales. Frame any place by fitting GeoJSON or a lon/lat bounding box in ",["$","code",null,{"className":"inline","children":"projection.domain"}],", or by passing a live ",["$","code",null,{"className":"inline","children":"d3.geo*"}]," instance with your own ",["$","code",null,{"className":"inline","children":"center"}]," and ",["$","code",null,{"className":"inline","children":"scale"}],". ",["$","code",null,{"className":"inline","children":"geoBasemap({ geojson })"}]," draws vector maps and ",["$","code",null,{"className":"inline","children":"geoTile()"}]," lays Web Mercator raster tiles behind your marks."]}],"\n",["$","$L7",null,{"entries":[{"name":"projection (ElicitSpec)","json":["spec"],"summary":["Chart option. Accepts a named projection (fits the world), an options object fitted to a GeoJSON ",["$","code",null,{"className":"inline","children":"domain"}],", or a live ",["$","code",null,{"className":"inline","children":"d3.geo*"}]," instance (required when setting ",["$","code",null,{"className":"inline","children":"center"}]," / ",["$","code",null,{"className":"inline","children":"scale"}]," directly). It frames the first view; ",["$","a",null,{"href":"/marks/geo#zoom-pan","children":"zoom and pan"}]," move the view through the ",["$","code",null,{"className":"inline","children":"lon"}]," and ",["$","code",null,{"className":"inline","children":"lat"}]," domains. Auto axes default off when set."],"signatures":["projection: \"mercator\" | \"albers-usa\" | \"equal-earth\" | \"orthographic\" | …","projection: { type, domain?, rotate?, parallels?, clipAngle?, precision?, inset?, … }","projection: d3.geoMercator().center([lon, lat]).scale(s).translate([w / 2, h / 2])"],"options":[{"name":"type","type":"string | fn","default":"—","desc":"Named projection (e.g. \"mercator\", \"albers-usa\", \"equal-earth\", \"orthographic\", \"identity\") or a d3.geo* factory."},{"name":"domain","type":"GeoJSON","default":"{ type: \"Sphere\" }","desc":"$L8"},{"name":"inset / insetTop / …","type":"number","default":"0","desc":"Pixel padding inside the plot frame when fitting domain."},{"name":"rotate","type":"[λ, φ, γ?]","default":"—","desc":"Spherical rotation in degrees. Pass [-lon, -lat] to centre a globe or conic projection on [lon, lat]."},{"name":"parallels / clipAngle / precision","type":"d3-geo","default":"— / — / 0.15","desc":"Forwarded to the underlying d3-geo projection."}]},{"name":"geoBasemap({ geojson, … })","json":["plot.geoBasemap"],"summary":"$L9","signatures":["geoBasemap({ geojson, fill, stroke, strokeWidth, id }) → Mark"],"options":[{"name":"geojson","type":"GeoJSON","default":"—","desc":"FeatureCollection, Feature, or Geometry. Required for a visible basemap."},{"name":"fill / stroke / strokeWidth","type":"style","default":"'#e2e8f0' / theme.muted / 0.75","desc":"Chrome styling (also via channels)."}]},{"name":"geoTile({ url, … })","json":["plot.geoTile"],"summary":"$La","signatures":["geoTile() → Mark  // OSM standard + attribution","geoTile({ url, subdomains, tileSize, opacity, attribution, attributionSize, minZoom, maxZoom, zoomOffset, id }) → Mark"],"options":[{"name":"url","type":"string | fn","default":"OSM standard","desc":"$Lb"},{"name":"subdomains","type":"string[]","default":"[]","desc":"$Lc"},{"name":"opacity","type":"number","default":"1","desc":"Dim the imagery so overlaid data reads."},{"name":"attribution","type":"string | null","default":"\"© OpenStreetMap contributors\"","desc":"Drawn bottom-right. A licence condition of every tile service — only pass null if you render the credit yourself."},{"name":"attributionSize","type":"number","default":"9","desc":"Attribution font size in px."},{"name":"zoomOffset / minZoom / maxZoom","type":"number","default":"0 / 0 / 19","desc":"Nudge or clamp the chosen zoom level (picked from the fitted scale)."},{"name":"tileSize","type":"number","default":"256","desc":"Edge length of one tile in px. Set it for a server that serves retina tiles."}],"returns":"A mark emitting image nodes into the background layer, keyed by {z}/{x}/{y} so on-screen tiles survive a re-render without re-fetching."}]}],"\n","$Ld","\n","$Le","\n","$Lf","\n","$L10"]}],null,"$L11"]}],{},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+14:I[42155,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","5673","static/chunks/app/marks/geo/page-40cf5a3c541721fc.js"],"Example"]
+1d:I[30887,[],"OutletBoundary"]
+1f:I[13766,[],"AsyncMetadataOutlet"]
+21:I[30887,[],"ViewportBoundary"]
+23:I[30887,[],"MetadataBoundary"]
+24:"$Sreact.suspense"
+8:["GeoJSON FeatureCollection, Feature, or Geometry fitted into the plot frame. Pass"," ",["$","code",null,{"className":"inline","children":["{"," type: \"MultiPoint\", coordinates: [[w, s], [e, n]] ","}"]}]," ","to frame a lon/lat box with no polygon winding issues."]
+9:["Inert background map. Pass topology as a mark option — ",["$","code",null,{"className":"inline","children":"geojson"}]," — not as ",["$","code",null,{"className":"inline","children":"Elicit"}]," data. Load your own: ",["$","code",null,{"className":"inline","children":["const map = await fetch(\"…\").then(r =",">"," r.json())"]}]," then ",["$","code",null,{"className":"inline","children":["geoBasemap(","{"," geojson: map ","}",")"]}],". A FeatureCollection draws ",["$","b",null,{"children":"one path per feature"}]," so boundaries show."]
+a:["Raster basemap from a slippy-map tile server (OSM, CARTO, satellite, or your own). Requires ",["$","code",null,{"className":"inline","children":"projection: \"mercator\""}]," or a ",["$","code",null,{"className":"inline","children":"d3.geoMercator()"}]," instance: tiles are pre-rendered in Web Mercator, so other projections draw nothing and log a warning. Inert chrome, like ",["$","code",null,{"className":"inline","children":"geoBasemap"}]," — compose both to draw boundaries over imagery."]
+b:["Template ",["$","code",null,{"className":"inline","children":["{","s","}","/","{","z","}","/","{","x","}","/","{","y","}"]}],", or a function of the tile."]
+c:["Hosts to rotate ",["$","code",null,{"className":"inline","children":["{","s","}"]}]," across (e.g. a, b, c)."]
+15:T446,// Fit the map to any region by passing its southwest and northeast corners
+// as a GeoJSON MultiPoint — no GeoJSON polygon file or ring-winding needed.
+const londonBounds = {
+  type: "MultiPoint",
+  coordinates: [
+    [-0.22, 51.46], // [west, south]
+    [ 0.02, 51.56], // [east, north]
+  ],
+};
+
+const chart = Elicit({
+  width: 520, height: 360,
+  margins: { top: 0, right: 0, bottom: 0, left: 0 },
+  projection: { type: "mercator", domain: londonBounds },
+  data: [
+    { lon: -0.1276, lat: 51.5072, place: "Westminster" },
+    { lon: -0.0877, lat: 51.5136, place: "City of London" },
+    { lon: -0.0098, lat: 51.4826, place: "Greenwich" },
+  ],
+  schema: {
+    lon:   { type: "quantitative" },
+    lat:   { type: "quantitative" },
+    place: { type: "categorical" },
+  },
+  marks: [
+    geoTile(),
+    geoPoint({
+      size: 7, fill: "#EE7B5E", stroke: "#fff", strokeWidth: 2,
+      channels: {
+        lon: { field: "lon" },
+        lat: { field: "lat" },
+      },
+      edits: [edit.geo.move(), edit.geo.create({ defaults: { place: "new pin" } })],
+    }),
+  ],
+});
+mount(chart.dom());
+d:["$","section",null,{"id":"locations","children":[["$","h2",null,{"className":"section","children":"Framing a location"}],[["$","p",".0",{"children":["A bare projection name such as ",["$","code",null,{"className":"inline","children":"projection: \"mercator\""}]," fits the whole world. Point the map at a specific place in one of three ways:"],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Fit a GeoJSON object:"}]," ",["$","code",null,{"className":"inline","children":"projection: { type: \"mercator\", domain: geojson, inset: 6 }"}],". Any FeatureCollection, Feature, or Geometry fills the plot frame. Note that ",["$","code",null,{"className":"inline","children":"d3-geo"}]," treats clockwise exterior rings as the interior of a polygon (opposite to RFC 7946), so a reversed polygon zooms out to the globe and logs a warning."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Fit a lon/lat bounding box (no GeoJSON needed):"}]," pass a ",["$","code",null,{"className":"inline","children":"MultiPoint"}]," of the southwest and northeast corners as ",["$","code",null,{"className":"inline","children":"domain"}],": ",["$","code",null,{"className":"inline","children":"domain: { type: \"MultiPoint\", coordinates: [[west, south], [east, north]] }"}],". A ",["$","code",null,{"className":"inline","children":"MultiPoint"}]," has no ring winding, so it fits any rectangle reliably."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":["Centre on ",["$","code",null,{"className":"inline","children":"[lon, lat]"}]," and zoom level:"]}]," pass a live ",["$","code",null,{"className":"inline","children":"d3.geoMercator()"}]," instance directly as ",["$","code",null,{"className":"inline","children":"projection"}],". Options such as ",["$","code",null,{"className":"inline","children":"center"}]," and ",["$","code",null,{"className":"inline","children":"scale"}]," belong on a ",["$","code",null,{"className":"inline","children":"d3.geo*"}]," instance rather than the plain ",["$","code",null,{"className":"inline","children":"projection"}]," options object. For Web Mercator tiles, slippy-map zoom level ",["$","code",null,{"className":"inline","children":"z"}]," converts directly to scale with ",["$","code",null,{"className":"inline","children":"(256 * 2 ** z) / (2 * Math.PI)"}],", and ",["$","code",null,{"className":"inline","children":"translate([innerWidth / 2, innerHeight / 2])"}]," puts ",["$","code",null,{"className":"inline","children":"center"}]," in the middle of the plot."]}],"\n"]}],["$","p",".2",{"children":["For globe or regional projections such as ",["$","code",null,{"className":"inline","children":"\"orthographic\""}]," or ",["$","code",null,{"className":"inline","children":"\"conic-conformal\""}],", pass ",["$","code",null,{"className":"inline","children":"rotate: [-lon, -lat]"}]," in the ",["$","code",null,{"className":"inline","children":"projection"}]," options object to centre on ",["$","code",null,{"className":"inline","children":"[lon, lat]"}],"."],"className":"intro"}],["$","p",".3",{"children":[["$","code",null,{"className":"inline","children":"lon"}]," and ",["$","code",null,{"className":"inline","children":"lat"}]," are placed through the projection, so their ",["$","code",null,{"className":"inline","children":"schema"}]," entries only need ",["$","code",null,{"className":"inline","children":"{ type: \"quantitative\" }"}],". Declare a ",["$","code",null,{"className":"inline","children":"domain"}]," on either to bound where a pin can be dropped or dragged. With ",["$","a",null,{"href":"#zoom-pan","children":"zoom and pan"}],", the domains hold the window on show."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L14",".4",{"code":"$15","title":"Frame any region with a bounding box","blurb":"Pass two opposite corners as a GeoJSON MultiPoint in projection.domain. Swap the two pairs to move the map anywhere on Earth.","try":"$L16"}],"$L17"]}]]}]
+18:Td70,const W = 520, H = 360;
+const scaleForZoom = (z) => (256 * 2 ** z) / (2 * Math.PI);
+
+// The home view: Tokyo at slippy-map zoom 11. Zoom and pan never change it.
+const HOME_ZOOM = 11;
+const proj = d3.geoMercator()
+  .center([139.6917, 35.6895])
+  .scale(scaleForZoom(HOME_ZOOM))
+  .translate([W / 2, H / 2]);
+// Zoom levels are multiples of the home view: out to z2, in to z18.
+const [MIN, MAX] = [2 ** (2 - HOME_ZOOM), 2 ** (18 - HOME_ZOOM)];
+
+const chart = Elicit({
+  width: W, height: H,
+  margins: { top: 0, right: 0, bottom: 0, left: 0 },
+  projection: proj,
+  data: [
+    { lon: 139.7006, lat: 35.6896, place: "Shinjuku" },
+    { lon: 139.7671, lat: 35.6812, place: "Tokyo Station" },
+    { lon: 139.7454, lat: 35.6586, place: "Tokyo Tower" },
+  ],
+  schema: {
+    lon:   { type: "quantitative" },
+    lat:   { type: "quantitative" },
+    place: { type: "categorical" },
+  },
+  // The same view edits as any chart. Tiles load at the zoom level on show.
+  view: {
+    edits: [edit.view.zoom({ min: MIN, max: MAX }), edit.view.pan()],
+  },
+  marks: [
+    geoTile(),
+    // A drag on a pin still moves the pin; a drag on open map pans.
+    geoPoint({
+      size: 7, fill: "#EE7B5E", stroke: "#fff", strokeWidth: 2,
+      channels: {
+        lon: { field: "lon" },
+        lat: { field: "lat" },
+      },
+      edits: [
+        edit.geo.move(),
+        edit.geo.create({ defaults: { place: "new pin" } }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+
+// The window on show: the lon and lat domains, or the home view before any zoom.
+const edge = (x, y) => proj.invert([x, y]);
+const HOME = {
+  lon: [edge(0, H / 2)[0], edge(W, H / 2)[0]],
+  lat: [edge(W / 2, H)[1], edge(W / 2, 0)[1]],
+};
+const windowNow = () => {
+  const s = chart.getSchema();
+  return { lon: s.lon.domain || HOME.lon, lat: s.lat.domain || HOME.lat };
+};
+const levelNow = () => {
+  const [lo, hi] = windowNow().lon;
+  return (HOME.lon[1] - HOME.lon[0]) / (hi - lo);
+};
+
+// A button writes the same domains the wheel does.
+const zoomBy = (k) => {
+  const level = levelNow() * k;
+  if (level < MIN || level > MAX) return;
+  const win = windowNow();
+  for (const field of ["lon", "lat"]) {
+    const [lo, hi] = win[field];
+    const mid = (lo + hi) / 2;
+    const half = (hi - lo) / 2 / k;
+    chart.setDomain(field, [mid - half, mid + half]);
+  }
+};
+
+const controls = document.createElement("div");
+controls.style.cssText = "display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font:12px system-ui";
+const readout = document.createElement("span");
+readout.style.color = "#6F8294";
+
+const addButton = (label, onclick) => {
+  const b = document.createElement("button");
+  b.textContent = label;
+  b.onclick = onclick;
+  b.style.cssText = "padding:4px 10px;border:1px solid #BCC9D4;border-radius:6px;background:transparent;color:inherit;cursor:pointer";
+  controls.append(b);
+};
+addButton("Zoom in",  () => zoomBy(1.5));
+addButton("Zoom out", () => zoomBy(1 / 1.5));
+// null takes the written domain away: the map draws as the projection framed it.
+addButton("Reset",    () => { chart.setDomain("lon", null); chart.setDomain("lat", null); });
+controls.append(readout);
+mount(controls);
+
+const show = () => {
+  const { lon, lat } = windowNow();
+  const z = HOME_ZOOM + Math.log2(levelNow());
+  readout.textContent = `z${z.toFixed(1)} · [${((lon[0] + lon[1]) / 2).toFixed(3)}, ${((lat[0] + lat[1]) / 2).toFixed(3)}]`;
+};
+chart.on("change", show);
+show();
+e:["$","section",null,{"id":"zoom-pan","children":[["$","h2",null,{"className":"section","children":"Zooming and panning"}],[["$","p",".0",{"children":["A map zooms and pans with the same view edits as any chart: ",["$","code",null,{"className":"inline","children":"view: { edits: [edit.view.zoom(), edit.view.pan()] }"}],". The wheel zooms about the place under the pointer. A drag on open map pans; a drag on a pin, vertex or study box still edits that mark."],"className":"intro"}],["$","p",".1",{"children":["On a map the view edits write the ",["$","code",null,{"className":"inline","children":"lon"}]," and ",["$","code",null,{"className":"inline","children":"lat"}]," domains, and the projection moves to show that window. So a map view is undoable, and ",["$","code",null,{"className":"inline","children":"chart.setDomain(\"lon\", [west, east])"}]," with ",["$","code",null,{"className":"inline","children":"chart.setDomain(\"lat\", [south, north])"}]," sets it from a button. ",["$","code",null,{"className":"inline","children":"chart.setDomain(\"lon\", null)"}]," restores the declared domain, or the view the projection framed when none is declared. A zoom changes only the view: a pin can still be dragged anywhere in the declared ",["$","code",null,{"className":"inline","children":"lon"}]," and ",["$","code",null,{"className":"inline","children":"lat"}]," domains, or anywhere at all when none is declared."],"className":"intro"}],["$","ul",".2",{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Limits:"}]," ",["$","code",null,{"className":"inline","children":"min"}]," and ",["$","code",null,{"className":"inline","children":"max"}]," are zoom levels, as multiples of the view the projection frames. A declared ",["$","code",null,{"className":"inline","children":"lon"}]," or ",["$","code",null,{"className":"inline","children":"lat"}]," domain is the widest window the view reaches; ",["$","code",null,{"className":"inline","children":"limit: false"}]," lifts it."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Both axes:"}]," a projection places longitude and latitude together, so a map moves both. ",["$","code",null,{"className":"inline","children":"channels"}]," and ",["$","code",null,{"className":"inline","children":"minSpan"}]," have no effect."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Projections:"}]," the window is exact on a cylindrical projection such as ",["$","code",null,{"className":"inline","children":"\"mercator\""}]," or ",["$","code",null,{"className":"inline","children":"\"equirectangular\""}],". On a conic or azimuthal projection the view fits the window's bounding box, so it shows a little more at the corners."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Sizes:"}]," pins, strokes and labels keep their pixel size. ",["$","code",null,{"className":"inline","children":"edit.view.zoom({ mode: \"magnify\" })"}]," scales them with the map. ",["$","code",null,{"className":"inline","children":"geoTile()"}]," and ",["$","code",null,{"className":"inline","children":"geoBasemap()"}]," keep their stroke width in both modes."]}],"\n"]}],["$","p",".3",{"children":["Set ",["$","code",null,{"className":"inline","children":"margins: { top: 0, right: 0, bottom: 0, left: 0 }"}]," so tiles, vector outlines and marks clip to the frame. Raster tiles load at the zoom level on show."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L14",".4",{"code":"$18","title":"Zoom and pan an OpenStreetMap basemap","blurb":"edit.view.zoom({ min, max }) and edit.view.pan() in the view. The buttons write the same lon and lat domains with setDomain().","try":"$L19"}],"$L1a"]}]]}]
+f:["$","section",null,{"id":"basemap","children":[["$","h2",null,{"className":"section","children":"Providing basemap data"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"geoBasemap"}]," draws the map and cannot be edited. Pass it GeoJSON, and pass the same object as ",["$","code",null,{"className":"inline","children":"projection.domain"}]," so the map fills the frame. The examples below use Vancouver's 22 local areas (",["$","code",null,{"className":"inline","children":"vancouver"}]," in the docs scope); your app imports or fetches its own file."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L14",".1",{"code":"// docs inject `vancouver`; your app loads GeoJSON then passes it in:\n// const vancouver = await fetch(\"data/vancouver-neighborhoods.json\").then(r => r.json());\n\nconst chart = Elicit({\n  width: 520, height: 360,\n  margins: { top: 8, right: 8, bottom: 8, left: 8 },\n  projection: { type: \"mercator\", domain: vancouver, inset: 6 },\n  data: [],\n  schema: {},\n  marks: [\n    geoBasemap({\n      geojson: vancouver,\n      fill: \"#EDF7F8\",\n      stroke: \"#46596B\",\n      strokeWidth: 0.8,\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Vancouver local areas","blurb":"Pass any FeatureCollection: geoBasemap({ geojson }). Fit with projection.domain. In your app: const map = await fetch(\"…/my-map.geojson\").then(r => r.json())."}]]}]]}]
+1b:T5b7,const chart = Elicit({
+  width: 520, height: 360,
+  margins: { top: 8, right: 8, bottom: 8, left: 8 },
+  projection: { type: "mercator", domain: vancouver, inset: 6 },
+  data: [{ name: "study area", west: -123.140, south: 49.275, east: -123.100, north: 49.290 }],
+  schema: {
+    name:  { type: "categorical" },
+    west:  { type: "quantitative", domain: [-123.27, -123.02] },
+    south: { type: "quantitative", domain: [49.20, 49.32] },
+    east:  { type: "quantitative", domain: [-123.27, -123.02] },
+    north: { type: "quantitative", domain: [49.20, 49.32] },
+  },
+  marks: [
+    // A lighter, less busy basemap than OSM standard. Any {z}/{x}/{y} server works.
+    geoTile({
+      url: "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}.png",
+      subdomains: ["a", "b", "c"],
+      opacity: 0.85,
+      attribution: "© OpenStreetMap · © CARTO",
+    }),
+
+    // Vector boundaries on top of the imagery.
+    geoBasemap({ geojson: vancouver, fill: "none", stroke: "#20555A", strokeWidth: 0.8 }),
+
+    geoRect({
+      fill: "rgba(80, 174, 183, 0.18)", stroke: "#37919B", strokeWidth: 1.5,
+      channels: {
+        west:  { field: "west" },
+        south: { field: "south" },
+        east:  { field: "east" },
+        north: { field: "north" },
+      },
+      edits: [
+        edit.geo.brush({ edgeInset: 10 }),
+        edit.geo.createRect({ width: 0.024, height: 0.014, defaults: { name: "new area" } }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+10:["$","section",null,{"id":"tiles","children":[["$","h2",null,{"className":"section","children":"Real basemaps (OSM raster tiles)"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"geoTile()"}]," lays a raster basemap — a pyramid of 256px tiles from a tile server — behind your marks. Tiles are pre-rendered in Web Mercator, so it requires ",["$","code",null,{"className":"inline","children":"projection: \"mercator\""}]," or a ",["$","code",null,{"className":"inline","children":"d3.geoMercator()"}]," instance; other projections draw nothing and log a warning instead of a misaligned map. Lon/lat marks and ",["$","code",null,{"className":"inline","children":"edit.geo.*"}]," gestures work the same on top, because they use the same projection. Every tile service requires attribution as a licence condition, and ",["$","code",null,{"className":"inline","children":"geoTile()"}]," draws it by default. Public OSM tiles are rate-limited, so in production point ",["$","code",null,{"className":"inline","children":"url"}]," at your own server or a paid provider."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L14",".1",{"code":"const chart = Elicit({\n  width: 520, height: 360,\n  margins: { top: 0, right: 0, bottom: 0, left: 0 },\n  // No GeoJSON needed: fit the projection to a two-corner lon/lat box.\n  projection: {\n    type: \"mercator\",\n    domain: {\n      type: \"MultiPoint\",\n      coordinates: [\n        [-123.225, 49.198], // [west, south]\n        [-123.023, 49.297], // [east, north]\n      ],\n    },\n  },\n  data: [\n    { lon: -123.1207, lat: 49.2827, place: \"Downtown\" },\n    { lon: -123.1560, lat: 49.2680, place: \"Kitsilano\" },\n  ],\n  schema: {\n    lon:   { type: \"quantitative\" },\n    lat:   { type: \"quantitative\" },\n    place: { type: \"categorical\" },\n  },\n  marks: [\n    geoTile(),   // defaults to OSM standard + its attribution\n\n    geoPoint({\n      size: 7, fill: \"#EE7B5E\", stroke: \"#fff\", strokeWidth: 2,\n      channels: {\n        lon: { field: \"lon\" },\n        lat: { field: \"lat\" },\n      },\n      edits: [edit.geo.move(), edit.geo.create({ defaults: { place: \"new pin\" } })],\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Pins on OpenStreetMap","blurb":"geoTile() replaces geoBasemap, so no GeoJSON is needed. Fit the view with a two-corner MultiPoint in projection.domain.","try":[["$","b",null,{"children":"Click"}]," to drop a pin; ",["$","b",null,{"children":"drag"}]," it. Lon/lat come back as data."]}],["$","$L14",".2",{"code":"$1b","title":"Tiles under the neighbourhood outlines","blurb":"geoTile() lays the imagery, geoBasemap() draws the boundaries over it (fill \"none\"), and the elicited marks sit on top of both. Dim the tiles with opacity so your data stays readable.","try":"$L1c"}]]}]]}]
+11:["$","$L1d",null,{"children":["$L1e",["$","$L1f",null,{"promise":"$@20"}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L21",null,{"children":"$L22"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L23",null,{"children":["$","div",null,{"hidden":true,"children":["$","$24",null,{"fallback":null,"children":"$L25"}]}]}]]}]
+16:[["$","b",null,{"children":"Click"}]," the map to drop a pin; ",["$","b",null,{"children":"drag"}]," any pin to move it."]
+26:Tcaa,const W = 520, H = 360;
+
+// Web Mercator slippy-map zoom level z → d3.geoMercator scale.
+// Roughly: z = 4 continent, z = 11 city, z = 15 neighbourhood or campus.
+const scaleForZoom = (z) => (256 * 2 ** z) / (2 * Math.PI);
+
+const PLACES = {
+  Tokyo:     { center: [139.6917, 35.6895], zoom: 11, pins: [{ lon: 139.7006, lat: 35.6896, place: "Shinjuku" }, { lon: 139.7671, lat: 35.6812, place: "Tokyo Station" }] },
+  London:    { center: [-0.1276, 51.5072],  zoom: 11, pins: [{ lon: -0.1276, lat: 51.5072, place: "Westminster" }, { lon: -0.0759, lat: 51.5055, place: "Tower Bridge" }] },
+  "New York":{ center: [-73.9857, 40.7484], zoom: 11, pins: [{ lon: -73.9857, lat: 40.7484, place: "Midtown" }, { lon: -73.9654, lat: 40.7829, place: "Central Park" }] },
+  Vancouver: { center: [-123.1207, 49.268], zoom: 12, pins: [{ lon: -123.1207, lat: 49.2827, place: "Downtown" }, { lon: -123.1560, lat: 49.2680, place: "Kitsilano" }] },
+};
+
+// A projection centred on [lon, lat] at slippy-map zoom z.
+const projectionAt = (center, zoom) => d3.geoMercator()
+  .center(center)
+  .scale(scaleForZoom(zoom))
+  .translate([W / 2, H / 2]);
+
+// Pass a live d3.geoMercator() instance to frame the first view.
+const proj = projectionAt(PLACES.Tokyo.center, PLACES.Tokyo.zoom);
+
+const chart = Elicit({
+  width: W, height: H,
+  margins: { top: 0, right: 0, bottom: 0, left: 0 },
+  projection: proj,
+  data: PLACES.Tokyo.pins,
+  schema: {
+    lon:   { type: "quantitative" },
+    lat:   { type: "quantitative" },
+    place: { type: "categorical" },
+  },
+  marks: [
+    geoTile(),
+    geoPoint({
+      size: 7, fill: "#EE7B5E", stroke: "#fff", strokeWidth: 2,
+      channels: {
+        lon: { field: "lon" },
+        lat: { field: "lat" },
+      },
+      edits: [edit.geo.move(), edit.geo.create({ defaults: { place: "new pin" } })],
+    }),
+  ],
+});
+mount(chart.dom());
+
+const controls = document.createElement("div");
+controls.style.cssText = "display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font:12px system-ui";
+const readout = document.createElement("span");
+readout.style.color = "#6F8294";
+
+// The lon and lat window a centre and a zoom level show.
+const windowAt = (center, zoom) => {
+  const p = projectionAt(center, zoom);
+  return {
+    lon: [p.invert([0, H / 2])[0], p.invert([W, H / 2])[0]],
+    lat: [p.invert([W / 2, H])[1], p.invert([W / 2, 0])[1]],
+  };
+};
+
+// The lon and lat domains are the map's view, so setDomain() moves it.
+const goTo = (name) => {
+  const { center, zoom, pins } = PLACES[name];
+  const { lon, lat } = windowAt(center, zoom);
+  chart.setDomain("lon", lon);
+  chart.setDomain("lat", lat);
+  chart.setData(pins);
+  readout.textContent = `${name} · [${center[0].toFixed(2)}, ${center[1].toFixed(2)}] · z${zoom}`;
+};
+
+for (const name of Object.keys(PLACES)) {
+  const b = document.createElement("button");
+  b.textContent = name;
+  b.onclick = () => goTo(name);
+  b.style.cssText = "padding:4px 10px;border:1px solid #BCC9D4;border-radius:6px;background:transparent;color:inherit;cursor:pointer";
+  controls.append(b);
+}
+controls.append(readout);
+mount(controls);
+readout.textContent = `Tokyo · [${PLACES.Tokyo.center[0].toFixed(2)}, ${PLACES.Tokyo.center[1].toFixed(2)}] · z${PLACES.Tokyo.zoom}`;
+17:["$","$L14",".5",{"code":"$26","title":"Centre on coordinates and switch locations","blurb":"A live d3.geoMercator() with .center([lon, lat]), .scale(scaleForZoom(z)) and .translate([W / 2, H / 2]) frames the first view. A button writes the lon and lat domains with setDomain() to jump to a new city.","try":"$L27"}]
+19:[["$","b",null,{"children":"Scroll"}]," to zoom · ",["$","b",null,{"children":"drag"}]," open map to pan · ",["$","b",null,{"children":"drag"}]," a pin to move it · ",["$","b",null,{"children":"click"}]," open map to add a pin."]
+28:Tc4a,const W = 520, H = 360, PAD = 12;
+
+// The home view: a projection fitted to the GeoJSON. Zoom and pan never change it.
+const proj = d3.geoMercator().fitExtent([[PAD, PAD], [W - PAD, H - PAD]], vancouver);
+const [MIN, MAX] = [0.6, 12];
+
+const chart = Elicit({
+  width: W, height: H,
+  margins: { top: 0, right: 0, bottom: 0, left: 0 },
+  projection: proj,
+  data: [
+    { lon: -123.1207, lat: 49.2827, place: "Downtown" },
+    { lon: -123.1560, lat: 49.2680, place: "Kitsilano" },
+    { lon: -123.1000, lat: 49.2630, place: "Mount Pleasant" },
+  ],
+  schema: {
+    lon:   { type: "quantitative" },
+    lat:   { type: "quantitative" },
+    place: { type: "categorical" },
+  },
+  // The same view edits as any chart. On a map they write the lon and lat
+  // domains, and the projection moves to show that window.
+  view: {
+    edits: [edit.view.zoom({ min: MIN, max: MAX }), edit.view.pan()],
+  },
+  marks: [
+    geoBasemap({ geojson: vancouver, fill: "#EDF7F8", stroke: "#46596B", strokeWidth: 0.8 }),
+    geoPoint({
+      size: 7, fill: "#50AEB7", stroke: "#fff", strokeWidth: 1.5,
+      channels: {
+        lon: { field: "lon" },
+        lat: { field: "lat" },
+      },
+      edits: [
+        edit.geo.move(),
+        edit.geo.create({ defaults: { place: "new pin" } }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+
+// The window on show: the lon and lat domains, or the home view before any zoom.
+const edge = (x, y) => proj.invert([x, y]);
+const HOME = {
+  lon: [edge(0, H / 2)[0], edge(W, H / 2)[0]],
+  lat: [edge(W / 2, H)[1], edge(W / 2, 0)[1]],
+};
+const windowNow = () => {
+  const s = chart.getSchema();
+  return { lon: s.lon.domain || HOME.lon, lat: s.lat.domain || HOME.lat };
+};
+const levelNow = () => {
+  const [lo, hi] = windowNow().lon;
+  return (HOME.lon[1] - HOME.lon[0]) / (hi - lo);
+};
+
+// A button writes the same domains the wheel does.
+const zoomBy = (k) => {
+  const level = levelNow() * k;
+  if (level < MIN || level > MAX) return;
+  const win = windowNow();
+  for (const field of ["lon", "lat"]) {
+    const [lo, hi] = win[field];
+    const mid = (lo + hi) / 2;
+    const half = (hi - lo) / 2 / k;
+    chart.setDomain(field, [mid - half, mid + half]);
+  }
+};
+
+const controls = document.createElement("div");
+controls.style.cssText = "display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font:12px system-ui";
+const readout = document.createElement("span");
+readout.style.color = "#6F8294";
+
+const addButton = (label, onclick) => {
+  const b = document.createElement("button");
+  b.textContent = label;
+  b.onclick = onclick;
+  b.style.cssText = "padding:4px 10px;border:1px solid #BCC9D4;border-radius:6px;background:transparent;color:inherit;cursor:pointer";
+  controls.append(b);
+};
+addButton("Zoom in",  () => zoomBy(1.5));
+addButton("Zoom out", () => zoomBy(1 / 1.5));
+// null takes the written domain away: the map draws as the projection framed it.
+addButton("Reset",    () => { chart.setDomain("lon", null); chart.setDomain("lat", null); });
+controls.append(readout);
+mount(controls);
+
+const show = () => { readout.textContent = `${levelNow().toFixed(1)}×`; };
+chart.on("change", show);
+show();
+1a:["$","$L14",".5",{"code":"$28","title":"Zoom and pan a GeoJSON basemap","blurb":"The projection is fitted to the GeoJSON once. Zoom and pan write the lon and lat domains; Reset takes them away with setDomain(field, null).","try":"$L29"}]
+1c:[["$","b",null,{"children":"Drag"}]," a study box; ",["$","b",null,{"children":"click"}]," open map to add one."]
+27:[["$","b",null,{"children":"Click"}]," a city button to reframe the map · ",["$","b",null,{"children":"click"}]," the map to drop a pin · ",["$","b",null,{"children":"drag"}]," a pin to move it."]
+29:[["$","b",null,{"children":"Scroll"}]," to zoom · ",["$","b",null,{"children":"drag"}]," open map to pan · ",["$","b",null,{"children":"drag"}]," or ",["$","b",null,{"children":"click"}]," to edit pins."]
+22:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+1e:null
+20:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+25:"$20:metadata"

@@ -1,0 +1,668 @@
+1:"$Sreact.fragment"
+2:I[64997,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"ThemeProvider"]
+3:I[14757,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"TooltipProvider"]
+4:I[99630,[],""]
+5:I[1380,[],""]
+6:I[41316,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","440","static/chunks/app/marks/hierarchy/arrange/page-d5e22586bcb3564c.js"],"DocShell"]
+7:I[65587,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","440","static/chunks/app/marks/hierarchy/arrange/page-d5e22586bcb3564c.js"],""]
+18:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/627223e3347194f2.css","style"]
+0:{"P":null,"b":"pvt1IjrW0eTCyFN4-fwzv","p":"","c":["","marks","hierarchy","arrange",""],"i":false,"f":[[["",{"children":["marks",{"children":["hierarchy",{"children":["arrange",{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/627223e3347194f2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["hierarchy",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["arrange",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Arranging contents"}],"\n",["$","p",null,{"className":"lead","children":["An arrangement rule in ",["$","code",null,{"className":"inline","children":"layout"}]," places a container’s contents. ",["$","code",null,{"className":"inline","children":"layout.row"}],", ",["$","code",null,{"className":"inline","children":"layout.column"}]," and ",["$","code",null,{"className":"inline","children":"layout.grid"}]," put them in slots, and ",["$","code",null,{"className":"inline","children":"layout.pack"}]," draws them together. In a row, column or grid, the order is the answer."]}],"\n",["$","section",null,{"id":"arrange","children":[["$","h2",null,{"className":"section","children":"Arranging contents"}],[["$","p",".0",{"children":["Add an arrangement rule to ",["$","code",null,{"className":"inline","children":"layout"}]," to place contents in slots or packed clusters. See ",["$","$L7",null,{"href":"/layout","children":"Layout"}]," for the full vocabulary, including flat tables and networks."],"className":"intro"}],["$","p",".1",{"children":["| Rule | Contents |\n| --- | --- |\n| ",["$","code",null,{"className":"inline","children":"layout.dodge({ gap, where, in })"}]," | Where you drop them, pushed apart when they overlap. |\n| ",["$","code",null,{"className":"inline","children":"layout.row({ gap, stretch, in })"}]," | Left to right from the top-left. A row with a fixed width wraps at it. |\n| ",["$","code",null,{"className":"inline","children":"layout.column({ gap, stretch, in })"}]," | Top to bottom from the top-left. A column with a fixed height wraps at it. |\n| ","$L8"," | Equal cells, the size of the largest node, ","$L9"," to a row. |\n| ","$La"," | Drawn together where you drop them, touching. |"],"className":"intro"}],"$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13"],"$L14"]}],"\n","$L15"]}],null,"$L16"]}],{},null,false]},null,false]},null,false]},null,false]},null,false],"$L17",false]],"m":"$undefined","G":["$18",[]],"s":false,"S":true}
+19:I[83119,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","440","static/chunks/app/marks/hierarchy/arrange/page-d5e22586bcb3564c.js"],"CodeBlock"]
+1a:I[42155,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","440","static/chunks/app/marks/hierarchy/arrange/page-d5e22586bcb3564c.js"],"Example"]
+23:I[30887,[],"OutletBoundary"]
+25:I[13766,[],"AsyncMetadataOutlet"]
+27:I[30887,[],"ViewportBoundary"]
+29:I[30887,[],"MetadataBoundary"]
+2a:"$Sreact.suspense"
+8:["$","code",null,{"className":"inline","children":"layout.grid({ columns, gap, in })"}]
+9:["$","code",null,{"className":"inline","children":"columns"}]
+a:["$","code",null,{"className":"inline","children":"layout.pack({ gap, keep, in })"}]
+b:["$","p",".2",{"children":["In a hierarchy, ",["$","code",null,{"className":"inline","children":"row"}],", ",["$","code",null,{"className":"inline","children":"column"}],", ",["$","code",null,{"className":"inline","children":"grid"}]," and ",["$","code",null,{"className":"inline","children":"pack"}]," default to ",["$","code",null,{"className":"inline","children":"in: \"containers\""}],". Pass ",["$","code",null,{"className":"inline","children":"in: \"roots\""}]," to arrange top-level nodes, ",["$","code",null,{"className":"inline","children":"in: \"all\""}]," for both, or ",["$","code",null,{"className":"inline","children":"in: (d) => …"}]," to arrange different container kinds differently — for example ",["$","code",null,{"className":"inline","children":"layout.row({ in: \"roots\" })"}]," beside ",["$","code",null,{"className":"inline","children":"layout.column({ in: (d) => d.kind === \"lane\" })"}],"."],"className":"intro"}]
+c:["$","p",".3",{"children":"In a row, column or grid, the order of the contents is the answer. Drag a node within its container to reorder it. Drop one into a container and it takes the nearest slot. While you drag, the other nodes open a space where it will land. On release, every node snaps to its slot.","className":"intro"}]
+d:["$","p",".4",{"children":"A pack has no order. A node you drop there moves in to touch the others, and the others stay where they are. Nothing in a pack moves until you let go, so the node you aim at holds still. Round nodes pack as circles. Boxes pack as boxes, so they meet edge to edge.","className":"intro"}]
+e:["$","p",".5",{"children":[["$","code",null,{"className":"inline","children":"keep"}]," sets how a dropped node moves in:"],"className":"intro"}]
+f:["$","p",".6",{"children":["| ",["$","code",null,{"className":"inline","children":"keep"}]," | The node moves |\n| --- | --- |\n| ",["$","code",null,{"className":"inline","children":"\"distance\""}]," | To the free spot nearest where you let go. The default. |\n| ",["$","code",null,{"className":"inline","children":"\"angle\""}]," | Straight towards the node in the middle of the pack, or away from it, until it touches. Its direction from the middle stays the same. |"],"className":"intro"}]
+10:["$","p",".7",{"children":["Use ",["$","code",null,{"className":"inline","children":"\"angle\""}]," when where a node sits around the middle is the answer."],"className":"intro"}]
+11:["$","p",".8",{"children":[["$","code",null,{"className":"inline","children":"gap"}]," is the space between slots, 8px by default. ",["$","code",null,{"className":"inline","children":"columns"}]," sets a grid's cells to a row. Without it, a grid fills a fixed width, or makes a square."],"className":"intro"}]
+12:["$","$L19",".9",{"children":["$","code",null,{"className":"language-js","children":"layout: [\n  layout.hierarchy.contain({ padding: { top: 30, right: 10, bottom: 10, left: 10 }, fit: true }),\n  layout.column({ gap: 6 }),\n]\n"}]}]
+13:["$","p",".a",{"children":["The order is read from the ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," columns, which hold each node's slot. A fitted container keeps its top-left corner and grows right and down, or shrinks up and left. A node that joins or leaves it, or moves inside it, changes only its size, never where it sits. A pack is fitted round its contents."],"className":"intro"}]
+1b:Tb3b,const chart = Elicit({
+  width: 560, height: 360,
+  margins: { top: 16, right: 16, bottom: 16, left: 16 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        label: { type: "categorical", open: true },
+        kind: { type: "categorical", domain: ["lane", "card"] },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        // An empty lane returns to this size.
+        w: { type: "quantitative", domain: [0, 600], default: 140 },
+        h: { type: "quantitative", domain: [0, 600], default: 70 },
+      },
+      nesting: {
+        nesting: true,
+        fields: {
+          child: { type: "child" },
+          parent: { type: "parent" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "todo", label: "To do", kind: "lane", x: 18, y: 80, w: 140, h: 70 },
+      { id: "doing", label: "Doing", kind: "lane", x: 50, y: 80, w: 140, h: 70 },
+      { id: "done", label: "Done", kind: "lane", x: 82, y: 80, w: 140, h: 70 },
+      { id: "a", label: "Write survey", kind: "card", x: 18, y: 80, w: 120, h: 28 },
+      { id: "b", label: "Recruit", kind: "card", x: 18, y: 70, w: 120, h: 28 },
+      { id: "c", label: "Pilot study", kind: "card", x: 18, y: 60, w: 120, h: 28 },
+      { id: "d", label: "Ethics form", kind: "card", x: 50, y: 80, w: 120, h: 28 },
+      { id: "e", label: "Literature", kind: "card", x: 82, y: 80, w: 120, h: 28 },
+    ],
+    nesting: [
+      { child: "a", parent: "todo" },
+      { child: "b", parent: "todo" },
+      { child: "c", parent: "todo" },
+      { child: "d", parent: "doing" },
+      { child: "e", parent: "done" },
+    ],
+  },
+  constraints: [
+    constraints.contain({ parent: (d) => d.kind === "lane", child: (d) => d.kind === "card" }),
+  ],
+  layout: [
+    // A lane grows down as cards join it, leaving room at the top for its name.
+    layout.hierarchy.contain({
+      padding: { top: 30, right: 10, bottom: 10, left: 10 },
+      fit: true,
+    }),
+    // Cards stack top to bottom, in order, inside each lane.
+    layout.column({ gap: 6 }),
+  ],
+  marks: [
+    rect({
+      cornerRadius: 6,
+      stroke: "#46596B",
+      edits: [
+        move({ channels: ["x", "y"], mode: "relative" }),
+        edit.hierarchy.nest(),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: { field: "w", scale: null },
+        height: { field: "h", scale: null },
+        fill: { fn: (d) => (d.kind === "lane" ? "#EDF7F8" : "#FFFFFF") },
+      },
+    }),
+    text({
+      fontSize: 11,
+      fill: "#3F7F87",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        dy: { fn: (d) => (d.kind === "lane" ? -d.h / 2 + 15 : 0) },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+1c:Tb01,const chart = Elicit({
+  width: 560, height: 300,
+  margins: { top: 16, right: 16, bottom: 16, left: 16 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        kind: { type: "categorical", domain: ["row", "tile"] },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        // An empty row returns to this size.
+        w: { type: "quantitative", domain: [0, 600], default: 60 },
+        h: { type: "quantitative", domain: [0, 400], default: 50 },
+      },
+      nesting: {
+        nesting: true,
+        fields: {
+          child: { type: "child" },
+          parent: { type: "parent" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "outer", kind: "row", x: 10, y: 75, w: 60, h: 50 },
+      { id: "A1", kind: "tile", x: 12, y: 75, w: 40, h: 34 },
+      { id: "B1", kind: "tile", x: 20, y: 75, w: 40, h: 34 },
+      { id: "inner", kind: "row", x: 30, y: 75, w: 60, h: 50 },
+      { id: "A1-1", kind: "tile", x: 32, y: 75, w: 40, h: 34 },
+      { id: "deep", kind: "row", x: 40, y: 75, w: 60, h: 50 },
+      { id: "B1-1", kind: "tile", x: 42, y: 75, w: 40, h: 34 },
+      { id: "B2", kind: "tile", x: 50, y: 75, w: 40, h: 34 },
+      { id: "C2", kind: "tile", x: 58, y: 75, w: 40, h: 34 },
+      { id: "spare", kind: "row", x: 20, y: 25, w: 60, h: 50 },
+      { id: "A2", kind: "tile", x: 50, y: 25, w: 40, h: 34 },
+    ],
+    nesting: [
+      { child: "A1", parent: "outer" },
+      { child: "B1", parent: "outer" },
+      { child: "inner", parent: "outer" },
+      { child: "A1-1", parent: "inner" },
+      { child: "deep", parent: "inner" },
+      { child: "B1-1", parent: "deep" },
+      { child: "B2", parent: "deep" },
+      { child: "C2", parent: "deep" },
+    ],
+  },
+  constraints: [
+    constraints.contain({ parent: (d) => d.kind === "row" }),
+  ],
+  layout: [
+    // Rows hold tiles and other rows, left to right, and fit round them.
+    layout.hierarchy.contain({ padding: 8, fit: true }),
+    layout.row({ gap: 6 }),
+    layout.dodge({ in: "roots" }),
+  ],
+  marks: [
+    rect({
+      cornerRadius: 5,
+      stroke: "#46596B",
+      edits: [
+        move({ channels: ["x", "y"], mode: "relative" }),
+        edit.hierarchy.nest(),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: { field: "w", scale: null },
+        height: { field: "h", scale: null },
+        fill: { fn: (d) => (d.kind === "row" ? "#EDF7F8" : "#FFFFFF") },
+      },
+    }),
+    text({
+      fontSize: 11,
+      fill: "#3F7F87",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { fn: (d) => (d.kind === "tile" ? d.id : "") },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+14:["$","div",null,{"className":"grid","children":[["$","$L1a",".b",{"code":"$1b","title":"A board that grows","blurb":"layout.column({ gap: 6 }) — each lane stacks its cards and fits round them.","tall":true,"try":[["$","b",null,{"children":"Drag"}]," Pilot study above Write survey. ",["$","b",null,{"children":"Drag"}]," Ethics form into Done, between the cards there. Doing returns to its default size."]}],["$","$L1a",".c",{"code":"$1c","title":"Rows inside rows","blurb":"layout.row({ gap: 6 }) — rows hold tiles and other rows, at any depth.","try":"$L1d"}],"$L1e","$L1f","$L20"]}]
+21:T2546,const entity = (d) => d.kind === "table";
+const field = (d) => d.kind === "field";
+const keyColor = (d) => (d.key === "PK" ? "#B45309" : d.key === "FK" ? "#2563EB" : "#94A3B8");
+const drag = move({ channels: ["x", "y"], mode: "relative" });
+
+const chart = Elicit({
+  width: 600, height: 560,
+  margins: { top: 16, right: 16, bottom: 16, left: 16 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        kind: { type: "categorical", domain: ["table", "field"] },
+        name: { type: "categorical", open: true },
+        type: { type: "categorical", open: true },
+        key: { type: "categorical", domain: ["PK", "FK", ""] },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        // A table with no fields is 28px tall: its name.
+        w: { type: "quantitative", domain: [0, 600], default: 150 },
+        h: { type: "quantitative", domain: [0, 600], default: 28 },
+      },
+      // Each field row sits inside its table.
+      nesting: {
+        nesting: true,
+        fields: { child: { type: "child" }, parent: { type: "parent" } },
+      },
+      // A relationship joins two field rows. Each end says how many rows
+      // it stands for, as a marker name.
+      links: {
+        directed: true,
+        fields: {
+          source: { type: "source" },
+          target: { type: "target" },
+          label: { type: "categorical", open: true },
+          sourceEnd: { type: "categorical", domain: ["one", "onlyOne", "zeroOrOne"] },
+          targetEnd: { type: "categorical", domain: ["many", "oneOrMany", "zeroOrMany"] },
+        },
+      },
+    },
+  },
+  // No table has a position: the layered layout places them. Each field row
+  // finds its place in its table.
+  data: {
+    nodes: [
+      { id: "users", kind: "table", name: "users", w: 150, h: 40 },
+      { id: "users.id", kind: "field", name: "id", type: "int", key: "PK", w: 150, h: 22 },
+      { id: "users.email", kind: "field", name: "email", type: "text", key: "", w: 150, h: 22 },
+      { id: "users.name", kind: "field", name: "name", type: "text", key: "", w: 150, h: 22 },
+      { id: "orders", kind: "table", name: "orders", w: 150, h: 40 },
+      { id: "orders.id", kind: "field", name: "id", type: "int", key: "PK", w: 150, h: 22 },
+      { id: "orders.user_id", kind: "field", name: "user_id", type: "int", key: "FK", w: 150, h: 22 },
+      { id: "orders.product_id", kind: "field", name: "product_id", type: "int", key: "FK", w: 164, h: 22 },
+      { id: "orders.placed", kind: "field", name: "placed", type: "timestamp", key: "", w: 164, h: 22 },
+      { id: "orders.total", kind: "field", name: "total", type: "numeric", key: "", w: 150, h: 22 },
+      { id: "products", kind: "table", name: "products", w: 150, h: 40 },
+      { id: "products.id", kind: "field", name: "id", type: "int", key: "PK", w: 150, h: 22 },
+      { id: "products.seller_id", kind: "field", name: "seller_id", type: "int", key: "FK", w: 150, h: 22 },
+      { id: "products.sku", kind: "field", name: "sku", type: "text", key: "", w: 150, h: 22 },
+      { id: "products.price", kind: "field", name: "price", type: "numeric", key: "", w: 150, h: 22 },
+    ],
+    nesting: [
+      "users.id", "users.email", "users.name",
+      "orders.id", "orders.user_id", "orders.product_id", "orders.placed", "orders.total",
+      "products.id", "products.seller_id", "products.sku", "products.price",
+    ].map((child) => ({ child, parent: child.split(".")[0] })),
+    links: [
+      { source: "users.id", target: "orders.user_id", label: "places", sourceEnd: "onlyOne", targetEnd: "zeroOrMany" },
+      { source: "products.id", target: "orders.product_id", label: "appears in", sourceEnd: "onlyOne", targetEnd: "zeroOrMany" },
+      { source: "users.id", target: "products.seller_id", label: "sells", sourceEnd: "onlyOne", targetEnd: "zeroOrMany" },
+    ],
+  },
+  // Only a table holds rows, and only a field goes in one.
+  constraints: [constraints.contain({ parent: entity, child: field })],
+  layout: [
+    // A table fits its rows, with room at the top for its name.
+    layout.hierarchy.contain({ where: entity, padding: { top: 28, right: 0, bottom: 0, left: 0 }, fit: true }),
+    // Its rows stack with no gap, each as wide as the table.
+    layout.column({ gap: 0, stretch: true }),
+    // The tables are placed by the links between their fields.
+    layout.network.layered({ table: "links", where: entity, direction: "down", gap: 32, rankGap: 40 }),
+    // A table that grows pushes the one below it away.
+    layout.dodge({ gap: 24, where: entity, in: "roots" }),
+  ],
+  marks: [
+    // The table: a box you drag by its name. Its rows come with it.
+    rect({
+      id: "table",
+      where: entity,
+      cornerRadius: 6,
+      fill: "#FFFFFF",
+      stroke: "#46596B",
+      edits: [
+        drag,
+        // gesture: "commit" is a gesture no pointer makes: only the UI fires these.
+        create({ name: "addTable", gesture: "commit", defaults: { kind: "table", name: "table" } }),
+        // Removing a table removes its fields, and their relationships.
+        remove({ name: "removeTable", gesture: "commit" }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: { field: "w", scale: null },
+        height: { field: "h", scale: null },
+      },
+    }),
+    // Its name: drag the table by it, or double-click it to rename the table.
+    text({
+      where: entity,
+      fontSize: 12,
+      fontWeight: 600,
+      fill: "#20414F",
+      dy: (d) => -d.h / 2 + 15,
+      edits: [drag, editText()],
+      channels: { x: { field: "x" }, y: { field: "y" }, text: { field: "name" } },
+    }),
+    // A field row: a key badge, its name and its type. Links meet it on its
+    // left or right side, which is its table's wall. Drag from a side to
+    // another field to add a relationship.
+    composite({
+      id: "field",
+      where: field,
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        ports: {
+          value: ["left", "right"],
+          edit: edit.network.connect({
+            table: "links",
+            defaults: { label: "", sourceEnd: "onlyOne", targetEnd: "zeroOrMany" },
+          }),
+        },
+      },
+      parts: [
+        rect({
+          id: "field/row",
+          fill: "#F7F9FB",
+          stroke: "#E2E8F0",
+          // Drag a field to reorder it, or into another table.
+          edits: [
+            drag,
+            edit.hierarchy.nest(),
+            // A field made inside a table joins it.
+            create({ name: "addField", gesture: "commit", defaults: { kind: "field", name: "field", type: "text", key: "", h: 22 } }),
+            remove({ name: "removeField", gesture: "commit" }),
+          ],
+          channels: { width: { field: "w", scale: null }, height: { field: "h", scale: null } },
+        }),
+        text({
+          fontSize: 9, fontWeight: 700, fill: keyColor, textAnchor: "middle",
+          dx: (d) => -d.w / 2 + 15,
+          channels: { text: { field: "key" } },
+        }),
+        text({
+          fontSize: 11, fill: "#1E293B", textAnchor: "start",
+          dx: (d) => -d.w / 2 + 30,
+          edits: [editText()],
+          channels: { text: { field: "name" } },
+        }),
+        text({
+          fontSize: 10, fill: "#64748B", textAnchor: "end",
+          dx: (d) => d.w / 2 - 8,
+          edits: [editText()],
+          channels: { text: { field: "type" } },
+        }),
+      ],
+    }),
+    // A relationship: right angles between the two fields. Each end draws the
+    // crow's foot its column names.
+    link({
+      id: "relationship",
+      table: "links",
+      curve: "orthogonal",
+      arrow: "both",
+      stroke: "#7C3AED",
+      strokeWidth: 1.5,
+      fontSize: 10,
+      labelBackground: "#EDE9FE",
+      labelRadius: 8,
+      labelPadding: 4,
+      fill: "#5B21B6",
+      channels: {
+        text: { field: "label" },
+        sourceArrow: { field: "sourceEnd" },
+        targetArrow: { field: "targetEnd" },
+      },
+      edits: [
+        edit.network.rewire(),
+        editText(),
+        remove({ name: "unlink", gesture: "commit" }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+
+// A new field, made just inside the foot of the table: it joins the table as
+// its last row.
+const addField = (table) => chart.control("addField").emit({ type: "commit", x: table.center.x, y: table.box.y + table.box.height - 4 });
+
+ui.attach(chart, [
+  // Beside a table: + at its foot adds a field; the bin removes the table.
+  ui.actions({ on: { mark: "table" }, placement: "bottom", items: [{ icon: "plus", label: "Add a field", onClick: addField }] }),
+  ui.actions({ on: { mark: "table" }, items: [{ edit: "removeTable", icon: "trash", label: "Remove table", tone: "danger" }] }),
+  // Beside a relationship: remove it.
+  ui.actions({ on: { mark: "relationship" }, items: [{ edit: "unlink", icon: "trash", label: "Remove relationship" }] }),
+  ui.contextMenu({
+    items: [
+      { edit: "addTable", label: "Add a table" },
+      // A marker channel has no scale, so the entry lists its values.
+      { channel: "sourceArrow", mark: "relationship", label: "One end", values: ["one", "onlyOne", "zeroOrOne"] },
+      { channel: "targetArrow", mark: "relationship", label: "Many end", values: ["many", "oneOrMany", "zeroOrMany"] },
+      { edit: "removeField", label: "Remove field" },
+      { edit: "unlink", label: "Remove relationship" },
+    ],
+  }),
+], { motion: true });
+15:["$","section",null,{"id":"lists","children":[["$","h2",null,{"className":"section","children":"Lists inside nodes"}],[["$","p",".0",{"children":["A row inside a node is a node. A data-model table is a container row, and each of its fields is a row nested in it. ",["$","code",null,{"className":"inline","children":"layout.column({ stretch: true })"}]," stacks the fields and makes each one as wide as the table. In a column, ",["$","code",null,{"className":"inline","children":"stretch"}]," writes each item’s ",["$","code",null,{"className":"inline","children":"width"}]," column (or ",["$","code",null,{"className":"inline","children":"x1"}]," and ",["$","code",null,{"className":"inline","children":"x2"}],"); in a row, its ",["$","code",null,{"className":"inline","children":"height"}]," (or ",["$","code",null,{"className":"inline","children":"y1"}]," and ",["$","code",null,{"className":"inline","children":"y2"}],"). A stretched column never wraps. In a fitted container, the container fits its widest item first, and the others stretch to it."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"where"}]," on a mark picks the rows it draws, so one node table holds tables and fields, each drawn by its own mark. Here a ",["$","code",null,{"className":"inline","children":"rect"}]," draws the tables and a ",["$","code",null,{"className":"inline","children":"composite"}]," draws each field as a key badge, a name and a type. A link between two fields is a relationship."],"className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"layout.network.layered({ where })"}]," places the tables. A link to a field counts as a link to the table that holds it, and each table moves with its fields. The gap between ranks grows to fit the link labels in it."],"className":"intro"}],["$","$L19",".3",{"children":["$","code",null,{"className":"language-js","children":"layout: [\n  layout.hierarchy.contain({ where: entity, padding: { top: 28, right: 0, bottom: 0, left: 0 }, fit: true }),\n  layout.column({ gap: 0, stretch: true }),\n  layout.network.layered({ table: \"links\", where: entity, direction: \"down\" }),\n]\n"}]}],["$","p",".4",{"children":["Each field has ports on its left and right sides, so a relationship leaves a field at its table's wall, level with the row. ",["$","code",null,{"className":"inline","children":"curve: \"orthogonal\""}]," routes it round the other tables. Two tables stacked one above the other are joined on the same side, so the link loops round beside them. The ",["$","code",null,{"className":"inline","children":"sourceArrow"}]," and ",["$","code",null,{"className":"inline","children":"targetArrow"}]," channels read each end's crow's foot from a column of ",["$","$L7",null,{"href":"/marks/network/links#markers","children":"marker names"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1a",".5",{"code":"$21","title":"A data model","blurb":"layout.column({ stretch: true }) — each field row spans its table, and the tables are placed by the links between their fields. Each end's crow's foot comes from the sourceEnd and targetEnd columns.","tall":true,"try":"$L22"}]]}]]}]
+16:["$","$L23",null,{"children":["$L24",["$","$L25",null,{"promise":"$@26"}]]}]
+17:["$","$1","h",{"children":[null,[["$","$L27",null,{"children":"$L28"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L29",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2a",null,{"fallback":null,"children":"$L2b"}]}]}]]}]
+1d:[["$","b",null,{"children":"Drag"}]," A2 into any row. ",["$","b",null,{"children":"Drag"}]," a whole row into another one."]
+2c:T9b6,const chart = Elicit({
+  width: 560, height: 320,
+  margins: { top: 16, right: 16, bottom: 16, left: 16 },
+  axes: false,
+  // The two boards are the question, so they stay where they are.
+  lock: (d, i, table) => table === "nodes" && d.kind === "board",
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        label: { type: "categorical", open: true },
+        kind: { type: "categorical", domain: ["board", "item"] },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        w: { type: "quantitative", domain: [0, 600] },
+        h: { type: "quantitative", domain: [0, 400] },
+      },
+      nesting: {
+        nesting: true,
+        fields: {
+          child: { type: "child" },
+          parent: { type: "parent" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "keep", label: "Keep", kind: "board", x: 27, y: 50, w: 220, h: 250 },
+      { id: "drop", label: "Drop", kind: "board", x: 73, y: 50, w: 220, h: 250 },
+      ...["🍎", "🍌", "🍇", "🥕", "🥦", "🧀", "🍞", "🍫"].map((label, k) => ({
+        id: "i" + k, label, kind: "item", x: 27, y: 50, w: 52, h: 52,
+      })),
+    ],
+    nesting: ["i0", "i1", "i2", "i3", "i4", "i5", "i6", "i7"].map((child) => ({ child, parent: "keep" })),
+  },
+  constraints: [
+    constraints.contain({ parent: (d) => d.kind === "board", child: (d) => d.kind === "item" }),
+  ],
+  layout: [
+    // No `fit`: a board keeps its size. Items fill three cells to a row under its name.
+    layout.hierarchy.contain({ padding: { top: 30, right: 14, bottom: 14, left: 14 } }),
+    layout.grid({ columns: 3, gap: 8 }),
+  ],
+  marks: [
+    rect({
+      cornerRadius: 6,
+      stroke: "#46596B",
+      edits: [
+        move({ channels: ["x", "y"], mode: "relative" }),
+        edit.hierarchy.nest(),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: { field: "w", scale: null },
+        height: { field: "h", scale: null },
+        fill: { fn: (d) => (d.kind === "board" ? "#EDF7F8" : "#FFFFFF") },
+      },
+    }),
+    text({
+      fill: "#3F7F87",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        fontSize: { fn: (d) => (d.kind === "board" ? 11 : 24) },
+        dy: { fn: (d) => (d.kind === "board" ? -d.h / 2 + 15 : 0) },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+1e:["$","$L1a",".d",{"code":"$2c","title":"A grid","blurb":"layout.grid({ columns: 3, gap: 8 }) — fixed boards that fill in reading order.","try":[["$","b",null,{"children":"Drag"}]," items onto Drop. ",["$","b",null,{"children":"Drag"}]," an item between two others to reorder."]}]
+2d:T9f9,const chart = Elicit({
+  width: 560, height: 340,
+  margins: { top: 24, right: 16, bottom: 16, left: 16 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        label: { type: "categorical", open: true },
+        kind: { type: "categorical", domain: ["set", "item"] },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        // An empty set returns to this radius.
+        r: { type: "quantitative", domain: [0, 300], default: 30 },
+      },
+      nesting: {
+        nesting: true,
+        fields: {
+          child: { type: "child" },
+          parent: { type: "parent" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "likely", label: "Likely", kind: "set", x: 28, y: 50, r: 30 },
+      { id: "unlikely", label: "Unlikely", kind: "set", x: 72, y: 50, r: 30 },
+      { id: "a", label: "Rain", kind: "item", x: 28, y: 50, r: 22 },
+      { id: "b", label: "Wind", kind: "item", x: 28, y: 50, r: 16 },
+      { id: "c", label: "Heat", kind: "item", x: 28, y: 50, r: 18 },
+      { id: "d", label: "Fog", kind: "item", x: 28, y: 50, r: 14 },
+      { id: "e", label: "Snow", kind: "item", x: 72, y: 50, r: 20 },
+      { id: "f", label: "Hail", kind: "item", x: 72, y: 50, r: 15 },
+    ],
+    nesting: [
+      { child: "a", parent: "likely" },
+      { child: "b", parent: "likely" },
+      { child: "c", parent: "likely" },
+      { child: "d", parent: "likely" },
+      { child: "e", parent: "unlikely" },
+      { child: "f", parent: "unlikely" },
+    ],
+  },
+  constraints: [
+    constraints.contain({ parent: (d) => d.kind === "set", child: (d) => d.kind === "item" }),
+  ],
+  layout: [
+    // Items gather where they are dropped; the set encloses them.
+    layout.hierarchy.contain({ padding: 6, fit: true }),
+    layout.pack({ gap: 3 }),
+  ],
+  marks: [
+    point({
+      stroke: "#46596B",
+      edits: [
+        move({ channels: ["x", "y"], mode: "relative" }),
+        edit.hierarchy.nest(),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        size: { field: "r", scale: null },
+        fill: { fn: (d) => (d.kind === "set" ? "#EDF7F8" : "#C3B9DF") },
+      },
+    }),
+    text({
+      fontSize: 10,
+      fill: "#3F7F87",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        dy: { fn: (d) => (d.kind === "set" ? -d.r - 8 : 0) },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+1f:["$","$L1a",".e",{"code":"$2d","title":"Packed circles","blurb":"layout.pack({ gap: 3 }) — an item lands where you drop it, touching the others.","try":[["$","b",null,{"children":"Drag"}]," Rain into Unlikely. ",["$","b",null,{"children":"Drag"}]," every item out of a set and it returns to its default radius."]}]
+2e:Ta16,const chart = Elicit({
+  width: 560, height: 340,
+  margins: { top: 16, right: 16, bottom: 16, left: 16 },
+  axes: false,
+  // The board is the question, so it stays where it is.
+  lock: (d, i, table) => table === "nodes" && d.kind === "board",
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        label: { type: "categorical", open: true },
+        kind: { type: "categorical", domain: ["board", "goal", "item"] },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        w: { type: "quantitative", domain: [0, 600] },
+        h: { type: "quantitative", domain: [0, 400] },
+      },
+      nesting: {
+        nesting: true,
+        fields: {
+          child: { type: "child" },
+          parent: { type: "parent" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "board", label: "What drives the price?", kind: "board", x: 50, y: 50, w: 520, h: 300 },
+      { id: "price", label: "Price", kind: "goal", x: 50, y: 48, w: 96, h: 40 },
+      { id: "a", label: "Demand", kind: "item", x: 18, y: 78, w: 84, h: 32 },
+      { id: "b", label: "Supply", kind: "item", x: 84, y: 76, w: 84, h: 32 },
+      { id: "c", label: "Fuel", kind: "item", x: 14, y: 22, w: 64, h: 32 },
+      { id: "d", label: "Taxes", kind: "item", x: 86, y: 18, w: 72, h: 32 },
+      { id: "e", label: "Season", kind: "item", x: 52, y: 10, w: 84, h: 32 },
+    ],
+    nesting: ["price", "a", "b", "c", "d", "e"].map((child) => ({ child, parent: "board" })),
+  },
+  constraints: [
+    constraints.contain({ parent: (d) => d.kind === "board" }),
+  ],
+  layout: [
+    // Each card slides in to touch, keeping its direction from Price.
+    layout.hierarchy.contain(),
+    layout.pack({ keep: "angle", gap: 6 }),
+  ],
+  marks: [
+    rect({
+      cornerRadius: 6,
+      stroke: "#46596B",
+      edits: [
+        move({ channels: ["x", "y"], mode: "relative" }),
+        edit.hierarchy.nest(),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: { field: "w", scale: null },
+        height: { field: "h", scale: null },
+        fill: { fn: (d) => (d.kind === "board" ? "#EDF7F8" : d.kind === "goal" ? "#C3B9DF" : "#FFFFFF") },
+      },
+    }),
+    text({
+      fontSize: 11,
+      fill: "#3F7F87",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        dy: { fn: (d) => (d.kind === "board" ? -d.h / 2 + 15 : 0) },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+20:["$","$L1a",".f",{"code":"$2e","title":"Packed boxes","blurb":"layout.pack({ keep: \"angle\", gap: 6 }) — a card keeps its direction from Price.","try":[["$","b",null,{"children":"Drag"}]," Fuel to the far right of the board. It slides in beside Price on that side."]}]
+22:[["$","b",null,{"children":"Drag"}]," a table by its name: its fields come with it. ",["$","b",null,{"children":"Drag"}]," from a field’s port to another field to relate them."]
+28:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+24:null
+26:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+2b:"$26:metadata"

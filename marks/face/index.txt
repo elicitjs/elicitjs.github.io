@@ -1,0 +1,228 @@
+1:"$Sreact.fragment"
+2:I[64997,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"ThemeProvider"]
+3:I[14757,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"TooltipProvider"]
+4:I[99630,[],""]
+5:I[1380,[],""]
+6:I[41316,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","7697","static/chunks/app/marks/face/page-40cf5a3c541721fc.js"],"DocShell"]
+7:I[65587,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","7697","static/chunks/app/marks/face/page-40cf5a3c541721fc.js"],""]
+8:I[45871,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","7697","static/chunks/app/marks/face/page-40cf5a3c541721fc.js"],"ApiReference"]
+1a:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/627223e3347194f2.css","style"]
+0:{"P":null,"b":"pvt1IjrW0eTCyFN4-fwzv","p":"","c":["","marks","face",""],"i":false,"f":[[["",{"children":["marks",{"children":["face",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/627223e3347194f2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["face",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Face (emotion)"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"face()"}]," encodes a row's fields as a face. Drag a feature to write its field back: pull the mouth into a smile, widen an eye, tilt a brow. It is a ",["$","strong",null,{"children":"preset"}]," that returns a ",["$","$L7",null,{"href":"/marks/composite#box","children":"composite in box mode"}],": a ",["$","code",null,{"className":"inline","children":"point"}]," head, two ",["$","code",null,{"className":"inline","children":"ellipse"}]," eyes, two ",["$","code",null,{"className":"inline","children":"tickY"}]," brows and a ",["$","code",null,{"className":"inline","children":"curveY"}]," mouth, placed in the glyph's local units. Each parameter is a channel on one part, editable once you bind it to a field."]}],"\n",["$","$L8",null,{"entries":[{"name":"face(options)","json":["plot.face"],"summary":["Import ",["$","code",null,{"className":"inline","children":"plot"}]," from ",["$","code",null,{"className":"inline","children":"elicitjs"}],". A ",["$","b",null,{"children":"preset, not a mark"}],": it returns a ",["$","a",null,{"href":"/marks/composite#box","children":"composite in box mode"}]," — a head ",["$","code",null,{"className":"inline","children":"point"}],", two ",["$","code",null,{"className":"inline","children":"ellipse"}]," eyes, two ",["$","code",null,{"className":"inline","children":"tickY"}]," brows and a ",["$","code",null,{"className":"inline","children":"curveY"}]," mouth — each placed in the glyph’s own local units. So every feature is its own drag target, and every parameter takes the universal edits. Its centre is placed by the x/y channels when present, else parked at the plot centre."],"signatures":["face({ channels, size, ink, edits, id }) → Mark[]"],"options":[{"name":"channels","type":"FaceChannels","default":"emotion preset","desc":"$L9"},{"name":"size","type":"number | ChannelSpec","default":"band slot, else min(w,h)·0.35","desc":"The box's half-size, which the head is drawn at — so every feature scales with it. Set it when drawing many faces so they don't overlap."},{"name":"ink","type":"string","default":"'#1f2937'","desc":"The colour of the drawn features (eyes, brows, mouth)."},{"name":"channels.x / .y","type":"ChannelSpec","default":"—","desc":"Optional: place the face centre in a plot (small-multiples, or an emotion-space scatter). An edit here rides on the box, which covers the whole glyph — so move() picks the face up from anywhere on it."},{"name":"fill, stroke","type":"style","default":"'#FFD666' / '#B7791F'","desc":"The head's colour."},{"name":"edits","type":"Edit[]","default":"—","desc":"Mark-level edits. They go on the face’s box, which covers the whole glyph, so a whole-dataset edit (create) fires once per gesture."}],"channels":[{"name":"mouthCurve","type":"→ mouth curvature","desc":"$La"},{"name":"mouthAsym","type":"→ mouth angle","desc":"$Lb"},{"name":"eyeScale","type":"→ eye rx","desc":"$Lc"},{"name":"eyeSquint","type":"→ eye ry","desc":"$Ld"},{"name":"browHeight","type":"→ brow y","desc":"$Le"},{"name":"browTilt","type":"→ brow angle","desc":"$Lf"},{"name":"x, y","type":"→ box x, y","desc":"Face centre; omitted parks it at the plot centre. move() on either picks the whole face up."},{"name":"size","type":"→ box size","desc":"The box's half-size, drawn as the head. resize() on it scales the whole glyph."}],"returns":"$L10"}]}],"\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17"]}],null,"$L18"]}],{},null,false]},null,false]},null,false]},null,false],"$L19",false]],"m":"$undefined","G":["$1a",[]],"s":false,"S":true}
+1b:I[42155,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","5871","static/chunks/5871-1bdc73768a990c2c.js","7697","static/chunks/app/marks/face/page-40cf5a3c541721fc.js"],"Example"]
+21:I[30887,[],"OutletBoundary"]
+23:I[13766,[],"AsyncMetadataOutlet"]
+25:I[30887,[],"ViewportBoundary"]
+27:I[30887,[],"MetadataBoundary"]
+28:"$Sreact.suspense"
+9:["The channel map. The ",["$","b",null,{"children":"six face params are channels"}]," — bind a field with ",["$","code",null,{"className":"inline","children":["mouthCurve: ","{"," field: 'joy', edit: slide(","{"," axis: 'y' ","}",") ","}"]}],", or pin a constant with ",["$","code",null,{"className":"inline","children":["{"," value: 0.8 ","}"]}]," (a fraction of that param’s travel). Bind none and you get the emotion preset (mouthCurve ← valence, eyeScale ← arousal); binding any one replaces it."]
+a:["Deep frown ∩ ↔ deep smile ∪. Natural edit: ",["$","code",null,{"className":"inline","children":["slide(","{"," axis: 'y', increase: 'up' ","}",")"]}],". (Preset: ← ",["$","code",null,{"className":"inline","children":"valence"}],".)"]
+b:["Centred ↔ smirk. Natural edit: ",["$","code",null,{"className":"inline","children":["rotate(","{"," pivot: 'mark', pick: 'direct' ","}",")"]}],"."]
+c:["Pinpricks ↔ wide. Natural edit: ",["$","code",null,{"className":"inline","children":["slide(","{"," axis: 'x', increase: 'right' ","}",")"]}],". (Preset: ← ",["$","code",null,{"className":"inline","children":"arousal"}],".)"]
+d:["Round ↔ flat. Natural edit: ",["$","code",null,{"className":"inline","children":["slide(","{"," axis: 'y', increase: 'down' ","}",")"]}],". Unbound, the eyes stay round as they widen."]
+e:["Slammed down ↔ high arch. Natural edit: ",["$","code",null,{"className":"inline","children":["slide(","{"," axis: 'y', increase: 'up' ","}",")"]}],"."]
+f:["Sad (outer-down) ↔ angry (inner-down); the two brows mirror each other. Natural edit: ",["$","code",null,{"className":"inline","children":["rotate(","{"," pivot: 'mark', pick: 'direct' ","}",")"]}],"."]
+10:["An ",["$","b",null,{"children":"array of marks"}]," (Elicit flattens it): the composite’s ",["$","b",null,{"children":"box"}]," — which draws one invisible hit circle per row, so ",["$","code",null,{"className":"inline","children":"move()"}]," / ",["$","code",null,{"className":"inline","children":"resize()"}]," on x/y/size picks the whole face up — then head, eyes, brows and mouth."]
+11:["$","section",null,{"id":"emotion","children":[["$","h2",null,{"className":"section","children":"One face — drag to feel"}],[["$","p",".0",{"children":["The emotion preset binds ",["$","code",null,{"className":"inline","children":"mouthCurve"}]," to ",["$","code",null,{"className":"inline","children":"valence"}]," and ",["$","code",null,{"className":"inline","children":"eyeScale"}]," to ",["$","code",null,{"className":"inline","children":"arousal"}],". Binding any parameter yourself drops the preset. Pull the mouth up to smile, or drag an eye to widen it. Each gesture inverts through the field's scale, and the whole face re-derives."],"className":"intro"}],["$","p",".1",{"children":["Face edits are ordinary edits on its parts' channels: a ",["$","code",null,{"className":"inline","children":"slide"}]," on the mouth's curvature, a ",["$","code",null,{"className":"inline","children":"slide"}]," on an eye's radius."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1b",".2",{"code":"const chart = Elicit({\n  width: 320, height: 320,\n  margins: { top: 12, right: 12, bottom: 12, left: 12 },\n  data: [ { valence: 0.3, arousal: 0.1 } ],\n  schema: {\n    valence: { type: \"quantitative\", domain: [-1, 1] },\n    arousal: { type: \"quantitative\", domain: [-1, 1] },\n  },\n  marks: [\n    // A face draws its features but writes nothing until an edit says so. The\n    // emotion preset binds mouthCurve ← valence and eyeScale ← arousal; declaring\n    // them here is what makes those two columns editable — and says which they are.\n    // Each param is a channel on a real part, so it takes the ordinary edits.\n    face({\n      channels: {\n        mouthCurve: { field: \"valence\", edit: slide({ axis: \"y\", increase: \"up\" }) },\n        eyeScale:   { field: \"arousal\", edit: slide({ axis: \"x\", increase: \"right\" }) },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Valence × arousal","blurb":"The two-field emotion preset. The mouth and eyes are the drag targets themselves.","try":[["$","b",null,{"children":"Drag the mouth"}]," up/down (valence) or ",["$","b",null,{"children":"drag an eye"}]," sideways (arousal)."]}]]}]]}]
+1c:T693,const chart = Elicit({
+  width: 340, height: 340,
+  margins: { top: 12, right: 12, bottom: 12, left: 12 },
+  data: [ {
+    curve: 0.7, smirk: 0.5,
+    aperture: 0.6, squint: 0.2, browH: 0.5, browT: 0.4,
+  } ],
+  schema: {
+    curve:    { type: "quantitative", domain: [0, 1] },
+    smirk:    { type: "quantitative", domain: [0, 1] },
+    aperture: { type: "quantitative", domain: [0, 1] },
+    squint:   { type: "quantitative", domain: [0, 1] },
+    browH:    { type: "quantitative", domain: [0, 1] },
+    browT:    { type: "quantitative", domain: [0, 1] },
+  },
+  marks: [
+    face({
+      channels: {
+        // The mouth is one part, so one drag drives both of its params: the
+        // vertical component bends it, the horizontal one tilts it into a smirk.
+        mouthCurve: { field: "curve", edit: slide({ axis: "y", increase: "up" }) },
+        mouthAsym:  { field: "smirk", edit: slide({ axis: "x", increase: "right" }) },
+        // Each eye is one ellipse: rx opens it, ry squints it. Horizontal and
+        // vertical drag, so one gesture on an eye reads as reshaping it.
+        eyeScale:  { field: "aperture", edit: slide({ axis: "x", increase: "right" }) },
+        eyeSquint: { field: "squint",   edit: slide({ axis: "y", increase: "down" }) },
+        // Each brow is one tick: height is where it SITS — a positional channel in
+        // the face's frame, so `move()` inverts straight back through it — and tilt
+        // is a magnitude, so it slides.
+        browHeight: { field: "browH", edit: move({ channels: ["y"] }) },
+        browTilt:   { field: "browT", edit: slide({ axis: "x", increase: "right" }) },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+12:["$","section",null,{"id":"expressive","children":[["$","h2",null,{"className":"section","children":"Turn on more expressions"}],[["$","p",".0",{"children":["Bind any subset of the six params in ",["$","code",null,{"className":"inline","children":"channels"}],", each a ",["$","code",null,{"className":"inline","children":"{ field }"}]," with the edit you want. Unbound params stay neutral. Here every param is live: the mouth (↕ curve, ↔ smirk), the eyes (↔ aperture, ↕ squint), and the brows (↕ height, ↔ tilt)."],"className":"intro"}],["$","p",".1",{"children":["Two params on one part share one gesture. Drag an eye sideways to open it, or down to squint it: ",["$","code",null,{"className":"inline","children":"rx"}]," and ",["$","code",null,{"className":"inline","children":"ry"}]," are two channels on one ",["$","code",null,{"className":"inline","children":"ellipse"}],". Two edits on one part must read different components of the drag, one on ",["$","code",null,{"className":"inline","children":"axis: \"x\""}]," and one on ",["$","code",null,{"className":"inline","children":"axis: \"y\""}],"."],"className":"intro"}],["$","p",".2",{"children":["A brow's tilt drives an ",["$","code",null,{"className":"inline","children":"angle"}]," but uses ",["$","code",null,{"className":"inline","children":"slide"}],", not ",["$","code",null,{"className":"inline","children":"rotate"}],". You grab a brow at its own pivot, so ",["$","code",null,{"className":"inline","children":"rotate"}]," would swing through most of a half-turn in a few pixels."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1b",".3",{"code":"$1c","title":"Full Chernoff face","blurb":"All six parameters bound to fields; grab any feature to sculpt the expression.","try":[["$","b",null,{"children":"Drag"}]," the mouth, an eye, or a brow — each is a separate mark."]}]]}]]}]
+1d:T461,const chart = Elicit({
+  width: 540, height: 260,
+  margins: { top: 16, right: 20, bottom: 34, left: 20 },
+  axes: { x: {}, y: false },
+  data: [
+    { who: "Ana", valence: 0.6, arousal: 0.4 },
+    { who: "Ben", valence: -0.5, arousal: -0.2 },
+    { who: "Cy",  valence: 0.1, arousal: 0.8 },
+  ],
+  schema: {
+    who:     { type: "categorical", domain: ["Ana", "Ben", "Cy"] },
+    valence: { type: "quantitative", domain: [-1, 1] },
+    arousal: { type: "quantitative", domain: [-1, 1] },
+  },
+  marks: [
+    face({
+      size: 46,
+      channels: {
+        x: { field: "who" },
+        // Declared, not implied: these are the two columns a drag on this face
+        // writes. (The emotion preset would DRAW the same binding, but a mark is
+        // inert until an edit names the column it touches.) Every face's parts are
+        // separate features, so a drag on Ana's mouth cannot reach Ben's.
+        mouthCurve: { field: "valence", edit: slide({ axis: "y", increase: "up" }) },
+        eyeScale:   { field: "arousal", edit: slide({ axis: "x", increase: "right" }) },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+13:["$","section",null,{"id":"multiples","children":[["$","h2",null,{"className":"section","children":"Many faces in a plot"}],[["$","p",".0",{"children":["Give the face an ",["$","code",null,{"className":"inline","children":"x"}]," (or ",["$","code",null,{"className":"inline","children":"y"}],") channel and it is placed like a ",["$","code",null,{"className":"inline","children":"point"}],": one editable face per row, each with its own frame. Set ",["$","code",null,{"className":"inline","children":"x: { field: 'valence' }, y: { field: 'arousal' }"}]," and the faces form an emotion-space scatter that moves as you edit them."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1b",".1",{"code":"$1d","title":"A mood per person","blurb":"Faces positioned along a categorical x; drag each one's mouth or eyes to set that person's emotion.","try":[["$","b",null,{"children":"Drag"}]," any face's mouth or an eye."]}]]}]]}]
+14:["$","section",null,{"id":"head","children":[["$","h2",null,{"className":"section","children":"Move and resize the head"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"x"}],", ",["$","code",null,{"className":"inline","children":"y"}]," and ",["$","code",null,{"className":"inline","children":"size"}]," place the face's box, which sits under the head. Bind ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," to fields with ",["$","code",null,{"className":"inline","children":"move()"}],", and dragging the head moves the whole face. The eyes, brows and mouth are drawn on top, so dragging one of them still edits the expression."],"className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"size"}]," is both the head's radius and the frame's half-size, so a ",["$","code",null,{"className":"inline","children":"resize()"}]," on it scales every feature. Use ",["$","code",null,{"className":"inline","children":"resize()"}]," or ",["$","code",null,{"className":"inline","children":"move()"}]," on a face, not both: they share the same grab target, and one drag would fire both."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1b",".1",{"code":"const chart = Elicit({\n  width: 340, height: 320,\n  margins: { top: 12, right: 12, bottom: 12, left: 12 },\n  data: [ { px: 0.1, py: 0.1, valence: 0.4, arousal: 0.2 } ],\n  schema: {\n    px:      { type: \"quantitative\", domain: [-1, 1] },\n    py:      { type: \"quantitative\", domain: [-1, 1] },\n    valence: { type: \"quantitative\", domain: [-1, 1] },\n    arousal: { type: \"quantitative\", domain: [-1, 1] },\n  },\n  marks: [\n    face({\n      size: 62,\n      channels: {\n        // The head is an ordinary `point`, so it takes an ordinary `move()`. The\n        // eyes, brows and mouth are separate features drawn on top of it, so\n        // grabbing one of them edits the expression instead — no arbitration.\n        x: { field: \"px\", edit: move({ channels: [\"x\", \"y\"] }) },\n        y: { field: \"py\" },\n        mouthCurve: { field: \"valence\", edit: slide({ axis: \"y\", increase: \"up\" }) },\n        eyeScale:   { field: \"arousal\", edit: slide({ axis: \"x\", increase: \"right\" }) },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Drag the head to move it","blurb":"x + y bound with move(); drag the head to move the face. The mouth and eyes still edit the emotion preset.","try":[["$","b",null,{"children":"Drag"}]," the head to move it · the mouth/eyes still work."]}],["$","$L1b",".3",{"code":"const chart = Elicit({\n  width: 340, height: 320,\n  margins: { top: 12, right: 12, bottom: 12, left: 12 },\n  data: [ { mag: 55, valence: 0.4 } ],\n  schema: {\n    mag:     { type: \"quantitative\", domain: [30, 90] },\n    valence: { type: \"quantitative\", domain: [-1, 1] },\n  },\n  marks: [\n    face({\n      channels: {\n        // `size` is the head's radius AND the frame's half-size, so resizing it\n        // scales every feature with it. Give it a radius range — the default size\n        // range is the small [3, 18] a dot uses.\n        size: { field: \"mag\", scale: { range: [30, 92] }, edit: resize() },\n        mouthCurve: { field: \"valence\", edit: slide({ axis: \"y\", increase: \"up\" }) },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Resize the whole glyph","blurb":"size bound with resize(): the head grows and the eyes, brows and mouth grow with it, because they are placed in fractions of the frame.","try":[["$","b",null,{"children":"Drag"}]," the head outward to grow it, inward to shrink it."]}]]}]]}]
+15:["$","section",null,{"id":"track","children":[["$","h2",null,{"className":"section","children":"Showing a handle's track"}],[["$","p",".0",{"children":["A positional channel in the frame has a real scale, so ",["$","code",null,{"className":"inline","children":"move()"}]," on it travels exactly the range the scale spans. ",["$","code",null,{"className":"inline","children":"guide: { track: true }"}]," draws that range as a dashed segment. It is off by default."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1b",".1",{"code":"const chart = Elicit({\n  width: 320, height: 300,\n  margins: { top: 12, right: 12, bottom: 12, left: 12 },\n  data: [ { brow: 0.5 } ],\n  schema: {\n    brow: { type: \"quantitative\", domain: [0, 1] },\n  },\n  marks: [\n    face({\n      channels: {\n        // A brow's height is a POSITIONAL channel in the face's local frame, so\n        // `move()` inverts the pointer straight back through the very scale that\n        // placed it — and the frame scale's pixel range IS the travel range.\n        // `guide: { track: true }` draws that range, so what you see is the mapping.\n        browHeight: {\n          field: \"brow\",\n          edit: move({ channels: [\"y\"], guide: { track: true } }),\n        },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A handle's travel range","blurb":"The dashed segment is exactly the range the edit maps the pointer onto — drag past either end and the value stops.","try":[["$","b",null,{"children":"Drag"}]," a brow up and down along its dashed track."]}]]}]]}]
+1e:T647,const chart = Elicit({
+  width: 560, height: 300,
+  margins: { top: 16, right: 20, bottom: 32, left: 34 },
+  axes: { x: {}, y: {} },
+  data: [
+    { day: "Mon", mood: 0.7 },
+    { day: "Wed", mood: 0.4 },
+    { day: "Sat", mood: 0.9 },
+  ],
+  schema: {
+    // Ordinal x: the week runs Mon → Sun in this order (a band axis).
+    day:  { type: "ordinal", domain: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"] },
+    // Numeric y in [0, 1]: how good the day felt. It also drives the smile.
+    mood: { type: "quantitative", domain: [0, 1] },
+  },
+  constraints: [ unique({ field: "day" }) ],
+  marks: [
+    face({
+      size: 24,
+      channels: {
+        x: { field: "day" },
+        y: { field: "mood" },
+        // Bind the smile to the SAME field as y: click higher → happier face,
+        // and a created face's expression derives from the mood create mints —
+        // no extra field to seed. The edit makes pulling the mouth write `mood`
+        // too, so the smile and the y position stay two views of one column.
+        mouthCurve: { field: "mood", edit: slide({ axis: "y", increase: "up" }) },
+      },
+      // A click on an empty day's column inverts the pointer to (day, mood) and
+      // mints one face there. Mark-level edits ride on the HEAD part, so the
+      // create fires once per click, not once per facial feature. A click that
+      // lands ON a face carries a node, so it never fires the plane create — and
+      // a click in a day that's already taken is rejected by `unique`.
+      edits: [ create({ channels: ["x", "y"] }) ],
+    }),
+  ],
+});
+mount(chart.dom());
+16:["$","section",null,{"id":"creating","children":[["$","h2",null,{"className":"section","children":"One face per day — click to add"}],[["$","p",".0",{"children":["A face is ",["$","$L7",null,{"href":"/editing/existence#what-can-create","children":"creatable"}]," like a ",["$","code",null,{"className":"inline","children":"point"}],". A plane click inverts the pointer through the x and y scales to mint a datum, and every part draws from it. Mark-level ",["$","code",null,{"className":"inline","children":"edits"}]," go on the face's box, so ",["$","code",null,{"className":"inline","children":"create"}]," fires once per click."],"className":"intro"}],["$","p",".1",{"children":["Here the week starts with three days filled. Click an empty day to add its face. The click's height sets the ",["$","code",null,{"className":"inline","children":"mood"}],", which also drives the smile. ",["$","code",null,{"className":"inline","children":"unique({ field: \"day\" })"}]," makes the day the identity, so each day holds at most one face."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1b",".2",{"code":"$1e","title":"Click an empty day to add a face","blurb":"create() on an ordinal x (days) × numeric y (mood); unique({ field: \"day\" }) caps each day at one face. mouthCurve reads the same mood field, so a created face's smile matches where you clicked.","try":[["$","b",null,{"children":"Click"}]," an empty day to add its face · ",["$","b",null,{"children":"drag"}]," a mouth to adjust the mood."]}]]}]]}]
+1f:Tdab,const chart = Elicit({
+  width: 320, height: 300,
+  margins: { top: 12, right: 12, bottom: 12, left: 12 },
+  data: [ { openness: 0.7, mood: 0.8, worry: 0.35 } ],
+  schema: {
+    openness: { type: "quantitative", domain: [0, 1] },
+    mood:     { type: "quantitative", domain: [0, 1] },
+    worry:    { type: "quantitative", domain: [0, 1] },
+  },
+  marks: [
+    // This is what `face()` returns. A part stating a `frame:` channel turns the
+    // composite into a BOX: its x / y / size say where the box is and how big,
+    // and a `frame:` channel is placed inside it — x and y in [-1, 1] from the
+    // centre with y UP, radii as a fraction of the half-size.
+    composite({
+      id: "myface",
+      channels: { size: { value: 92 } },
+      parts: [
+        // The head IS the box: radius 1 in local units, and no position at all —
+        // inside a box, saying nothing means "here, at the glyph".
+        point({ channels: {
+          size:   { frame: 1 },
+          fill:   { value: "#FFD666" },
+          stroke: { value: "#B7791F" },
+        } }),
+        // Two eyes. `rx` maps the field's domain onto a slice of the box, so the
+        // same drag means the same thing however big the head is.
+        ellipse({ channels: {
+          x:  { frame: -0.4 },
+          y:  { frame: 0.16 },
+          rx: { field: "openness", frame: [0.05, 0.19],
+                edit: slide({ axis: "x", increase: "right" }) },
+          ry: { frame: 0.12 },
+          fill: { value: "#1f2937" },
+        } }),
+        ellipse({ channels: {
+          x:  { frame: 0.4 },
+          y:  { frame: 0.16 },
+          rx: { field: "openness", frame: [0.05, 0.19],
+                edit: slide({ axis: "x", increase: "right" }) },
+          ry: { frame: 0.12 },
+          fill: { value: "#1f2937" },
+        } }),
+        // Two brows, each a tickY spanning a chord in the box. `worry` drives
+        // BOTH the height (a slide on y) and the tilt — and the two tilt ranges
+        // are MIRRORED, so one rising field tilts them into the same expression
+        // rather than the same direction. That only works because each part's
+        // frame scale is PRIVATE: a single global angle scale could not hold
+        // [45, -45] and [-45, 45] at once.
+        tickY({ channels: {
+          x1: { frame: -0.14 }, x2: { frame: -0.50 },
+          y:  { field: "worry", frame: [0.57, 0.23],
+                edit: slide({ axis: "y", increase: "down" }) },
+          angle: { field: "worry", frame: [45, -45] },
+          stroke: { value: "#1f2937" },
+          strokeWidth: { frame: 0.055 },
+        } }),
+        tickY({ channels: {
+          x1: { frame: 0.14 }, x2: { frame: 0.50 },
+          y:  { field: "worry", frame: [0.57, 0.23],
+                edit: slide({ axis: "y", increase: "down" }) },
+          angle: { field: "worry", frame: [-45, 45] },
+          stroke: { value: "#1f2937" },
+          strokeWidth: { frame: 0.055 },
+        } }),
+        // The mouth is a `curve`: a chord in the box plus a curvature. Positive
+        // bows up, so a descending range turns a rising mood into a deeper smile.
+        curveY({ channels: {
+          x1: { frame: -0.36 },
+          x2: { frame: 0.36 },
+          y:  { frame: -0.34 },
+          curvature: { field: "mood", frame: [0.6, -0.6],
+                       edit: slide({ axis: "y", increase: "up" }) },
+          stroke: { value: "#1f2937" },
+          strokeWidth: { frame: 0.055 },
+        } }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+17:["$","section",null,{"id":"build","children":[["$","h2",null,{"className":"section","children":"It's just a composite"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"face()"}]," is built from public marks, so you can assemble one yourself. As a composite, it can also draw a network's nodes; see ",["$","$L7",null,{"href":"/marks/network/drawing#faces","children":"Faces as nodes"}],". Below is a smaller face written out in full: a ",["$","code",null,{"className":"inline","children":"point"}]," head, two ",["$","code",null,{"className":"inline","children":"ellipse"}]," eyes, two ",["$","code",null,{"className":"inline","children":"tickY"}]," brows and a ",["$","code",null,{"className":"inline","children":"curveY"}]," mouth, each placed in the ",["$","$L7",null,{"href":"/marks/composite#box","children":"composite's box"}],"."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"frame:"}]," marks a number as being in the glyph's own coordinates: ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," in ",["$","code",null,{"className":"inline","children":"[-1, 1]"}]," from the centre with y up, and radii as a fraction of the half-size. A part with no position sits at the centre, where the head goes. A field-bound channel maps the field's declared domain onto a slice of the box (",["$","code",null,{"className":"inline","children":"frame: [0.05, 0.19]"}],"), and the edit inverts back through it."],"className":"intro"}],["$","p",".2",{"children":["Each brow is a ",["$","code",null,{"className":"inline","children":"tickY"}]," spanning a chord, with ",["$","code",null,{"className":"inline","children":"worry"}]," driving its height and tilt. The tilt ranges are mirrored, ",["$","code",null,{"className":"inline","children":"[45, -45]"}]," on the left and ",["$","code",null,{"className":"inline","children":"[-45, 45]"}]," on the right, so a rising ",["$","code",null,{"className":"inline","children":"worry"}]," tilts both brows into the same expression. Each part has its own ",["$","code",null,{"className":"inline","children":"frame:"}]," scale, so the two ranges stay independent."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1b",".3",{"code":"$1f","title":"A face, written out","blurb":"The same construction face() performs, spelled out with composite + point + ellipse + tick + curve.","try":"$L20"}]]}]]}]
+18:["$","$L21",null,{"children":["$L22",["$","$L23",null,{"promise":"$@24"}]]}]
+19:["$","$1","h",{"children":[null,[["$","$L25",null,{"children":"$L26"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L27",null,{"children":["$","div",null,{"hidden":true,"children":["$","$28",null,{"fallback":null,"children":"$L29"}]}]}]]}]
+20:[["$","b",null,{"children":"Drag"}]," an eye sideways · ",["$","b",null,{"children":"drag a brow"}]," down to worry it · ",["$","b",null,{"children":"drag"}]," the mouth up and down."]
+26:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+22:null
+24:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+29:"$24:metadata"

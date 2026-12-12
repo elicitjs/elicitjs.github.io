@@ -1,0 +1,245 @@
+1:"$Sreact.fragment"
+2:I[64997,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"ThemeProvider"]
+3:I[14757,["7349","static/chunks/7349-2b7baa5e11480988.js","2319","static/chunks/2319-829e9b8f4e216926.js","4997","static/chunks/4997-e931e1f0086bdb04.js","7177","static/chunks/app/layout-a080fa274b51c5c7.js"],"TooltipProvider"]
+4:I[99630,[],""]
+5:I[1380,[],""]
+6:I[41316,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","8918","static/chunks/app/marks/hierarchy/ui/page-d5e22586bcb3564c.js"],"DocShell"]
+7:I[65587,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","8918","static/chunks/app/marks/hierarchy/ui/page-d5e22586bcb3564c.js"],""]
+8:I[83119,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","8918","static/chunks/app/marks/hierarchy/ui/page-d5e22586bcb3564c.js"],"CodeBlock"]
+f:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/627223e3347194f2.css","style"]
+0:{"P":null,"b":"pvt1IjrW0eTCyFN4-fwzv","p":"","c":["","marks","hierarchy","ui",""],"i":false,"f":[[["",{"children":["marks",{"children":["hierarchy",{"children":["ui",{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/627223e3347194f2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["hierarchy",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["ui",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L6",null,{"children":[["$","h1",null,{"children":"Hierarchy UI"}],"\n",["$","p",null,{"className":"lead","children":["The ",["$","$L7",null,{"href":"/ui","children":"UI layer"}]," drives a hierarchy’s edits from icons and a menu. ",["$","code",null,{"className":"inline","children":"ui.actions"}]," folds, opens and removes a node from icons beside it, and ",["$","code",null,{"className":"inline","children":"ui.contextMenu"}]," adds a node, changes its kind and removes it. Each action fires an edit the spec names, so containment rules and undo apply."]}],"\n",["$","section",null,{"id":"icons","children":[["$","h2",null,{"className":"section","children":"Fold from icons"}],[["$","p",".0",{"children":["To fold from your own controls, put ",["$","code",null,{"className":"inline","children":"fold: { field }"}]," on the node mark with no edit, so no button is drawn. Name ",["$","code",null,{"className":"inline","children":"edit.hierarchy.fold()"}]," and give it ",["$","code",null,{"className":"inline","children":"gesture: \"commit\""}],", which no pointer makes. ",["$","code",null,{"className":"inline","children":"ui.actions"}]," then shows it as icons beside a container, and ",["$","code",null,{"className":"inline","children":"chart.control(\"fold\", index).fire()"}]," runs it from your code. It runs only on a node that holds others."],"className":"intro"}],["$","$L8",".1",{"children":["$","code",null,{"className":"language-js","children":"edits: [edit.hierarchy.fold({ name: \"fold\", gesture: \"commit\" })],\n"}]}],["$","p",".2",{"children":["On a ",["$","code",null,{"className":"inline","children":"composite"}],", ",["$","code",null,{"className":"inline","children":"fold"}]," goes on the glyph’s main shape, as ","$L9"," does."],"className":"intro"}]],"$La"]}],"\n","$Lb","\n","$Lc"]}],null,"$Ld"]}],{},null,false]},null,false]},null,false]},null,false]},null,false],"$Le",false]],"m":"$undefined","G":["$f",[]],"s":false,"S":true}
+10:I[42155,["7349","static/chunks/7349-2b7baa5e11480988.js","7549","static/chunks/7549-cde2709eb729b34d.js","507","static/chunks/507-3dbfebbcafa9afe2.js","1548","static/chunks/1548-7d1badb6522890b9.js","4997","static/chunks/4997-e931e1f0086bdb04.js","1316","static/chunks/1316-339dcb5f9a4ac893.js","4556","static/chunks/4556-13c8697c79022c95.js","8645","static/chunks/8645-09fdbe59cf2abf3b.js","4921","static/chunks/4921-84b96266e0261a2d.js","5842","static/chunks/5842-978cb2a21bab8a7f.js","6633","static/chunks/6633-57c32e2f16b31a3b.js","8918","static/chunks/app/marks/hierarchy/ui/page-d5e22586bcb3564c.js"],"Example"]
+15:I[30887,[],"OutletBoundary"]
+17:I[13766,[],"AsyncMetadataOutlet"]
+19:I[30887,[],"ViewportBoundary"]
+1b:I[30887,[],"MetadataBoundary"]
+1c:"$Sreact.suspense"
+9:["$","code",null,{"className":"inline","children":"ports"}]
+11:Td3a,const chart = Elicit({
+  width: 560, height: 340,
+  margins: { top: 24, right: 16, bottom: 16, left: 16 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        label: { type: "categorical", open: true },
+        kind: { type: "categorical", domain: ["theme", "quote"] },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        w: { type: "quantitative", domain: [0, 600], default: 120 },
+        h: { type: "quantitative", domain: [0, 400], default: 34 },
+        folded: { type: "boolean" },
+      },
+      nesting: {
+        nesting: true,
+        fields: {
+          child: { type: "child" },
+          parent: { type: "parent" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "cost", label: "Cost", kind: "theme", x: 25, y: 55, w: 130, h: 80, folded: false },
+      { id: "trust", label: "Trust", kind: "theme", x: 72, y: 55, w: 130, h: 80, folded: false },
+      { id: "q1", label: "Too pricey", kind: "quote", x: 25, y: 66, w: 100, h: 26, folded: false },
+      { id: "q2", label: "Hidden fees", kind: "quote", x: 25, y: 48, w: 100, h: 26, folded: false },
+      { id: "q3", label: "Worth it", kind: "quote", x: 25, y: 30, w: 100, h: 26, folded: false },
+      { id: "q4", label: "Who sees it?", kind: "quote", x: 72, y: 62, w: 100, h: 26, folded: false },
+      { id: "q5", label: "Felt safe", kind: "quote", x: 72, y: 44, w: 100, h: 26, folded: false },
+    ],
+    nesting: [
+      { child: "q1", parent: "cost" },
+      { child: "q2", parent: "cost" },
+      { child: "q3", parent: "cost" },
+      { child: "q4", parent: "trust" },
+      { child: "q5", parent: "trust" },
+    ],
+  },
+  constraints: [
+    constraints.contain({ parent: (d) => d.kind === "theme" }),
+  ],
+  layout: [
+    layout.hierarchy.contain({ padding: 14, fit: true }),
+    layout.dodge(),
+  ],
+  marks: [
+    composite({
+      id: "topic",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        // No edit here, so no button: the icons below fold a theme.
+        fold: { field: "folded" },
+      },
+      parts: [
+        rect({
+          id: "topic/box",
+          cornerRadius: 6,
+          stroke: "#46596B",
+          edits: [
+            move({ channels: ["x", "y"], mode: "relative" }),
+            edit.hierarchy.nest(),
+            // Run only from outside, by name.
+            edit.hierarchy.fold({ name: "fold", gesture: "commit" }),
+          ],
+          channels: {
+            width: { field: "w", scale: null },
+            height: { field: "h", scale: null },
+            fill: { fn: (d) => (d.kind === "theme" ? "#EDF7F8" : "#EBD6AD") },
+          },
+        }),
+        text({
+          id: "topic/label",
+          fontSize: 11,
+          fill: "#3F7F87",
+          channels: {
+            text: { field: "label" },
+            dy: { fn: (d) => (d.kind === "theme" && !d.folded ? -d.h / 2 - 8 : 0) },
+          },
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+
+ui.attach(chart, [
+  ui.actions({
+    on: { mark: "topic/box" },
+    placement: "top-right",
+    items: [
+      { edit: "fold", icon: "minus", label: "Fold", show: (v) => !v.datum.folded },
+      { edit: "fold", icon: "plus", label: "Open", show: (v) => v.datum.folded },
+    ],
+  }),
+], { motion: true });
+a:["$","div",null,{"className":"grid","children":[["$","$L10",".3",{"code":"$11","title":"Fold from the UI layer","blurb":"A composite glyph with fold: { field: \"folded\" } and a named fold edit, driven by ui.actions.","try":"$L12"}]]}]
+13:Te9c,const chart = Elicit({
+  width: 560, height: 340,
+  margins: { top: 24, right: 16, bottom: 16, left: 16 },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: { type: "categorical", key: true, open: true },
+        label: { type: "categorical", open: true, default: "New" },
+        kind: { type: "categorical", domain: ["theme", "quote"], default: "quote" },
+        x: { type: "quantitative", domain: [0, 100] },
+        y: { type: "quantitative", domain: [0, 100] },
+        w: { type: "quantitative", domain: [0, 600], default: 110 },
+        h: { type: "quantitative", domain: [0, 400], default: 28 },
+        folded: { type: "boolean" },
+      },
+      nesting: {
+        nesting: true,
+        fields: {
+          child: { type: "child" },
+          parent: { type: "parent" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "cost", label: "Cost", kind: "theme", x: 26, y: 55, w: 130, h: 80, folded: false },
+      { id: "q1", label: "Too pricey", kind: "quote", x: 26, y: 60, w: 110, h: 28, folded: false },
+      { id: "q2", label: "Hidden fees", kind: "quote", x: 26, y: 40, w: 110, h: 28, folded: false },
+      { id: "q3", label: "Felt safe", kind: "quote", x: 70, y: 70, w: 110, h: 28, folded: false },
+      { id: "q4", label: "Who sees it?", kind: "quote", x: 74, y: 40, w: 110, h: 28, folded: false },
+    ],
+    nesting: [
+      { child: "q1", parent: "cost" },
+      { child: "q2", parent: "cost" },
+    ],
+  },
+  constraints: [
+    constraints.contain({ parent: (d) => d.kind === "theme" }),
+  ],
+  layout: [
+    layout.hierarchy.contain({ padding: { top: 28, right: 12, bottom: 12, left: 12 }, fit: true }),
+    layout.dodge(),
+  ],
+  marks: [
+    // Box and label are parts of one glyph, so a right-click on either is on the node.
+    composite({
+      id: "card",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        fold: { field: "folded" },
+      },
+      parts: [
+        rect({
+          id: "card/box",
+          cornerRadius: 6,
+          stroke: "#46596B",
+          edits: [
+            move({ channels: ["x", "y"], mode: "relative" }),
+            edit.hierarchy.nest(),
+            // gesture: "commit" is a gesture no pointer makes, so only the UI fires these.
+            create({ name: "add", gesture: "commit" }),
+            remove({ name: "delete", gesture: "commit" }),
+            edit.hierarchy.fold({ name: "fold", gesture: "commit" }),
+          ],
+          channels: {
+            width: { field: "w", scale: null },
+            height: { field: "h", scale: null },
+            fill: { field: "kind", scale: { range: ["#EDF7F8", "#EBD6AD"] } },
+          },
+        }),
+        text({
+          id: "card/label",
+          fontSize: 11,
+          fill: "#3F7F87",
+          channels: {
+            text: { field: "label" },
+            dy: { fn: (d) => (d.kind === "theme" && !d.folded ? -d.h / 2 + 14 : 0) },
+          },
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+
+ui.attach(chart, [
+  ui.contextMenu({
+    items: [
+      // On empty space: add a theme or a quote, there.
+      { edit: "add", channel: "fill", mark: "card/box", label: "Add a" },
+      // On a node: its kind, then Remove.
+      { channel: "fill", mark: "card/box", label: "Kind" },
+      { separator: true },
+      { edit: "delete" },
+    ],
+  }),
+  ui.actions({
+    on: { mark: "card/box" },
+    placement: "top-right",
+    items: [
+      { edit: "fold", icon: "minus", label: "Fold", show: (v) => v.datum.kind === "theme" && !v.datum.folded },
+      { edit: "fold", icon: "plus", label: "Open", show: (v) => v.datum.folded },
+      { edit: "delete", icon: "trash", label: "Remove" },
+    ],
+  }),
+], { motion: true });
+b:["$","section",null,{"id":"board","children":[["$","h2",null,{"className":"section","children":"A board with its UI"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"ui.contextMenu"}]," lists the values of the node mark’s ",["$","code",null,{"className":"inline","children":"fill"}]," channel. Right-click empty space to add a node of the chosen kind there, and right-click a node to change its kind or remove it. ",["$","code",null,{"className":"inline","children":"ui.actions"}]," puts the fold and remove icons beside a node."],"className":"intro"}],["$","p",".1",{"children":["The box and the label are parts of one ",["$","code",null,{"className":"inline","children":"composite"}],", so a right-click on either is on the node. Here ",["$","code",null,{"className":"inline","children":"constraints.contain"}]," lets only a theme take a drop: make a quote a theme and you can drop other quotes into it. Removing a theme removes the quotes in it, and one undo brings them back."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L10",".2",{"code":"$13","title":"Themes and quotes from a menu","blurb":"create, remove and fold are named and kept for the UI with gesture: commit. The menu sets kind through fill.","try":"$L14"}]]}]]}]
+c:["$","section",null,{"id":"needs","children":[["$","h2",null,{"className":"section","children":"What the spec declares"}],[["$","p",".0",{"children":["Each action needs one named edit. An action whose edit is missing is left out; an edit that is there with no ",["$","code",null,{"className":"inline","children":"name"}]," logs a warning."],"className":"intro"}],["$","p",".1",{"children":["| Action | Edit | Where it goes |\n| --- | --- | --- |\n| Fold and open icons | ",["$","code",null,{"className":"inline","children":"edit.hierarchy.fold({ name, gesture: \"commit\" })"}]," | the node mark, with ",["$","code",null,{"className":"inline","children":"fold: { field }"}]," |\n| Add a node | ",["$","code",null,{"className":"inline","children":"create({ name })"}]," | the node mark |\n| Remove a node | ",["$","code",null,{"className":"inline","children":"remove({ name })"}]," | the node mark |\n| A node’s kind | none | a categorical ",["$","code",null,{"className":"inline","children":"fill"}]," on the node mark; name it with ",["$","code",null,{"className":"inline","children":"mark"}]," in the menu entry |\n| Drag into a container | ",["$","code",null,{"className":"inline","children":"edit.hierarchy.nest()"}]," | the node mark, beside ",["$","code",null,{"className":"inline","children":"move"}]," |"],"className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"gesture: \"commit\""}]," on ",["$","code",null,{"className":"inline","children":"create"}]," and ",["$","code",null,{"className":"inline","children":"remove"}]," keeps them for the UI, so a plain click on the board adds and removes nothing."],"className":"intro"}]],null]}]
+d:["$","$L15",null,{"children":["$L16",["$","$L17",null,{"promise":"$@18"}]]}]
+e:["$","$1","h",{"children":[null,[["$","$L19",null,{"children":"$L1a"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1b",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1c",null,{"fallback":null,"children":"$L1d"}]}]}]]}]
+12:[["$","b",null,{"children":"Hover"}]," a theme and ",["$","b",null,{"children":"click"}]," its ",["$","b",null,{"children":"−"}]," icon to fold it, then ",["$","b",null,{"children":"+"}]," to open it. ",["$","b",null,{"children":"Drag"}]," a quote onto a folded theme."]
+14:[["$","b",null,{"children":"Right-click"}]," empty space to add a theme, then ",["$","b",null,{"children":"drag"}]," a quote into it."," ",["$","b",null,{"children":"Right-click"}]," a quote to make it a theme. ",["$","b",null,{"children":"Hover"}]," a theme and fold it from its icon."]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+16:null
+18:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}]],"error":null,"digest":"$undefined"}
+1d:"$18:metadata"
