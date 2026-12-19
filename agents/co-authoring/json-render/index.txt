@@ -1,0 +1,140 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4998","static/chunks/4998-a25b924019e808e3.js","4438","static/chunks/app/agents/co-authoring/json-render/page-a619f65b5b648194.js"],"DocShell"]
+8:I[91485,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4998","static/chunks/4998-a25b924019e808e3.js","4438","static/chunks/app/agents/co-authoring/json-render/page-a619f65b5b648194.js"],"JsonDemo"]
+13:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+:HL["/_next/static/css/af900da9ba77ab2a.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","agents","co-authoring","json-render",""],"i":false,"f":[[["",{"children":["agents",{"children":["co-authoring",{"children":["json-render",{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["agents",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["co-authoring",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["json-render",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Use json-render with React"}],"\n",["$","p",null,{"className":"lead","children":"Bind a chart to one path in a json-render store. Other components can read the answer or replace the rows at that path."}],"\n",["$","section",null,{"id":"json-render","children":[["$","h2",null,{"className":"section","children":"Try the store"}],[["$","p",".0",{"children":["Drag the face toward ",["$","strong",null,{"children":"Sad"}]," and watch both coordinates in ",["$","code",null,{"className":"inline","children":"/answer"}]," change. The horizontal axis measures pleasantness (",["$","code",null,{"className":"inline","children":"valence"}],"). The vertical axis measures energy (",["$","code",null,{"className":"inline","children":"arousal"}],"). Click ",["$","strong",null,{"children":"Set Excited from the store"}]," to move the face to the upper right."],"className":"intro"}],["$","$L8",".1",{}],["$","p",".2",{"children":["The ",["$","code",null,{"className":"inline","children":"elicitjs-json-render"}]," workspace exports a React ",["$","code",null,{"className":"inline","children":"registry"}]," and a ",["$","code",null,{"className":"inline","children":"catalog"}]," for json-render. Pass an Elicit.js JSON spec to ",["$","code",null,{"className":"inline","children":"ElicitChart"}]," as ",["$","code",null,{"className":"inline","children":"props.spec"}],". Set ",["$","code",null,{"className":"inline","children":"props.rows"}]," to ",["$","code",null,{"className":"inline","children":"{ $bindState: \"/answer\" }"}]," to share the chart’s rows with the host."],"className":"intro"}],["$","p",".3",{"children":["The chart writes its seed rows to an empty path. An existing array, including ","$L9",", takes precedence over the seed. For named tables, bind the object that holds all the tables."],"className":"intro"}],"$La"],null]}],"\n","$Lb","\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf"]}],["$L10"],"$L11"]}],{},null,false]},null,false]},null,false]},null,false]},null,false],"$L12",false]],"m":"$undefined","G":["$13",[]],"s":false,"S":true}
+14:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4998","static/chunks/4998-a25b924019e808e3.js","4438","static/chunks/app/agents/co-authoring/json-render/page-a619f65b5b648194.js"],""]
+15:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4998","static/chunks/4998-a25b924019e808e3.js","4438","static/chunks/app/agents/co-authoring/json-render/page-a619f65b5b648194.js"],"CodeBlock"]
+17:I[30887,[],"OutletBoundary"]
+19:I[13766,[],"AsyncMetadataOutlet"]
+1b:I[30887,[],"ViewportBoundary"]
+1d:I[30887,[],"MetadataBoundary"]
+1e:"$Sreact.suspense"
+9:["$","code",null,{"className":"inline","children":"[]"}]
+a:["$","p",".4",{"children":["Each edit writes the rows after constraints run. Replacing the rows in the store calls ",["$","$L14",null,{"href":"/dataset","children":["$","code",null,{"className":"inline","children":"setData"}]}]," and clears undo history. Use ",["$","$L14",null,{"href":"/agents/co-authoring#exchange","children":["$","code",null,{"className":"inline","children":"exchange"}]}]," for agent edits that need locks and undo."],"className":"intro"}]
+16:T841,"use client";
+
+import { useState, useSyncExternalStore } from "react";
+import { createStateStore } from "@json-render/core";
+import {
+  JSONUIProvider,
+  Renderer,
+} from "@json-render/react";
+import { registry } from "elicitjs-json-render";
+
+const calm = { valence: 0.52, arousal: -0.48 };
+const excited = { valence: 0.7, arousal: 0.7 };
+
+function emotionSpec() {
+  return {
+    width: 320,
+    height: 320,
+    axes: false,
+    margins: {
+      top: 44,
+      right: 32,
+      bottom: 44,
+      left: 32,
+    },
+    schema: {
+      valence: {
+        type: "quantitative",
+        domain: [-1, 1],
+      },
+      arousal: {
+        type: "quantitative",
+        domain: [-1, 1],
+      },
+    },
+    data: [calm],
+    marks: [
+      {
+        type: "face",
+        size: 27,
+        channels: {
+          x: {
+            field: "valence",
+            edit: {
+              type: "move",
+              channels: ["x", "y"],
+            },
+          },
+          y: { field: "arousal" },
+          mouthCurve: { field: "valence" },
+          eyeScale: { field: "arousal" },
+          browHeight: { field: "arousal" },
+        },
+      },
+    ],
+  };
+}
+
+const spec = emotionSpec();
+const tree = {
+  root: "mood",
+  elements: {
+    mood: {
+      type: "ElicitChart",
+      props: { spec, rows: { $bindState: "/answer" } },
+      children: [],
+    },
+  },
+};
+
+export default function Mood() {
+  const [store] = useState(() => createStateStore({}));
+  const state = useSyncExternalStore(
+    store.subscribe,
+    store.getSnapshot,
+    store.getSnapshot,
+  );
+  return (
+    <div>
+      <JSONUIProvider registry={registry} store={store}>
+        <Renderer registry={registry} spec={tree} />
+      </JSONUIProvider>
+
+      <output>
+        /answer · {JSON.stringify(state.answer)}
+      </output>
+      <div>
+        <button
+          onClick={() =>
+            store.set("/answer", [excited])
+          }
+        >
+          Set Excited from the store
+        </button>
+        <button
+          onClick={() => store.set("/answer", [calm])}
+        >
+          Reset
+        </button>
+      </div>
+    </div>
+  );
+}
+b:["$","section",null,{"id":"install","children":[["$","h2",null,{"className":"section","children":"Connect the chart"}],[["$","p",".0",{"children":"Use React 18 or 19 with the matching version of React DOM. Run this command in your app directory.","className":"intro"}],["$","$L15",".1",{"children":["$","code",null,{"className":"language-bash","children":"npm install elicitjs@alpha elicitjs-json-render@alpha d3@7 @json-render/core@0.24 @json-render/react@0.24 zod@4\n"}]}],["$","p",".2",{"children":["Create the store once per mounted question. Give each independent answer a separate path. Pass the same ",["$","code",null,{"className":"inline","children":"registry"}]," to ",["$","code",null,{"className":"inline","children":"JSONUIProvider"}]," and ",["$","code",null,{"className":"inline","children":"Renderer"}],"."],"className":"intro"}],["$","details",".3",{"children":[["$","summary",null,{"children":"Copy the complete React component"}],["$","$L15",null,{"children":["$","code",null,{"className":"language-jsx","children":"$16"}]}]]}],["$","p",".4",{"children":["Save the component as ",["$","code",null,{"className":"inline","children":"Mood.jsx"}],". Import the default export and render ",["$","code",null,{"className":"inline","children":"Mood"}]," in your app. The component draws the draggable face. The demo adds quadrant labels and colours with CSS. For a spec from a model, ",["$","$L14",null,{"href":"/agents/sdk/validation","children":"validate the JSON"}]," before mounting the chart."],"className":"intro"}]],null]}]
+c:["$","section",null,{"id":"events","children":[["$","h2",null,{"className":"section","children":"Handle edits"}],[["$","p",".0",{"children":["Read the latest rows with ",["$","code",null,{"className":"inline","children":"store.get(\"/answer\")"}]," when the person submits the form. Call ",["$","code",null,{"className":"inline","children":"store.subscribe(callback)"}]," for each update and call the returned function on unmount. The example uses ",["$","code",null,{"className":"inline","children":"useSyncExternalStore"}]," to handle that subscription."],"className":"intro"}],["$","p",".1",{"children":["For an existing catalog, register ",["$","code",null,{"className":"inline","children":"elicitChart"}]," as ",["$","code",null,{"className":"inline","children":"ElicitChart"}]," in the catalog and ",["$","code",null,{"className":"inline","children":"ElicitChart"}]," in the renderer. Import both from ",["$","code",null,{"className":"inline","children":"elicitjs-json-render"}],"."],"className":"intro"}]],null]}]
+d:["$","section",null,{"id":"model","children":[["$","h2",null,{"className":"section","children":"Check a tree from a model"}],[["$","p",".0",{"children":["The ",["$","code",null,{"className":"inline","children":"catalog"}]," export describes the components that the model can use. The ",["$","code",null,{"className":"inline","children":"registry"}]," export maps each component name to its React renderer. Use the same names in both places."],"className":"intro"}],["$","p",".1",{"children":["Pass ",["$","code",null,{"className":"inline","children":"catalog.prompt()"}]," to the model as system instructions. Include the ",["$","$L14",null,{"href":"/agents/sdk#catalog","children":"Elicit.js catalog"}]," for the charts you accept. For a fixed question, supply the spec yourself and let the model place the component."],"className":"intro"}],["$","p",".2",{"children":["The following check expects a parsed tree with one chart at the root. Run the check before handing a completed tree to ",["$","code",null,{"className":"inline","children":"Renderer"}],". The outer catalog checks the tree and binding. The inner check validates the Elicit.js spec."],"className":"intro"}],["$","$L15",".3",{"children":["$","code",null,{"className":"language-js","children":"import { catalog } from \"elicitjs-json-render\";\nimport { validateSpec } from \"elicitjs/agent\";\n\nfunction checkQuestion(tree) {\n  const result = catalog.validate(tree);\n  if (!result.success) return result.error.issues;\n  const chart = tree.elements[tree.root];\n  if (chart?.type !== \"ElicitChart\") {\n    return [{ message: \"Expected ElicitChart\" }];\n  }\n  return validateSpec(chart.props.spec).errors;\n}\n"}]}],["$","p",".4",{"children":["For a larger tree, check each ",["$","code",null,{"className":"inline","children":"ElicitChart"}]," in ",["$","code",null,{"className":"inline","children":"tree.elements"}],". Return the errors to the model for revision. Use ",["$","$L14",null,{"href":"/agents/sdk/validation","children":"catalog validation"}]," to restrict which Elicit.js marks and edits the model may choose."],"className":"intro"}]],null]}]
+e:["$","section",null,{"id":"binding","children":[["$","h2",null,{"className":"section","children":"Choose where to keep the rows"}],[["$","table",".0",{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":["$","code",null,{"className":"inline","children":"props.rows"}]}],["$","th",null,{"children":"Behaviour"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":"Omitted"}],["$","td",null,{"children":"The chart keeps edits locally."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"An array or an object of named tables"}],["$","td",null,{"children":"The chart starts with the supplied rows. Edits stay local."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"className":"inline","children":"{ $bindState: \"/answer\" }"}]}],["$","td",null,{"children":["The chart reads and writes the store at ",["$","code",null,{"className":"inline","children":"/answer"}],". A missing or null value takes the seed."]}]]}]]}]]}],["$","p",".1",{"children":["To restore an answer before mounting, pass ",["$","code",null,{"className":"inline","children":"{ answer: savedRows }"}]," to ",["$","code",null,{"className":"inline","children":"createStateStore"}],". To change a mounted chart, call ",["$","code",null,{"className":"inline","children":"store.set(\"/answer\", savedRows)"}],". Keep the store instance across renders. The component removes the dataset listener and destroys the chart on unmount."],"className":"intro"}],["$","p",".2",{"children":["The host supplies the submit button. In its click handler, read ",["$","code",null,{"className":"inline","children":"store.get(\"/answer\")"}]," and send the rows to your agent. For the face demo, the initial answer is ",["$","code",null,{"className":"inline","children":"[{ valence: 0.52, arousal: -0.48 }]"}],"."],"className":"intro"}]],null]}]
+f:["$","section",null,{"id":"problems","children":[["$","h2",null,{"className":"section","children":"Check a missing chart or answer"}],[["$","ul",".0",{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"The renderer cannot find the component."}]," Check the case of ",["$","code",null,{"className":"inline","children":"ElicitChart"}]," and pass the same registry to the provider and renderer."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"The chart moves but the store stays empty."}]," Check that ",["$","code",null,{"className":"inline","children":"props.rows"}]," uses ",["$","code",null,{"className":"inline","children":"$$bindState"}]," with a path beginning with ",["$","code",null,{"className":"inline","children":"/"}],". A literal array supplies data without a write binding."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Two answers change together."}]," Bind each question to a different path, such as ",["$","code",null,{"className":"inline","children":"/before"}]," and ",["$","code",null,{"className":"inline","children":"/after"}],"."]}],"\n"]}]],null]}]
+10:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/af900da9ba77ab2a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:["$","$L17",null,{"children":["$L18",["$","$L19",null,{"promise":"$@1a"}]]}]
+12:["$","$1","h",{"children":[null,[["$","$L1b",null,{"children":"$L1c"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1d",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1e",null,{"fallback":null,"children":"$L1f"}]}]}]]}]
+1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+18:null
+20:I[60214,[],"IconMark"]
+1a:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L20","3",{}]],"error":null,"digest":"$undefined"}
+1f:"$1a:metadata"

@@ -1,0 +1,501 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","7465","static/chunks/app/marks/sets/page-310009a3ef4a8964.js"],"DocShell"]
+8:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","7465","static/chunks/app/marks/sets/page-310009a3ef4a8964.js"],"ApiReference"]
+15:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","marks","sets",""],"i":false,"f":[[["",{"children":["marks",{"children":["sets",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["sets",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Sets"}],"\n",["$","p",null,{"className":"lead","children":["A ",["$","strong",null,{"children":"sets"}]," table records which nodes belong to which sets. Unlike a tree, a sets table lets one node belong to several sets at once. Declare a network with a ",["$","code",null,{"className":"inline","children":"nodes"}]," table and a links table with ",["$","code",null,{"className":"inline","children":"sets: true"}],". ",["$","code",null,{"className":"inline","children":"layout.sets.contain()"}]," draws each set as a container fitted around the set's members, and the ",["$","code",null,{"className":"inline","children":"edit.sets.*"}]," edits add and remove memberships."]}],"\n",["$","$L8",null,{"entries":[{"name":"sets: true","summary":["Declares a network that records set membership. The schema holds a"," ",["$","code",null,{"className":"inline","children":"nodes"}]," table and a membership table with"," ",["$","code",null,{"className":"inline","children":"sets: true"}],", which holds one row per"," ",["$","code",null,{"className":"inline","children":"(set, member)"}]," pair. A member can belong to many sets. A plain ",["$","code",null,{"className":"inline","children":"links"}]," table may sit beside the membership table."],"signatures":["schema: { structure: \"network\", tables: { nodes, memberships: { sets: true, fields }, links? } }"],"options":[{"name":"nodes","type":"table","default":"required","desc":["Holds one row per node, for sets and members alike. Requires a"," ",["$","code",null,{"className":"inline","children":"key: true"}]," column. Under another name, the table takes"," ",["$","code",null,{"className":"inline","children":"role: \"nodes\""}],"."]},{"name":"memberships","type":"table","default":"required","desc":["Declared as ",["$","code",null,{"className":"inline","children":"{ sets: true, fields }"}]," under any name. The column of type ","$L9"," names the set, and the column of type ","$La"," names the member. Other columns take a"," ","$Lb",", ","$Lc"," and"," ","$Ld"," like any column."]},{"name":"links","type":"table","default":"none","desc":"$Le"}]}]}],"\n","$Lf","\n","$L10","\n","$L11","\n","$L12"]}],null,"$L13"]}],{},null,false]},null,false]},null,false]},null,false],"$L14",false]],"m":"$undefined","G":["$15",[]],"s":false,"S":true}
+16:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","7465","static/chunks/app/marks/sets/page-310009a3ef4a8964.js"],"CodeBlock"]
+17:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","7465","static/chunks/app/marks/sets/page-310009a3ef4a8964.js"],""]
+18:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","7465","static/chunks/app/marks/sets/page-310009a3ef4a8964.js"],"Example"]
+1d:I[30887,[],"OutletBoundary"]
+1f:I[13766,[],"AsyncMetadataOutlet"]
+21:I[30887,[],"ViewportBoundary"]
+23:I[30887,[],"MetadataBoundary"]
+24:"$Sreact.suspense"
+9:["$","code",null,{"className":"inline","children":"set"}]
+a:["$","code",null,{"className":"inline","children":"member"}]
+b:["$","code",null,{"className":"inline","children":"type"}]
+c:["$","code",null,{"className":"inline","children":"domain"}]
+d:["$","code",null,{"className":"inline","children":"default"}]
+e:["Holds links between nodes, as in a ",["$","a",null,{"href":"/marks/network","children":"network"}],". Beside a sets table, name the links table on each mark and edit:"," ",["$","code",null,{"className":"inline","children":"link({ table: \"links\" })"}]," draws the links, and"," ",["$","code",null,{"className":"inline","children":"edit.network.connect({ table: \"links\" })"}]," writes new links to the table."]
+19:T110a,const chart = Elicit({
+  width: 560,
+  height: 340,
+  margins: {
+    top: 20,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: {
+          type: "categorical",
+          key: true,
+          open: true,
+        },
+        label: {
+          type: "categorical",
+          open: true,
+        },
+        kind: {
+          type: "categorical",
+          domain: ["set", "item"],
+        },
+        x: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        y: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        w: {
+          type: "quantitative",
+          domain: [0, 600],
+          default: 130,
+        },
+        h: {
+          type: "quantitative",
+          domain: [0, 400],
+          default: 76,
+        },
+      },
+      memberships: {
+        sets: true,
+        fields: {
+          set: { type: "set" },
+          member: { type: "member" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      {
+        id: "impact",
+        label: "High Impact",
+        kind: "set",
+        x: 30,
+        y: 55,
+        w: 160,
+        h: 120,
+      },
+      {
+        id: "fast",
+        label: "Fast to Deploy",
+        kind: "set",
+        x: 68,
+        y: 55,
+        w: 160,
+        h: 120,
+      },
+      {
+        id: "nuc",
+        label: "Nuclear",
+        kind: "item",
+        x: 20,
+        y: 60,
+        w: 86,
+        h: 26,
+      },
+      {
+        id: "wind",
+        label: "Wind",
+        kind: "item",
+        x: 50,
+        y: 62,
+        w: 86,
+        h: 26,
+      },
+      {
+        id: "solar",
+        label: "Solar",
+        kind: "item",
+        x: 50,
+        y: 40,
+        w: 86,
+        h: 26,
+      },
+      {
+        id: "pumps",
+        label: "Heat Pumps",
+        kind: "item",
+        x: 80,
+        y: 55,
+        w: 94,
+        h: 26,
+      },
+      {
+        id: "h2",
+        label: "Hydrogen",
+        kind: "item",
+        x: 18,
+        y: 15,
+        w: 86,
+        h: 26,
+      },
+    ],
+    memberships: [
+      { set: "impact", member: "nuc" },
+      { set: "impact", member: "wind" },
+      { set: "fast", member: "wind" },
+      { set: "impact", member: "solar" },
+      { set: "fast", member: "solar" },
+      { set: "fast", member: "pumps" },
+    ],
+  },
+  constraints: [
+    constraints.sets({
+      set: (d) => d.kind === "set",
+      member: (d) => d.kind === "item",
+      maxDepth: 1,
+    }),
+  ],
+  layout: [
+    layout.sets.contain({
+      padding: {
+        top: 28,
+        right: 14,
+        bottom: 14,
+        left: 14,
+      },
+      fit: true,
+    }),
+    layout.sets.arrange({
+      gap: 10,
+      margin: 14,
+    }),
+  ],
+  marks: [
+    rect({
+      id: "sets",
+      where: (d) => d.kind === "set",
+      cornerRadius: 10,
+      fillOpacity: 0.14,
+      strokeWidth: 1.8,
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+        fill: { field: "label" },
+        stroke: { field: "label" },
+      },
+    }),
+    rect({
+      id: "items",
+      where: (d) => d.kind === "item",
+      cornerRadius: 13,
+      fill: "#FFFFFF",
+      stroke: "#46596B",
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+        edit.sets.assign({ when: edit.when.plain }),
+        edit.sets.join({ when: edit.when.shift }),
+        edit.sets.leave({ when: edit.when.alt }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+      },
+    }),
+    text({
+      fontSize: 11,
+      avoidOverlap: true,
+      channels: {
+        fill: {
+          fn: (d) =>
+            d.kind === "set" ? null : "#14283A",
+        },
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        dy: {
+          fn: (d) =>
+            d.kind === "set" ? -d.h / 2 + 14 : 0,
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+f:["$","section",null,{"id":"schema","children":[["$","h2",null,{"className":"section","children":"Declaring the structure"}],[["$","p",".0",{"children":["Under ",["$","code",null,{"className":"inline","children":"structure: \"network\""}],", declare a ",["$","code",null,{"className":"inline","children":"nodes"}]," table and a links table with ",["$","code",null,{"className":"inline","children":"sets: true"}],". You may also declare a plain ",["$","code",null,{"className":"inline","children":"links"}]," table beside the two."],"className":"intro"}],["$","$L16",".1",{"children":["$","code",null,{"className":"language-js","children":"schema: {\n  structure: \"network\",\n  tables: {\n    nodes: {\n      id: {\n        type: \"categorical\",\n        key: true,\n        open: true,\n      },\n      label: {\n        type: \"categorical\",\n        open: true,\n      },\n      kind: {\n        type: \"categorical\",\n        domain: [\"set\", \"item\"],\n      },\n      x: {\n        type: \"quantitative\",\n        domain: [0, 100],\n      },\n      y: {\n        type: \"quantitative\",\n        domain: [0, 100],\n      },\n      w: {\n        type: \"quantitative\",\n        domain: [0, 600],\n        default: 130,\n      },\n      h: {\n        type: \"quantitative\",\n        domain: [0, 400],\n        default: 76,\n      },\n    },\n    memberships: {\n      sets: true,\n      fields: {\n        set: { type: \"set\" },\n        member: { type: \"member\" },\n      },\n    },\n  },\n},\n"}]}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"getData()"}],", ",["$","code",null,{"className":"inline","children":"onChange"}]," and ",["$","code",null,{"className":"inline","children":"setData"}]," pass the data as an object that holds one array of rows per table, keyed by the table’s name. A table that ",["$","code",null,{"className":"inline","children":"data"}]," leaves out starts empty."],"className":"intro"}],["$","p",".3",{"children":["The schema declares only that the links record set membership. The layouts decide how the chart draws the sets: ",["$","code",null,{"className":"inline","children":"layout.sets.contain()"}]," draws each set as a container, and the containers overlap where sets share members. ",["$","code",null,{"className":"inline","children":"layout.sets.arrange()"}]," groups members that share sets and moves each non-member out of a set's container. ",["$","$L17",null,{"href":"/structure","children":"Structure"}]," explains how tables and facts combine across networks, hierarchies and sets."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L18",".4",{"code":"$19","title":"Overlapping sets","blurb":"constraints.sets() decides which node rows act as sets and which act as members. layout.sets.contain({ fit: true }) grows and shrinks each container around the container's members.","try":"$L1a"}]]}]]}]
+10:["$","section",null,{"id":"memberships","children":[["$","h2",null,{"className":"section","children":"The memberships table"}],[["$","p",".0",{"children":["Declare the memberships table like any other links table, with one column of type ",["$","code",null,{"className":"inline","children":"set"}]," and one column of type ",["$","code",null,{"className":"inline","children":"member"}],". Both columns hold values of the nodes table’s ",["$","code",null,{"className":"inline","children":"key: true"}]," column, so each value names a node. The two columns may come in either order."],"className":"intro"}],["$","$L16",".1",{"children":["$","code",null,{"className":"language-js","children":"memberships: {\n  sets: true,\n  fields: {\n    set: { type: \"set\" },\n    member: { type: \"member\" },\n  },\n},\n"}]}],["$","p",".2",{"children":["Each row records one membership: the ",["$","code",null,{"className":"inline","children":"set"}]," column names the set, and the ",["$","code",null,{"className":"inline","children":"member"}]," column names the member. A node that appears in no row as a member belongs to no set. ",["$","code",null,{"className":"inline","children":"sets: true"}]," sets ",["$","code",null,{"className":"inline","children":"directed: true"}],", ",["$","code",null,{"className":"inline","children":"multi: false"}]," and ",["$","code",null,{"className":"inline","children":"selfLoops: false"}],". Declaring the opposite of one of these facts throws an error. A table with ",["$","code",null,{"className":"inline","children":"nesting: true"}]," gives each node one parent, but a sets table lets a node belong to any number of sets."],"className":"intro"}],["$","p",".3",{"children":["Elicit.js drops a seed row that puts a node inside itself, repeats a ",["$","code",null,{"className":"inline","children":"(set, member)"}]," pair or closes a cycle, and logs a warning. Elicit.js refuses an edit that would add such a row."],"className":"intro"}],["$","p",".4",{"children":["Add columns to record facts about each membership, such as confidence or provenance. When a drop mints a membership row, each extra column takes its value from the edit’s ",["$","code",null,{"className":"inline","children":"defaults"}]," option, else from the column’s schema ",["$","code",null,{"className":"inline","children":"default"}],". ",["$","code",null,{"className":"inline","children":"edit.sets.assign"}],", ",["$","code",null,{"className":"inline","children":"join"}]," and ",["$","code",null,{"className":"inline","children":"toggle"}]," take ",["$","code",null,{"className":"inline","children":"defaults"}],"."],"className":"intro"}],["$","$L16",".5",{"children":["$","code",null,{"className":"language-js","children":"memberships: {\n  sets: true,\n  fields: {\n    set: { type: \"set\" },\n    member: { type: \"member\" },\n    source: {\n      type: \"categorical\",\n      domain: [\"seed\", \"participant\"],\n      default: \"participant\",\n    },\n  },\n},\n"}]}],["$","p",".6",{"children":[["$","code",null,{"className":"inline","children":"edit.remove()"}]," on a set node dissolves the set. Elicit.js drops the set’s membership rows. The set’s members stay in ",["$","code",null,{"className":"inline","children":"nodes"}]," and keep their other memberships."],"className":"intro"}]],null]}]
+1b:T1148,const chart = Elicit({
+  width: 520,
+  height: 320,
+  margins: {
+    top: 24,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      topics: {
+        role: "nodes",
+        fields: {
+          name: {
+            type: "categorical",
+            key: true,
+            open: true,
+          },
+          kind: {
+            type: "categorical",
+            domain: ["theme", "quote"],
+          },
+          x: {
+            type: "quantitative",
+            domain: [0, 100],
+          },
+          y: {
+            type: "quantitative",
+            domain: [0, 100],
+          },
+          w: {
+            type: "quantitative",
+            domain: [0, 600],
+            default: 140,
+          },
+          h: {
+            type: "quantitative",
+            domain: [0, 400],
+            default: 80,
+          },
+        },
+      },
+      belongings: {
+        sets: true,
+        fields: {
+          theme: { type: "set" },
+          quote: { type: "member" },
+          source: {
+            type: "categorical",
+            domain: ["seed", "participant"],
+            default: "participant",
+          },
+        },
+      },
+    },
+  },
+  data: {
+    topics: [
+      {
+        name: "Trust",
+        kind: "theme",
+        x: 30,
+        y: 58,
+        w: 150,
+        h: 90,
+      },
+      {
+        name: "Cost",
+        kind: "theme",
+        x: 70,
+        y: 58,
+        w: 150,
+        h: 90,
+      },
+      {
+        name: "Clear pricing",
+        kind: "quote",
+        x: 50,
+        y: 58,
+        w: 98,
+        h: 26,
+      },
+      {
+        name: "Open roadmap",
+        kind: "quote",
+        x: 22,
+        y: 58,
+        w: 102,
+        h: 26,
+      },
+      {
+        name: "Free tier",
+        kind: "quote",
+        x: 78,
+        y: 58,
+        w: 84,
+        h: 26,
+      },
+      {
+        name: "No lock-in",
+        kind: "quote",
+        x: 50,
+        y: 14,
+        w: 88,
+        h: 26,
+      },
+    ],
+    belongings: [
+      {
+        theme: "Trust",
+        quote: "Open roadmap",
+        source: "seed",
+      },
+      {
+        theme: "Trust",
+        quote: "Clear pricing",
+        source: "seed",
+      },
+      {
+        theme: "Cost",
+        quote: "Clear pricing",
+        source: "seed",
+      },
+      {
+        theme: "Cost",
+        quote: "Free tier",
+        source: "seed",
+      },
+    ],
+  },
+  constraints: [
+    constraints.sets({
+      set: (d) => d.kind === "theme",
+      member: (d) => d.kind === "quote",
+      maxDepth: 1,
+    }),
+  ],
+  layout: [
+    layout.sets.contain({
+      padding: {
+        top: 28,
+        right: 14,
+        bottom: 14,
+        left: 14,
+      },
+      fit: true,
+    }),
+    layout.sets.arrange({
+      gap: 10,
+      margin: 14,
+    }),
+  ],
+  marks: [
+    rect({
+      id: "themes",
+      where: (d) => d.kind === "theme",
+      cornerRadius: 8,
+      fillOpacity: 0.14,
+      strokeWidth: 1.6,
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+        fill: { field: "name" },
+        stroke: { field: "name" },
+      },
+    }),
+    rect({
+      id: "quotes",
+      where: (d) => d.kind === "quote",
+      cornerRadius: 12,
+      fill: "#FFFFFF",
+      stroke: "#46596B",
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+        edit.sets.assign({ when: edit.when.plain }),
+        edit.sets.join({ when: edit.when.shift }),
+        edit.sets.leave({ when: edit.when.alt }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+      },
+    }),
+    text({
+      fontSize: 11,
+      avoidOverlap: true,
+      channels: {
+        fill: {
+          fn: (d) =>
+            d.kind === "theme" ? null : "#14283A",
+        },
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "name" },
+        dy: {
+          fn: (d) =>
+            d.kind === "theme" ? -d.h / 2 + 14 : 0,
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+11:["$","section",null,{"id":"naming","children":[["$","h2",null,{"className":"section","children":"Naming the tables"}],[["$","p",".0",{"children":["Name the tables after your domain. When the node table has a name other than ",["$","code",null,{"className":"inline","children":"nodes"}],", give the node table ",["$","code",null,{"className":"inline","children":"role: \"nodes\""}],". The membership table takes any name with ",["$","code",null,{"className":"inline","children":"sets: true"}],"."],"className":"intro"}],["$","$L16",".1",{"children":["$","code",null,{"className":"language-js","children":"tables: {\n  topics:     { role: \"nodes\", fields: { … } },\n  belongings: { sets: true, fields: { … } },\n}\n"}]}],["$","p",".2",{"children":["Marks, constraints, layouts and edits find the node table by its role and the memberships table by ",["$","code",null,{"className":"inline","children":"sets: true"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L18",".3",{"code":"$1b","title":"Quotes sorted into themes in tables named topics and belongings","blurb":"The nodes table is named topics, and the memberships table is named belongings. A drop mints a belongings row whose source column takes the schema default, participant.","try":"$L1c"}]]}]]}]
+12:["$","section",null,{"id":"next","children":[["$","h2",null,{"className":"section","children":"Where to go next"}],[["$","ul",".0",{"children":["\n",["$","li",null,{"children":[["$","$L17",null,{"href":"/marks/sets/containers","children":"Containers & shapes"}]," fits rectangles and circles around their members, draws subsets and equal sets as concentric rings, and sets membership rules with ",["$","code",null,{"className":"inline","children":"constraints.sets()"}],"."]}],"\n",["$","li",null,{"children":[["$","$L17",null,{"href":"/marks/sets/arrange","children":"Arranging & labels"}]," groups members that share sets with ",["$","code",null,{"className":"inline","children":"layout.sets.arrange()"}],", and keeps set titles apart with ",["$","code",null,{"className":"inline","children":"avoidOverlap: true"}],"."]}],"\n",["$","li",null,{"children":[["$","$L17",null,{"href":"/marks/sets/editing","children":"Editing sets"}]," picks the ",["$","code",null,{"className":"inline","children":"assign"}],", ",["$","code",null,{"className":"inline","children":"join"}]," or ",["$","code",null,{"className":"inline","children":"leave"}]," drag with ",["$","code",null,{"className":"inline","children":"when"}],", moves members with their container, and runs the ",["$","code",null,{"className":"inline","children":"toggle"}],", ",["$","code",null,{"className":"inline","children":"union"}]," and ",["$","code",null,{"className":"inline","children":"intersect"}]," commit edits."]}],"\n",["$","li",null,{"children":[["$","$L17",null,{"href":"/marks/sets/ui","children":"Sets UI"}]," attaches ",["$","code",null,{"className":"inline","children":"ui.sets()"}],", which shows membership chips on items, union and intersect menus on sets, and batch controls for several selected items."]}],"\n"]}]],null]}]
+13:["$","$L1d",null,{"children":["$L1e",["$","$L1f",null,{"promise":"$@20"}]]}]
+14:["$","$1","h",{"children":[null,[["$","$L21",null,{"children":"$L22"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L23",null,{"children":["$","div",null,{"hidden":true,"children":["$","$24",null,{"fallback":null,"children":"$L25"}]}]}]]}]
+1a:[["$","b",null,{"children":"Shift-drag"}]," Nuclear into Fast to Deploy. Nuclear joins Fast to Deploy and stays in High Impact."," ",["$","b",null,{"children":"Alt-drag"}]," Wind onto High Impact. Wind leaves High Impact and stays in Fast to Deploy."," ",["$","b",null,{"children":"Drag"}]," High Impact. High Impact’s members move with the container, and Fast to Deploy resizes around the members that the two sets share."]
+1c:[["$","b",null,{"children":"Drag"}]," No lock-in into the overlap between Trust and Cost, or"," ",["$","b",null,{"children":"Shift-drag"}]," Open roadmap into Cost. Each new"," ",["$","code",null,{"className":"inline","children":"belongings"}]," row records"," ",["$","code",null,{"className":"inline","children":"source: \"participant\""}],"."]
+22:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+1e:null
+26:I[60214,[],"IconMark"]
+20:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L26","3",{}]],"error":null,"digest":"$undefined"}
+25:"$20:metadata"

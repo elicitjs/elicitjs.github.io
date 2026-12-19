@@ -1,0 +1,843 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","5238","static/chunks/app/editing/external-controls/page-310009a3ef4a8964.js"],"DocShell"]
+8:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","5238","static/chunks/app/editing/external-controls/page-310009a3ef4a8964.js"],"ApiReference"]
+36:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","editing","external-controls",""],"i":false,"f":[[["",{"children":["editing",{"children":["external-controls",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["editing",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["external-controls",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"External controls"}],"\n",["$","p",null,{"className":"lead","children":["Drive a chart from a control outside the chart: an input, a ",["$","code",null,{"className":"inline","children":"<select>"}],", a slider, a rotate icon or a function of your own. ",["$","code",null,{"className":"inline","children":"set(field, value, { index })"}]," writes a value into one cell of the dataset. ",["$","code",null,{"className":"inline","children":"chart.control(name).set(value)"}]," converts a value through the chart's scales into a gesture and runs the named edit. Both calls run the constraints, record one undo step and fire ",["$","code",null,{"className":"inline","children":"on(\"change\")"}],"."]}],"\n",["$","$L8",null,{"entries":[{"name":"set(field, value, options?)","json":false,"summary":["Writes one cell of the dataset from outside any chart. A dataset and every chart on the dataset carry ",["$","code",null,{"className":"inline","children":"set"}],". ",["$","code",null,{"className":"inline","children":"set"}]," runs the dataset’s constraints, then the lock, as an edit does. An edit’s own ",["$","code",null,{"className":"inline","children":"constrain"}]," does not run. Elicit.js records the write as one undo step, fires ",["$","code",null,{"className":"inline","children":"change"}]," and redraws every chart on the dataset. See ",["$","a",null,{"href":"/dataset#set","children":"Datasets & linked charts"}],"."],"signatures":["chart.set(\"n\", 62)                   // row 0 of the primary table","chart.set(\"n\", \"62\", { index: 2 })   // stored as the number 62","ds.set(\"weight\", 3, { index: 0, table: \"links\" })"],"returns":[["$","code",null,{"className":"inline","children":"true"}]," when the write commits. ","$L9",", with no warning, when a constraint rejects the write or the value is unchanged. ","$La",", with a warning, for an undeclared field, an index out of range, a value the field’s type can’t hold, a value outside a closed categorical domain or a locked row. ","$Lb"," clamps a value outside a numeric or temporal domain to the domain. ","$Lc"," writes rows that exist. To add a row, replay a ","$Ld"," gesture with ","$Le",", or call ","$Lf","."]},{"name":"edit({ name }) · chart.control(name, target?)","json":false,"summary":"$L10","signatures":["move({ name: \"move\", channels: [\"x\", \"y\"] })   // name an edit","const h = chart.control(\"move\", 0);   // handle bound to the edit + datum 0","h.set(value)          // one-shot write (value edit) …","h.set({ x, y })       // … or a data value per channel (positional edit)","h.begin(); h.set(v); h.end();   // live drag → ONE undo entry","h.fire()              // TRIGGER edit (cycle/remove/toggle) — fires its click gesture","h.emit(event)         // raw event to this edit alone, on this row's node","h.cancel()            // abandon an open stroke","chart.control(\"link\", { index: 0, channel: \"port\", side: \"right\" })   // one handle of a row","h.accepts()           // what the channel's scale allows"],"options":[{"name":"edit.name","type":"string","default":"null","desc":"$L11"},{"name":"control(name, target?)","type":"→ EditControl","default":"target: 0","desc":"$L12"},{"name":"h.set(value)","type":"void","default":"—","desc":"$L13"},{"name":"h.begin() / h.end()","type":"void","default":"—","desc":"$L14"},{"name":"h.cancel()","type":"void","default":"—","desc":"$L15"},{"name":"h.fire()","type":"void","default":"—","desc":"$L16"},{"name":"h.accepts()","type":"→ object | null","default":"—","desc":"$L17"},{"name":"h.emit(event)","type":"void","default":"—","desc":"$L18"}],"returns":"$L19"},{"name":"chart.transaction(run) · chart.transaction()","json":false,"summary":"$L1a","signatures":["chart.transaction(() => { /* writes */ });","const end = chart.transaction();","chart.set(\"w\", 140, { index: 0 }); chart.set(\"x\", 30, { index: 0 });","end();"],"returns":"$L1b"},{"name":"chart.scene · hit · scale · edits · metrics","json":false,"summary":"$L1c","signatures":["chart.scene({ mark: \"note\", index: 2 })   // the row's drawn pieces","chart.hit({ x, y }, { reach: 12 })       // the piece at, or nearest, a point","chart.scale(\"x\", { mark: \"note\" }).invert(px)","chart.edits({ mark: \"note\", index: 2 })   // the edits that row answers to","chart.metrics()                          // { width, height, margins, innerWidth, innerHeight, scale }","chart.toInner({ x: e.clientX, y: e.clientY })   // page -> plot pixels; toClient is the inverse","chart.on(\"render\", () => { … })           // after every frame"],"options":[{"name":"scene(query?)","type":"→ SceneView[]","default":"every piece","desc":"$L1d"},{"name":"hit(point, { reach }?)","type":"→ SceneView | null","default":"reach: 0","desc":"$L1e"},{"name":"scale(channel, { mark, index }?)","type":"→ object | null","default":"the chart's shared scale","desc":"$L1f"},{"name":"edits(query?)","type":"→ EditInfo[]","default":"every edit","desc":"$L20"},{"name":"metrics()","type":"→ object","default":"—","desc":"$L21"},{"name":"toInner(point) · toClient(point)","type":"→ { x, y }","default":"—","desc":"Convert between the page's viewport pixels and plot pixels."},{"name":"on(\"render\", cb) · on(\"destroy\", cb)","type":"→ unsubscribe","default":"—","desc":"$L22"},{"name":"chart.theme","type":"Theme","default":"—","desc":"A copy of the resolved theme."},{"name":"chart.destroyed","type":"boolean","default":"false","desc":"$L23"}]},{"name":"set(options?)","json":false,"summary":"$L24","signatures":["fill: { field: \"group\", edit: set({ name: \"category\" }) }","chart.control(\"category\", i).set(\"B\")"]},{"name":"select() · chart.select · chart.selectWhere","json":false,"summary":"$L25","signatures":["edits: [ select() ]            // click a mark to select it","chart.select(2)                   // select a SPECIFIC item by index","chart.selectWhere(row => row.value > 10, { all: true })","chart.selectWhere(\"group\", \"North\")  // select by CATEGORY (first match)","chart.getSelection()             // → the lowest index | null","chart.clearSelection()           // deselect all","chart.on(\"select\", (i, all) => …)  // selection changed (no data moved)"]},{"name":"chart.setDomain(field, domain, options)","json":false,"summary":"$L26","signatures":["chart.setDomain(\"x\", [20, 40])            // → true","chart.setDomain(\"x\", null)                // restore the declared domain","chart.setDomain(\"weight\", [0, 5], { table: \"links\" })"]},{"name":"chart.emit(event)","json":false,"summary":"$L27","signatures":["chart.emit({ type: \"click\", x: 120, y: 80 })                    // a plane gesture","chart.control(name, index).set(value)                           // a value, on one row","chart.control(name, index).emit({ type: \"drag\", x, y })         // a pointer event, on one row"]}]}],"\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32","\n","$L33"]}],null,"$L34"]}],{},null,false]},null,false]},null,false]},null,false],"$L35",false]],"m":"$undefined","G":["$36",[]],"s":false,"S":true}
+37:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","5238","static/chunks/app/editing/external-controls/page-310009a3ef4a8964.js"],""]
+38:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","5238","static/chunks/app/editing/external-controls/page-310009a3ef4a8964.js"],"Example"]
+3a:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","5238","static/chunks/app/editing/external-controls/page-310009a3ef4a8964.js"],"CodeBlock"]
+4c:I[30887,[],"OutletBoundary"]
+4e:I[13766,[],"AsyncMetadataOutlet"]
+50:I[30887,[],"ViewportBoundary"]
+52:I[30887,[],"MetadataBoundary"]
+53:"$Sreact.suspense"
+9:["$","code",null,{"className":"inline","children":"false"}]
+a:["$","code",null,{"className":"inline","children":"false"}]
+b:["$","code",null,{"className":"inline","children":"set"}]
+c:["$","code",null,{"className":"inline","children":"set"}]
+d:["$","code",null,{"className":"inline","children":"create"}]
+e:["$","code",null,{"className":"inline","children":"chart.emit"}]
+f:["$","code",null,{"className":"inline","children":"setData"}]
+10:["Give any edit a ",["$","code",null,{"className":"inline","children":"name"}],", then replay the edit’s gesture from outside the chart with"," ",["$","code",null,{"className":"inline","children":"chart.control(name)"}],". The control sends the chart the same events that a pointer sends, so the constraints, the edit’s own ",["$","code",null,{"className":"inline","children":"constrain"}],", undo, guides and"," ",["$","code",null,{"className":"inline","children":"on(\"change\")"}]," all run as they do for a pointer."]
+11:["The name that ",["$","code",null,{"className":"inline","children":"chart.control"}]," uses to find the edit. For an unnamed edit, pass the descriptor from ",["$","code",null,{"className":"inline","children":"chart.edits()"}]," to ",["$","code",null,{"className":"inline","children":"chart.control"}],"."]
+12:["Returns a handle for an edit and a row. Pass a name or a descriptor from ",["$","code",null,{"className":"inline","children":"chart.edits()"}],". ",["$","code",null,{"className":"inline","children":"target"}]," is a row index, or ",["$","code",null,{"className":"inline","children":"{ index, channel, side }"}]," to name one of the row’s handles: a port’s side, or a link’s ",["$","code",null,{"className":"inline","children":"\"source\""}]," or ",["$","code",null,{"className":"inline","children":"\"target\""}]," end. The control skips the edit’s ",["$","code",null,{"className":"inline","children":"when"}],". The handle finds the edit again on each call. The index counts the rows in ",["$","code",null,{"className":"inline","children":"getData()"}],", leaving out context rows."]
+13:["Writes a ",["$","b",null,{"children":"data"}]," value: a scalar for a single-channel edit, or a map keyed by channel or field for a multi-channel edit. An axis that the value leaves out keeps its current position. ",["$","code",null,{"className":"inline","children":"set"}]," drives a direct edit, or a ",["$","code",null,{"className":"inline","children":"nearest"}]," or ",["$","code",null,{"className":"inline","children":"sweep"}]," pick on the control’s row. Other plane edits log a warning. Drive those edits with ",["$","code",null,{"className":"inline","children":"chart.emit"}],"."]
+14:["Bracket a live drag, so every ",["$","code",null,{"className":"inline","children":"set"}]," between the two calls makes one ",["$","a",null,{"href":"/editing/history","children":"undo"}]," step, as a pointer drag does. ",["$","code",null,{"className":"inline","children":"end()"}]," releases at the last position of the stroke’s pointer, so a connect or a rewire drops there. ",["$","code",null,{"className":"inline","children":["begin(","{ x, y }",")"]}]," presses at that plot pixel in place of the row’s own position."]
+15:["Abandons the stroke that ",["$","code",null,{"className":"inline","children":"begin()"}]," opened, with no release. An edit that commits on release writes nothing. The values that earlier ticks wrote stay, as one undo step."]
+16:["Runs an edit that takes no value, such as ",["$","code",null,{"className":"inline","children":"cycle"}],", ",["$","code",null,{"className":"inline","children":"remove"}]," or ",["$","code",null,{"className":"inline","children":"toggle"}],", by sending the edit’s own gesture on the row. ",["$","code",null,{"className":"inline","children":"fire(gesture)"}]," sends that gesture instead."]
+17:["Returns what the channel’s scale accepts: ",["$","code",null,{"className":"inline","children":"{ field, type, kind, temporal, invertible, domain, values, range }"}],". On a discrete channel, ",["$","code",null,{"className":"inline","children":"values"}]," lists the accepted values. On a continuous channel, ",["$","code",null,{"className":"inline","children":"values"}]," is ",["$","code",null,{"className":"inline","children":"null"}]," and ",["$","code",null,{"className":"inline","children":"domain"}]," holds the accepted range. A picker or a slider reads ",["$","code",null,{"className":"inline","children":"accepts()"}]," to offer only accepted values."]
+18:["Sends a raw event to this edit alone, on the edit’s node for the row. A plane edit takes the event at the event’s ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}],". Use ",["$","code",null,{"className":"inline","children":"emit"}]," when you already hold pixel positions."]
+19:"Every method sends events through the chart’s usual handling, so a constraint checks an external write as it checks a drag."
+1a:["Groups writes into one undo step. With a synchronous callback, the group closes when the callback returns or throws. Writes completed before a throw stay in the dataset. ",["$","code",null,{"className":"inline","children":"change"}]," still fires for each write."]
+1b:["With a callback, ",["$","code",null,{"className":"inline","children":"transaction"}]," returns nothing. With no arguments, ",["$","code",null,{"className":"inline","children":"transaction"}]," returns a function that closes the group. Undo, redo and ",["$","code",null,{"className":"inline","children":"setData"}]," close an open transaction. A second call to the closing function has no effect."]
+1c:["Reads the drawn chart, for UI that you place over the chart. Each method returns a copy of the current frame, so read again in ",["$","code",null,{"className":"inline","children":"on(\"render\")"}],". Positions are in plot pixels."]
+1d:["One view for each drawn piece, in paint order: ",["$","code",null,{"className":"inline","children":"{ mark, table, index, type, channel, side, box, center, angle, route, labelPoint, datum, hovered, selected, grabbed, visible, editable, locked }"}],". A link’s ",["$","code",null,{"className":"inline","children":"route"}]," holds the link’s drawn line as ",["$","code",null,{"className":"inline","children":"[x, y]"}]," points, and ",["$","code",null,{"className":"inline","children":"labelPoint"}]," holds the centre of the link’s label. Both are ",["$","code",null,{"className":"inline","children":"null"}]," on other pieces. ",["$","code",null,{"className":"inline","children":"query"}]," takes ",["$","code",null,{"className":"inline","children":"{ mark, table, index, channel, side }"}],". ",["$","code",null,{"className":"inline","children":"index"}]," counts the rows that ",["$","code",null,{"className":"inline","children":"getData()"}]," reports. ",["$","code",null,{"className":"inline","children":"visible"}]," is ",["$","code",null,{"className":"inline","children":"false"}]," for a port or a link end that the chart hides."]
+1e:["The topmost visible piece at a point, or the nearest piece within ",["$","code",null,{"className":"inline","children":"reach"}]," pixels."]
+1f:[["$","code",null,{"className":"inline","children":"{ channel, field, table, encode, invert, paired, domain, range, kind, temporal, invertible }"}],". ",["$","code",null,{"className":"inline","children":"invert"}]," is ",["$","code",null,{"className":"inline","children":"null"}]," on a scale that cannot convert a pixel back into a value. ",["$","code",null,{"className":"inline","children":"paired"}]," names the partner axis of a map’s ",["$","code",null,{"className":"inline","children":"lon"}]," or ",["$","code",null,{"className":"inline","children":"lat"}],", and is ",["$","code",null,{"className":"inline","children":"null"}]," on any other scale. ",["$","code",null,{"className":"inline","children":"scale()"}]," returns ",["$","code",null,{"className":"inline","children":"null"}]," when no field is bound on the channel."]
+20:[["$","code",null,{"className":"inline","children":"{ name, type, gesture, pick, channels, fields, mark, table, cardinality, action?, available }"}],". ",["$","code",null,{"className":"inline","children":"available"}]," is ",["$","code",null,{"className":"inline","children":"true"}]," when the edit can run now: the edit’s stage is current, the row is unlocked, a link from a port has somewhere to land, and, for a click or a commit that takes no value, firing the edit on the row would change a value. A reverse on a link whose opposite link already exists is unavailable. ",["$","code",null,{"className":"inline","children":"action"}]," appears only on edits that share a type, such as the ",["$","code",null,{"className":"inline","children":"'add'"}],", ",["$","code",null,{"className":"inline","children":"'rename'"}]," and ",["$","code",null,{"className":"inline","children":"'remove'"}]," of ",["$","code",null,{"className":"inline","children":"scale.categories"}],"."]
+21:["Returns the chart’s size and margins in chart pixels. ",["$","code",null,{"className":"inline","children":"scale"}]," holds the CSS pixels per chart pixel, and stays ",["$","code",null,{"className":"inline","children":"1"}]," unless ",["$","code",null,{"className":"inline","children":"responsive: \"scale\""}]," stretches the drawing."]
+22:[["$","code",null,{"className":"inline","children":"render"}]," fires after each frame the chart draws. ",["$","code",null,{"className":"inline","children":"destroy"}]," fires once, when the chart is destroyed."]
+23:[["$","code",null,{"className":"inline","children":"true"}]," once ",["$","code",null,{"className":"inline","children":"destroy()"}]," has run. Elicit.js defines ",["$","code",null,{"className":"inline","children":"destroyed"}]," as a getter with no setter. Check ",["$","code",null,{"className":"inline","children":"destroyed"}]," before you attach UI to a chart. ",["$","code",null,{"className":"inline","children":"ui.attach"}]," checks ",["$","code",null,{"className":"inline","children":"destroyed"}]," and attaches nothing to a destroyed chart."]
+24:["A value edit that writes a value into a channel’s field: a quantitative, colour, categorical or temporal value."," ",["$","code",null,{"className":"inline","children":"set"}]," takes the ",["$","code",null,{"className":"inline","children":"commit"}]," gesture, the counterpart of the positional edits, so a picker or a slider outside the chart drives ",["$","code",null,{"className":"inline","children":"set"}]," through"," ",["$","code",null,{"className":"inline","children":"control(name).set(value)"}],". ",["$","code",null,{"className":"inline","children":"editText"}]," ","is the text form of ",["$","code",null,{"className":"inline","children":"set"}],"."]
+25:["Elicit.js keeps the selection beside the data, in no column of the rows. Put"," ",["$","code",null,{"className":"inline","children":"edit.select()"}]," on a mark to select a row by a click. Set the same selection from outside with ",["$","code",null,{"className":"inline","children":"chart.select(index)"}],", for one row, or"," ",["$","code",null,{"className":"inline","children":"chart.selectWhere(field, value)"}],", for the first matching row. Pass a predicate to ",["$","code",null,{"className":"inline","children":"selectWhere"}]," to select by a condition. Both forms of ",["$","code",null,{"className":"inline","children":"selectWhere"}]," take ",["$","code",null,{"className":"inline","children":"{ all: true }"}]," to select every match. The chart outlines the selected row, and a legend picker’s"," ",["$","code",null,{"className":"inline","children":"row"}]," defaults to the selected row. A ",["$","code",null,{"className":"inline","children":"select"}]," event fires. ",["$","code",null,{"className":"inline","children":"on(\"change\")"}]," does not fire, and ",["$","code",null,{"className":"inline","children":"getData()"}]," returns the same rows."]
+26:["Writes a field’s ",["$","b",null,{"children":"domain"}]," from outside the chart, such as from a zoom button or a reset control. The write commits as a wheel zoom, a pan or an axis drag does: as one undo step that fires ",["$","code",null,{"className":"inline","children":"change"}],", and every chart on the dataset redraws. Pass ",["$","code",null,{"className":"inline","children":"null"}]," to restore the declared domain. A temporal end may be an ISO string. A ",["$","code",null,{"className":"inline","children":"null"}]," at one end of a numeric or temporal domain removes the limit on that side. See ",["$","a",null,{"href":"/editing/axis#set-domain","children":"Setting a domain from outside the chart"}],"."]
+27:["Sends a gesture event to the chart, in the shape that a renderer sends. ",["$","code",null,{"className":"inline","children":"x"}]," and"," ",["$","code",null,{"className":"inline","children":"y"}]," are plot pixels, measured inside the margins. Prefer"," ",["$","code",null,{"className":"inline","children":"control"}],", which converts a data value into pixels for you. An event with no ",["$","code",null,{"className":"inline","children":"node"}]," names no row, so the chart takes the event as a plane gesture: a click that a ",["$","code",null,{"className":"inline","children":"create()"}]," answers, or a drag that a sweep answers. To aim at one row, use ",["$","code",null,{"className":"inline","children":"control(name, index)"}],"."]
+39:T682,// `chart.set(field, value, { index })` writes one cell
+// of the dataset and runs no edit. The `move()` edit on
+// `y` lets you drag the bars as well.
+const quarters = ["Q1", "Q2", "Q3", "Q4"];
+const chart = Elicit({
+  width: 380,
+  height: 220,
+  margins: {
+    top: 14,
+    right: 16,
+    bottom: 28,
+    left: 36,
+  },
+  schema: {
+    q: {
+      type: "categorical",
+      domain: quarters,
+    },
+    n: [0, 100],
+  },
+  data: quarters.map((q) => ({
+    q,
+    n: 40,
+  })),
+  // The clamp checks a typed value as it checks a drag.
+  constraints: [
+    clamp({
+      min: 0,
+      max: 80,
+      field: "n",
+    }),
+  ],
+  marks: [
+    barY({
+      fill: "#50AEB7",
+      channels: {
+        x: "q",
+        y: {
+          field: "n",
+          edit: move(),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+
+const row = document.createElement("div");
+row.style.cssText =
+  "display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;font:13px system-ui";
+const inputs = quarters.map((q, i) => {
+  const label = document.createElement("label");
+  label.style.cssText =
+    "display:flex;flex-direction:column;gap:2px";
+  label.textContent = q;
+  const input = document.createElement("input");
+  input.type = "number";
+  input.min = 0;
+  input.max = 100;
+  input.style.width = "64px";
+  // `input.value` holds a string. `set` converts the
+  // string to the data type of `n`.
+  input.onchange = () =>
+    chart.set("n", input.value, { index: i });
+  label.append(input);
+  row.append(label);
+  return input;
+});
+const sync = () =>
+  chart.getData().forEach((d, i) => {
+    inputs[i].value = Math.round(d.n);
+  });
+chart.on("change", sync);
+sync();
+mount(row);
+28:["$","section",null,{"id":"write","children":[["$","h2",null,{"className":"section","children":"Writing a value with set"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"set(field, value, { index, table })"}]," writes one cell of the dataset. A dataset and every chart on the dataset carry ",["$","code",null,{"className":"inline","children":"set"}],". ",["$","code",null,{"className":"inline","children":"set"}]," runs the dataset's constraints and then the lock, and Elicit.js records the write as one undo step. ",["$","code",null,{"className":"inline","children":"index"}]," counts the rows that ",["$","code",null,{"className":"inline","children":"getData()"}]," reports, and defaults to ",["$","code",null,{"className":"inline","children":"0"}],". ",["$","code",null,{"className":"inline","children":"set"}]," stores the value as the field's data type, so an input's ",["$","code",null,{"className":"inline","children":"\"62\""}]," becomes the number ",["$","code",null,{"className":"inline","children":"62"}],". ",["$","code",null,{"className":"inline","children":"set"}]," refuses a value outside a closed categorical domain with a warning, and clamps a value outside a numeric or temporal domain to the domain. ",["$","code",null,{"className":"inline","children":"set"}]," runs no edit, so ",["$","code",null,{"className":"inline","children":"set"}]," writes any declared field, with or without a chart. See ",["$","$L37",null,{"href":"/dataset#set","children":"Datasets & linked charts"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L38",".1",{"code":"$39","title":"A number input under each bar","blurb":"Each input calls chart.set(\"n\", value, { index: i }). The clamp on the dataset caps a typed 95 at 80.","try":[["$","b",null,{"children":"Type"}]," a value under a quarter, or ",["$","b",null,{"children":"drag"}]," a bar. The bar and the input both show the new value, capped at 80."]}]]}]]}]
+29:["$","section",null,{"id":"how","children":[["$","h2",null,{"className":"section","children":"Driving a named edit with control"}],[["$","p",".0",{"children":["Use ",["$","code",null,{"className":"inline","children":"chart.control"}]," when the write should run an edit, as a gesture does: to apply the edit's own ",["$","code",null,{"className":"inline","children":"constrain"}],", to fire a click edit such as ",["$","code",null,{"className":"inline","children":"cycle"}],", or to rotate a mark about its centre. Call ",["$","code",null,{"className":"inline","children":"chart.control(name)"}]," for a named edit. For any edit, pass the descriptor from ",["$","code",null,{"className":"inline","children":"chart.edits()"}]," or ",["$","code",null,{"className":"inline","children":"chart.semantics()"}],"."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"chart.semantics()"}]," describes the chart after each render. The result includes the question, description, current stage, chart actions and a group for each table with drawn rows. Each group lists the rows in reading order. A bar and its label share one item."],"className":"intro"}],["$","$L3a",".2",{"children":["$","code",null,{"className":"language-js","children":"const view = chart.semantics();\nconst [housing] = view.groups[0].items;\nconst [change] = housing.actions;\nconst result = chart.control(change).perform(50);\n"}]}],["$","p",".3",{"children":["For an allocation chart with Housing first, ",["$","code",null,{"className":"inline","children":"perform(50)"}]," sets the Housing share through the bar's drag edit. The other shares follow the allocation constraints. Read the groups again after a change to see the redistributed values."],"className":"intro"}],["$","ul",".4",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"item.values"}]," lists the fields, labels, values, units and formatted values. A reference includes the target table and field. The group summary gives the minimum, maximum and total for each quantitative field."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"item.actions"}]," lists the row's edits. Each edit reports a chart-local ",["$","code",null,{"className":"inline","children":"id"}],", the current ",["$","code",null,{"className":"inline","children":"available"}]," flag and the channel, field, type and domain of each parameter. Constraints can narrow the domain."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"operation"}]," names the method to call. Use ",["$","code",null,{"className":"inline","children":"set"}]," for a value, ",["$","code",null,{"className":"inline","children":"fire"}]," for a trigger and ",["$","code",null,{"className":"inline","children":"emit"}]," for a pointer event. A slider, Likert scale or multiple choice question exposes ",["$","code",null,{"className":"inline","children":"perform"}]," on ",["$","code",null,{"className":"inline","children":"view.actions"}],", even before the first choice."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"perform(value)"}]," also runs a value edit. Call ",["$","code",null,{"className":"inline","children":"perform()"}]," for a trigger. The result reports ",["$","code",null,{"className":"inline","children":"accepted"}],", ",["$","code",null,{"className":"inline","children":"adjusted"}],", ",["$","code",null,{"className":"inline","children":"unchanged"}]," or ",["$","code",null,{"className":"inline","children":"rejected"}]," in ",["$","code",null,{"className":"inline","children":"status"}],". Value edits report the committed value in ",["$","code",null,{"className":"inline","children":"applied"}],". A refusal includes a ",["$","code",null,{"className":"inline","children":"reason"}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.control(edit, index)"}]," follows a row with a unique schema key across reordering. A descriptor from a row already carries its index. Read a fresh descriptor after replacing unkeyed rows. A descriptor belongs to the chart that returned it."]}],"\n"]}],"$L3b","$L3c","$L3d","$L3e"],null]}]
+3f:T11d0,// Controls outside the chart drive the same edits as
+// the pointer. A `<select>` sets the category through a
+// value edit, and a draggable pad moves the point
+// through a positional edit. The clamp on `y` limits
+// the pad as it limits a mouse drag.
+const chart = Elicit({
+  width: 380,
+  height: 260,
+  margins: {
+    top: 14,
+    right: 14,
+    bottom: 26,
+    left: 30,
+  },
+  schema: {
+    x: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    y: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    group: {
+      type: "categorical",
+      domain: ["A", "B", "C"],
+    },
+  },
+  data: [
+    { x: 30, y: 40, group: "A" },
+    { x: 62, y: 70, group: "B" },
+    { x: 78, y: 25, group: "C" },
+  ],
+  // The dataset's clamp keeps `y` at or below 80 for
+  // every edit, including the pad drag below.
+  constraints: [
+    clamp({
+      field: "y",
+      max: 80,
+    }),
+  ],
+  marks: [
+    point({
+      size: 7,
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        fill: {
+          field: "group",
+          scale: {
+            range: ["#50AEB7", "#315228", "#F2B94B"],
+          },
+          // The `set` edit lets a picker outside the
+          // chart write the chosen category.
+          edit: set({ name: "category" }),
+        },
+      },
+      // One drag writes both axes. The name lets a
+      // control find the edit.
+      edits: [
+        move({
+          name: "move",
+          channels: ["x", "y"],
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+
+// The controls drive row 0, the first point.
+// `.accepts()` returns the values that the channel
+// accepts.
+const i = 0;
+// `cats` holds ["A", "B", "C"].
+const cats = chart
+  .control("category", i)
+  .accepts().values;
+const [dx, dy] = [
+  chart.getSchema().x.domain,
+  chart.getSchema().y.domain,
+];
+
+const controls = document.createElement("div");
+controls.style.cssText =
+  "display:flex;gap:16px;align-items:center;margin-top:10px;font:12px system-ui";
+
+// The category picker lists the values that the scale
+// accepts.
+const pick = document.createElement("select");
+for (const c of cats) {
+  const o = document.createElement("option");
+  o.value = c;
+  o.textContent = c;
+  pick.append(o);
+}
+pick.value = chart.getData()[i].group;
+pick.onchange = () =>
+  chart.control("category", i).set(pick.value);
+const pickWrap = document.createElement("label");
+pickWrap.style.cssText =
+  "display:flex;gap:6px;align-items:center";
+pickWrap.append("category", pick);
+
+// Dragging the pad converts the pad's local position
+// into data values and drives the `move` edit as you
+// drag. `begin()`, each `set()` and `end()` make one
+// undo step, as a drag on the chart does.
+const pad = document.createElement("div");
+pad.style.cssText =
+  "position:relative;width:120px;height:120px;border:1px solid #BCC9D4;border-radius:8px;background:#F6F9FB;touch-action:none;cursor:grab";
+const knob = document.createElement("div");
+knob.style.cssText =
+  "position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#14283A";
+pad.append(knob);
+const placeKnob = () => {
+  const d = chart.getData()[i];
+  knob.style.left =
+    ((d.x - dx[0]) / (dx[1] - dx[0])) * 100 + "%";
+  knob.style.top =
+    100 - ((d.y - dy[0]) / (dy[1] - dy[0])) * 100 + "%";
+};
+let handle = null;
+const toData = (ev) => {
+  const r = pad.getBoundingClientRect();
+  const fx = Math.max(
+    0,
+    Math.min(1, (ev.clientX - r.left) / r.width),
+  );
+  const fy = Math.max(
+    0,
+    Math.min(1, (ev.clientY - r.top) / r.height),
+  );
+  return {
+    x: dx[0] + fx * (dx[1] - dx[0]),
+    y: dy[0] + (1 - fy) * (dy[1] - dy[0]),
+  };
+};
+pad.addEventListener("pointerdown", (ev) => {
+  pad.setPointerCapture(ev.pointerId);
+  handle = chart.control("move", i);
+  handle.begin();
+  handle.set(toData(ev));
+});
+pad.addEventListener("pointermove", (ev) => {
+  if (handle) handle.set(toData(ev));
+});
+const stop = () => {
+  if (handle) {
+    handle.end();
+    handle = null;
+  }
+};
+pad.addEventListener("pointerup", stop);
+pad.addEventListener("pointercancel", stop);
+
+const padWrap = document.createElement("div");
+padWrap.style.cssText =
+  "display:flex;flex-direction:column;gap:4px;align-items:center";
+padWrap.append(
+  pad,
+  document.createTextNode("drag to move point 0"),
+);
+
+controls.append(pickWrap, padWrap);
+mount(controls);
+
+// `change` fires on every edit, undo and redo, so the
+// picker and the knob follow the committed data.
+chart.on("change", () => {
+  pick.value = chart.getData()[i].group;
+  placeKnob();
+});
+placeKnob();
+2a:["$","section",null,{"id":"scatter","children":[["$","h2",null,{"className":"section","children":"A picker and a drag pad"}],[["$","p",".0",{"children":["In this example, a ",["$","code",null,{"className":"inline","children":"<select>"}]," writes the first point's category through a ",["$","code",null,{"className":"inline","children":"set()"}]," edit named ",["$","code",null,{"className":"inline","children":"\"category\""}],". The ",["$","code",null,{"className":"inline","children":"<select>"}]," lists the values from ",["$","code",null,{"className":"inline","children":"control(\"category\", 0).accepts().values"}],". A pad beside the chart drives the two-axis ",["$","code",null,{"className":"inline","children":"move"}]," edit as you drag the pad, and Elicit.js records ",["$","code",null,{"className":"inline","children":"begin()"}],", each ",["$","code",null,{"className":"inline","children":"set({ x, y })"}]," and ",["$","code",null,{"className":"inline","children":"end()"}]," as one undo step. The ",["$","code",null,{"className":"inline","children":"clamp"}]," on ",["$","code",null,{"className":"inline","children":"y"}]," limits the pad as it limits a drag on the chart."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L38",".1",{"code":"$3f","title":"A scatter driven by a category picker and a drag pad","blurb":"A <select> sets the category of the first point. A draggable pad moves the same point through the move edit, under the clamp on y.","try":"$L40"}]]}]]}]
+41:T8f1,// Two edits change the circle's category. `cycle` is a
+// click edit that steps to the next value, and a picker
+// sets a chosen value through `set`. Both edits write
+// the `kind` field behind `fill`: click the circle or
+// the ⟳ button to step, or choose from the dropdown to
+// jump to a value.
+const chart = Elicit({
+  width: 300,
+  height: 190,
+  margins: {
+    top: 10,
+    right: 10,
+    bottom: 10,
+    left: 10,
+  },
+  schema: {
+    kind: {
+      type: "categorical",
+      domain: ["low", "med", "high"],
+    },
+  },
+  data: [{ kind: "low" }],
+  marks: [
+    point({
+      size: 26,
+      channels: {
+        x: { value: 150 },
+        y: { value: 90 },
+        fill: {
+          field: "kind",
+          scale: {
+            range: ["#B7DEE1", "#50AEB7", "#50AEB7"],
+          },
+          // The picker writes the chosen value through
+          // this `set` edit.
+          edit: set({ name: "pick" }),
+        },
+      },
+      // A click on the circle or on the button steps to
+      // the next category.
+      edits: [
+        cycle({
+          name: "step",
+          channel: "fill",
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+
+const controls = document.createElement("div");
+controls.style.cssText =
+  "display:flex;gap:12px;align-items:center;margin-top:10px;font:13px system-ui";
+
+// The picker drives `set`, and its options are the
+// values that the `fill` scale accepts.
+const pick = document.createElement("select");
+for (const v of chart.control("pick", 0).accepts()
+  .values) {
+  const o = document.createElement("option");
+  o.value = v;
+  o.textContent = v;
+  pick.append(o);
+}
+pick.value = chart.getData()[0].kind;
+pick.onchange = () =>
+  chart.control("pick", 0).set(pick.value);
+const pickWrap = document.createElement("label");
+pickWrap.style.cssText =
+  "display:flex;gap:6px;align-items:center";
+pickWrap.append("pick", pick);
+
+// The button calls `fire`, which sends the cycle edit's
+// own click gesture with no value.
+const step = document.createElement("button");
+step.textContent = "⟳ cycle";
+step.onclick = () => chart.control("step", 0).fire();
+
+controls.append(pickWrap, step);
+mount(controls);
+
+// Update the picker after every change to the category.
+chart.on("change", () => {
+  pick.value = chart.getData()[0].kind;
+});
+2b:["$","section",null,{"id":"pick","children":[["$","h2",null,{"className":"section","children":"Picking a value and cycling through values"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":".set(value)"}]," drives the value edits, ",["$","code",null,{"className":"inline","children":"set"}]," and ",["$","code",null,{"className":"inline","children":"editText"}],", and the positional edits, ",["$","code",null,{"className":"inline","children":"move"}],", ",["$","code",null,{"className":"inline","children":"rotate"}]," and ",["$","code",null,{"className":"inline","children":"resize"}],". The click edits, ",["$","code",null,{"className":"inline","children":"cycle"}],", ",["$","code",null,{"className":"inline","children":"remove"}]," and ",["$","code",null,{"className":"inline","children":"toggle"}],", take no value. ",["$","code",null,{"className":"inline","children":".fire()"}]," runs a click edit's own gesture on the row. One circle can offer a ",["$","strong",null,{"children":"picker"}]," that jumps to a value through ",["$","code",null,{"className":"inline","children":"set"}],", and a ",["$","strong",null,{"children":"cycle"}]," button that steps to the next value through ",["$","code",null,{"className":"inline","children":".fire()"}],". Both controls write the same field as a click on the circle."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L38",".1",{"code":"$41","title":"A circle whose category you pick or cycle","blurb":"A dropdown sets the category through the set edit named pick. The ⟳ button and a click on the circle step the category through the cycle edit named step.","try":"$L42"}]]}]]}]
+43:T970,// Each facial parameter is a channel on one of the
+// face's parts. A named `set()` edit on each channel
+// lets a slider outside the chart write the channel's
+// field. `.accepts()` reads the range from the scale
+// that the part encodes through, including the face's
+// frame scale, so each slider offers only the values
+// that the channel accepts. To let the pointer write a
+// field too, replace `set()` with a `slide` or `rotate`
+// edit, and call `chart.set(field, value)` from the
+// slider.
+const PARAMS = [
+  {
+    param: "mouthCurve",
+    field: "smile",
+    label: "smile",
+  },
+  { param: "eyeScale", field: "eyes", label: "eyes" },
+  { param: "browTilt", field: "brow", label: "brow" },
+];
+
+const channels = {};
+for (const { param, field } of PARAMS) {
+  channels[param] = {
+    field,
+    edit: set({ name: field }),
+  };
+}
+
+const chart = Elicit({
+  width: 300,
+  height: 300,
+  margins: {
+    top: 12,
+    right: 12,
+    bottom: 12,
+    left: 12,
+  },
+  schema: {
+    smile: {
+      type: "quantitative",
+      domain: [0, 1],
+    },
+    eyes: {
+      type: "quantitative",
+      domain: [0, 1],
+    },
+    brow: {
+      type: "quantitative",
+      domain: [0, 1],
+    },
+  },
+  data: [{ smile: 0.7, eyes: 0.5, brow: 0.4 }],
+  marks: [face({ channels })],
+});
+mount(chart.dom());
+
+const controls = document.createElement("div");
+controls.style.cssText =
+  "display:flex;flex-direction:column;gap:8px;margin-top:10px;font:12px system-ui;max-width:300px";
+
+const sliders = {};
+for (const { field, label } of PARAMS) {
+  // `.accepts()` returns the field's range from the
+  // scale, so the slider offers only the values that
+  // the channel accepts.
+  const [lo, hi] = chart
+    .control(field)
+    .accepts().domain;
+  const row = document.createElement("label");
+  row.style.cssText =
+    "display:grid;grid-template-columns:48px 1fr;gap:8px;align-items:center";
+  const s = document.createElement("input");
+  s.type = "range";
+  s.min = lo;
+  s.max = hi;
+  s.step = (hi - lo) / 100;
+  s.value = chart.getData()[0][field];
+  s.oninput = () => chart.control(field).set(+s.value);
+  sliders[field] = s;
+  row.append(label, s);
+  controls.append(row);
+}
+mount(controls);
+
+// `change` fires on every commit, including undo and
+// redo, so the sliders follow the data.
+chart.on("change", () => {
+  const d = chart.getData()[0];
+  for (const { field } of PARAMS)
+    sliders[field].value = d[field];
+});
+2c:["$","section",null,{"id":"face","children":[["$","h2",null,{"className":"section","children":"Sliders for facial features"}],[["$","p",".0",{"children":["Each facial parameter of a ",["$","code",null,{"className":"inline","children":"face"}]," is a channel. Bind the channel to a field with a named ",["$","code",null,{"className":"inline","children":"set()"}]," edit, and a slider can write the field. Each slider's range comes from ",["$","code",null,{"className":"inline","children":"control(field).accepts().domain"}],". A ",["$","code",null,{"className":"inline","children":"set()"}]," edit answers no pointer gesture, so in this example only the sliders change the face. A channel carries one edit. To let the pointer write the field as well, put a ",["$","code",null,{"className":"inline","children":"slide"}]," or ",["$","code",null,{"className":"inline","children":"rotate"}]," edit on the channel in place of ",["$","code",null,{"className":"inline","children":"set()"}],", and have the slider call ",["$","code",null,{"className":"inline","children":"chart.set(field, value)"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L38",".1",{"code":"$43","title":"Sliders that set a face's features","blurb":"Three sliders write the fields smile, eyes and brow through set() edits on the face's mouthCurve, eyeScale and browTilt channels.","try":"$L44"}]]}]]}]
+45:T7d4,// Two buttons turn a box. `rotate` reads the pointer's
+// angle about the mark. `.set(deg)` converts an angle
+// in degrees into the pointer position that would
+// produce the angle, then runs the rotate edit. A drag
+// on the box also rotates the box.
+const chart = Elicit({
+  width: 300,
+  height: 260,
+  margins: {
+    top: 20,
+    right: 20,
+    bottom: 20,
+    left: 20,
+  },
+  schema: {
+    x: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    y: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    theta: {
+      type: "quantitative",
+      domain: [0, 360],
+    },
+  },
+  data: [{ x: 50, y: 50, theta: 20 }],
+  marks: [
+    rect({
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: { value: 90 },
+        height: { value: 60 },
+        fill: { value: "#50AEB7" },
+        stroke: { value: "#37919B" },
+        angle: {
+          field: "theta",
+          scale: { range: [0, 360] },
+          edit: rotate({
+            name: "spin",
+            pick: "direct",
+            pivot: "mark",
+            fold: false,
+          }),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+
+const controls = document.createElement("div");
+controls.style.cssText =
+  "display:flex;gap:8px;align-items:center;margin-top:10px;font:13px system-ui";
+
+const spinBy = (delta) => {
+  const now = chart.getData()[0].theta;
+  const next = (((now + delta) % 360) + 360) % 360;
+  // `set` converts `next` into a pointer position for
+  // the rotate edit.
+  chart.control("spin", 0).set(next);
+};
+
+const ccw = document.createElement("button");
+ccw.textContent = "⟲ −15°";
+ccw.onclick = () => spinBy(-15);
+const cw = document.createElement("button");
+cw.textContent = "⟳ +15°";
+cw.onclick = () => spinBy(15);
+
+const readout = document.createElement("span");
+const sync = () => {
+  readout.textContent =
+    Math.round(chart.getData()[0].theta) + "°";
+};
+chart.on("change", sync);
+sync();
+
+controls.append(ccw, cw, readout);
+mount(controls);
+2d:["$","section",null,{"id":"rotate","children":[["$","h2",null,{"className":"section","children":"A rotate icon for a box"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"rotate"}]," converts the pointer's angle about the mark into a value. ",["$","code",null,{"className":"inline","children":"control(\"spin\", 0).set(deg)"}]," converts the angle into the pointer position that would produce the angle, then runs the rotate edit. A drag on the box also rotates the box."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L38",".1",{"code":"$45","title":"A box rotated by buttons or by a drag","blurb":"The buttons add or subtract 15° from theta. control('spin', 0).set() converts each angle into a pointer position for the rotate edit.","try":[["$","b",null,{"children":"Press"}]," ⟲ or ⟳, or ",["$","b",null,{"children":"drag"}]," the box. The readout shows the new angle."]}]]}]]}]
+46:T6dd,// The line takes its answer from a sweep across the
+// chart or from a value typed under each year. `move({
+// pick: "sweep" })` finds the row under the pointer.
+// `control("forecast", i)` names the row, so `.set(v)`
+// writes year `i`.
+const years = [2024, 2025, 2026, 2027, 2028];
+const chart = Elicit({
+  width: 420,
+  height: 240,
+  margins: {
+    top: 14,
+    right: 14,
+    bottom: 26,
+    left: 30,
+  },
+  axes: { x: { tickFormat: "d" } },
+  schema: {
+    year: {
+      type: "quantitative",
+      domain: [2024, 2028],
+    },
+    v: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  data: years.map((year) => ({
+    year,
+    v: 50,
+  })),
+  marks: [
+    lineY({
+      stroke: "#50AEB7",
+      strokeWidth: 2.5,
+      channels: {
+        x: { field: "year" },
+        y: {
+          field: "v",
+          edit: move({
+            pick: "sweep",
+            name: "forecast",
+          }),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+
+const row = document.createElement("div");
+row.style.cssText =
+  "display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;font:13px system-ui";
+const inputs = years.map((year, i) => {
+  const label = document.createElement("label");
+  label.style.cssText =
+    "display:flex;flex-direction:column;gap:2px";
+  label.textContent = year;
+  const input = document.createElement("input");
+  input.type = "number";
+  input.min = 0;
+  input.max = 100;
+  input.style.width = "64px";
+  input.onchange = () =>
+    chart
+      .control("forecast", i)
+      .set(Number(input.value));
+  label.append(input);
+  row.append(label);
+  return input;
+});
+const sync = () =>
+  chart.getData().forEach((d, i) => {
+    inputs[i].value = Math.round(d.v);
+  });
+chart.on("change", sync);
+sync();
+mount(row);
+2e:["$","section",null,{"id":"plane","children":[["$","h2",null,{"className":"section","children":"Sweep and nearest edits"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"control(name, index)"}]," names its row, so the control also drives an edit whose pick only chooses a row: ",["$","code",null,{"className":"inline","children":"nearest"}]," or ",["$","code",null,{"className":"inline","children":"sweep"}],". ",["$","code",null,{"className":"inline","children":".set(v)"}]," writes row ",["$","code",null,{"className":"inline","children":"index"}],", whatever row the pointer would have found. An edit that needs a pointer path or position, such as ",["$","code",null,{"className":"inline","children":"edit.line.draw()"}],", a brush or ",["$","code",null,{"className":"inline","children":"create()"}],", logs a warning on ",["$","code",null,{"className":"inline","children":".set()"}]," and writes nothing. Drive such an edit with ",["$","code",null,{"className":"inline","children":"control(name).emit({ type, x, y })"}]," in plot pixels, which runs that edit alone at the point. The control supplies the edit's name and target. Use ",["$","code",null,{"className":"inline","children":"chart.emit()"}]," to supply your own ",["$","code",null,{"className":"inline","children":"node"}]," or ",["$","code",null,{"className":"inline","children":"editName"}],"."],"className":"intro"}],["$","$L3a",".1",{"children":["$","code",null,{"className":"language-js","children":"// With create({ name: \"add\", gesture: \"commit\" }) on a\n// mark, this call adds a row at a plot pixel.\nchart.control(\"add\").emit({\n  type: \"commit\",\n  x: 120,\n  y: 80,\n});\n"}]}]],["$","div",null,{"className":"grid","children":[["$","$L38",".2",{"code":"$46","title":"A forecast set by a sweep or by typed values","blurb":"One move({ pick: \"sweep\", name: \"forecast\" }) edit takes both the sweep across the chart and the value typed under each year.","try":"$L47"}]]}]]}]
+2f:["$","section",null,{"id":"targets","children":[["$","h2",null,{"className":"section","children":"One handle of a row"}],[["$","p",".0",{"children":["A row can draw several handles: a node's four ports, a link's two ends, an area's two edges. ",["$","code",null,{"className":"inline","children":"control(name, { index, channel, side })"}]," names one handle. ",["$","code",null,{"className":"inline","children":"channel"}]," names the channel that the handle moves, such as ",["$","code",null,{"className":"inline","children":"\"port\""}],", or a link's ",["$","code",null,{"className":"inline","children":"\"source\""}]," or ",["$","code",null,{"className":"inline","children":"\"target\""}],". ",["$","code",null,{"className":"inline","children":"side"}]," names the side that the handle sits on."],"className":"intro"}],["$","p",".1",{"children":["An edit that commits on release, such as ",["$","code",null,{"className":"inline","children":"edit.network.connect()"}],", takes a whole stroke. ",["$","code",null,{"className":"inline","children":"begin()"}]," presses on the handle, ",["$","code",null,{"className":"inline","children":"emit({ type: \"drag\", x, y })"}]," moves the pointer, and ",["$","code",null,{"className":"inline","children":"end()"}]," releases at the pointer's last position. ",["$","code",null,{"className":"inline","children":"cancel()"}]," abandons the stroke, so a connect or a rewire writes nothing. ",["$","code",null,{"className":"inline","children":"begin({ x, y })"}]," presses at a plot pixel that you choose. Use ",["$","code",null,{"className":"inline","children":"begin({ x, y })"}]," when the stroke follows a pointer pressed somewhere else, such as on an icon beside the mark, so a relative ",["$","code",null,{"className":"inline","children":"move"}]," travels as far as the pointer does."],"className":"intro"}],["$","$L3a",".2",{"children":["$","code",null,{"className":"language-js","children":"// Draw a new link from the right port of node 0, and\n// drop the link at a plot pixel.\nconst link = chart.control(\"link\", {\n  index: 0,\n  channel: \"port\",\n  side: \"right\",\n});\nlink.begin();\nlink.emit({\n  type: \"drag\",\n  x: 300,\n  y: 140,\n});\nlink.end(); // or link.cancel()\n\n// Re-point the target end of link 2.\nchart.control(\"rewire\", {\n  index: 2,\n  channel: \"target\",\n});\n"}]}],["$","p",".3",{"children":["A view from ",["$","a",null,{"href":"#reading","children":["$","code",null,{"className":"inline","children":"chart.scene()"}]}]," carries ",["$","code",null,{"className":"inline","children":"index"}],", ",["$","code",null,{"className":"inline","children":"channel"}]," and ",["$","code",null,{"className":"inline","children":"side"}],", so you can pass the view as the target."],"className":"intro"}]],null]}]
+30:["$","section",null,{"id":"transaction","children":[["$","h2",null,{"className":"section","children":"Grouping several writes into one undo step"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"chart.transaction(run)"}]," groups the writes inside ",["$","code",null,{"className":"inline","children":"run"}]," into one undo step. Every chart on the dataset shares that step. Each commit still fires ",["$","code",null,{"className":"inline","children":"change"}],". The charts draw once at the end, unless you read the scene or use a control inside ",["$","code",null,{"className":"inline","children":"run"}],"."],"className":"intro"}],["$","$L3a",".1",{"children":["$","code",null,{"className":"language-js","children":"// Widen a box by 20 and keep its left edge still. The\n// two writes undo as one step.\nchart.transaction(() => {\n  chart.set(\"w\", row.w + 20, { index: i });\n  chart.set(\"x\", row.x + 10, { index: i });\n});\n"}]}],["$","p",".2",{"children":["Nested calls share the outer step. If the callback throws, the group closes and the error propagates. Writes completed before the throw stay in the dataset. Use ",["$","code",null,{"className":"inline","children":"undo()"}]," to reverse the completed writes."],"className":"intro"}],["$","p",".3",{"children":["Finish asynchronous work before you open the group. Passing an async function or returning a promise raises a ",["$","code",null,{"className":"inline","children":"TypeError"}],". The transaction cannot cancel work that a callback already started."],"className":"intro"}],["$","p",".4",{"children":["For a gesture that spans several events, save ",["$","code",null,{"className":"inline","children":"const end = chart.transaction()"}]," at the start and call ",["$","code",null,{"className":"inline","children":"end()"}]," when the gesture finishes. Undo, redo and ",["$","code",null,{"className":"inline","children":"setData"}]," close an open transaction."],"className":"intro"}]],null]}]
+31:["$","section",null,{"id":"reading","children":[["$","h2",null,{"className":"section","children":"Reading the chart"}],[["$","p",".0",{"children":"These methods report where the chart drew each piece, for UI that you place over the chart. Each method returns a copy. Positions are in plot pixels, measured inside the margins, the same space that an edit's pointer uses.","className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.scene(query?)"}]," lists the drawn pieces, with each piece's ",["$","code",null,{"className":"inline","children":"mark"}],", ",["$","code",null,{"className":"inline","children":"table"}],", row ",["$","code",null,{"className":"inline","children":"index"}],", ",["$","code",null,{"className":"inline","children":"box"}],", ",["$","code",null,{"className":"inline","children":"center"}],", ",["$","code",null,{"className":"inline","children":"datum"}]," and state: ",["$","code",null,{"className":"inline","children":"hovered"}],", ",["$","code",null,{"className":"inline","children":"selected"}],", ",["$","code",null,{"className":"inline","children":"grabbed"}]," and ",["$","code",null,{"className":"inline","children":"visible"}],". A row usually draws several pieces. ",["$","code",null,{"className":"inline","children":"query"}]," filters the pieces by ",["$","code",null,{"className":"inline","children":"mark"}],", ",["$","code",null,{"className":"inline","children":"table"}],", ",["$","code",null,{"className":"inline","children":"index"}],", ",["$","code",null,{"className":"inline","children":"channel"}]," or ",["$","code",null,{"className":"inline","children":"side"}],". Each piece of a link also carries ",["$","code",null,{"className":"inline","children":"route"}],", the drawn line from end to end as ",["$","code",null,{"className":"inline","children":"[x, y]"}]," points, and ",["$","code",null,{"className":"inline","children":"labelPoint"}],", the centre of the link's label. Both are ",["$","code",null,{"className":"inline","children":"null"}]," on other pieces."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.hit(point, { reach })"}]," returns the piece at a point, or, with ",["$","code",null,{"className":"inline","children":"reach"}],", the nearest piece within that many pixels."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.scale(channel, { mark })"}]," returns ",["$","code",null,{"className":"inline","children":"encode"}],", ",["$","code",null,{"className":"inline","children":"invert"}],", ",["$","code",null,{"className":"inline","children":"domain"}],", ",["$","code",null,{"className":"inline","children":"range"}]," and the field that the channel encodes."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.edits(query?)"}]," lists the declared edits, each with its ",["$","code",null,{"className":"inline","children":"name"}],", its ",["$","code",null,{"className":"inline","children":"type"}]," and ",["$","code",null,{"className":"inline","children":"available"}],", which is ",["$","code",null,{"className":"inline","children":"true"}]," when the edit can run now."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.metrics()"}]," returns the chart's size and margins. ",["$","code",null,{"className":"inline","children":"chart.toInner(point)"}]," and ",["$","code",null,{"className":"inline","children":"chart.toClient(point)"}]," convert between the page (a pointer event's ",["$","code",null,{"className":"inline","children":"clientX"}],", ",["$","code",null,{"className":"inline","children":"clientY"}],") and plot pixels."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.on(\"render\", cb)"}]," runs ",["$","code",null,{"className":"inline","children":"cb"}]," after every frame, including each step of an eased motion. Read ",["$","code",null,{"className":"inline","children":"scene()"}]," again in ",["$","code",null,{"className":"inline","children":"cb"}],"."]}],"\n"]}],["$","p",".2",{"children":["A mark's ",["$","code",null,{"className":"inline","children":"id"}]," names the mark in a query. A glyph's ",["$","code",null,{"className":"inline","children":"id"}]," matches every part of the glyph: ",["$","code",null,{"className":"inline","children":"\"note\""}]," matches a sticker's box ",["$","code",null,{"className":"inline","children":"\"note/body\""}],", the sticker's label and the sticker's ports."],"className":"intro"}],"$L48"],"$L49"]}]
+4a:Tbdc,// Elicit.js keeps the selection beside the data, with
+// its own methods. `chart.select(index)` selects one
+// row by index, and `chart.selectWhere(field, value)`
+// selects the first row with that value. A click on a
+// bar also selects the bar through `select()`.
+// `on("select")` reports every change, and the legend
+// sets the group of the selected bar.
+const chart = Elicit({
+  width: 360,
+  height: 210,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 28,
+    left: 36,
+  },
+  data: [
+    { name: "A", value: 12, group: "North" },
+    { name: "B", value: 8, group: "South" },
+    { name: "C", value: 15, group: "North" },
+    { name: "D", value: 6, group: "South" },
+  ],
+  schema: {
+    name: ["A", "B", "C", "D"],
+    group: ["North", "South"],
+    value: [0, 16],
+  },
+  marks: [
+    barY({
+      channels: {
+        x: "name",
+        y: "value",
+        fill: "group",
+      },
+      // A click on a bar selects the bar.
+      edits: [select()],
+    }),
+    legendColor({
+      anchor: "right",
+      title: "group",
+      edit: edit.legend.category(),
+    }),
+  ],
+});
+mount(chart.dom());
+
+const controls = document.createElement("div");
+controls.style.cssText =
+  "display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:10px;font:13px system-ui";
+
+// The item dropdown selects a bar by its `name`, with
+// `chart.selectWhere`.
+const item = document.createElement("select");
+for (const d of chart.getData()) {
+  const o = document.createElement("option");
+  o.value = d.name;
+  o.textContent = d.name;
+  item.append(o);
+}
+item.onchange = () =>
+  chart.selectWhere("name", item.value);
+const itemWrap = document.createElement("label");
+itemWrap.style.cssText =
+  "display:flex;gap:6px;align-items:center";
+itemWrap.append("item", item);
+
+// The group button selects the first bar in a group,
+// with `chart.selectWhere` on `group`.
+const cat = document.createElement("select");
+for (const g of ["North", "South"]) {
+  const o = document.createElement("option");
+  o.value = g;
+  o.textContent = g;
+  cat.append(o);
+}
+const catBtn = document.createElement("button");
+catBtn.textContent = "select group";
+catBtn.onclick = () =>
+  chart.selectWhere("group", cat.value);
+const catWrap = document.createElement("label");
+catWrap.style.cssText =
+  "display:flex;gap:6px;align-items:center";
+catWrap.append("group", cat, catBtn);
+
+// The clear button empties the selection.
+const clear = document.createElement("button");
+clear.textContent = "clear";
+clear.onclick = () => chart.clearSelection();
+
+const readout = document.createElement("span");
+readout.style.cssText = "margin-left:auto";
+
+controls.append(itemWrap, catWrap, clear, readout);
+mount(controls);
+
+// `on("select")` fires when the selection changes.
+// `change` does not fire, because no row changed.
+chart.on("select", (i) => {
+  const d = i == null ? null : chart.getData()[i];
+  readout.textContent = d
+    ? `selected: ${d.name} (${d.group})`
+    : "nothing selected";
+  if (d) item.value = d.name;
+});
+readout.textContent = "nothing selected";
+32:["$","section",null,{"id":"selection","children":[["$","h2",null,{"className":"section","children":"Driving the selection"}],[["$","p",".0",{"children":["Elicit.js keeps the selection beside the data, with its own methods and its own ",["$","code",null,{"className":"inline","children":"select"}]," event. ",["$","code",null,{"className":"inline","children":"chart.select(index)"}]," selects one ",["$","strong",null,{"children":"row"}]," by its index. ",["$","code",null,{"className":"inline","children":"chart.selectWhere(field, value)"}]," selects by ",["$","strong",null,{"children":"category"}],": the first row whose ",["$","code",null,{"className":"inline","children":"field"}]," holds ",["$","code",null,{"className":"inline","children":"value"}],", or every such row with ",["$","code",null,{"className":"inline","children":"{ all: true }"}],". Both methods set the selection as a click with ",["$","code",null,{"className":"inline","children":"edit.select()"}]," does. The chart outlines the selected row, and a legend picker edits the selected row. ",["$","code",null,{"className":"inline","children":"on(\"select\")"}]," reports the change. ",["$","code",null,{"className":"inline","children":"on(\"change\")"}]," does not fire and ",["$","code",null,{"className":"inline","children":"getData()"}]," returns the same rows, because no value changed."],"className":"intro"}],["$","p",".1",{"children":["Pass an array to ",["$","code",null,{"className":"inline","children":"chart.select"}]," to select several rows at once. Use ",["$","code",null,{"className":"inline","children":"chart.selectWhere(row => row.value > 10, { all: true })"}]," to select by a condition. See ",["$","$L37",null,{"href":"/editing/selection","children":"Selection"}]," for multi-select, the ",["$","code",null,{"className":"inline","children":"selected"}]," effect and the edits that read the selection."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L38",".2",{"code":"$4a","title":"Selecting a bar by name or by group","blurb":"The item dropdown selects a bar by name. The select group button selects the first bar in the chosen group. The legend then sets the group of the selected bar.","try":"$L4b"}]]}]]}]
+33:["$","section",null,{"id":"domain","children":[["$","h2",null,{"className":"section","children":"Driving a domain"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"chart.setDomain(field, domain)"}]," writes a field's domain from outside the chart, such as from a zoom button or a reset control. The write commits as ",["$","$L37",null,{"href":"/editing/axis#wheel","children":["$","code",null,{"className":"inline","children":"edit.view.zoom()"}]}]," and ",["$","code",null,{"className":"inline","children":"edit.view.pan()"}]," do: as one undo step that fires ",["$","code",null,{"className":"inline","children":"change"}],", and every chart on the dataset redraws. Pass ",["$","code",null,{"className":"inline","children":"null"}]," to restore the domain declared in the schema."],"className":"intro"}],["$","$L3a",".1",{"children":["$","code",null,{"className":"language-js","children":"chart.setDomain(\"x\", [20, 40]); // zoom x to 20–40\n// restore the declared domain\nchart.setDomain(\"x\", null);\n"}]}],["$","p",".2",{"children":["See ",["$","$L37",null,{"href":"/editing/axis#wheel","children":"zooming with the wheel"}]," for buttons that zoom in, zoom out and reset."],"className":"intro"}]],null]}]
+34:["$","$L4c",null,{"children":["$L4d",["$","$L4e",null,{"promise":"$@4f"}]]}]
+35:["$","$1","h",{"children":[null,[["$","$L50",null,{"children":"$L51"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L52",null,{"children":["$","div",null,{"hidden":true,"children":["$","$53",null,{"fallback":null,"children":"$L54"}]}]}]]}]
+3b:["$","p",".5",{"children":["In JavaScript and JSON, ",["$","code",null,{"className":"inline","children":"accessibility.label"}]," sets the question and ",["$","code",null,{"className":"inline","children":"accessibility.description"}]," supplies instructions. A widget supplies its question. A chart uses its title if you omit the label. Set ",["$","code",null,{"className":"inline","children":"label"}]," and ",["$","code",null,{"className":"inline","children":"unit"}]," on a schema field to describe its values."],"className":"intro"}]
+3c:["$","p",".6",{"children":["For a table named ",["$","code",null,{"className":"inline","children":"data"}],", ",["$","code",null,{"className":"inline","children":"accessibility.tables.data"}]," accepts a group ",["$","code",null,{"className":"inline","children":"label"}],", a ",["$","code",null,{"className":"inline","children":"labelField"}]," for each item, a list of ",["$","code",null,{"className":"inline","children":"fields"}]," in column order and an ",["$","code",null,{"className":"inline","children":"orderBy"}]," field for ascending row order. A custom mark can use ",["$","code",null,{"className":"inline","children":"fields"}]," to describe a value that a function draws. List only fields that the reader should see. Check ",["$","code",null,{"className":"inline","children":"view.diagnostics"}]," for missing labels and unknown fields."],"className":"intro"}]
+3d:["$","p",".7",{"children":["An edit converts a pointer position into a data value through a channel's scale. ",["$","code",null,{"className":"inline","children":"control(name).set(value)"}]," converts the value forward through the same scale into a pointer position, then runs the edit at that position. A value edit, ",["$","code",null,{"className":"inline","children":"set"}]," or ",["$","code",null,{"className":"inline","children":"editText"}],", takes the value directly, with no pixel step. The control refuses a value outside a closed categorical domain with a warning. The control clamps a value outside a numeric or temporal domain to that domain. ",["$","code",null,{"className":"inline","children":"control(name).accepts()"}]," returns the values that the channel's scale accepts, so a picker or a slider can offer only those values. ",["$","code",null,{"className":"inline","children":"accepts()"}]," returns copies, so you can sort or change the returned arrays and the scale keeps its domain."],"className":"intro"}]
+3e:["$","p",".8",{"children":["A control names its edit, so the control skips the edit's ",["$","code",null,{"className":"inline","children":"when"}],", which chooses between pointer gestures. Constraints, the lock and the edit's stage still apply. For an edit that only a control fires, give the edit ",["$","code",null,{"className":"inline","children":"gesture: \"commit\""}],", a gesture that no pointer makes, and run the edit with ",["$","code",null,{"className":"inline","children":".fire()"}],"."],"className":"intro"}]
+40:[["$","b",null,{"children":"Pick"}]," a category, or ",["$","b",null,{"children":"drag"}]," the pad. The first point stops at y = 80 either way."]
+42:[["$","b",null,{"children":"Choose"}]," a category from the dropdown, ",["$","b",null,{"children":"press"}]," ⟳, or ",["$","b",null,{"children":"click"}]," the circle. All three change the kind field."]
+44:[["$","b",null,{"children":"Move"}]," a slider. The face's mouth, eyes or brows change to match."]
+47:[["$","b",null,{"children":"Sweep"}]," across the chart, or ",["$","b",null,{"children":"type"}]," a value under a year. The line and the inputs show the same values."]
+48:["$","p",".4",{"children":["The ",["$","$L37",null,{"href":"/ui","children":"UI layer"}]," uses these methods and ",["$","code",null,{"className":"inline","children":"control"}]," to place and drive its parts."],"className":"intro"}]
+55:T6cb,// An HTML label of your own follows each point. The
+// code reads positions from `chart.scene()` and changes
+// nothing inside the chart.
+const chart = Elicit({
+  width: 420,
+  height: 280,
+  margins: {
+    top: 20,
+    right: 20,
+    bottom: 40,
+    left: 44,
+  },
+  schema: {
+    x: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    y: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  data: [
+    { x: 30, y: 60 },
+    { x: 68, y: 35 },
+  ],
+  marks: [
+    point({
+      id: "dot",
+      size: 9,
+      channels: {
+        x: {
+          field: "x",
+          edit: move({ channels: ["x", "y"] }),
+        },
+        y: { field: "y" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+
+const labels = chart.getData().map(() => {
+  const el = document.createElement("div");
+  el.style.cssText =
+    "position:absolute;left:0;top:0;pointer-events:none;font:12px system-ui;" +
+    "padding:2px 6px;border-radius:4px;background:#14283A;color:#fff;white-space:nowrap";
+  return el;
+});
+
+// After every frame, read each dot's position and row
+// from `chart.scene()`.
+chart.on("render", () => {
+  const host = chart.dom().getBoundingClientRect();
+  for (const view of chart.scene({ mark: "dot" })) {
+    const el = labels[view.index];
+    if (!el.isConnected) chart.dom().appendChild(el);
+    // `toClient` converts plot pixels to page pixels.
+    // Subtracting the host's corner gives pixels in the
+    // chart's own container.
+    const at = chart.toClient({
+      x: view.center.x,
+      y: view.box.y,
+    });
+    el.style.transform = `translate(${at.x - host.left}px, ${at.y - host.top}px) translate(-50%, -130%)`;
+    el.textContent = `${Math.round(view.datum.x)}, ${Math.round(view.datum.y)}`;
+  }
+});
+49:["$","div",null,{"className":"grid","children":[["$","$L38",".3",{"code":"$55","title":"A label that follows a point","blurb":"Each dot has an HTML label. On every render, the label moves to the position that chart.scene() and chart.toClient() report.","try":[["$","b",null,{"children":"Drag"}]," a dot. The dot's label follows the dot and shows the row's x and y."]}]]}]
+4b:[["$","b",null,{"children":"Pick"}]," an item, ",["$","b",null,{"children":"choose"}]," a group and press select group, or ",["$","b",null,{"children":"click"}]," a bar. Then ",["$","b",null,{"children":"click"}]," a swatch in the legend to change the selected bar's group."]
+51:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+4d:null
+56:I[60214,[],"IconMark"]
+4f:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L56","3",{}]],"error":null,"digest":"$undefined"}
+54:"$4f:metadata"

@@ -1,0 +1,692 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","5075","static/chunks/app/widgets/diagrams/page-310009a3ef4a8964.js"],"DocShell"]
+8:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","5075","static/chunks/app/widgets/diagrams/page-310009a3ef4a8964.js"],""]
+9:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","5075","static/chunks/app/widgets/diagrams/page-310009a3ef4a8964.js"],"ApiReference"]
+2e:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","widgets","diagrams",""],"i":false,"f":[[["",{"children":["widgets",{"children":["diagrams",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["widgets",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["diagrams",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Diagrams"}],"\n",["$","p",null,{"className":"lead","children":["The board and diagram widgets build a kanban, a flowchart, a data model, a concept map, a causal map, a decision tree, a state machine, an architecture diagram, swimlanes, a class diagram, a sequence diagram, a phases plan, a card sort or a whiteboard from a list of cards, steps, tables or notes. Each widget places the items that you give it, so positions are optional. Like every ",["$","$L8",null,{"href":"/widgets","children":"widget"}],", each one returns an ",["$","code",null,{"className":"inline","children":"ElicitSpec"}],". Each widget also has a ",["$","strong",null,{"children":"UI preset"}],", ",["$","code",null,{"className":"inline","children":"widgets.<name>.ui(chart)"}],", that returns the controls the widget needs, such as a ",["$","strong",null,{"children":"+"}]," that adds a card, a bin that removes a card and a right-click menu. The flowchart, concept map and causal map presets also draw buttons under the board that add a node by click or by tap."]}],"\n",["$","$L9",null,{"entries":[{"name":"widgets.kanban · flowchart · dataModel · conceptMap · causalMap · decisionTree · stateMachine · architecture · swimlanes · classDiagram · sequence · phases · cardSort · whiteboard","json":["widgets.kanban","widgets.flowchart","widgets.dataModel","widgets.conceptMap","widgets.causalMap","widgets.decisionTree","widgets.stateMachine","widgets.architecture","widgets.swimlanes","widgets.classDiagram","widgets.sequence","widgets.phases","widgets.cardSort","widgets.whiteboard"],"summary":["The board and diagram widgets. Each widget function returns an ","$La",", and each widget has a UI preset, ","$Lb",", that returns the widget’s ","$Lc"," parts for ","$Ld","."],"signatures":["kanban({ question, columns, onChange }) → ElicitSpec","flowchart({ question, steps, links, onChange }) → ElicitSpec","dataModel({ question, tables, relationships, onChange }) → ElicitSpec","conceptMap({ question, concepts, links, onChange }) → ElicitSpec","causalMap({ question, factors, links, onChange }) → ElicitSpec","decisionTree({ question, tree, onChange }) → ElicitSpec","stateMachine({ question, states, transitions, initial, direction, onChange }) → ElicitSpec","architecture({ question, nodes, relationships, direction, onChange }) → ElicitSpec","swimlanes({ question, lanes, steps, links, direction, onChange }) → ElicitSpec","classDiagram({ question, classes, relations, direction, onChange }) → ElicitSpec","sequence({ question, participants, messages, autonumber, showActivations, onChange }) → ElicitSpec","phases({ question, phases, tasks, links, onChange }) → ElicitSpec","cardSort({ question, cards, categories, open, onChange }) → ElicitSpec","whiteboard({ question, notes, links, onChange }) → ElicitSpec","widgets.kanban.ui(chart) → UiPart[]"],"options":[{"name":"columns","type":"(string | { name, cards })[]","default":"To do, Doing, Done","desc":"$Le"},{"name":"steps / links","type":"{ id, label, kind, x, y }[] / { source, target, label }[]","default":"[]","desc":"$Lf"},{"name":"tables / relationships","type":"{ name, fields }[] / { source, target, label, sourceEnd, targetEnd }[]","default":"[]","desc":"$L10"},{"name":"concepts / links","type":"{ id, label, x, y }[] / { source, target, label }[]","default":"[]","desc":"$L11"},{"name":"factors / links","type":"{ id, label, x, y }[] / { source, target, sign, label }[]","default":"[]","desc":"$L12"},{"name":"tree","type":"{ label, kind, branch, children }","default":"one decision","desc":"$L13"},{"name":"states / transitions / initial","type":"(string | { id, label, kind, color, states })[] / { source, target, event }[] / string | false","default":"[] / [] / the first state","desc":"$L14"},{"name":"nodes / relationships","type":"(string | { id, label, kind, technology, description, external, color, nodes })[] / { source, target, label }[]","default":"[]","desc":"$L15"},{"name":"lanes / steps / links","type":"(string | { name, color })[] / { id, label, lane, kind, color }[] / { source, target, label }[]","default":"[]","desc":"$L16"},{"name":"classes / relations","type":"(string | { id, label, stereotype, attributes, methods, color })[] / { source, target, kind, label, sourceMultiplicity, targetMultiplicity }[]","default":"[]","desc":"$L17"},{"name":"participants / messages / autonumber / showActivations","type":"(string | { name, kind, color })[] / { source, target, label, kind }[] / boolean / boolean","default":"[] / [] / false / false","desc":"$L18"},{"name":"phases / tasks / links","type":"(string | { name, color })[] / (string | { id, label, phase, section, after, status, color })[] / { source, target }[]","default":"[] / [] / []","desc":"$L19"},{"name":"cards / categories / open","type":"string[] / string[] / boolean","default":"[] / [] / true","desc":"$L1a"},{"name":"notes / links","type":"{ id, label, kind, color, x, y }[] / { source, target, label }[]","default":"[]","desc":"$L1b"}]}]}],"\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b"]}],null,"$L2c"]}],{},null,false]},null,false]},null,false]},null,false],"$L2d",false]],"m":"$undefined","G":["$2e",[]],"s":false,"S":true}
+2f:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","5075","static/chunks/app/widgets/diagrams/page-310009a3ef4a8964.js"],"CodeBlock"]
+30:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","5075","static/chunks/app/widgets/diagrams/page-310009a3ef4a8964.js"],"Example"]
+43:I[30887,[],"OutletBoundary"]
+45:I[13766,[],"AsyncMetadataOutlet"]
+47:I[30887,[],"ViewportBoundary"]
+49:I[30887,[],"MetadataBoundary"]
+4a:"$Sreact.suspense"
+a:["$","code",null,{"className":"inline","children":"ElicitSpec"}]
+b:["$","code",null,{"className":"inline","children":"ui(chart)"}]
+c:["$","a",null,{"href":"/ui","children":"UI layer"}]
+d:["$","code",null,{"className":"inline","children":"ui.attach"}]
+e:[["$","code",null,{"className":"inline","children":"kanban"}],": the columns, left to right, each with its cards from the top. A string makes an empty column."]
+f:[["$","code",null,{"className":"inline","children":"flowchart"}],": ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"terminal\""}],", ",["$","code",null,{"className":"inline","children":"\"step\""}]," or ",["$","code",null,{"className":"inline","children":"\"decision\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"step\""}],". ",["$","code",null,{"className":"inline","children":"id"}]," defaults to the label in lower case with dashes. A link names its two steps by id. ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," run from 0 to 100, and the widget places a step that has no ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," by its links."]
+10:[["$","code",null,{"className":"inline","children":"dataModel"}],": a field takes ",["$","code",null,{"className":"inline","children":"{ name, type, key }"}]," with ",["$","code",null,{"className":"inline","children":"key"}]," set to ",["$","code",null,{"className":"inline","children":"\"PK\""}],", ",["$","code",null,{"className":"inline","children":"\"FK\""}]," or ",["$","code",null,{"className":"inline","children":"\"\""}],", or a bare name. A relationship joins two fields named ",["$","code",null,{"className":"inline","children":"\"table.field\""}],". ",["$","code",null,{"className":"inline","children":"sourceEnd"}]," and ",["$","code",null,{"className":"inline","children":"targetEnd"}]," take crow’s foot names, and default to ",["$","code",null,{"className":"inline","children":"\"onlyOne\""}]," and ",["$","code",null,{"className":"inline","children":"\"zeroOrMany\""}],"."]
+11:[["$","code",null,{"className":"inline","children":"conceptMap"}],": a string makes a concept with that label. A link’s ",["$","code",null,{"className":"inline","children":"label"}]," holds the linking phrase."]
+12:[["$","code",null,{"className":"inline","children":"causalMap"}],": a link runs from cause to effect. ",["$","code",null,{"className":"inline","children":"sign"}]," takes ",["$","code",null,{"className":"inline","children":"\"+\""}]," or ",["$","code",null,{"className":"inline","children":"\"-\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"+\""}],"."]
+13:[["$","code",null,{"className":"inline","children":"decisionTree"}],": the root node, with its ",["$","code",null,{"className":"inline","children":"children"}]," nested. ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"decision\""}],", ",["$","code",null,{"className":"inline","children":"\"chance\""}]," or ",["$","code",null,{"className":"inline","children":"\"outcome\""}],". ",["$","code",null,{"className":"inline","children":"branch"}]," labels the link from the node’s parent."]
+14:[["$","code",null,{"className":"inline","children":"stateMachine"}],": a state with its own ",["$","code",null,{"className":"inline","children":"states"}]," becomes a composite that holds those states. ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"state\""}],", ",["$","code",null,{"className":"inline","children":"\"initial\""}],", ",["$","code",null,{"className":"inline","children":"\"final\""}]," or ",["$","code",null,{"className":"inline","children":"\"choice\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"state\""}],". A start dot runs to the first state, or to the state that ",["$","code",null,{"className":"inline","children":"initial"}]," names. ",["$","code",null,{"className":"inline","children":"initial: false"}]," draws no start dot."]
+15:[["$","code",null,{"className":"inline","children":"architecture"}],": ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"person\""}],", ",["$","code",null,{"className":"inline","children":"\"system\""}],", ",["$","code",null,{"className":"inline","children":"\"container\""}],", ",["$","code",null,{"className":"inline","children":"\"component\""}],", ",["$","code",null,{"className":"inline","children":"\"database\""}]," or ",["$","code",null,{"className":"inline","children":"\"queue\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"container\""}],". A node with its own ",["$","code",null,{"className":"inline","children":"nodes"}]," groups those nodes under one heading. ",["$","code",null,{"className":"inline","children":"external"}]," draws a dashed border."]
+16:[["$","code",null,{"className":"inline","children":"swimlanes"}],": a step sits in its ",["$","code",null,{"className":"inline","children":"lane"}],". When a step names a lane that ",["$","code",null,{"className":"inline","children":"lanes"}]," leaves out, the widget adds the lane. ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"step\""}],", ",["$","code",null,{"className":"inline","children":"\"decision\""}]," or ",["$","code",null,{"className":"inline","children":"\"terminal\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"step\""}],". ",["$","code",null,{"className":"inline","children":"direction"}]," takes ",["$","code",null,{"className":"inline","children":"\"right\""}]," or ",["$","code",null,{"className":"inline","children":"\"down\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"right\""}],"."]
+17:[["$","code",null,{"className":"inline","children":"classDiagram"}],": ",["$","code",null,{"className":"inline","children":"stereotype"}]," takes ",["$","code",null,{"className":"inline","children":"\"interface\""}],", ",["$","code",null,{"className":"inline","children":"\"abstract\""}],", ",["$","code",null,{"className":"inline","children":"\"enum\""}]," or none. ",["$","code",null,{"className":"inline","children":"attributes"}]," and ",["$","code",null,{"className":"inline","children":"methods"}]," each take a list of lines. A relation’s ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"association\""}],", ",["$","code",null,{"className":"inline","children":"\"inheritance\""}],", ",["$","code",null,{"className":"inline","children":"\"realization\""}],", ",["$","code",null,{"className":"inline","children":"\"composition\""}],", ",["$","code",null,{"className":"inline","children":"\"aggregation\""}]," or ",["$","code",null,{"className":"inline","children":"\"dependency\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"association\""}],"."]
+18:[["$","code",null,{"className":"inline","children":"sequence"}],": participants run left to right. A participant’s ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"participant\""}],", ",["$","code",null,{"className":"inline","children":"\"actor\""}],", ",["$","code",null,{"className":"inline","children":"\"database\""}]," or ",["$","code",null,{"className":"inline","children":"\"queue\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"participant\""}],". Messages run top to bottom and name their participants. A message’s ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"sync\""}],", ",["$","code",null,{"className":"inline","children":"\"async\""}]," or ",["$","code",null,{"className":"inline","children":"\"reply\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"sync\""}],". ",["$","code",null,{"className":"inline","children":"showActivations"}]," draws a bar from each call to its reply."]
+19:[["$","code",null,{"className":"inline","children":"phases"}],": the stages run left to right, and the tasks run top to bottom. ",["$","code",null,{"className":"inline","children":"after"}]," and ",["$","code",null,{"className":"inline","children":"links"}]," draw optional dependency arrows. ",["$","code",null,{"className":"inline","children":"status"}]," takes ",["$","code",null,{"className":"inline","children":"\"todo\""}],", ",["$","code",null,{"className":"inline","children":"\"doing\""}]," or ",["$","code",null,{"className":"inline","children":"\"done\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"todo\""}],"."]
+1a:[["$","code",null,{"className":"inline","children":"cardSort"}],": every card starts in the Unsorted pile. ",["$","code",null,{"className":"inline","children":"open: false"}]," fixes the categories."]
+1b:[["$","code",null,{"className":"inline","children":"whiteboard"}],": ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"sticky\""}],", ",["$","code",null,{"className":"inline","children":"\"box\""}]," or ",["$","code",null,{"className":"inline","children":"\"text\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"sticky\""}],". ",["$","code",null,{"className":"inline","children":"color"}]," takes one of seven names, and defaults to ",["$","code",null,{"className":"inline","children":"\"yellow\""}],". A string makes a yellow sticky."]
+1c:["$","section",null,{"id":"controls","children":[["$","h2",null,{"className":"section","children":"Attaching the controls"}],[["$","p",".0",{"children":["Make the chart, then pass the preset's parts to ",["$","$L8",null,{"href":"/ui","children":["$","code",null,{"className":"inline","children":"ui.attach"}]}],". The preset returns UI layer parts that fire the widget's own edits, so constraints and undo apply to every change."],"className":"intro"}],["$","$L2f",".1",{"children":["$","code",null,{"className":"language-js","children":"const chart = Elicit(widgets.kanban({ columns }));\nmount(chart.dom());\nui.attach(chart, widgets.kanban.ui(chart), {\n  motion: true,\n});\n"}]}],["$","p",".2",{"children":["A JSON spec writes the widget as ",["$","code",null,{"className":"inline","children":"{ \"widget\": { \"type\": \"kanban\", … } }"}],". Attach the widget's preset in code the same way. The card that the ",["$","$L8",null,{"href":"/start","children":"MCP server"}]," draws attaches the preset that the widget's ",["$","code",null,{"className":"inline","children":"type"}]," names."],"className":"intro"}]],null]}]
+1d:["$","section",null,{"id":"kanban","children":[["$","h2",null,{"className":"section","children":"Kanban"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"columns"}]," lists the columns left to right, each as ",["$","code",null,{"className":"inline","children":"{ name, cards }"}]," with the column's cards from the top. A string in ",["$","code",null,{"className":"inline","children":"columns"}]," makes an empty column with that name. Each column grows to fit its cards."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L30",".1",{"code":"const chart = Elicit(\n  widgets.kanban({\n    question: \"Where is each task this week?\",\n    columns: [\n      {\n        name: \"To do\",\n        cards: [\n          \"Write the survey\",\n          \"Recruit ten people\",\n          \"Book a room\",\n        ],\n      },\n      { name: \"Doing\", cards: [\"Ethics form\"] },\n      { name: \"Done\", cards: [\"Literature review\"] },\n    ],\n  }),\n);\nmount(chart.dom());\n\n// `widgets.kanban.ui` returns the kanban's own\n// controls: a + under each column, a bin beside each\n// card and a right-click menu.\nui.attach(chart, widgets.kanban.ui(chart), {\n  motion: true,\n});\n","title":"Kanban","blurb":"The board draws columns of cards, with a + under each column.","tall":true,"try":[["$","b",null,{"children":"Drag"}]," a card to reorder it, or drag the card into another column. ",["$","b",null,{"children":"Hover"}]," a column and click ",["$","b",null,{"children":"+"}]," under it to add a card. ",["$","b",null,{"children":"Double-click"}]," a card or a column’s name to type. ",["$","b",null,{"children":"Right-click"}]," the board to add a column."]}]]}]]}]
+1e:["$","section",null,{"id":"flowchart","children":[["$","h2",null,{"className":"section","children":"Flowchart"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"steps"}]," lists the steps as ",["$","code",null,{"className":"inline","children":"{ id, label, kind }"}],". ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"terminal\""}]," for a start or an end, ",["$","code",null,{"className":"inline","children":"\"step\""}]," or ",["$","code",null,{"className":"inline","children":"\"decision\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"step\""}],". ",["$","code",null,{"className":"inline","children":"id"}]," defaults to the label in lower case with dashes. A link in ",["$","code",null,{"className":"inline","children":"links"}]," joins two steps by id, with an optional ",["$","code",null,{"className":"inline","children":"label"}],". The widget places a step that has no ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," by its links, top to bottom."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L30",".1",{"code":"const chart = Elicit(\n  widgets.flowchart({\n    question: \"What happens after an order is placed?\",\n    steps: [\n      {\n        id: \"start\",\n        label: \"Order placed\",\n        kind: \"terminal\",\n      },\n      {\n        id: \"stock\",\n        label: \"In stock?\",\n        kind: \"decision\",\n      },\n      { id: \"supplier\", label: \"Order from supplier\" },\n      { id: \"pack\", label: \"Pack the order\" },\n      { id: \"ship\", label: \"Ship it\" },\n      {\n        id: \"end\",\n        label: \"Delivered\",\n        kind: \"terminal\",\n      },\n    ],\n    links: [\n      { source: \"start\", target: \"stock\" },\n      { source: \"stock\", target: \"pack\", label: \"yes\" },\n      {\n        source: \"stock\",\n        target: \"supplier\",\n        label: \"no\",\n      },\n      { source: \"supplier\", target: \"pack\" },\n      { source: \"pack\", target: \"ship\" },\n      { source: \"ship\", target: \"end\" },\n    ],\n  }),\n);\nmount(chart.dom());\n\nui.attach(chart, widgets.flowchart.ui(chart), {\n  motion: true,\n});\n","title":"Flowchart","blurb":"The widget places the steps, decisions and ends by their links.","tall":true,"try":[["$","b",null,{"children":"Hover"}]," a step’s edge and click ",["$","b",null,{"children":"+"}]," to add a linked step. ",["$","b",null,{"children":"Drag"}]," from a port to link two steps. ",["$","b",null,{"children":"Double-click"}]," a step or a link to type. ",["$","b",null,{"children":"Click"}]," ",["$","b",null,{"children":"Add a step"}],", ",["$","b",null,{"children":"Add a decision"}]," or ",["$","b",null,{"children":"Add an end"}]," under the chart to add one in a free spot, then type its name. ",["$","b",null,{"children":"Right-click"}]," the board to add a step, a decision or an end where you clicked."]}]]}]]}]
+31:T509,const chart = Elicit(
+  widgets.dataModel({
+    question:
+      "How are users, orders and products related?",
+    tables: [
+      {
+        name: "users",
+        fields: [
+          { name: "id", type: "int", key: "PK" },
+          { name: "email", type: "text" },
+          { name: "name", type: "text" },
+        ],
+      },
+      {
+        name: "orders",
+        fields: [
+          { name: "id", type: "int", key: "PK" },
+          { name: "user_id", type: "int", key: "FK" },
+          {
+            name: "product_id",
+            type: "int",
+            key: "FK",
+          },
+          { name: "total", type: "numeric" },
+        ],
+      },
+      {
+        name: "products",
+        fields: [
+          { name: "id", type: "int", key: "PK" },
+          { name: "sku", type: "text" },
+          { name: "price", type: "numeric" },
+        ],
+      },
+    ],
+    // `source` and `target` each name a field as
+    // `"table.field"`.
+    relationships: [
+      {
+        source: "users.id",
+        target: "orders.user_id",
+        label: "places",
+      },
+      {
+        source: "products.id",
+        target: "orders.product_id",
+        label: "appears in",
+      },
+    ],
+  }),
+);
+mount(chart.dom());
+
+ui.attach(chart, widgets.dataModel.ui(chart), {
+  motion: true,
+});
+1f:["$","section",null,{"id":"data-model","children":[["$","h2",null,{"className":"section","children":"Data model"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"tables"}]," lists the tables as ",["$","code",null,{"className":"inline","children":"{ name, fields }"}],". Each field takes ",["$","code",null,{"className":"inline","children":"{ name, type, key }"}],", with ",["$","code",null,{"className":"inline","children":"key"}]," set to ",["$","code",null,{"className":"inline","children":"\"PK\""}],", ",["$","code",null,{"className":"inline","children":"\"FK\""}]," or ",["$","code",null,{"className":"inline","children":"\"\""}],", or takes a bare name. A relationship in ",["$","code",null,{"className":"inline","children":"relationships"}]," joins two fields named ",["$","code",null,{"className":"inline","children":"\"table.field\""}],". Each end of a relationship draws a crow’s foot. ",["$","code",null,{"className":"inline","children":"sourceEnd"}]," defaults to ",["$","code",null,{"className":"inline","children":"\"onlyOne\""}],", and ",["$","code",null,{"className":"inline","children":"targetEnd"}]," defaults to ",["$","code",null,{"className":"inline","children":"\"zeroOrMany\""}],". The widget places the tables by the relationships between their fields."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L30",".1",{"code":"$31","title":"Data model","blurb":"The widget draws tables of fields, with a + under each table.","tall":true,"try":[["$","b",null,{"children":"Hover"}]," a table and click ",["$","b",null,{"children":"+"}]," under it to add a field. ",["$","b",null,{"children":"Drag"}]," from a field’s side to another field to relate the two fields. ",["$","b",null,{"children":"Right-click"}]," a relationship to change its ends, or right-click the board to add a table."]}]]}]]}]
+32:T505,const chart = Elicit(
+  widgets.conceptMap({
+    question: "How do plants make their food?",
+    concepts: [
+      "Plants",
+      "Leaves",
+      "Photosynthesis",
+      "Sunlight",
+      "Water",
+      "Carbon dioxide",
+      "Sugar",
+      "Oxygen",
+    ],
+    links: [
+      {
+        source: "plants",
+        target: "leaves",
+        label: "have",
+      },
+      {
+        source: "leaves",
+        target: "photosynthesis",
+        label: "carry out",
+      },
+      {
+        source: "photosynthesis",
+        target: "sunlight",
+        label: "is powered by",
+      },
+      {
+        source: "photosynthesis",
+        target: "water",
+        label: "uses",
+      },
+      {
+        source: "photosynthesis",
+        target: "carbon-dioxide",
+        label: "uses",
+      },
+      {
+        source: "photosynthesis",
+        target: "sugar",
+        label: "makes",
+      },
+      {
+        source: "photosynthesis",
+        target: "oxygen",
+        label: "gives off",
+      },
+    ],
+  }),
+);
+mount(chart.dom());
+
+// `widgets.conceptMap.ui` returns the concept map's own
+// controls: an Add a concept button under the map, a +
+// at each concept's side, icons on each link and a
+// right-click menu.
+ui.attach(chart, widgets.conceptMap.ui(chart), {
+  motion: true,
+});
+20:["$","section",null,{"id":"concept-map","children":[["$","h2",null,{"className":"section","children":"Concept map"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"concepts"}]," lists the concepts. A string in ",["$","code",null,{"className":"inline","children":"concepts"}]," makes a concept with that label. ",["$","code",null,{"className":"inline","children":"id"}]," defaults to the label in lower case with dashes. A link in ",["$","code",null,{"className":"inline","children":"links"}]," joins two concepts by id, and the link’s ",["$","code",null,{"className":"inline","children":"label"}]," holds the linking phrase. The widget places a concept that has no ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," by its links, with room for the phrases."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L30",".1",{"code":"$32","title":"Concept map","blurb":"Links labelled with linking phrases join the concepts.","tall":true,"try":[["$","b",null,{"children":"Hover"}]," a concept’s edge and click ",["$","b",null,{"children":"+"}]," to add a linked concept. ",["$","b",null,{"children":"Drag"}]," from a port to link two concepts. ",["$","b",null,{"children":"Double-click"}]," a concept or a link to type. ",["$","b",null,{"children":"Click"}]," ",["$","b",null,{"children":"Add a concept"}]," under the map to add a concept in a free spot, then type its name. ",["$","b",null,{"children":"Right-click"}]," the board to add a concept where you clicked."]}]]}]]}]
+33:T4ad,const chart = Elicit(
+  widgets.causalMap({
+    question: "How do these drive a town's traffic?",
+    factors: [
+      "Traffic",
+      "Road building",
+      "Travel time",
+      "Driving",
+      "Public transport",
+      "Air quality",
+    ],
+    links: [
+      { source: "traffic", target: "travel-time" },
+      {
+        source: "travel-time",
+        target: "road-building",
+      },
+      {
+        source: "road-building",
+        target: "travel-time",
+        sign: "-",
+      },
+      {
+        source: "travel-time",
+        target: "driving",
+        sign: "-",
+      },
+      { source: "driving", target: "traffic" },
+      {
+        source: "travel-time",
+        target: "public-transport",
+      },
+      {
+        source: "public-transport",
+        target: "driving",
+        sign: "-",
+      },
+      {
+        source: "traffic",
+        target: "air-quality",
+        sign: "-",
+      },
+    ],
+  }),
+);
+mount(chart.dom());
+
+// `widgets.causalMap.ui` returns the causal map's own
+// controls: an Add a factor button under the map, a +
+// at each factor's side, icons on each link and a
+// right-click menu.
+ui.attach(chart, widgets.causalMap.ui(chart), {
+  motion: true,
+});
+21:["$","section",null,{"id":"causal-map","children":[["$","h2",null,{"className":"section","children":"Causal map"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"factors"}]," lists the factors in the same form as ",["$","code",null,{"className":"inline","children":"concepts"}],". A link runs from cause to effect. Set the link’s ",["$","code",null,{"className":"inline","children":"sign"}]," to ",["$","code",null,{"className":"inline","children":"\"+\""}]," when more of the cause means more of the effect, and to ",["$","code",null,{"className":"inline","children":"\"-\""}]," when more of the cause means less of the effect. ",["$","code",null,{"className":"inline","children":"sign"}]," defaults to ",["$","code",null,{"className":"inline","children":"\"+\""}],". The widget draws each sign in its own colour, with a disc near the arrowhead. The links curve, so two opposite links between the same factors both stay visible."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L30",".1",{"code":"$33","title":"Causal map","blurb":"Links marked + or − join the factors, and the links between traffic, travel time and driving form a feedback loop.","tall":true,"try":[["$","b",null,{"children":"Hover"}]," a link and click its sign icon to flip the sign, or click ",["$","b",null,{"children":"+"}]," to put a factor in between. ",["$","b",null,{"children":"Drag"}]," from a factor’s port to another factor to link the two. ",["$","b",null,{"children":"Double-click"}]," a factor or a link to type. ",["$","b",null,{"children":"Click"}]," ",["$","b",null,{"children":"Add a factor"}]," under the map to add a factor in a free spot, then type its name. ",["$","b",null,{"children":"Right-click"}]," a link to pick its sign, reverse the link or remove the link. ",["$","b",null,{"children":"Right-click"}]," a factor to remove the factor."]}]]}]]}]
+22:["$","section",null,{"id":"decision-tree","children":[["$","h2",null,{"className":"section","children":"Decision tree"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"tree"}]," holds the root node, with the root’s ",["$","code",null,{"className":"inline","children":"children"}]," nested inside it. Each node takes ",["$","code",null,{"className":"inline","children":"{ label, kind, branch, children }"}],". ",["$","code",null,{"className":"inline","children":"kind"}]," sets the node’s shape: ",["$","code",null,{"className":"inline","children":"\"decision\""}]," draws a square, ",["$","code",null,{"className":"inline","children":"\"chance\""}]," a circle and ",["$","code",null,{"className":"inline","children":"\"outcome\""}]," a triangle. ",["$","code",null,{"className":"inline","children":"kind"}]," defaults to ",["$","code",null,{"className":"inline","children":"\"decision\""}]," for a node with children and to ",["$","code",null,{"className":"inline","children":"\"outcome\""}]," for a leaf. ",["$","code",null,{"className":"inline","children":"branch"}]," labels the link from the node’s parent. The widget lays the tree out from left to right."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L30",".1",{"code":"const chart = Elicit(\n  widgets.decisionTree({\n    question:\n      \"Should we launch the new app this spring?\",\n    tree: {\n      label: \"Launch?\",\n      children: [\n        {\n          branch: \"Launch\",\n          label: \"Demand\",\n          kind: \"chance\",\n          children: [\n            { branch: \"High\", label: \"Grow the team\" },\n            { branch: \"Low\", label: \"Cut the price\" },\n          ],\n        },\n        { branch: \"Wait\", label: \"Keep testing\" },\n      ],\n    },\n  }),\n);\nmount(chart.dom());\n\n// `widgets.decisionTree.ui` returns the decision tree's\n// own controls: a + beside each node and a menu that\n// sets a node's kind.\nui.attach(chart, widgets.decisionTree.ui(chart), {\n  motion: true,\n});\n","title":"Decision tree","blurb":"The tree holds decisions, chances and outcomes, with a label on each branch.","tall":true,"try":[["$","b",null,{"children":"Hover"}]," a node and click ",["$","b",null,{"children":"+"}]," to add a branch. ",["$","b",null,{"children":"Double-click"}]," a node or a branch to type. ",["$","b",null,{"children":"Right-click"}]," a node to change its kind, or to remove the node with everything under it."]}]]}]]}]
+34:T463,const chart = Elicit(
+  widgets.stateMachine({
+    question:
+      "How does a video player move between states?",
+    states: [
+      "Idle",
+      {
+        label: "Active",
+        states: ["Playing", "Paused", "Buffering"],
+      },
+      { id: "done", kind: "final" },
+    ],
+    transitions: [
+      {
+        source: "idle",
+        target: "playing",
+        event: "play",
+      },
+      {
+        source: "playing",
+        target: "paused",
+        event: "pause",
+      },
+      {
+        source: "paused",
+        target: "playing",
+        event: "resume",
+      },
+      {
+        source: "playing",
+        target: "buffering",
+        event: "stall",
+      },
+      {
+        source: "buffering",
+        target: "playing",
+        event: "ready",
+      },
+      {
+        source: "playing",
+        target: "playing",
+        event: "seek",
+      },
+      {
+        source: "active",
+        target: "idle",
+        event: "stop",
+      },
+      { source: "idle", target: "done", event: "quit" },
+    ],
+  }),
+);
+mount(chart.dom());
+
+ui.attach(chart, widgets.stateMachine.ui(chart), {
+  motion: true,
+});
+23:["$","section",null,{"id":"state-machine","children":[["$","h2",null,{"className":"section","children":"State machine"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"states"}]," lists the states. A string in ",["$","code",null,{"className":"inline","children":"states"}]," makes a state with that label, and ",["$","code",null,{"className":"inline","children":"id"}]," defaults to the label in lower case with dashes. A state with its own ",["$","code",null,{"className":"inline","children":"states"}]," list becomes a composite state that holds those states. ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"state\""}],", ",["$","code",null,{"className":"inline","children":"\"final\""}],", ",["$","code",null,{"className":"inline","children":"\"choice\""}]," or ",["$","code",null,{"className":"inline","children":"\"initial\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"state\""}],". A transition in ",["$","code",null,{"className":"inline","children":"transitions"}]," joins two states by id, and a transition that names the same id twice draws a self-loop. The transition’s ",["$","code",null,{"className":"inline","children":"event"}]," sets its label, written in UML’s form ",["$","code",null,{"className":"inline","children":"event [guard] / action"}],". A start dot leads to the first state. Set ",["$","code",null,{"className":"inline","children":"initial"}]," to another state’s id to start the dot there, or set ",["$","code",null,{"className":"inline","children":"initial: false"}]," to draw no start dot."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L30",".1",{"code":"$34","title":"State machine","blurb":"The machine holds states inside a composite state, an end state and a self-loop.","tall":true,"try":[["$","b",null,{"children":"Hover"}]," a state’s edge and click ",["$","b",null,{"children":"+"}]," to add a state with a transition to it. ",["$","b",null,{"children":"Hover"}]," the composite and click ",["$","b",null,{"children":"+"}]," under it to add a state inside. ",["$","b",null,{"children":"Drag"}]," a state into or out of the composite. ",["$","b",null,{"children":"Double-click"}]," a state or an event to type. ",["$","b",null,{"children":"Right-click"}]," a state to colour it, or right-click the board to add a composite, a choice, a start or an end."]}]]}]]}]
+35:T667,const chart = Elicit(
+  widgets.architecture({
+    question: "How does the shop handle an order?",
+    nodes: [
+      {
+        id: "frontend",
+        label: "Frontend",
+        nodes: [
+          {
+            id: "web",
+            label: "Web app",
+            technology: "React",
+            description: "Browse and checkout",
+          },
+          {
+            id: "mobile",
+            label: "Mobile app",
+            technology: "Swift",
+            description: "Track orders",
+          },
+        ],
+      },
+      {
+        id: "backend",
+        label: "Backend",
+        nodes: [
+          {
+            id: "api",
+            label: "Shop API",
+            technology: "Node.js",
+            description: "Manage carts and orders",
+          },
+          {
+            id: "db",
+            label: "Orders",
+            kind: "database",
+            technology: "PostgreSQL",
+            description: "Store purchase history",
+          },
+          {
+            id: "events",
+            label: "Events",
+            kind: "queue",
+            technology: "Kafka",
+            description: "Queue order updates",
+          },
+        ],
+      },
+    ],
+    relationships: [
+      {
+        source: "web",
+        target: "api",
+        label: "Place order",
+      },
+      {
+        source: "mobile",
+        target: "api",
+        label: "Check status",
+      },
+      { source: "api", target: "db", label: "SQL" },
+      {
+        source: "api",
+        target: "events",
+        label: "Publish",
+      },
+    ],
+  }),
+);
+mount(chart.dom());
+
+ui.attach(chart, widgets.architecture.ui(chart), {
+  motion: true,
+});
+24:["$","section",null,{"id":"architecture","children":[["$","h2",null,{"className":"section","children":"Architecture"}],[["$","p",".0",{"children":["Each card shows the node’s ",["$","code",null,{"className":"inline","children":"label"}],", ",["$","code",null,{"className":"inline","children":"description"}],", ",["$","code",null,{"className":"inline","children":"kind"}]," and ",["$","code",null,{"className":"inline","children":"technology"}],". Set ",["$","code",null,{"className":"inline","children":"kind"}]," to ",["$","code",null,{"className":"inline","children":"\"person\""}],", ",["$","code",null,{"className":"inline","children":"\"system\""}],", ",["$","code",null,{"className":"inline","children":"\"container\""}],", ",["$","code",null,{"className":"inline","children":"\"component\""}],", ",["$","code",null,{"className":"inline","children":"\"database\""}]," or ",["$","code",null,{"className":"inline","children":"\"queue\""}],". ",["$","code",null,{"className":"inline","children":"kind"}]," defaults to ",["$","code",null,{"className":"inline","children":"\"container\""}],". ",["$","code",null,{"className":"inline","children":"external: true"}]," draws a dashed border, and ",["$","code",null,{"className":"inline","children":"color"}]," sets a tint."],"className":"intro"}],["$","p",".1",{"children":["Give a node its own ",["$","code",null,{"className":"inline","children":"nodes"}]," list to group cards under one heading. The group’s optional ",["$","code",null,{"className":"inline","children":"technology"}]," draws a subtitle. Each entry in ",["$","code",null,{"className":"inline","children":"relationships"}]," connects two ids, even when the two nodes sit in different groups. In this example, the web and mobile apps both call the Shop API."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L30",".2",{"code":"$35","title":"Architecture","blurb":"Two frontend apps call one backend API, which writes to a database and publishes to a queue.","tall":true,"try":[["$","b",null,{"children":"Hover"}]," an element’s edge and click ",["$","b",null,{"children":"+"}]," to add a linked container. ",["$","b",null,{"children":"Hover"}]," the group and click ","$L36"," under it to add a container inside the group. ","$L37"," a name, a technology, a description or a label to type. ","$L38"," an element to change its kind, mark it external or colour it, or right-click the board to add a group. ","$L39"," a card into a group to move the card there."]}]]}]]}]
+3a:T515,const chart = Elicit(
+  widgets.swimlanes({
+    question:
+      "Who does each step when a customer reports a bug?",
+    lanes: [
+      "Customer",
+      "Support",
+      { name: "Engineering", color: "blue" },
+    ],
+    steps: [
+      {
+        id: "report",
+        label: "Report a bug",
+        lane: "Customer",
+        kind: "terminal",
+      },
+      {
+        id: "triage",
+        label: "Triage the report",
+        lane: "Support",
+      },
+      {
+        id: "known",
+        label: "Known issue?",
+        lane: "Support",
+        kind: "decision",
+      },
+      {
+        id: "fix",
+        label: "Fix and test",
+        lane: "Engineering",
+      },
+      {
+        id: "tell",
+        label: "Tell the customer",
+        lane: "Support",
+      },
+      {
+        id: "done",
+        label: "Confirm the fix",
+        lane: "Customer",
+        kind: "terminal",
+      },
+    ],
+    links: [
+      { source: "report", target: "triage" },
+      { source: "triage", target: "known" },
+      { source: "known", target: "tell", label: "yes" },
+      { source: "known", target: "fix", label: "no" },
+      { source: "fix", target: "tell" },
+      { source: "tell", target: "done" },
+    ],
+  }),
+);
+mount(chart.dom());
+
+ui.attach(chart, widgets.swimlanes.ui(chart), {
+  motion: true,
+});
+25:["$","section",null,{"id":"swimlanes","children":[["$","h2",null,{"className":"section","children":"Swimlanes"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"lanes"}]," lists the lanes from the top, each as a name or as ",["$","code",null,{"className":"inline","children":"{ name, color }"}],". ",["$","code",null,{"className":"inline","children":"steps"}]," lists the steps as ",["$","code",null,{"className":"inline","children":"{ id, label, lane, kind }"}],". ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"step\""}],", ",["$","code",null,{"className":"inline","children":"\"decision\""}]," or ",["$","code",null,{"className":"inline","children":"\"terminal\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"step\""}],". A step with no ",["$","code",null,{"className":"inline","children":"lane"}]," goes in the first lane. A link in ",["$","code",null,{"className":"inline","children":"links"}]," joins two steps by id. The widget places the steps by their links, left to right. ",["$","code",null,{"className":"inline","children":"direction: \"down\""}]," turns the pool, so the lanes stand side by side and the flow runs down."],"className":"intro"}],["$","p",".1",{"children":["The widget draws each lane as a band, and each step sits on its lane’s line, so dragging a step across a line hands the step to that lane. The axis draws the lane names. Double-click a lane name to rename the lane, click the lane’s × to remove the lane and its steps, and double-click ＋ to add a lane. The schema declares the lanes as the ",["$","code",null,{"className":"inline","children":"lane"}]," field’s domain, which ",["$","code",null,{"className":"inline","children":"chart.getSchema()"}]," returns."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L30",".2",{"code":"$3a","title":"Swimlanes","blurb":"Three teams hand a bug report between their lanes, with one decision on the way.","tall":true,"try":[["$","b",null,{"children":"Drag"}]," a step into another lane. ",["$","b",null,{"children":"Hover"}]," a step’s edge and click ",["$","b",null,{"children":"+"}]," to add a linked step. ",["$","b",null,{"children":"Right-click"}]," a lane to add a step, a decision or an end there. ",["$","b",null,{"children":"Double-click"}]," a lane’s name to rename the lane, or double-click ＋ to add a lane."]}]]}]]}]
+3b:T656,const chart = Elicit(
+  widgets.classDiagram({
+    question:
+      "How are the classes of the shop related?",
+    classes: [
+      {
+        id: "payable",
+        label: "Payable",
+        stereotype: "interface",
+        methods: ["+ pay(amount: number): Receipt"],
+      },
+      {
+        id: "order",
+        label: "Order",
+        attributes: ["- id: string", "- placed: Date"],
+        methods: [
+          "+ total(): number",
+          "+ ship(): void",
+        ],
+      },
+      {
+        id: "line",
+        label: "LineItem",
+        attributes: [
+          "- quantity: number",
+          "- price: number",
+        ],
+      },
+      {
+        id: "customer",
+        label: "Customer",
+        attributes: [
+          "- name: string",
+          "- email: string",
+        ],
+      },
+      {
+        id: "status",
+        label: "Status",
+        stereotype: "enum",
+        attributes: ["OPEN", "PAID", "SHIPPED"],
+      },
+    ],
+    relations: [
+      {
+        source: "order",
+        target: "payable",
+        kind: "realization",
+      },
+      {
+        source: "order",
+        target: "line",
+        kind: "composition",
+        sourceMultiplicity: "1",
+        targetMultiplicity: "1..*",
+      },
+      {
+        source: "customer",
+        target: "order",
+        kind: "association",
+        label: "places",
+        sourceMultiplicity: "1",
+        targetMultiplicity: "*",
+      },
+      {
+        source: "order",
+        target: "status",
+        kind: "dependency",
+      },
+    ],
+  }),
+);
+mount(chart.dom());
+
+ui.attach(chart, widgets.classDiagram.ui(chart), {
+  motion: true,
+});
+26:["$","section",null,{"id":"class-diagram","children":[["$","h2",null,{"className":"section","children":"Class diagram"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"classes"}]," lists the classes as ",["$","code",null,{"className":"inline","children":"{ id, label, stereotype, attributes, methods }"}],". ",["$","code",null,{"className":"inline","children":"stereotype"}]," takes ",["$","code",null,{"className":"inline","children":"\"interface\""}],", ",["$","code",null,{"className":"inline","children":"\"abstract\""}]," or ",["$","code",null,{"className":"inline","children":"\"enum\""}],", and the widget draws the stereotype over the class name, as in ",["$","code",null,{"className":"inline","children":"«interface»"}],". An ",["$","code",null,{"className":"inline","children":"\"abstract\""}]," class also draws its name in italics. ",["$","code",null,{"className":"inline","children":"attributes"}]," and ",["$","code",null,{"className":"inline","children":"methods"}]," each take a list of lines, written as in UML: ",["$","code",null,{"className":"inline","children":"\"- id: string\""}],", ",["$","code",null,{"className":"inline","children":"\"+ total(): number\""}],". A relation in ",["$","code",null,{"className":"inline","children":"relations"}]," joins two classes by id, and the relation’s ",["$","code",null,{"className":"inline","children":"kind"}]," sets its line and ends:"],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"association\""}],", the default, draws a line with an open arrow at the target."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"inheritance\""}]," draws a hollow triangle at the parent, which is the target."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"realization\""}]," draws a dashed line and a hollow triangle at the interface."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"composition\""}]," and ",["$","code",null,{"className":"inline","children":"\"aggregation\""}]," draw a filled or a hollow diamond at the whole, which is the source."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"dependency\""}]," draws a dashed line with an open arrow."]}],"\n"]}],["$","p",".2",{"children":["The widget draws ",["$","code",null,{"className":"inline","children":"sourceMultiplicity"}]," and ",["$","code",null,{"className":"inline","children":"targetMultiplicity"}]," beside the matching ends. The widget places the classes by their relations, with a parent above its children."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L30",".3",{"code":"$3b","title":"Class diagram","blurb":"Order realizes the Payable interface, holds line items by composition with multiplicities, and depends on the Status enum.","tall":true,"try":"$L3c"}]]}]]}]
+3d:T495,const chart = Elicit(
+  widgets.sequence({
+    question: "What happens when someone signs in?",
+    participants: [
+      { name: "User", kind: "actor" },
+      "Web app",
+      "Auth service",
+      { name: "Users DB", kind: "database" },
+    ],
+    messages: [
+      {
+        source: "User",
+        target: "Web app",
+        label: "Submit credentials",
+      },
+      {
+        source: "Web app",
+        target: "Auth service",
+        label: "POST /login",
+      },
+      {
+        source: "Auth service",
+        target: "Users DB",
+        label: "Find user",
+      },
+      {
+        source: "Users DB",
+        target: "Auth service",
+        label: "User record",
+        kind: "reply",
+      },
+      {
+        source: "Auth service",
+        target: "Auth service",
+        label: "Check hash",
+      },
+      {
+        source: "Auth service",
+        target: "Web app",
+        label: "Session token",
+        kind: "reply",
+      },
+      {
+        source: "Web app",
+        target: "User",
+        label: "Dashboard",
+        kind: "reply",
+      },
+    ],
+  }),
+);
+mount(chart.dom());
+
+ui.attach(chart, widgets.sequence.ui(chart), {
+  motion: true,
+});
+27:["$","section",null,{"id":"sequence","children":[["$","h2",null,{"className":"section","children":"Sequence diagram"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"participants"}]," lists the participants left to right, each as a name or as ",["$","code",null,{"className":"inline","children":"{ name, kind, color }"}],". ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"participant\""}],", ",["$","code",null,{"className":"inline","children":"\"actor\""}],", ",["$","code",null,{"className":"inline","children":"\"database\""}]," or ",["$","code",null,{"className":"inline","children":"\"queue\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"participant\""}],". ",["$","code",null,{"className":"inline","children":"messages"}]," lists the messages top to bottom as ",["$","code",null,{"className":"inline","children":"{ source, target, label, kind }"}],". A message joins two participants by name, or leads from one participant back to the same participant. When a message names a participant that ",["$","code",null,{"className":"inline","children":"participants"}]," leaves out, the widget adds the participant at the right. The widget draws each lifeline as a solid line, and the message’s ",["$","code",null,{"className":"inline","children":"kind"}]," sets the arrow:"],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"sync\""}],", the default, draws a call as a solid line with a filled arrowhead."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"async\""}]," draws a solid line with an open arrowhead."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"reply\""}]," draws a dashed line with an open arrowhead."]}],"\n"]}],["$","p",".2",{"children":["Set ",["$","code",null,{"className":"inline","children":"showActivations: true"}]," to draw a bar from each call to its reply. ",["$","code",null,{"className":"inline","children":"autonumber: true"}]," numbers the messages. ",["$","code",null,{"className":"inline","children":"getData()"}]," returns two tables: ",["$","code",null,{"className":"inline","children":"participants"}],", with rows of ",["$","code",null,{"className":"inline","children":"{ name, kind, color }"}],", and ",["$","code",null,{"className":"inline","children":"messages"}],", with an ",["$","code",null,{"className":"inline","children":"order"}]," column that counts from 1 at the top."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L30",".3",{"code":"$3d","title":"Sequence diagram","blurb":"The messages trace a sign-in from the user to the database and back.","tall":true,"try":"$L3e"}]]}]]}]
+3f:T511,const chart = Elicit(
+  widgets.phases({
+    question:
+      "How should we roll out the redesign across phases?",
+    phases: ["Audit", "Build", "Verify", "Release"],
+    tasks: [
+      {
+        id: "tokens",
+        label: "Audit dark tokens",
+        phase: "Audit",
+        status: "done",
+      },
+      {
+        id: "cards",
+        label: "Unify card styles",
+        phase: "Audit",
+        status: "done",
+      },
+      {
+        id: "arch",
+        label: "Redesign architecture",
+        phase: "Build",
+        after: "cards",
+        status: "doing",
+      },
+      {
+        id: "seq",
+        label: "Simplify sequence",
+        phase: "Build",
+        after: "tokens",
+        status: "doing",
+      },
+      {
+        id: "phases-w",
+        label: "Add phases widget",
+        phase: "Build",
+      },
+      {
+        id: "tests",
+        label: "Run browser suite",
+        phase: "Verify",
+        after: ["arch", "seq", "phases-w"],
+      },
+      {
+        id: "docs",
+        label: "Update docs & MCP",
+        phase: "Verify",
+      },
+      {
+        id: "ship",
+        label: "Publish package",
+        phase: "Release",
+        after: ["tests", "docs"],
+      },
+    ],
+  }),
+);
+mount(chart.dom());
+
+ui.attach(chart, widgets.phases.ui(chart), {
+  motion: true,
+});
+28:["$","section",null,{"id":"phases","children":[["$","h2",null,{"className":"section","children":"Phases"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"phases"}]," lists the stages left to right, each as a name or as ",["$","code",null,{"className":"inline","children":"{ name, color }"}],". ",["$","code",null,{"className":"inline","children":"tasks"}]," lists the tasks top to bottom as ",["$","code",null,{"className":"inline","children":"{ id, label, phase, section, after, status, color }"}],", with no dates. A task with no ",["$","code",null,{"className":"inline","children":"phase"}]," stays in the phase of the task above it. When a task names a phase that ",["$","code",null,{"className":"inline","children":"phases"}]," leaves out, the widget adds the phase at the right. ",["$","code",null,{"className":"inline","children":"after"}]," and ",["$","code",null,{"className":"inline","children":"links"}]," are optional. Leave them out for a plain phased plan, or pass task ids to draw dependency arrows. ",["$","code",null,{"className":"inline","children":"status"}]," takes ",["$","code",null,{"className":"inline","children":"\"todo\""}],", ",["$","code",null,{"className":"inline","children":"\"doing\""}]," or ",["$","code",null,{"className":"inline","children":"\"done\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"todo\""}],"."],"className":"intro"}],["$","p",".1",{"children":"The widget sizes the columns to fit the task names and wraps a long name inside its card. Adding a phase widens the diagram, so the existing cards keep their width.","className":"intro"}],["$","p",".2",{"children":["The top axis draws the phase names. Double-click a phase name to rename the phase across every task, click the phase’s × to remove the phase, and double-click ＋ to add a phase. ",["$","code",null,{"className":"inline","children":"getData()"}]," returns two tables: ",["$","code",null,{"className":"inline","children":"tasks"}],", with each task’s ",["$","code",null,{"className":"inline","children":"phase"}],", ",["$","code",null,{"className":"inline","children":"order"}]," from 1 at the top, ",["$","code",null,{"className":"inline","children":"section"}]," and ",["$","code",null,{"className":"inline","children":"status"}],", and ",["$","code",null,{"className":"inline","children":"links"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L30",".3",{"code":"$3f","title":"Phases","blurb":"The plan spreads tasks over several phases, with a status badge on each task and dependency arrows from after.","tall":true,"try":"$L40"}]]}]]}]
+29:["$","section",null,{"id":"card-sort","children":[["$","h2",null,{"className":"section","children":"Card sort"}],[["$","p",".0",{"children":["Every card in ",["$","code",null,{"className":"inline","children":"cards"}]," starts in the ",["$","strong",null,{"children":"Unsorted"}]," pile. Drag each card into one of the ",["$","code",null,{"className":"inline","children":"categories"}],". In an open sort (",["$","code",null,{"className":"inline","children":"open: true"}],", the default), you can add, rename and remove categories. Removing a category returns the category’s cards to the pile. In a closed sort (",["$","code",null,{"className":"inline","children":"open: false"}],"), the categories stay fixed. An open sort with no ",["$","code",null,{"className":"inline","children":"categories"}]," starts with one empty category."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L30",".1",{"code":"const chart = Elicit(\n  widgets.cardSort({\n    question:\n      \"Where would you expect to find each page?\",\n    cards: [\n      \"Pricing\",\n      \"Plans and billing\",\n      \"Contact us\",\n      \"Help centre\",\n      \"Blog\",\n      \"About us\",\n      \"Careers\",\n      \"Sign in\",\n      \"Shipping and returns\",\n      \"Press kit\",\n    ],\n    categories: [\"Company\", \"Support\", \"Account\"],\n  }),\n);\nmount(chart.dom());\n\n// `widgets.cardSort.ui` returns the card sort's own\n// controls: a bin on each category and a menu that adds\n// a category.\nui.attach(chart, widgets.cardSort.ui(chart), {\n  motion: true,\n});\n","title":"Card sort","blurb":"The sort starts with ten pages in the pile and three categories.","tall":true,"try":[["$","b",null,{"children":"Drag"}]," a card into a category, or back to the pile. ",["$","b",null,{"children":"Double-click"}]," a category’s name to rename the category. ",["$","b",null,{"children":"Right-click"}]," the board to add a category."]}]]}]]}]
+41:T5ae,const chart = Elicit(
+  widgets.whiteboard({
+    question:
+      "How could we get more people to answer the survey?",
+    notes: [
+      {
+        id: "reach",
+        label: "Reach more people",
+        kind: "box",
+        color: "blue",
+      },
+      {
+        id: "effort",
+        label: "Make it less work",
+        kind: "box",
+        color: "violet",
+      },
+      {
+        label: "Post it in the newsletter",
+        color: "yellow",
+      },
+      {
+        label: "Ask team leads to share it",
+        color: "yellow",
+      },
+      {
+        label: "Cut it to ten questions",
+        color: "green",
+      },
+      {
+        label: "Let people skip a question",
+        color: "green",
+      },
+      { label: "Offer a small prize", color: "pink" },
+      { label: "Ideas, not answers", kind: "text" },
+    ],
+    links: [
+      {
+        source: "post-it-in-the-newsletter",
+        target: "reach",
+      },
+      {
+        source: "ask-team-leads-to-share-it",
+        target: "reach",
+      },
+      {
+        source: "cut-it-to-ten-questions",
+        target: "effort",
+      },
+      {
+        source: "let-people-skip-a-question",
+        target: "effort",
+      },
+    ],
+  }),
+);
+mount(chart.dom());
+
+// `widgets.whiteboard.ui` returns the whiteboard's own
+// controls: a toolbar that adds notes and sets colours,
+// a + at each port and a right-click menu.
+ui.attach(chart, widgets.whiteboard.ui(chart), {
+  motion: true,
+});
+2a:["$","section",null,{"id":"whiteboard","children":[["$","h2",null,{"className":"section","children":"Whiteboard"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"notes"}]," lists the notes. A string in ",["$","code",null,{"className":"inline","children":"notes"}]," makes a yellow sticky. A note takes ",["$","code",null,{"className":"inline","children":"{ id, label, kind, color, x, y }"}],". ",["$","code",null,{"className":"inline","children":"kind"}]," takes ",["$","code",null,{"className":"inline","children":"\"sticky\""}],", ",["$","code",null,{"className":"inline","children":"\"box\""}]," or ",["$","code",null,{"className":"inline","children":"\"text\""}],", and defaults to ",["$","code",null,{"className":"inline","children":"\"sticky\""}],". ",["$","code",null,{"className":"inline","children":"color"}]," takes ",["$","code",null,{"className":"inline","children":"\"yellow\""}],", ",["$","code",null,{"className":"inline","children":"\"orange\""}],", ",["$","code",null,{"className":"inline","children":"\"pink\""}],", ",["$","code",null,{"className":"inline","children":"\"violet\""}],", ",["$","code",null,{"className":"inline","children":"\"blue\""}],", ",["$","code",null,{"className":"inline","children":"\"green\""}]," or ",["$","code",null,{"className":"inline","children":"\"grey\""}],". A link in ",["$","code",null,{"className":"inline","children":"links"}]," joins two notes by id. The widget places the notes with no ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," in clusters, one cluster for each group of linked notes. A cluster puts the notes that the other notes link to in a row on top, and the other notes under that row, two or three to a line. A note with no links makes a cluster of its own. Each cluster takes the first free spot on the board, reading left to right."],"className":"intro"}],["$","p",".1",{"children":"The preset adds a toolbar under the board:","className":"intro"}],["$","ul",".2",{"children":["\n",["$","li",null,{"children":"Three buttons add a sticky, a box or text."}],"\n",["$","li",null,{"children":"Swatches set the colour of new notes and recolour the selected notes."}],"\n",["$","li",null,{"children":"A bin removes the selected notes."}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Tidy up"}]," places every note again, in one undo step."]}],"\n"]}]],["$","div",null,{"className":"grid","children":[["$","$L30",".3",{"code":"$41","title":"Whiteboard","blurb":"Arrows join coloured stickies and boxes, and a toolbar sits under the board.","tall":true,"try":"$L42"}]]}]]}]
+2b:["$","section",null,{"id":"answer","children":[["$","h2",null,{"className":"section","children":"The answer"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"getData()"}]," returns the board as rows: a nodes table, a nesting table that puts each card in its column or category and each field in its table, and a links table for the links and relationships. The rows use the option names as column names: ",["$","code",null,{"className":"inline","children":"label"}],", ",["$","code",null,{"className":"inline","children":"kind"}],", ",["$","code",null,{"className":"inline","children":"color"}],", ",["$","code",null,{"className":"inline","children":"sign"}],", ",["$","code",null,{"className":"inline","children":"source"}],", ",["$","code",null,{"className":"inline","children":"target"}]," and ",["$","code",null,{"className":"inline","children":"sourceEnd"}],". A card’s or a field’s ",["$","code",null,{"className":"inline","children":"parent"}]," holds the id of its column, category or table. An unsorted card’s ",["$","code",null,{"className":"inline","children":"parent"}]," holds ",["$","code",null,{"className":"inline","children":"\"unsorted\""}],". A field’s id takes the form ",["$","code",null,{"className":"inline","children":"\"table.field\""}],". A decision tree stores each branch in the ",["$","code",null,{"className":"inline","children":"label"}]," of the branch’s link. The sequence and phases widgets number their rows from top to bottom in the ",["$","code",null,{"className":"inline","children":"order"}]," column."],"className":"intro"}],["$","p",".1",{"children":["To change a diagram beyond what the options cover, start from the plain-mark versions on ",["$","$L8",null,{"href":"/diagrams","children":"Diagrams: flowcharts, data models and more"}],"."],"className":"intro"}]],null]}]
+2c:["$","$L43",null,{"children":["$L44",["$","$L45",null,{"promise":"$@46"}]]}]
+2d:["$","$1","h",{"children":[null,[["$","$L47",null,{"children":"$L48"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L49",null,{"children":["$","div",null,{"hidden":true,"children":["$","$4a",null,{"fallback":null,"children":"$L4b"}]}]}]]}]
+36:["$","b",null,{"children":"+"}]
+37:["$","b",null,{"children":"Double-click"}]
+38:["$","b",null,{"children":"Right-click"}]
+39:["$","b",null,{"children":"Drag"}]
+3c:[["$","b",null,{"children":"Double-click"}]," a class’s name, its attributes or its methods to type. Press ",["$","b",null,{"children":"Enter"}]," to add another line, and press ",["$","b",null,{"children":"Cmd/Ctrl+Enter"}]," or click outside to commit. ",["$","b",null,{"children":"Hover"}]," a class’s edge and click ",["$","b",null,{"children":"+"}]," to add an associated class, or ",["$","b",null,{"children":"drag"}]," from a port to link two classes. ",["$","b",null,{"children":"Hover"}]," a relation and click its rotate icon to switch to the next kind, or ",["$","b",null,{"children":"right-click"}]," the relation to pick its kind or multiplicities."]
+3e:[["$","b",null,{"children":"Drag"}]," a message up or down to move it in the order, or drag its arrowhead or its tail to another lifeline. ",["$","b",null,{"children":"Double-click"}]," a message to type its label, or double-click a participant’s name to rename the participant everywhere. ",["$","b",null,{"children":"Right-click"}]," to add a message where you clicked or a participant, to change a message’s kind, or to change or remove a participant."]
+40:[["$","b",null,{"children":"Drag"}]," a task across columns to move it to another phase, or up and down to reorder it. ",["$","b",null,{"children":"Double-click"}]," a task to rename it, or double-click a phase header to rename that phase across every task. ",["$","b",null,{"children":"Hover"}]," a task’s right edge to link the task, or click ",["$","b",null,{"children":"+"}]," to add a follow-up task. ",["$","b",null,{"children":"Right-click"}]," to add a task in a phase, or to set a task’s status and colour."]
+42:[["$","b",null,{"children":"Click"}]," a note to select the note, then click a swatch to recolour the note. ",["$","b",null,{"children":"Drag"}]," a note anywhere. ",["$","b",null,{"children":"Drag"}]," from a port to link two notes. ",["$","b",null,{"children":"Double-click"}]," a note to type. ",["$","b",null,{"children":"Click"}]," ",["$","b",null,{"children":"Tidy up"}]," to place every note again."]
+48:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+44:null
+4c:I[60214,[],"IconMark"]
+46:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L4c","3",{}]],"error":null,"digest":"$undefined"}
+4b:"$46:metadata"

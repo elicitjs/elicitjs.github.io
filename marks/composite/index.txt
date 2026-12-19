@@ -1,0 +1,755 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","8519","static/chunks/app/marks/composite/page-310009a3ef4a8964.js"],"DocShell"]
+8:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","8519","static/chunks/app/marks/composite/page-310009a3ef4a8964.js"],"ApiReference"]
+23:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","marks","composite",""],"i":false,"f":[[["",{"children":["marks",{"children":["composite",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["composite",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Composite"}],"\n",["$","p",null,{"className":"lead","children":["A ",["$","strong",null,{"children":"composite"}]," groups ordinary marks, its ",["$","code",null,{"className":"inline","children":"parts"}],", into one glyph, and every part draws the same rows of the dataset. A part with an ",["$","code",null,{"className":"inline","children":"edit"}]," on one of its channels becomes a handle, and the other parts redraw from the edited row. When a part has a ",["$","code",null,{"className":"inline","children":"frame:"}]," channel, the composite places its parts inside a box drawn for each row."]}],"\n",["$","$L8",null,{"entries":[{"name":"composite(options)","json":["plot.composite"],"summary":["Groups marks into a glyph that draws the rows of one dataset. Import ",["$","code",null,{"className":"inline","children":"plot"}]," from ",["$","code",null,{"className":"inline","children":"elicitjs"}],". ",["$","code",null,{"className":"inline","children":"composite()"}]," returns an ",["$","b",null,{"children":"array of marks"}],", which ",["$","code",null,{"className":"inline","children":"Elicit"}]," flattens into its ",["$","code",null,{"className":"inline","children":"marks"}]," list. A ",["$","code",null,{"className":"inline","children":"frame:"}]," channel on a part switches the composite to ",["$","b",null,{"children":"box mode"}],": the composite’s ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," place a box for each row, ",["$","code",null,{"className":"inline","children":"size"}]," sets the box’s half-size, and the parts sit inside the box."],"signatures":["composite({ parts, channels, edits, discreteScale, id }) → Mark[]"],"options":[{"name":"parts","type":"Mark[]","default":"[]","desc":["The marks that make up the glyph, in paint order. A later part paints over an earlier one, so list the drawn parts first and the handles last. Each part is an ordinary mark with its own ","$L9"," and style shorthands, such as an arm’s length, a stroke, or a tip’s ","$La",". A part with an ","$Lb"," becomes a handle. Elicit.js sets ","$Lc"," on a part without an edit, so a drag passes through the part to the handle beneath."]},{"name":"channels","type":"object","default":"{}","desc":"$Ld"},{"name":"fill, angle, …","type":"shorthand","default":"—","desc":"$Le"},{"name":"edits","type":"Edit[]","default":"—","desc":"$Lf"},{"name":"discreteScale","type":"'band' | 'point'","default":"'band'","desc":"The scale type of a categorical axis, for every part that sets none. A glyph usually sits in a band slot."},{"name":"id","type":"string","default":"'composite'","desc":"$L10"}],"channels":[{"name":"frame: -0.4  (on x / y)","type":"local position","desc":"$L11"},{"name":"frame: 1  (on size / rx / ry / strokeWidth)","type":"local magnitude","desc":"$L12"},{"name":"frame: [lo, hi]  (with a field)","type":"field → box","desc":"$L13"},{"name":"frame: [lo, hi]  (with a categorical field)","type":"categories → stops","desc":"$L14"},{"name":"{ fn, frame: true }","type":"derived local","desc":"$L15"},{"name":"frame on angle / curvature","type":"private scale","desc":"$L16"}],"returns":"$L17"}]}],"\n","$L18","\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20"]}],null,"$L21"]}],{},null,false]},null,false]},null,false]},null,false],"$L22",false]],"m":"$undefined","G":["$23",[]],"s":false,"S":true}
+24:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","8519","static/chunks/app/marks/composite/page-310009a3ef4a8964.js"],"Example"]
+2b:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","8519","static/chunks/app/marks/composite/page-310009a3ef4a8964.js"],""]
+34:I[30887,[],"OutletBoundary"]
+36:I[13766,[],"AsyncMetadataOutlet"]
+38:I[30887,[],"ViewportBoundary"]
+3a:I[30887,[],"MetadataBoundary"]
+3b:"$Sreact.suspense"
+9:["$","code",null,{"className":"inline","children":"channels"}]
+a:["$","code",null,{"className":"inline","children":"size"}]
+b:["$","code",null,{"className":"inline","children":"edit"}]
+c:["$","code",null,{"className":"inline","children":"pointerEvents: \"none\""}]
+d:["Channels that every part takes, such as ",["$","code",null,{"className":"inline","children":"x"}],", ",["$","code",null,{"className":"inline","children":"y"}],", ",["$","code",null,{"className":"inline","children":"angle"}]," or ",["$","code",null,{"className":"inline","children":"fill"}],". When a part sets a channel of the same name, the part’s channel replaces the composite’s. An ",["$","code",null,{"className":"inline","children":"edit"}]," on a composite channel goes to the last part only. In box mode, the composite keeps ",["$","code",null,{"className":"inline","children":"x"}],", ",["$","code",null,{"className":"inline","children":"y"}]," and ",["$","code",null,{"className":"inline","children":"size"}]," to place the box, and passes its other channels to the parts."]
+e:["Constant shorthands that Elicit.js turns into composite channels. Every part takes a shorthand unless the part sets its own. Parts keep their own shorthands too, so a composite can set ",["$","code",null,{"className":"inline","children":"angle"}]," while each part sets its own ",["$","code",null,{"className":"inline","children":"stroke"}],"."]
+f:["Mark-level edits. Elicit.js puts mark-level edits on the ",["$","b",null,{"children":"last"}]," part only, because an edit such as ",["$","code",null,{"className":"inline","children":"create"}]," on every part would fire once per part. In box mode, Elicit.js puts the edits on the ",["$","b",null,{"children":"box"}],", whose channels hold the fields of the glyph’s ",["$","code",null,{"className":"inline","children":"x"}],", ",["$","code",null,{"className":"inline","children":"y"}]," and ",["$","code",null,{"className":"inline","children":"size"}],"."]
+10:["The prefix of the parts’ ids (",["$","code",null,{"className":"inline","children":"id/0"}],", ",["$","code",null,{"className":"inline","children":"id/1"}],", …), so each part keeps one identity across renders. In box mode, the box’s id is ",["$","code",null,{"className":"inline","children":"id/frame"}],"."]
+11:["Places the part in box units from ",["$","code",null,{"className":"inline","children":"-1"}]," to ",["$","code",null,{"className":"inline","children":"1"}],", with ",["$","code",null,{"className":"inline","children":"0"}]," at the box’s centre and y increasing upward. ",["$","code",null,{"className":"inline","children":["{"," frame: -0.4 ","}"]}]," on ",["$","code",null,{"className":"inline","children":"x"}]," sits 40% of the way from the centre to the left edge. A part with a ",["$","code",null,{"className":"inline","children":"frame:"}]," channel and no ",["$","code",null,{"className":"inline","children":"x"}]," or ",["$","code",null,{"className":"inline","children":"y"}]," sits at the centre, so the parts need not repeat the composite’s position. Long form: ",["$","code",null,{"className":"inline","children":["{"," datum: -0.4, scale: \"frame\" ","}"]}],"."]
+12:["Sets the magnitude as a fraction of the box’s half-size, from ",["$","code",null,{"className":"inline","children":"0"}]," to ",["$","code",null,{"className":"inline","children":"1"}],", so the part scales with the glyph."]
+13:["Converts the field’s ",["$","b",null,{"children":"schema domain"}]," into the slice of the box from ",["$","code",null,{"className":"inline","children":"lo"}]," to ",["$","code",null,{"className":"inline","children":"hi"}],". The channel sets the range and the schema declares the domain, as on every other channel. Long form: ",["$","code",null,{"className":"inline","children":["scale: ","{"," type: \"frame\", range: […] ","}"]}],"."]
+14:["A ",["$","code",null,{"className":"inline","children":"categorical"}]," or ",["$","code",null,{"className":"inline","children":"ordinal"}]," field spreads its categories evenly from ",["$","code",null,{"className":"inline","children":"lo"}]," to ",["$","code",null,{"className":"inline","children":"hi"}],", the first category at ",["$","code",null,{"className":"inline","children":"lo"}],". An edit on the channel snaps to the nearest category."]
+15:[["$","code",null,{"className":"inline","children":"fn(d)"}]," returns box units, the units of ",["$","code",null,{"className":"inline","children":["{"," frame: -0.4 ","}"]}],". Use a function to place a part at the point that another part’s value sets, such as a forearm at the end of an upper arm. A function channel writes no field, so the channel takes no ",["$","code",null,{"className":"inline","children":"edit"}],"."]
+16:["Keeps the channel’s own units: degrees for ",["$","code",null,{"className":"inline","children":"angle"}],", half-chords for ",["$","code",null,{"className":"inline","children":"curvature"}],". Elicit.js still builds a separate scale for each part, so two mirrored parts can take opposite ranges for one field."]
+17:["An ",["$","b",null,{"children":"array of marks"}],": the parts, each with an id and with the composite’s channels merged in. In box mode, the ",["$","b",null,{"children":"box"}]," comes first. The box carries the composite’s ",["$","code",null,{"className":"inline","children":"x"}],", ",["$","code",null,{"className":"inline","children":"y"}]," and ",["$","code",null,{"className":"inline","children":"size"}]," and draws an invisible circle that covers the glyph, so a ",["$","code",null,{"className":"inline","children":"move()"}]," or ",["$","code",null,{"className":"inline","children":"resize()"}]," on those channels picks the glyph up from anywhere on the glyph. Each part draws as an ordinary mark over the one dataset."]
+18:["$","section",null,{"id":"lollipop","children":[["$","h2",null,{"className":"section","children":"Lollipop"}],[["$","p",".0",{"children":["A lollipop composite has two parts: a ",["$","code",null,{"className":"inline","children":"ruleX"}]," stem and a ",["$","code",null,{"className":"inline","children":"point"}]," tip. The stem spans from the baseline to ",["$","code",null,{"className":"inline","children":"value"}]," and carries no edit, so the pointer passes through the stem. The tip carries ",["$","code",null,{"className":"inline","children":"move()"}]," on ",["$","code",null,{"className":"inline","children":"y"}],", which writes ",["$","code",null,{"className":"inline","children":"value"}],". When you drag a tip, the stem re-derives from the same row."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L24",".1",{"code":"const chart = Elicit({\n  width: 380,\n  height: 260,\n  margins: {\n    top: 14,\n    right: 14,\n    bottom: 26,\n    left: 30,\n  },\n  data: [\n    { g: \"A\", value: 40 },\n    { g: \"B\", value: 62 },\n    { g: \"C\", value: 48 },\n    { g: \"D\", value: 75 },\n  ],\n  schema: {\n    g: { type: \"categorical\" },\n    value: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n  },\n  marks: [\n    composite({\n      id: \"lollipop\",\n      parts: [\n        ruleX({\n          stroke: \"#94A5B3\",\n          strokeWidth: 2,\n          channels: {\n            x: { field: \"g\" },\n            y2: { field: \"value\" },\n          },\n        }),\n        point({\n          fill: \"#50AEB7\",\n          size: 7,\n          channels: {\n            x: { field: \"g\" },\n            y: {\n              field: \"value\",\n              edit: move(),\n            },\n          },\n        }),\n      ],\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A lollipop with a draggable tip","blurb":"The ruleX stem spans from the baseline to value. The point tip carries move() on y and writes value.","try":[["$","b",null,{"children":"Drag"}]," a lollipop tip up or down. The stem follows the tip."]}]]}]]}]
+25:T70a,const chart = Elicit({
+  width: 380,
+  height: 280,
+  margins: {
+    top: 14,
+    right: 14,
+    bottom: 26,
+    left: 30,
+  },
+  data: [
+    { g: "A", mean: 50, lo: 35, hi: 65 },
+    { g: "B", mean: 62, lo: 55, hi: 72 },
+    { g: "C", mean: 44, lo: 28, hi: 58 },
+  ],
+  // `lo`, `mean` and `hi` all draw on y, so the y
+  // domain spans the schema domains of all three
+  // fields.
+  schema: {
+    g: {
+      type: "categorical",
+      domain: ["A", "B", "C"],
+    },
+    lo: {
+      type: "quantitative",
+      domain: [0, 60],
+    },
+    mean: {
+      type: "quantitative",
+      domain: [0, 80],
+    },
+    hi: {
+      type: "quantitative",
+      domain: [20, 100],
+    },
+  },
+  marks: [
+    composite({
+      id: "errorbar",
+      parts: [
+        // The whisker carries no edit, so the pointer
+        // passes through the whisker.
+        ruleX({
+          stroke: "#6F8294",
+          strokeWidth: 1.5,
+          channels: {
+            x: { field: "g" },
+            y1: { field: "lo" },
+            y2: { field: "hi" },
+          },
+        }),
+        point({
+          fill: "#50AEB7",
+          size: 6,
+          channels: {
+            x: { field: "g" },
+            y: {
+              field: "mean",
+              edit: move(),
+            },
+          },
+        }),
+        tick({
+          stroke: "#20555A",
+          strokeWidth: 2,
+          channels: {
+            x: { field: "g" },
+            y: {
+              field: "lo",
+              edit: move(),
+            },
+          },
+        }),
+        tick({
+          stroke: "#20555A",
+          strokeWidth: 2,
+          channels: {
+            x: { field: "g" },
+            y: {
+              field: "hi",
+              edit: move(),
+            },
+          },
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+26:T99c,const chart = Elicit({
+  width: 380,
+  height: 280,
+  margins: {
+    top: 14,
+    right: 14,
+    bottom: 26,
+    left: 30,
+  },
+  data: [
+    { g: "A", mean: 50, lo: 35, hi: 65 },
+    { g: "B", mean: 62, lo: 55, hi: 72 },
+  ],
+  schema: {
+    g: {
+      type: "categorical",
+      domain: ["A", "B"],
+    },
+    lo: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    mean: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    hi: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  // The constraint keeps `mean` between `lo` and `hi`.
+  // The constraint sits on the spec, so the constraint
+  // checks the dot's drags and the caps' drags alike.
+  constraints: [
+    constraints.custom(({ active }) =>
+      active
+        ? {
+            hi: Math.max(active.hi, active.mean),
+            lo: Math.min(active.lo, active.mean),
+          }
+        : undefined,
+    ),
+  ],
+  marks: [
+    composite({
+      id: "errorbar",
+      parts: [
+        ruleX({
+          stroke: "#6F8294",
+          strokeWidth: 1.5,
+          channels: {
+            x: { field: "g" },
+            y1: { field: "lo" },
+            y2: { field: "hi" },
+          },
+        }),
+        point({
+          fill: "#50AEB7",
+          size: 6,
+          channels: {
+            x: { field: "g" },
+            // The dot's edit moves `lo` and `hi` by the
+            // same amount as `mean`.
+            y: {
+              field: "mean",
+              edit: edit.custom((ctx) => {
+                const d = ctx.datum;
+                const s = ctx.channels[0].scale;
+                const mean = s.invertValue(
+                  ctx.pointer.y,
+                );
+                const delta = mean - d.mean;
+                return {
+                  ...d,
+                  mean,
+                  lo: d.lo + delta,
+                  hi: d.hi + delta,
+                };
+              }),
+            },
+          },
+        }),
+        tick({
+          stroke: "#20555A",
+          strokeWidth: 2,
+          channels: {
+            x: { field: "g" },
+            y: {
+              field: "lo",
+              edit: move(),
+            },
+          },
+        }),
+        tick({
+          stroke: "#20555A",
+          strokeWidth: 2,
+          channels: {
+            x: { field: "g" },
+            y: {
+              field: "hi",
+              edit: move(),
+            },
+          },
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+19:["$","section",null,{"id":"error-bar","children":[["$","h2",null,{"className":"section","children":"Error bar"}],[["$","p",".0",{"children":["In an error bar, each row holds three editable fields: the dot draws ",["$","code",null,{"className":"inline","children":"mean"}],", and the two caps draw ",["$","code",null,{"className":"inline","children":"lo"}]," and ",["$","code",null,{"className":"inline","children":"hi"}],". Each of the three parts carries ",["$","code",null,{"className":"inline","children":"move()"}]," on its own ",["$","code",null,{"className":"inline","children":"y"}]," channel, so dragging a cap moves only that end. The whisker is a ",["$","code",null,{"className":"inline","children":"ruleX"}]," that spans from ",["$","code",null,{"className":"inline","children":"lo"}]," to ",["$","code",null,{"className":"inline","children":"hi"}],". The whisker reads the same row as the caps, so the whisker follows the caps."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L24",".1",{"code":"$25","title":"An error bar with a handle for each field","blurb":"The dot, the low cap and the high cap each carry move() on y. The ruleX whisker spans from lo to hi and follows the caps.","try":[["$","b",null,{"children":"Drag"}]," the centre dot to move the mean, or a cap to move an end."]}],["$","$L24",".2",{"code":"$26","title":"An error bar that moves as a whole from its dot","blurb":"The dot's edit.custom sets mean from the pointer and shifts lo and hi by the same amount, so the whole bar moves. A constraint on the spec keeps mean between lo and hi. The constraint checks the edits of every part, so a cap stops at the dot whichever handle you drag.","try":"$L27"}]]}]]}]
+28:T5db,const chart = Elicit({
+  width: 380,
+  height: 280,
+  margins: {
+    top: 14,
+    right: 14,
+    bottom: 26,
+    left: 30,
+  },
+  data: [
+    { x: 25, y: 35, theta: -15 },
+    { x: 55, y: 60, theta: 40 },
+    { x: 78, y: 28, theta: 75 },
+    { x: 40, y: 78, theta: -50 },
+  ],
+  schema: {
+    x: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    y: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    theta: {
+      type: "quantitative",
+      domain: [-180, 180],
+    },
+  },
+  marks: [
+    composite({
+      id: "plus",
+      discreteScale: "point",
+      // Every part takes these channels unless the part
+      // sets its own.
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        angle: {
+          field: "theta",
+          scale: { range: [-180, 180] },
+          edit: rotate({
+            pivot: "mark",
+            fold: false,
+            pick: "direct",
+          }),
+        },
+      },
+      parts: [
+        // The horizontal arm sets its own stroke and
+        // length. The arm takes x, y and angle from the
+        // composite, without the edit.
+        tickY({
+          length: 28,
+          stroke: "#B7DEE1",
+          strokeWidth: 5,
+        }),
+        // The vertical arm is the last part, so the
+        // vertical arm keeps the composite's
+        // `rotate()`.
+        tickX({
+          length: 28,
+          stroke: "#50AEB7",
+          strokeWidth: 5,
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+29:T57d,const chart = Elicit({
+  width: 380,
+  height: 280,
+  margins: {
+    top: 14,
+    right: 14,
+    bottom: 26,
+    left: 30,
+  },
+  data: [
+    { x: 30, y: 40, theta: 20 },
+    { x: 60, y: 65, theta: -35 },
+    { x: 75, y: 25, theta: 55 },
+  ],
+  schema: {
+    x: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    y: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    theta: {
+      type: "quantitative",
+      domain: [-180, 180],
+    },
+  },
+  marks: [
+    composite({
+      id: "crosshair",
+      discreteScale: "point",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        angle: {
+          field: "theta",
+          scale: { range: [-180, 180] },
+          edit: rotate({
+            pivot: "mark",
+            fold: false,
+            pick: "direct",
+          }),
+        },
+      },
+      parts: [
+        tickY({
+          length: 32,
+          stroke: "#94A5B3",
+          strokeWidth: 3,
+        }),
+        tickX({
+          length: 32,
+          stroke: "#94A5B3",
+          strokeWidth: 3,
+        }),
+        // The hub sets its own shape, fill and size,
+        // and takes x, y and angle from the composite.
+        // The hub is the last part, so the hub keeps
+        // `rotate()`.
+        point({
+          shape: "square",
+          size: 6,
+          fill: "#F2B94B",
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+1a:["$","section",null,{"id":"plus","children":[["$","h2",null,{"className":"section","children":"Sharing channels between parts"}],[["$","p",".0",{"children":["A composite's ",["$","code",null,{"className":"inline","children":"channels"}]," pass down to every part. In these examples, the composite sets ",["$","code",null,{"className":"inline","children":"x"}],", ",["$","code",null,{"className":"inline","children":"y"}]," and ",["$","code",null,{"className":"inline","children":"angle"}],", so every part of the glyph takes one position and one orientation. Each part also declares its own channels and shorthands, such as an arm's ",["$","code",null,{"className":"inline","children":"length"}]," and ",["$","code",null,{"className":"inline","children":"stroke"}],", or a hub's ",["$","code",null,{"className":"inline","children":"fill"}]," and ",["$","code",null,{"className":"inline","children":"size"}],". When a part and the composite both set a channel, the part's channel replaces the composite's. An ",["$","code",null,{"className":"inline","children":"edit"}]," on a composite channel goes to the last part only, so one ",["$","code",null,{"className":"inline","children":"rotate()"}]," spins the whole glyph once."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L24",".1",{"code":"$28","title":"A plus sign whose arms share a position and an angle","blurb":"A horizontal tickY and a vertical tickX draw each plus sign. The composite sets x, y and angle once, and each tick sets its own stroke and length. The tickX is the last part, so the tickX takes the rotate() edit from the composite's angle channel.","try":[["$","b",null,{"children":"Drag"}]," the darker, vertical arm of a plus sign to spin the sign."]}],["$","$L24",".2",{"code":"$29","title":"A crosshair with a square hub","blurb":"A square point hub is the third part. The hub takes x, y and angle from the composite and sets its own shape, fill and size. The hub is the last part, so the hub carries the rotate() edit.","try":"$L2a"}]]}]]}]
+2c:T5c6,const chart = Elicit({
+  width: 380,
+  height: 260,
+  margins: {
+    top: 14,
+    right: 14,
+    bottom: 26,
+    left: 30,
+  },
+  data: [
+    { x: 20, value: 45 },
+    { x: 55, value: 70 },
+    { x: 80, value: 30 },
+  ],
+  schema: {
+    x: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    value: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  constraints: [count({ max: 8 })],
+  marks: [
+    composite({
+      id: "lollipop",
+      parts: [
+        // The stem carries no edit, so the pointer
+        // passes through the stem.
+        ruleX({
+          stroke: "#94A5B3",
+          strokeWidth: 2,
+          channels: {
+            x: { field: "x" },
+            y2: { field: "value" },
+          },
+        }),
+        // Only the tip carries `create`. A gesture on
+        // empty space reaches every part, so `create`
+        // on one part appends one row. Both parts draw
+        // that row, so a whole lollipop appears.
+        // `create` takes a double-click because the
+        // tip's `move()` takes the drag.
+        point({
+          fill: "#50AEB7",
+          size: 7,
+          channels: {
+            x: { field: "x" },
+            y: {
+              field: "value",
+              edit: move(),
+            },
+          },
+          edits: [
+            create({
+              gesture: "dblclick",
+              channels: ["x", "y"],
+            }),
+          ],
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+1b:["$","section",null,{"id":"creating","children":[["$","h2",null,{"className":"section","children":"Creating a whole glyph at once"}],[["$","p",".0",{"children":["A ",["$","code",null,{"className":"inline","children":"create"}]," edit mints one row, and every part of the glyph draws the new row, so one gesture adds a whole composite. Put ",["$","code",null,{"className":"inline","children":"create"}]," on one part only, such as the tip. Each gesture then appends one row, in place of one row per part. The stem re-derives from the new row, so the stem and the tip appear together. See ",["$","$L2b",null,{"href":"/editing/existence#what-can-create","children":"what can be created"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L24",".1",{"code":"$2c","title":"Adding a lollipop with a double-click","blurb":"The tip carries create() with gesture: \"dblclick\", and the stem re-derives from the new row. count({ max: 8 }) caps the dataset at eight rows.","try":[["$","b",null,{"children":"Double-click"}]," empty space to add a lollipop, then ",["$","b",null,{"children":"drag"}]," a tip to move the lollipop."]}]]}]]}]
+1c:["$","section",null,{"id":"box","children":[["$","h2",null,{"className":"section","children":"A glyph with its own units"}],[["$","p",".0",{"children":"The parts above draw through the chart's x and y scales. Some glyphs place parts in the glyph's own units instead. A face's eye, for example, sits above the face's centre by 16% of the face's half-size, wherever the face is drawn.","className":"intro"}],["$","p",".1",{"children":["When a part has a ",["$","code",null,{"className":"inline","children":"frame:"}]," channel, the composite switches to ",["$","strong",null,{"children":"box mode"}],". A ",["$","code",null,{"className":"inline","children":"frame:"}]," channel on the composite itself, on any channel other than ",["$","code",null,{"className":"inline","children":"x"}],", ",["$","code",null,{"className":"inline","children":"y"}]," and ",["$","code",null,{"className":"inline","children":"size"}],", also switches box mode on. The composite's ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," set the centre of each row's box, and ",["$","code",null,{"className":"inline","children":"size"}]," sets the box's half-size. A ",["$","code",null,{"className":"inline","children":"frame:"}]," channel places its part inside the box:"],"className":"intro"}],["$","ul",".2",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," run from ",["$","code",null,{"className":"inline","children":"-1"}]," to ",["$","code",null,{"className":"inline","children":"1"}]," across the box, with ",["$","code",null,{"className":"inline","children":"0"}]," at the centre and y increasing upward. ",["$","code",null,{"className":"inline","children":"{ frame: -0.4 }"}]," on ",["$","code",null,{"className":"inline","children":"x"}]," places the part 40% of the way from the centre to the left edge."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"size"}],", ",["$","code",null,{"className":"inline","children":"rx"}],", ",["$","code",null,{"className":"inline","children":"ry"}]," and ",["$","code",null,{"className":"inline","children":"strokeWidth"}]," run from ",["$","code",null,{"className":"inline","children":"0"}]," to ",["$","code",null,{"className":"inline","children":"1"}],", as a fraction of the half-size."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"angle"}]," and ",["$","code",null,{"className":"inline","children":"curvature"}]," keep the channel's own units: degrees for ",["$","code",null,{"className":"inline","children":"angle"}],", and half-chords for ",["$","code",null,{"className":"inline","children":"curvature"}],". Elicit.js builds a separate scale for each part, so two parts can map one field onto opposite ranges."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"{ field: \"f\", frame: [lo, hi] }"}]," converts the field's schema domain into the slice of the box from ",["$","code",null,{"className":"inline","children":"lo"}]," to ",["$","code",null,{"className":"inline","children":"hi"}],". The schema declares the domain, and the channel sets the range."]}],"\n",["$","li",null,{"children":["A categorical or ordinal field spreads its categories evenly from ",["$","code",null,{"className":"inline","children":"lo"}]," to ",["$","code",null,{"className":"inline","children":"hi"}],", and an edit on the channel snaps to the nearest category."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"{ fn: (d) => …, frame: true }"}]," returns a value in the box's units. Use ",["$","code",null,{"className":"inline","children":"{ fn, frame: true }"}]," to place a part at the point that another part's value sets, such as a forearm at the end of an upper arm."]}],"\n"]}],["$","p",".3",{"children":["In box mode, the composite keeps ",["$","code",null,{"className":"inline","children":"x"}],", ",["$","code",null,{"className":"inline","children":"y"}]," and ",["$","code",null,{"className":"inline","children":"size"}]," for the box and passes its other channels down to the parts. A part that sets no ",["$","code",null,{"className":"inline","children":"x"}]," or ",["$","code",null,{"className":"inline","children":"y"}]," sits at the box's centre. ","$L2d"," encodes a constant in pixels, so use ","$L2e"," for any size or position that should scale with the glyph."],"className":"intro"}],"$L2f"],"$L30"]}]
+1d:["$","section",null,{"id":"why-scales","children":[["$","h2",null,{"className":"section","children":"Edits inside a box"}],[["$","p",".0",{"children":["Elicit.js builds a scale for each ",["$","code",null,{"className":"inline","children":"frame:"}]," channel, once per row, so the ordinary edits run inside a box. ",["$","code",null,{"className":"inline","children":"move"}],", ",["$","code",null,{"className":"inline","children":"slide"}],", ",["$","code",null,{"className":"inline","children":"rotate"}]," and ",["$","code",null,{"className":"inline","children":"resize"}]," convert a gesture back into a data value through the same scale that placed the part. The ",["$","code",null,{"className":"inline","children":".accepts()"}]," method of an ",["$","$L2b",null,{"href":"/editing/external-controls","children":"external control"}]," reads the frame scale of the control's row, row 0 by default, so ",["$","code",null,{"className":"inline","children":".accepts()"}]," reports the field's domain."],"className":"intro"}],["$","p",".1",{"children":["Elicit.js leaves ",["$","code",null,{"className":"inline","children":"frame:"}]," channels out of the chart's x and y scales. An eye at ",["$","code",null,{"className":"inline","children":"{ frame: -0.4 }"}]," changes neither the x domain nor the axes."],"className":"intro"}]],null]}]
+31:T77b,const chart = Elicit({
+  width: 480,
+  height: 300,
+  margins: {
+    top: 20,
+    right: 24,
+    bottom: 40,
+    left: 44,
+  },
+  axes: {
+    x: {},
+    y: false,
+  },
+  data: [
+    { town: "Ayr", weight: 26, share: 0.7 },
+    { town: "Bede", weight: 58, share: 0.3 },
+    { town: "Cara", weight: 40, share: 0.5 },
+  ],
+  schema: {
+    town: {
+      type: "categorical",
+      domain: ["Ayr", "Bede", "Cara"],
+    },
+    weight: {
+      type: "quantitative",
+      domain: [10, 70],
+    },
+    share: {
+      type: "quantitative",
+      domain: [0, 1],
+    },
+  },
+  marks: [
+    composite({
+      id: "pip",
+      channels: {
+        x: { field: "town" },
+        // `size` sets the box's half-size, so resizing
+        // the box resizes every part inside the box.
+        // `resize()` sits on the composite's channel,
+        // so the box takes a drag anywhere on the
+        // glyph.
+        size: {
+          field: "weight",
+          scale: { range: [18, 54] },
+          edit: resize(),
+        },
+      },
+      parts: [
+        // The outer disc fills the box. The outer disc
+        // carries no edit, so a drag on the disc
+        // reaches the box beneath.
+        point({
+          channels: {
+            size: { frame: 1 },
+            fill: { value: "#EDF7F8" },
+            stroke: { value: "#6F8294" },
+          },
+        }),
+        // The inner disc's radius runs from 0 to 0.8 of
+        // the half-size, so the inner disc grows with
+        // the glyph. The disc's `slide()` still writes
+        // `share` within the domain [0, 1].
+        point({
+          channels: {
+            size: {
+              field: "share",
+              frame: [0, 0.8],
+              edit: slide({
+                axis: "y",
+                increase: "up",
+              }),
+            },
+            fill: { value: "#50AEB7" },
+          },
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+1e:["$","section",null,{"id":"scaling","children":[["$","h2",null,{"className":"section","children":"Resizing a glyph and its parts"}],[["$","p",".0",{"children":["A ",["$","code",null,{"className":"inline","children":"frame:"}]," channel measures a part as a fraction of the box, so resizing the box resizes every part inside the box. An edit on an inner part still writes the part's own field within that field's domain."],"className":"intro"}],["$","p",".1",{"children":["An edit on the composite's ",["$","code",null,{"className":"inline","children":"x"}],", ",["$","code",null,{"className":"inline","children":"y"}]," or ",["$","code",null,{"className":"inline","children":"size"}]," moves or resizes the whole glyph. The box draws an invisible circle under the glyph, so you can grab the glyph anywhere, including between the parts. A part with its own edit sits above the box and takes the drags that start on the part."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L24",".2",{"code":"$31","title":"A glyph whose parts grow with its box","blurb":"The outer disc's radius equals the box's half-size, and the inner disc's radius runs from 0 to 0.8 of the half-size. The composite's size channel carries resize(), so dragging the outer ring grows the whole glyph and leaves share unchanged.","try":[["$","b",null,{"children":"Drag"}]," the inner disc up to raise share, or ",["$","b",null,{"children":"drag"}]," the outer ring outward to grow the glyph."]}]]}]]}]
+1f:["$","section",null,{"id":"parts","children":[["$","h2",null,{"className":"section","children":"What box mode returns"}],[["$","p",".0",{"children":["In box mode, ",["$","code",null,{"className":"inline","children":"composite()"}]," returns the box first, then the parts, all as plain marks. The box carries the composite's ",["$","code",null,{"className":"inline","children":"x"}],", ",["$","code",null,{"className":"inline","children":"y"}]," and ",["$","code",null,{"className":"inline","children":"size"}],", so the fields on those channels still set the chart's scales and axes. When those channels carry no edit and the composite has no ",["$","code",null,{"className":"inline","children":"edits"}],", the pointer passes through the box."],"className":"intro"}],["$","p",".1",{"children":["Two limits apply to a part with a ",["$","code",null,{"className":"inline","children":"frame:"}]," channel:"],"className":"intro"}],["$","ul",".2",{"children":["\n",["$","li",null,{"children":["Elicit.js calls a ",["$","code",null,{"className":"inline","children":"{ fn }"}]," channel as ",["$","code",null,{"className":"inline","children":"(d, i, data)"}],", with the row's index and the whole table, as on any mark. The function returns pixels. Add ",["$","code",null,{"className":"inline","children":"frame: true"}]," to return box units instead."]}],"\n",["$","li",null,{"children":"Elicit.js builds a line-family part one row at a time, so the part draws no series across rows, and Elicit.js logs a warning. To connect rows, place the line on the chart's scales, or move the line out of the composite."}],"\n"]}],["$","p",".3",{"children":["A part with no ",["$","code",null,{"className":"inline","children":"frame:"}]," channel draws through the chart's scales, so one part of a glyph can still reach a data value on an axis."],"className":"intro"}]],null]}]
+32:Tce7,const chart = Elicit({
+  width: 520,
+  height: 300,
+  margins: {
+    top: 20,
+    right: 24,
+    bottom: 40,
+    left: 24,
+  },
+  axes: {
+    x: {},
+    y: false,
+  },
+  data: [
+    { who: "Ada", grump: 0.15, mood: 0.85 },
+    { who: "Brun", grump: 0.55, mood: 0.5 },
+    { who: "Cyd", grump: 0.95, mood: 0.1 },
+  ],
+  schema: {
+    who: {
+      type: "categorical",
+      domain: ["Ada", "Brun", "Cyd"],
+    },
+    grump: {
+      type: "quantitative",
+      domain: [0, 1],
+    },
+    mood: {
+      type: "quantitative",
+      domain: [0, 1],
+    },
+  },
+  marks: [
+    // `face()` returns a composite in box mode, so a
+    // face with one brow takes one brow part. Two
+    // `curveY` parts set the expression: a brow across
+    // both eyes and a mouth below the eyes.
+    composite({
+      id: "unibrow",
+      // `x` places each face, and `size` sets the
+      // face's half-size in px. The parts take neither
+      // channel.
+      channels: {
+        x: { field: "who" },
+        size: { value: 56 },
+      },
+      parts: [
+        // The head fills the box: radius 1 in box
+        // units, at the centre.
+        point({
+          channels: {
+            size: { frame: 1 },
+            fill: { value: "#F2B94B" },
+            stroke: { value: "#C99128" },
+          },
+        }),
+        // Each eye sits at a fixed point in the box.
+        // The eye's radius is a fraction of the
+        // half-size.
+        point({
+          channels: {
+            x: { frame: -0.34 },
+            y: { frame: 0.12 },
+            size: { frame: 0.11 },
+            fill: { value: "#20555A" },
+          },
+        }),
+        point({
+          channels: {
+            x: { frame: 0.34 },
+            y: { frame: 0.12 },
+            size: { frame: 0.11 },
+            fill: { value: "#20555A" },
+          },
+        }),
+        // The brow spans both eyes. `curvature` sets
+        // the apex's offset from the chord as a
+        // fraction of the half-chord. Positive
+        // curvature bows to the left of the direction
+        // from `x1` to `x2`, so this left-to-right
+        // chord arches up. The descending range turns a
+        // rising `grump` into a brow that dips toward
+        // the nose.
+        curveY({
+          channels: {
+            x1: { frame: -0.6 },
+            x2: { frame: 0.6 },
+            y: { frame: 0.46 },
+            curvature: {
+              field: "grump",
+              frame: [0.45, -0.35],
+              edit: slide({
+                axis: "y",
+                increase: "down",
+              }),
+            },
+            stroke: { value: "#20555A" },
+            strokeWidth: { frame: 0.1 },
+          },
+        }),
+        // The mouth also takes a descending range, so a
+        // rising `mood` bows the mouth down into a
+        // smile.
+        curveY({
+          channels: {
+            x1: { frame: -0.34 },
+            x2: { frame: 0.34 },
+            y: { frame: -0.36 },
+            curvature: {
+              field: "mood",
+              frame: [0.6, -0.6],
+              edit: slide({
+                axis: "y",
+                increase: "up",
+              }),
+            },
+            stroke: { value: "#20555A" },
+            strokeWidth: { frame: 0.06 },
+          },
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+20:["$","section",null,{"id":"face","children":[["$","h2",null,{"className":"section","children":"Building a face with one brow"}],[["$","p",".0",{"children":[["$","$L2b",null,{"href":"/marks/face","children":["$","code",null,{"className":"inline","children":"face()"}]}]," returns a composite in box mode with a ",["$","code",null,{"className":"inline","children":"point"}]," head, two ",["$","$L2b",null,{"href":"/marks/ellipse","children":["$","code",null,{"className":"inline","children":"ellipse"}]}]," eyes, two ",["$","code",null,{"className":"inline","children":"tickY"}]," brows and a ",["$","$L2b",null,{"href":"/marks/curve","children":["$","code",null,{"className":"inline","children":"curveY"}]}]," mouth. You can build a different face from the same parts. The face in this example has one brow across both eyes."],"className":"intro"}],["$","p",".1",{"children":["The brow and the mouth are both ",["$","$L2b",null,{"href":"/marks/curve","children":["$","code",null,{"className":"inline","children":"curveY"}]}]," marks. ",["$","code",null,{"className":"inline","children":"curvature"}]," sets the apex's offset from the chord as a fraction of the half-chord, so the bend scales with the glyph. Positive curvature bows to the left of the direction from ",["$","code",null,{"className":"inline","children":"x1"}]," to ",["$","code",null,{"className":"inline","children":"x2"}],", so a chord drawn left to right arches upward. A descending ",["$","code",null,{"className":"inline","children":"frame:"}]," range lowers the curvature as the field rises: a rising ",["$","code",null,{"className":"inline","children":"grump"}]," dips the brow, and a rising ",["$","code",null,{"className":"inline","children":"mood"}]," deepens the smile."],"className":"intro"}],["$","p",".3",{"children":["The ",["$","$L2b",null,{"href":"/marks/face#build","children":"face page"}]," writes out the parts of ",["$","code",null,{"className":"inline","children":"face()"}]," in the same way."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L24",".2",{"code":"$32","title":"A face with one brow drawn as a curve","blurb":"Every part sits in the box's units. The brow and the mouth are both curveY marks with descending frame ranges: grump bends the brow and mood bends the mouth.","try":"$L33"}]]}]]}]
+21:["$","$L34",null,{"children":["$L35",["$","$L36",null,{"promise":"$@37"}]]}]
+22:["$","$1","h",{"children":[null,[["$","$L38",null,{"children":"$L39"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L3a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$3b",null,{"fallback":null,"children":"$L3c"}]}]}]]}]
+27:[["$","b",null,{"children":"Drag"}]," the dot, and the whole bar moves. ",["$","b",null,{"children":"Drag"}]," a cap past the dot, and the cap stops at the dot."]
+2a:[["$","b",null,{"children":"Drag"}]," the hub to spin the whole glyph."]
+2d:["$","code",null,{"className":"inline","children":"{ value }"}]
+2e:["$","code",null,{"className":"inline","children":"frame:"}]
+2f:["$","p",".5",{"children":["For a gauge with a fill and a needle, see ",["$","$L2b",null,{"href":"/marks/needle#track","children":"a gauge with a track"}]," on the needle page."],"className":"intro"}]
+3d:T855,const chart = Elicit({
+  width: 480,
+  height: 300,
+  margins: {
+    top: 20,
+    right: 24,
+    bottom: 40,
+    left: 44,
+  },
+  axes: {
+    x: {},
+    y: {},
+  },
+  data: [
+    { site: "North", capacity: 30, load: 0.7 },
+    { site: "South", capacity: 72, load: 0.3 },
+  ],
+  schema: {
+    site: {
+      type: "categorical",
+      domain: ["North", "South"],
+    },
+    capacity: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    load: {
+      type: "quantitative",
+      domain: [0, 1],
+    },
+  },
+  marks: [
+    // A part has a `frame:` channel, so the composite
+    // switches to box mode. The composite's `x` and `y`
+    // place a box for each row, and `size` sets the
+    // box's half-size. Inside the box, x and y run from
+    // -1 to 1 with y up, and magnitudes are fractions
+    // of the half-size.
+    composite({
+      id: "gauge",
+      channels: {
+        x: { field: "capacity" },
+        y: { value: 150 },
+        size: { value: 46 },
+      },
+      parts: [
+        // The dial's radius equals the box's half-size.
+        // The dial sets no position, so the dial sits
+        // at the box's centre.
+        point({
+          channels: {
+            size: { frame: 1 },
+            fill: { value: "#EDF7F8" },
+            stroke: { value: "#6F8294" },
+          },
+        }),
+        // The needle is a tick that spans most of the
+        // box's width, and `load` sets the needle's
+        // angle. The angle takes a frame scale of the
+        // needle's own, so the needle's degrees stay
+        // apart from other marks' angles. `rotate`
+        // converts a drag back into `load` through the
+        // same scale.
+        tickY({
+          channels: {
+            x1: { frame: -0.85 },
+            x2: { frame: 0.85 },
+            angle: {
+              field: "load",
+              frame: [-80, 80],
+              edit: rotate({
+                pivot: "mark",
+                pick: "direct",
+              }),
+            },
+            stroke: { value: "#EE7B5E" },
+            strokeWidth: { frame: 0.09 },
+          },
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+30:["$","div",null,{"className":"grid","children":[["$","$L24",".4",{"code":"$3d","title":"A dial drawn for each row","blurb":"The composite's x, y and size place a box for each row. The dial sets no position, so the dial sits at the box's centre with a radius of the full half-size. The needle spans the dial in box units and rotates through the needle's own angle scale.","try":[["$","b",null,{"children":"Drag"}]," a needle around its centre. The rotation writes a new load."]}]]}]
+33:[["$","b",null,{"children":"Drag"}]," a brow down to make the face grumpier, or ",["$","b",null,{"children":"drag"}]," a mouth up to make the face happier."]
+39:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+35:null
+3e:I[60214,[],"IconMark"]
+37:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L3e","3",{}]],"error":null,"digest":"$undefined"}
+3c:"$37:metadata"

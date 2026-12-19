@@ -1,0 +1,542 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","3795","static/chunks/app/marks/needle/page-310009a3ef4a8964.js"],"DocShell"]
+8:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","3795","static/chunks/app/marks/needle/page-310009a3ef4a8964.js"],"ApiReference"]
+1b:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","marks","needle",""],"i":false,"f":[[["",{"children":["marks",{"children":["needle",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["needle",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Needle"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"needle"}]," draws a pointer for a gauge or dial: one shape with a round hub at the pivot that tapers to the tip. The ",["$","code",null,{"className":"inline","children":"theta"}]," channel encodes the needle's value, and the ",["$","code",null,{"className":"inline","children":"theta"}]," scale's ",["$","code",null,{"className":"inline","children":"range"}]," sets the sweep in degrees. The default range ",["$","code",null,{"className":"inline","children":"[180, 0]"}]," runs from left to right over the top. An ",["$","code",null,{"className":"inline","children":"axisRadial"}]," beside the needle draws the chart's one ",["$","code",null,{"className":"inline","children":"theta"}]," scale, which the needle shares. State the range on one of the two marks, or the same range on both. When the two ranges differ, Elicit.js uses the first mark's range and warns. ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," place the pivot, so one chart can hold many small needles."]}],"\n",["$","$L8",null,{"entries":[{"name":"needle(options)","json":["plot.needle"],"summary":["Import ",["$","code",null,{"className":"inline","children":"plot"}]," from ",["$","code",null,{"className":"inline","children":"elicitjs"}],". ",["$","code",null,{"className":"inline","children":"needle"}]," draws one needle per row: a round hub at the pivot that tapers to the tip."],"signatures":["needle({ channels, length, handleSize, baseWidth, tipWidth, id }) → Mark"],"options":[{"name":"channels","type":"object","default":"{}","desc":["Requires ",["$","code",null,{"className":"inline","children":"theta"}],", the polar angular position. ",["$","code",null,{"className":"inline","children":"needle"}]," ignores ","$L9",", which rotates other marks in place, and warns when ","$La"," is set without ","$Lb",". Optional ","$Lc"," and ","$Ld"," place the pivot, which defaults to the plot’s centre."]},{"name":"length","type":"number","default":"40% of min(w,h)","desc":"$Le"},{"name":"handleSize","type":"number","default":"5","desc":"$Lf"},{"name":"baseWidth","type":"number","default":"10","desc":"Sets the width of the needle's base in px."},{"name":"tipWidth","type":"number","default":"0","desc":"$L10"}],"channels":[{"name":"theta","type":"linear | point (deg)","desc":"$L11"},{"name":"x / y","type":"linear | point","desc":"Optional. Place the pivot, from a categorical or a quantitative field."},{"name":"fill / stroke","type":"style","desc":"Set the needle's colour."}],"returns":"$L12"}]}],"\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18"]}],null,"$L19"]}],{},null,false]},null,false]},null,false]},null,false],"$L1a",false]],"m":"$undefined","G":["$1b",[]],"s":false,"S":true}
+1c:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","3795","static/chunks/app/marks/needle/page-310009a3ef4a8964.js"],"Example"]
+20:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","3795","static/chunks/app/marks/needle/page-310009a3ef4a8964.js"],""]
+26:I[30887,[],"OutletBoundary"]
+28:I[13766,[],"AsyncMetadataOutlet"]
+2a:I[30887,[],"ViewportBoundary"]
+2c:I[30887,[],"MetadataBoundary"]
+2d:"$Sreact.suspense"
+9:["$","code",null,{"className":"inline","children":"angle"}]
+a:["$","code",null,{"className":"inline","children":"angle"}]
+b:["$","code",null,{"className":"inline","children":"theta"}]
+c:["$","code",null,{"className":"inline","children":"x"}]
+d:["$","code",null,{"className":"inline","children":"y"}]
+e:["Sets the needle’s length in px. Without ",["$","code",null,{"className":"inline","children":"length"}],", the ",["$","code",null,{"className":"inline","children":"size"}]," channel sets the length."]
+f:["Sets the radius of the hub in px. The hub belongs to the needle’s single shape and takes the needle’s ",["$","code",null,{"className":"inline","children":"fill"}]," and ",["$","code",null,{"className":"inline","children":"stroke"}],". ",["$","code",null,{"className":"inline","children":"0"}]," draws the taper without a hub."]
+10:["Sets the width of the needle’s tip in px. ",["$","code",null,{"className":"inline","children":"0"}]," tapers the needle to a point. Set ",["$","code",null,{"className":"inline","children":"tipWidth"}]," equal to ",["$","code",null,{"className":"inline","children":"baseWidth"}]," for a bar of even width, such as a limb that the reader grabs far from its pivot."]
+11:["Encodes the elicited value. The ",["$","code",null,{"className":"inline","children":"theta"}]," scale converts the value to degrees, and the range defaults to ",["$","code",null,{"className":"inline","children":"[180, 0]"}],"."]
+12:["A ",["$","b",null,{"children":"mark"}]," that draws one filled ",["$","code",null,{"className":"inline","children":"path"}]," per row, with the hub and the body in one shape."]
+1d:T4a1,const chart = Elicit({
+  width: 320,
+  height: 200,
+  margins: {
+    top: 24,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  data: [{ n: 62 }],
+  schema: {
+    n: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  marks: [
+    composite({
+      id: "gauge",
+      parts: [
+        axisRadial({
+          outerRadius: 100,
+          ticks: 5,
+          channels: {
+            theta: {
+              field: "n",
+              scale: { range: [180, 0] },
+            },
+          },
+        }),
+        needle({
+          length: 90,
+          fill: "#50AEB7",
+          channels: {
+            theta: {
+              field: "n",
+              scale: { range: [180, 0] },
+              edit: rotate({
+                pivot: "mark",
+                fold: false,
+                pick: "direct",
+              }),
+            },
+          },
+        }),
+        text({
+          fontSize: 22,
+          dy: 28,
+          format: ".0f",
+          channels: {
+            text: { field: "n" },
+            textAnchor: { value: "middle" },
+            lineAnchor: { value: "middle" },
+          },
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+13:["$","section",null,{"id":"gauge","children":[["$","h2",null,{"className":"section","children":"A semicircle gauge with a value in its centre"}],[["$","p",".0",{"children":["A gauge layers three marks: ",["$","code",null,{"className":"inline","children":"axisRadial"}]," draws the ticks, ",["$","code",null,{"className":"inline","children":"needle"}]," draws the pointer, and ",["$","code",null,{"className":"inline","children":"text"}]," draws the value. The default range ",["$","code",null,{"className":"inline","children":"[180, 0]"}]," puts the start of the domain on the left and the end on the right."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1c",".1",{"code":"$1d","title":"A gauge over a quantitative field","blurb":"The theta scale converts the domain [0, 100] to the range [180°, 0°], from left to right.","try":[["$","b",null,{"children":"Drag"}]," the needle left or right."]}],["$","$L1c",".2",{"code":"const chart = Elicit({\n  width: 240,\n  height: 280,\n  margins: {\n    top: 16,\n    right: 28,\n    bottom: 16,\n    left: 16,\n  },\n  axes: false,\n  data: [{ n: 62 }],\n  schema: {\n    n: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n  },\n  marks: [\n    axisRadial({\n      outerRadius: 100,\n      ticks: 5,\n      channels: {\n        theta: {\n          field: \"n\",\n          scale: { range: [-90, 90] },\n        },\n      },\n    }),\n    needle({\n      length: 90,\n      fill: \"#50AEB7\",\n      channels: {\n        theta: {\n          field: \"n\",\n          scale: { range: [-90, 90] },\n          edit: rotate({\n            pivot: \"mark\",\n            fold: false,\n            pick: \"direct\",\n          }),\n        },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A gauge that faces right","blurb":"The needle and axisRadial both set the theta range [-90, 90], so the arc opens to the right."}]]}]]}]
+1e:T67d,const chart = Elicit({
+  width: 420,
+  height: 280,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 36,
+    left: 40,
+  },
+  data: [
+    { g: "A", layer: 1, belief: 35 },
+    { g: "B", layer: 1, belief: 62 },
+    { g: "C", layer: 1, belief: 48 },
+    { g: "A", layer: 2, belief: 70 },
+    { g: "B", layer: 2, belief: 44 },
+    { g: "C", layer: 2, belief: 81 },
+  ],
+  schema: {
+    g: {
+      type: "categorical",
+      domain: ["A", "B", "C"],
+    },
+    layer: {
+      type: "quantitative",
+      domain: [0.5, 2.5],
+    },
+    belief: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  axes: {
+    x: { title: "group" },
+    y: {
+      title: "layer",
+      ticks: 2,
+    },
+  },
+  marks: [
+    // The radial axis takes the needle's `x` and `y`
+    // channels, so the axis draws a small ring around
+    // each pivot. Each ring shows the 0 to 100 span of
+    // `belief`.
+    axisRadial({
+      outerRadius: 22,
+      ticks: 0,
+      tickSize: 0,
+      tickPadding: 6,
+      fontSize: 7,
+      stroke: "#BCC9D4",
+      channels: {
+        x: { field: "g" },
+        y: { field: "layer" },
+        theta: {
+          field: "belief",
+          scale: { range: [180, 0] },
+        },
+      },
+    }),
+    needle({
+      length: 24,
+      handleSize: 3,
+      baseWidth: 6,
+      channels: {
+        x: { field: "g" },
+        y: { field: "layer" },
+        theta: {
+          field: "belief",
+          scale: { range: [180, 0] },
+          edit: rotate({
+            pivot: "mark",
+            fold: false,
+            pick: "direct",
+          }),
+        },
+        fill: { field: "g" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+14:["$","section",null,{"id":"grid","children":[["$","h2",null,{"className":"section","children":"Placing many needles on x and y"}],[["$","p",".0",{"children":["Each row draws one needle at its own pivot. In this example, ",["$","code",null,{"className":"inline","children":"x"}]," encodes a category, ",["$","code",null,{"className":"inline","children":"y"}]," encodes a quantity, and ",["$","code",null,{"className":"inline","children":"theta"}]," encodes a third, numeric answer. A drag on a needle writes that needle's row only."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1c",".1",{"code":"$1e","title":"Small needles placed at pivots in a scatter","blurb":"x encodes the group, y encodes the layer, and theta encodes the answer. The x and y axes frame the pivots.","try":[["$","b",null,{"children":"Drag"}]," any small needle to change that needle’s answer."]}]]}]]}]
+1f:T40b,const chart = Elicit({
+  width: 280,
+  height: 280,
+  margins: {
+    top: 20,
+    right: 20,
+    bottom: 20,
+    left: 20,
+  },
+  axes: false,
+  data: [{ n: 0.35 }],
+  schema: {
+    n: {
+      type: "quantitative",
+      domain: [0, 1],
+    },
+  },
+  marks: [
+    axisRadial({
+      outerRadius: 95,
+      ticks: 8,
+      channels: {
+        theta: {
+          field: "n",
+          scale: { range: [-180, 180] },
+        },
+      },
+    }),
+    needle({
+      length: 80,
+      fill: "#20555A",
+      channels: {
+        theta: {
+          field: "n",
+          scale: { range: [-180, 180] },
+          edit: rotate({
+            pivot: "mark",
+            fold: false,
+            pick: "direct",
+          }),
+        },
+      },
+    }),
+    text({
+      fontSize: 18,
+      stroke: "light-dark(white, #132536)",
+      strokeWidth: 3,
+      format: ".0%",
+      channels: {
+        text: { field: "n" },
+        textAnchor: { value: "middle" },
+        lineAnchor: { value: "middle" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+15:["$","section",null,{"id":"dial","children":[["$","h2",null,{"className":"section","children":"Full-circle dial"}],[["$","p",".0",{"children":["For a full 360° dial, set the ",["$","code",null,{"className":"inline","children":"theta"}]," range to ",["$","code",null,{"className":"inline","children":"[-180, 180]"}]," on the needle and on ",["$","code",null,{"className":"inline","children":"axisRadial"}],". ",["$","code",null,{"className":"inline","children":"rotate({ fold: false })"}]," lets the needle turn through the whole circle."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1c",".1",{"code":"$1f","title":"A full-circle dial over a quantitative field","blurb":"The needle turns through the full circle, from 0 to 1.","try":[["$","b",null,{"children":"Drag"}]," around the dial."]}]]}]]}]
+21:T8d6,// The route runs a 270° arc about the plot's centre,
+// from 225° (about 7 o'clock) over the top to -45°
+// (about 5 o'clock). The needle's `theta` range spans
+// the same angles, so the fill ends where the needle
+// points.
+const START = 225;
+const END = -45;
+// The plot is 212 x 196 px inside the margins, so its
+// centre is (106, 98).
+const cx = 106,
+  cy = 98,
+  r = 82;
+const at = (deg) => {
+  const a = (deg * Math.PI) / 180;
+  return `${cx + r * Math.cos(a)} ${cy - r * Math.sin(a)}`;
+};
+const route = `M ${at(START)} A ${r} ${r} 0 1 1 ${at(END)}`;
+
+const chart = Elicit({
+  width: 260,
+  height: 280,
+  margins: {
+    top: 40,
+    right: 24,
+    bottom: 44,
+    left: 24,
+  },
+  axes: false,
+  theme: {
+    background: "#14283A",
+    ink: "#94A5B3",
+  },
+  data: [{ level: 25 }],
+  schema: {
+    level: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  marks: [
+    text({
+      fontSize: 13,
+      dy: -108,
+      channels: {
+        text: { value: "Gauge" },
+        fill: { value: "#94A5B3" },
+        textAnchor: { value: "middle" },
+        lineAnchor: { value: "middle" },
+      },
+    }),
+    // The groove track draws the whole route.
+    track({
+      path: route,
+      channels: {
+        stroke: { value: "#24425C" },
+        strokeWidth: { value: 12 },
+      },
+    }),
+    // The fill track draws the share of the route that
+    // `level` sets.
+    track({
+      path: route,
+      channels: {
+        length: { field: "level" },
+        stroke: { value: "#50AEB7" },
+        strokeWidth: { value: 12 },
+      },
+    }),
+    needle({
+      length: 70,
+      baseWidth: 4,
+      tipWidth: 3,
+      handleSize: 7,
+      fill: "#D5DEE5",
+      stroke: "#D5DEE5",
+      channels: {
+        theta: {
+          field: "level",
+          scale: { range: [START, END] },
+          edit: rotate({
+            pivot: "mark",
+            fold: false,
+            pick: "direct",
+          }),
+        },
+      },
+    }),
+    text({
+      fontSize: 14,
+      dy: 108,
+      format: (v) => `${Math.round(v)} %`,
+      channels: {
+        text: { field: "level" },
+        fill: { value: "#94A5B3" },
+        textAnchor: { value: "middle" },
+        lineAnchor: { value: "middle" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+16:["$","section",null,{"id":"track","children":[["$","h2",null,{"className":"section","children":"Drawing a gauge's fill with a track"}],[["$","p",".0",{"children":["A ",["$","$L20",null,{"href":"/marks/track","children":["$","code",null,{"className":"inline","children":"track"}]}]," draws a value as a length along a route, so a ",["$","code",null,{"className":"inline","children":"track"}]," on the needle's field draws a gauge's fill. Give the track an arc about the pivot that spans the needle's ",["$","code",null,{"className":"inline","children":"theta"}]," range, and the end of the fill sits where the needle points. A second ",["$","code",null,{"className":"inline","children":"track"}]," with no ",["$","code",null,{"className":"inline","children":"length"}]," draws the whole route as the groove beneath the fill."],"className":"intro"}],["$","p",".1",{"children":["In this example, the route is a 270° arc with a gap at the bottom, from ",["$","code",null,{"className":"inline","children":"225"}]," (about 7 o'clock) over the top to ",["$","code",null,{"className":"inline","children":"-45"}]," (about 5 o'clock). The needle carries ",["$","code",null,{"className":"inline","children":"rotate({ pivot: \"mark\", fold: false, pick: \"direct\" })"}],", and the fill re-derives as you drag."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1c",".2",{"code":"$21","title":"A gauge whose fill follows the needle","blurb":"A needle and a track both encode level. Dragging the needle writes level, and the track redraws its fill.","try":"$L22"}]]}]]}]
+23:T605,const chart = Elicit({
+  width: 360,
+  height: 220,
+  margins: {
+    top: 40,
+    right: 70,
+    bottom: 20,
+    left: 70,
+  },
+  axes: false,
+  // `overflow: "visible"` draws the long band labels,
+  // such as "VERY LIKELY D", into the margin.
+  overflow: "visible",
+  data: [{ chance: "LEANING D" }],
+  schema: {
+    chance: {
+      type: "ordinal",
+      domain: [
+        "VERY LIKELY D",
+        "LIKELY D",
+        "LEANING D",
+        "TOSSUP",
+        "LEANING R",
+        "LIKELY R",
+        "VERY LIKELY R",
+      ],
+    },
+  },
+  marks: [
+    axisRadial({
+      outerRadius: 110,
+      bands: true,
+      bandWidth: 22,
+      tickSize: 0,
+      tickPadding: 18,
+      fontSize: 8,
+      channels: {
+        theta: {
+          field: "chance",
+          scale: { range: [180, 0] },
+        },
+        // The 7-class diverging palette colours the D
+        // side blue and the R side red.
+        fill: {
+          field: "chance",
+          scale: { scheme: "dddiverging" },
+        },
+      },
+    }),
+    needle({
+      length: 95,
+      fill: "#EE7B5E",
+      channels: {
+        theta: {
+          field: "chance",
+          scale: { range: [180, 0] },
+          edit: rotate({
+            pivot: "mark",
+            fold: false,
+            pick: "direct",
+          }),
+        },
+      },
+    }),
+    text({
+      fontSize: 14,
+      dy: 32,
+      channels: {
+        text: { field: "chance" },
+        textAnchor: { value: "middle" },
+        lineAnchor: { value: "middle" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+17:["$","section",null,{"id":"categorical","children":[["$","h2",null,{"className":"section","children":"Categorical needle"}],[["$","p",".0",{"children":["A discrete ",["$","code",null,{"className":"inline","children":"theta"}]," field takes a point scale, so a drag snaps the needle to the nearest category. ",["$","code",null,{"className":"inline","children":"axisRadial({ bands: true })"}]," draws a coloured band for each category."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1c",".1",{"code":"$23","title":"A gauge over seven likelihood categories","blurb":"The ordinal field chance places seven categories on an arc over the top.","try":[["$","b",null,{"children":"Drag"}]," the needle across the categories."]}]]}]]}]
+24:T9ba,// `rep` holds the chance that the Republican wins: the
+// needle points left for a sure Democratic win and
+// right for a sure Republican win. An arc over the
+// `bands` table draws the coloured band from thin,
+// equal slices.
+const SLICES = 180;
+const pct = (v) => Math.round(Math.max(v, 1 - v) * 100);
+
+const chart = Elicit({
+  width: 360,
+  height: 240,
+  margins: {
+    top: 50,
+    right: 40,
+    bottom: 10,
+    left: 40,
+  },
+  axes: false,
+  overflow: "visible",
+  schema: {
+    structure: "table",
+    tables: {
+      data: {
+        rep: {
+          type: "quantitative",
+          domain: [0, 1],
+        },
+      },
+      bands: {
+        t: {
+          type: "quantitative",
+          domain: [0, 1],
+        },
+        w: { type: "quantitative" },
+      },
+    },
+  },
+  data: {
+    data: [{ rep: 0.74 }],
+    bands: Array.from({ length: SLICES }, (_, i) => ({
+      t: (i + 0.5) / SLICES,
+      w: 1,
+    })),
+  },
+  constraints: [snap({ step: 0.01 })],
+  marks: [
+    arc({
+      table: "bands",
+      outerRadius: 120,
+      innerRadius: 84,
+      start: 180,
+      end: 0,
+      channels: {
+        theta: { field: "w" },
+        fill: {
+          field: "t",
+          scale: {
+            scheme: "rdbu",
+            reverse: true,
+          },
+        },
+        stroke: {
+          field: "t",
+          scale: {
+            scheme: "rdbu",
+            reverse: true,
+          },
+        },
+      },
+    }),
+    axisRadial({
+      outerRadius: 120,
+      tickSize: 0,
+      tickPadding: 10,
+      fontSize: 10,
+      tickValues: [0, 0.25, 0.5, 0.75, 1],
+      tickFormat: (v) =>
+        v === 0.5
+          ? "50%"
+          : `${pct(v)}% ${v < 0.5 ? "D" : "R"}`,
+      channels: {
+        theta: {
+          field: "rep",
+          scale: { range: [180, 0] },
+        },
+      },
+    }),
+    needle({
+      length: 112,
+      baseWidth: 8,
+      handleSize: 7,
+      channels: {
+        theta: {
+          field: "rep",
+          scale: { range: [180, 0] },
+          edit: rotate({
+            pivot: "mark",
+            fold: false,
+            pick: "direct",
+          }),
+        },
+      },
+    }),
+    text({
+      fontSize: 15,
+      dy: 30,
+      format: (v) =>
+        pct(v) === 50
+          ? "Tossup"
+          : `${pct(v)}% chance ${v < 0.5 ? "Democrat" : "Republican"}`,
+      channels: {
+        text: { field: "rep" },
+        textAnchor: { value: "middle" },
+        lineAnchor: { value: "middle" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+18:["$","section",null,{"id":"continuous","children":[["$","h2",null,{"className":"section","children":"Continuous needle"}],[["$","p",".0",{"children":["A quantitative ",["$","code",null,{"className":"inline","children":"theta"}]," field moves the needle continuously across its span. In this example, ",["$","code",null,{"className":"inline","children":"rep"}]," holds the chance that the Republican wins: ",["$","code",null,{"className":"inline","children":"0"}]," points left, for a sure Democratic win, and ",["$","code",null,{"className":"inline","children":"1"}]," points right. An ",["$","$L20",null,{"href":"/marks/arc","children":["$","code",null,{"className":"inline","children":"arc"}]}]," over a second table draws the coloured band from thin, equal slices, and each slice takes the colour of its position on the same span. ",["$","code",null,{"className":"inline","children":"tickFormat"}]," labels each side of the axis with its party."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1c",".1",{"code":"$24","title":"A needle for the chance of winning","blurb":"The needle sets rep on a continuous 0–1 span, and snap rounds rep to steps of 1%.","try":"$L25"}]]}]]}]
+19:["$","$L26",null,{"children":["$L27",["$","$L28",null,{"promise":"$@29"}]]}]
+1a:["$","$1","h",{"children":[null,[["$","$L2a",null,{"children":"$L2b"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L2c",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2d",null,{"fallback":null,"children":"$L2e"}]}]}]]}]
+22:[["$","b",null,{"children":"Drag"}]," the needle around the arc."]
+25:[["$","b",null,{"children":"Drag"}]," the needle toward either party."]
+2b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+27:null
+2f:I[60214,[],"IconMark"]
+29:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L2f","3",{}]],"error":null,"digest":"$undefined"}
+2e:"$29:metadata"

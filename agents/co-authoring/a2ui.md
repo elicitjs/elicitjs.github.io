@@ -1,0 +1,215 @@
+# Use A2UI with React
+
+> Source: https://elicitjs.github.io/agents/co-authoring/a2ui/ · Elicit.js 0.7.0-alpha.2
+
+Render a chart on an A2UI 1.0 surface. Choose which edits and submissions the host forwards to the agent.
+
+## Try the surface
+
+Drag the face toward **Tense** to send a `changed` event. Click **Set Excited from the model** to change the expression without sending an event. Click **Submit** to see the new coordinates in the `submitted` event.
+
+The `elicitjs-a2ui` workspace registers `ElicitChart` in an A2UI 1.0 catalog. Bind `rows` to `{ "@path": "/answer" }`. The chart writes each edit to the surface’s data model before calling `onChange`. Add `onSubmit` to show the **Submit** button. Both actions in the example read `context.rows` from `/answer`. The example keeps the events in the browser.
+
+## Connect the chart
+
+Use React 18 or 19 with the matching version of React DOM. Run this command in your app directory.
+
+```bash
+npm install elicitjs@alpha elicitjs-a2ui@alpha d3@7
+```
+
+Create the surface before sending `updateComponents`. Both messages use the same `surfaceId`. Set the root component to `ElicitChart` and give `rows` and the event context the same JSON Pointer.
+
+Copy the complete React component
+
+```jsx
+"use client";
+
+import { useEffect, useState } from "react";
+import {
+  A2uiSurface,
+  MessageProcessor,
+  catalog,
+} from "elicitjs-a2ui";
+
+const calm = { valence: 0.52, arousal: -0.48 };
+const excited = { valence: 0.7, arousal: 0.7 };
+
+function emotionSpec() {
+  return {
+    width: 320,
+    height: 320,
+    axes: false,
+    margins: {
+      top: 44,
+      right: 32,
+      bottom: 44,
+      left: 32,
+    },
+    schema: {
+      valence: {
+        type: "quantitative",
+        domain: [-1, 1],
+      },
+      arousal: {
+        type: "quantitative",
+        domain: [-1, 1],
+      },
+    },
+    data: [calm],
+    marks: [
+      {
+        type: "face",
+        size: 27,
+        channels: {
+          x: {
+            field: "valence",
+            edit: {
+              type: "move",
+              channels: ["x", "y"],
+            },
+          },
+          y: { field: "arousal" },
+          mouthCurve: { field: "valence" },
+          eyeScale: { field: "arousal" },
+          browHeight: { field: "arousal" },
+        },
+      },
+    ],
+  };
+}
+
+const spec = emotionSpec();
+export default function Mood() {
+  const [surface, setSurface] = useState(null);
+  const [action, setAction] = useState(null);
+  const [rows, setRows] = useState(null);
+  useEffect(() => {
+    const processor = new MessageProcessor([catalog]);
+    const surfaceId = "mood";
+    const rows = { "@path": "/answer" };
+    const event = (name) => ({
+      event: { name, context: { rows } },
+    });
+    processor.processMessages([
+      {
+        version: "1.0",
+        createSurface: {
+          surfaceId,
+          catalogId: catalog.id,
+        },
+      },
+      {
+        version: "1.0",
+        updateComponents: {
+          surfaceId,
+          components: [
+            {
+              id: "root",
+              component: "ElicitChart",
+              spec,
+              rows,
+              onChange: event("changed"),
+              onSubmit: event("submitted"),
+            },
+          ],
+        },
+      },
+    ]);
+    const model =
+      processor.model.surfacesMap.get(surfaceId);
+    const actions = model.onAction.subscribe(setAction);
+    const changes = model.dataModel.subscribe(
+      "/answer",
+      setRows,
+    );
+    setSurface(model);
+    return () => {
+      actions.unsubscribe();
+      changes.unsubscribe();
+      processor.dispose();
+    };
+  }, []);
+  return (
+    <div>
+      {surface && <A2uiSurface surface={surface} />}
+      <output>/answer · {JSON.stringify(rows)}</output>
+      <output>
+        Last event ·{" "}
+        {action
+          ? JSON.stringify({
+              name: action.name,
+              context: action.context,
+            })
+          : "No event yet"}
+      </output>
+      <div>
+        <button
+          disabled={!surface}
+          onClick={() =>
+            surface.dataModel.set("/answer", [excited])
+          }
+        >
+          Set Excited from the model
+        </button>
+      </div>
+    </div>
+  );
+}
+```
+
+Save the component as `Mood.jsx`. Import the default export and render `Mood` in your app. The component draws the draggable face. The demo adds quadrant labels and colours with CSS. For a spec from a model, [validate the JSON](https://elicitjs.github.io/agents/sdk/validation.md) before mounting the chart.
+
+## Handle edits
+
+Replace `setAction` in `model.onAction.subscribe(setAction)` with your handler. To send only final answers, check `action.name === "submitted"` and send `action.context.rows`. A2UI 1.0 delivers the action to the listener. The host handles transport.
+
+An existing array or object of named tables supplies the initial rows. A missing or null value takes the chart seed. A different snapshot from `model.dataModel.set` replaces the rows and clears undo history. Unsubscribe before disposing of the processor.
+
+## Connect the surface to an agent
+
+The adapter exports `catalog`, `chartApi`, `ElicitChart`, `MessageProcessor` and `A2uiSurface`. The supplied catalog contains one component. To extend an existing A2UI 1.0 catalog, include the `ElicitChart` implementation in its component list and use the resulting catalog’s ID in `createSurface`.
+
+Give the agent the catalog document from `catalog.toJson()`. The agent sends A2UI 1.0 messages to your host. Pass each batch to `processor.processMessages` on the same processor. Validate each chart’s `spec` with [validateSpec](https://elicitjs.github.io/agents/sdk/validation.md) before accepting the component.
+
+| Message | What the host needs | | --- | --- | | `createSurface` | Choose a unique `surfaceId` and use `catalog.id` for `catalogId`. | | `updateComponents` | Give the root chart the ID `root`, the component name `ElicitChart`, a JSON `spec` and a `rows` binding. | | `updateDataModel` | Use the same surface ID and the path from the binding. Send the entire row array or object of named tables. | | `deleteSurface` | Remove the surface from the host and release the listeners when the conversation ends. |
+
+To restore a saved answer, send the following message after creating the surface. Use the same path to revise the answer while the surface stays open.
+
+```js
+processor.processMessages([
+  {
+    version: "1.0",
+    updateDataModel: {
+      surfaceId: "mood",
+      path: "/answer",
+      value: [{ valence: 0.7, arousal: 0.7 }],
+    },
+  },
+]);
+```
+
+## Choose which events to forward
+
+The example names the two events `changed` and `submitted`. The component’s `onChange` and `onSubmit` properties each take an A2UI action. Omit `onChange` to keep edits in the model until submission. Omit `onSubmit` to hide the button.
+
+For a submission, the listener receives the event name, `surfaceId`, `sourceComponentId`, a timestamp and the context you declared. The example binds `context.rows` to the current answer. The following handler builds a message for your transport.
+
+```js
+const listener = model.onAction.subscribe((event) => {
+  if (event.name !== "submitted") return;
+  sendToAgent({
+    question: event.surfaceId,
+    component: event.sourceComponentId,
+    answer: event.context.rows,
+  });
+});
+```
+
+Supply `sendToAgent` from your app. Call `listener.unsubscribe()` when removing the surface. For multiple surfaces, dispose of the processor after closing the last one.
+
+## Check a missing chart or answer
+
+- **The surface stays empty.** Check the protocol version, catalog ID and root component ID. Create the surface before updating the components.
+- **The event omits the answer.** Bind `context.rows` and the chart’s `rows` to the same `@path`. A change to the data model alone sends no event.
+- **The host receives duplicate submissions.** Subscribe once per surface and remove the subscription during cleanup.

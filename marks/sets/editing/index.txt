@@ -1,0 +1,529 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","9262","static/chunks/app/marks/sets/editing/page-310009a3ef4a8964.js"],"DocShell"]
+8:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","9262","static/chunks/app/marks/sets/editing/page-310009a3ef4a8964.js"],"ApiReference"]
+16:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","marks","sets","editing",""],"i":false,"f":[[["",{"children":["marks",{"children":["sets",{"children":["editing",{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["sets",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["editing",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Editing sets"}],"\n",["$","p",null,{"className":"lead","children":["Three drag edits change an item’s memberships: ",["$","code",null,{"className":"inline","children":"edit.sets.assign()"}],", ",["$","code",null,{"className":"inline","children":"join()"}]," and ",["$","code",null,{"className":"inline","children":"leave()"}],". Give each one a ",["$","code",null,{"className":"inline","children":"when"}]," predicate to pick the edit by modifier key. A drag of a set moves the set’s members and keeps every membership. The commit edits ",["$","code",null,{"className":"inline","children":"toggle"}],", ",["$","code",null,{"className":"inline","children":"union"}]," and ",["$","code",null,{"className":"inline","children":"intersect"}]," run from ",["$","code",null,{"className":"inline","children":"chart.control()"}]," or ",["$","code",null,{"className":"inline","children":"ui.sets()"}],", each as one undo step."]}],"\n",["$","$L8",null,{"entries":[{"name":"edit.sets.assign() · join() · leave()","json":["edit.sets.assign","edit.sets.join","edit.sets.leave"],"summary":["Drag edits that change an item’s memberships on release. Put the three edits on the node mark beside ",["$","code",null,{"className":"inline","children":["edit.move(","{"," mode: \"relative\" ","}",")"]}],", and give each one a ",["$","code",null,{"className":"inline","children":"when"}]," predicate: a plain drag replaces,"," ",["$","code",null,{"className":"inline","children":"Shift"}]," joins and ",["$","code",null,{"className":"inline","children":"Alt"}]," leaves."],"signatures":["edit.sets.assign({ when?, defaults?, table? })","edit.sets.join({ when?, defaults?, table? })","edit.sets.leave({ when?, table? })"],"options":[{"name":"when","type":"predicate","default":"always","desc":"$L9"},{"name":"defaults","type":"object","default":"{}","desc":"$La"},{"name":"table","type":"string","default":"\"sets\"","desc":"$Lb"}]},{"name":"edit.sets.toggle() · union() · intersect()","json":["edit.sets.toggle","edit.sets.union","edit.sets.intersect"],"summary":"$Lc","signatures":["edit.sets.toggle({ name?, gesture?, defaults?, table? })","edit.sets.union({ name?, gesture?, table? })","edit.sets.intersect({ name?, gesture?, defaults?, table? })"],"options":[{"name":"name","type":"string","default":"—","desc":"$Ld"},{"name":"gesture","type":"string","default":"\"commit\"","desc":"$Le"},{"name":"defaults","type":"object","default":"{}","desc":"$Lf"},{"name":"table","type":"string","default":"\"sets\"","desc":"$L10"}]}]}],"\n","$L11","\n","$L12","\n","$L13"]}],null,"$L14"]}],{},null,false]},null,false]},null,false]},null,false]},null,false],"$L15",false]],"m":"$undefined","G":["$16",[]],"s":false,"S":true}
+17:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","9262","static/chunks/app/marks/sets/editing/page-310009a3ef4a8964.js"],"CodeBlock"]
+18:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","9262","static/chunks/app/marks/sets/editing/page-310009a3ef4a8964.js"],"Example"]
+1b:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","9262","static/chunks/app/marks/sets/editing/page-310009a3ef4a8964.js"],""]
+1e:I[30887,[],"OutletBoundary"]
+20:I[13766,[],"AsyncMetadataOutlet"]
+22:I[30887,[],"ViewportBoundary"]
+24:I[30887,[],"MetadataBoundary"]
+25:"$Sreact.suspense"
+9:["The predicate that picks this edit for a drag, such as ",["$","code",null,{"className":"inline","children":"edit.when.plain"}],", ",["$","code",null,{"className":"inline","children":"edit.when.shift"}]," or ",["$","code",null,{"className":"inline","children":"edit.when.alt"}],"."]
+a:["Values for extra columns on each membership row that ",["$","code",null,{"className":"inline","children":"assign"}]," or ",["$","code",null,{"className":"inline","children":"join"}]," mints."]
+b:["The sets table to write. ",["$","code",null,{"className":"inline","children":"\"sets\""}]," stands for the schema’s only sets table."]
+c:["Commit edits that run from ",["$","code",null,{"className":"inline","children":"chart.control()"}]," or"," ",["$","code",null,{"className":"inline","children":"ui.sets()"}],". ",["$","code",null,{"className":"inline","children":"union"}]," and"," ",["$","code",null,{"className":"inline","children":"intersect"}]," write the ",["$","code",null,{"className":"inline","children":"nodes"}]," ","table and the memberships table in one undo step."]
+d:["The name that ",["$","code",null,{"className":"inline","children":"chart.control(name, index)"}]," and ",["$","code",null,{"className":"inline","children":"ui.sets()"}]," call the edit by."]
+e:["Defaults to ",["$","code",null,{"className":"inline","children":"\"commit\""}],", so the edit runs only from ",["$","code",null,{"className":"inline","children":"chart.control()"}]," or ",["$","code",null,{"className":"inline","children":"ui.sets()"}],"."]
+f:["Values for the membership rows that ",["$","code",null,{"className":"inline","children":"toggle"}]," mints, or for the set node that ",["$","code",null,{"className":"inline","children":"intersect"}]," mints."]
+10:["The sets table to write. ",["$","code",null,{"className":"inline","children":"\"sets\""}]," stands for the schema’s only sets table. If ",["$","code",null,{"className":"inline","children":"table"}]," names no table, Elicit.js logs an ",["$","code",null,{"className":"inline","children":"unknown-table"}]," warning and the edit changes nothing."]
+19:Tff4,const chart = Elicit({
+  width: 540,
+  height: 320,
+  margins: {
+    top: 20,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: {
+          type: "categorical",
+          key: true,
+          open: true,
+        },
+        label: {
+          type: "categorical",
+          open: true,
+        },
+        kind: {
+          type: "categorical",
+          domain: ["set", "item"],
+        },
+        x: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        y: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        w: {
+          type: "quantitative",
+          domain: [0, 600],
+          default: 130,
+        },
+        h: {
+          type: "quantitative",
+          domain: [0, 400],
+          default: 76,
+        },
+      },
+      memberships: {
+        sets: true,
+        fields: {
+          set: { type: "set" },
+          member: { type: "member" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      {
+        id: "a",
+        label: "Quick Win",
+        kind: "set",
+        x: 30,
+        y: 55,
+        w: 150,
+        h: 100,
+      },
+      {
+        id: "b",
+        label: "Strategic",
+        kind: "set",
+        x: 70,
+        y: 55,
+        w: 150,
+        h: 100,
+      },
+      {
+        id: "i1",
+        label: "Caching",
+        kind: "item",
+        x: 22,
+        y: 55,
+        w: 78,
+        h: 26,
+      },
+      {
+        id: "i2",
+        label: "Search",
+        kind: "item",
+        x: 50,
+        y: 55,
+        w: 78,
+        h: 26,
+      },
+      {
+        id: "i3",
+        label: "SSO",
+        kind: "item",
+        x: 78,
+        y: 55,
+        w: 78,
+        h: 26,
+      },
+      {
+        id: "i4",
+        label: "Export",
+        kind: "item",
+        x: 50,
+        y: 15,
+        w: 78,
+        h: 26,
+      },
+    ],
+    memberships: [
+      { set: "a", member: "i1" },
+      { set: "a", member: "i2" },
+      { set: "b", member: "i2" },
+      { set: "b", member: "i3" },
+    ],
+  },
+  constraints: [
+    constraints.sets({
+      set: (d) => d.kind === "set",
+      member: (d) => d.kind === "item",
+      maxDepth: 1,
+    }),
+  ],
+  layout: [
+    layout.sets.contain({
+      padding: {
+        top: 28,
+        right: 14,
+        bottom: 14,
+        left: 14,
+      },
+      fit: true,
+    }),
+    layout.sets.arrange({
+      gap: 10,
+      margin: 14,
+    }),
+  ],
+  marks: [
+    rect({
+      id: "sets",
+      where: (d) => d.kind === "set",
+      cornerRadius: 10,
+      fillOpacity: 0.14,
+      strokeWidth: 1.8,
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+        fill: { field: "label" },
+        stroke: { field: "label" },
+      },
+    }),
+    rect({
+      id: "items",
+      where: (d) => d.kind === "item",
+      cornerRadius: 12,
+      fill: "#FFFFFF",
+      stroke: "#46596B",
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+        edit.sets.assign({ when: edit.when.plain }),
+        edit.sets.join({ when: edit.when.shift }),
+        edit.sets.leave({ when: edit.when.alt }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+      },
+    }),
+    text({
+      fontSize: 11,
+      avoidOverlap: true,
+      channels: {
+        fill: {
+          fn: (d) =>
+            d.kind === "set" ? null : "#14283A",
+        },
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        dy: {
+          fn: (d) =>
+            d.kind === "set" ? -d.h / 2 + 14 : 0,
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+11:["$","section",null,{"id":"arbitration","children":[["$","h2",null,{"className":"section","children":"Arbitrating drags with when"}],[["$","p",".0",{"children":["Put ",["$","code",null,{"className":"inline","children":"edit.move({ channels: [\"x\", \"y\"], mode: \"relative\" })"}]," on the item mark beside three sets edits, each with a ",["$","code",null,{"className":"inline","children":"when"}]," predicate:"],"className":"intro"}],["$","$L17",".1",{"children":["$","code",null,{"className":"language-js","children":"edits: [\n  edit.move({\n    channels: [\"x\", \"y\"],\n    mode: \"relative\",\n  }),\n  edit.sets.assign({ when: edit.when.plain }),\n  edit.sets.join({ when: edit.when.shift }),\n  edit.sets.leave({ when: edit.when.alt }),\n],\n"}]}],["$","ul",".2",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"edit.sets.assign()"}]," replaces the item’s memberships with the sets of every container around the drop point. A drop on empty space removes the item from every set."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"edit.sets.join()"}]," keeps the item’s memberships and adds the sets of every container around the drop point."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"edit.sets.leave()"}]," removes the item from the sets of every container around the drop point, and keeps the item’s other memberships. A drop on empty space removes the item from every set."]}],"\n"]}],["$","p",".3",{"children":"During the drag, Elicit.js redraws the containers as the drop would leave them, and highlights each container that would receive the item. The edit commits to the dataset on release.","className":"intro"}],["$","p",".4",{"children":["A drag of a set container with ",["$","code",null,{"className":"inline","children":"edit.move()"}]," moves the set’s members by the same distance and keeps every membership. Each other fitted set that shares a moved member refits around the member."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L18",".5",{"code":"$19","title":"Dragging items to assign, join and leave sets","blurb":"A plain drag replaces an item's sets. A Shift-drag adds the sets under the drop point, and an Alt-drag removes the item from those sets.","try":"$L1a"}]]}]]}]
+12:["$","section",null,{"id":"add-remove","children":[["$","h2",null,{"className":"section","children":"Adding and dissolving sets"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"edit.create()"}]," on a node mark mints a node at the clicked point. In a chart with ",["$","code",null,{"className":"inline","children":"layout.sets.contain()"}],", a node created inside containers joins the set of every container around the point, in the same undo step. ",["$","code",null,{"className":"inline","children":"constraints.sets()"}]," checks the new memberships."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"edit.remove()"}]," on a set node dissolves the set. Elicit.js drops the set’s membership rows. Every member stays in ",["$","code",null,{"className":"inline","children":"nodes"}]," and keeps the member’s other memberships."],"className":"intro"}]],null]}]
+1c:T1566,const el = Elicit({
+  width: 540,
+  height: 320,
+  margins: {
+    top: 20,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: {
+          type: "categorical",
+          key: true,
+          open: true,
+        },
+        label: {
+          type: "categorical",
+          open: true,
+          default: "Shared",
+        },
+        kind: {
+          type: "categorical",
+          domain: ["set", "item"],
+          default: "item",
+        },
+        x: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        y: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        w: {
+          type: "quantitative",
+          domain: [0, 600],
+          default: 120,
+        },
+        h: {
+          type: "quantitative",
+          domain: [0, 400],
+          default: 72,
+        },
+      },
+      memberships: {
+        sets: true,
+        fields: {
+          set: { type: "set" },
+          member: { type: "member" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      {
+        id: "a",
+        label: "Set A",
+        kind: "set",
+        x: 30,
+        y: 55,
+        w: 150,
+        h: 100,
+      },
+      {
+        id: "b",
+        label: "Set B",
+        kind: "set",
+        x: 70,
+        y: 55,
+        w: 150,
+        h: 100,
+      },
+      {
+        id: "i1",
+        label: "Alpha",
+        kind: "item",
+        x: 22,
+        y: 55,
+        w: 72,
+        h: 26,
+      },
+      {
+        id: "i2",
+        label: "Beta",
+        kind: "item",
+        x: 50,
+        y: 55,
+        w: 72,
+        h: 26,
+      },
+      {
+        id: "i3",
+        label: "Gamma",
+        kind: "item",
+        x: 78,
+        y: 55,
+        w: 72,
+        h: 26,
+      },
+    ],
+    memberships: [
+      { set: "a", member: "i1" },
+      { set: "a", member: "i2" },
+      { set: "b", member: "i2" },
+      { set: "b", member: "i3" },
+    ],
+  },
+  constraints: [
+    constraints.sets({
+      set: (d) => d.kind === "set",
+      member: (d) => d.kind === "item",
+      maxDepth: 1,
+    }),
+  ],
+  layout: [
+    layout.sets.contain({
+      padding: {
+        top: 28,
+        right: 14,
+        bottom: 14,
+        left: 14,
+      },
+      fit: true,
+    }),
+    layout.sets.arrange({
+      gap: 10,
+      margin: 14,
+    }),
+  ],
+  marks: [
+    rect({
+      id: "sets",
+      where: (d) => d.kind === "set",
+      cornerRadius: 10,
+      fillOpacity: 0.14,
+      strokeWidth: 1.8,
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+        edit.remove({
+          name: "dissolve",
+          gesture: "commit",
+        }),
+        edit.sets.union({
+          name: "merge",
+          gesture: "commit",
+        }),
+        edit.sets.intersect({
+          name: "extract",
+          gesture: "commit",
+          defaults: {
+            kind: "set",
+            label: "A ∩ B",
+            w: 110,
+            h: 68,
+          },
+        }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+        fill: { field: "label" },
+        stroke: { field: "label" },
+      },
+    }),
+    rect({
+      id: "items",
+      where: (d) => d.kind === "item",
+      cornerRadius: 12,
+      fill: "#FFFFFF",
+      stroke: "#46596B",
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+        edit.sets.assign({ when: edit.when.plain }),
+        edit.sets.join({ when: edit.when.shift }),
+        edit.sets.leave({ when: edit.when.alt }),
+        edit.sets.toggle({
+          name: "toggleSet",
+          gesture: "commit",
+        }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+      },
+    }),
+    text({
+      fontSize: 11,
+      avoidOverlap: true,
+      channels: {
+        fill: {
+          fn: (d) =>
+            d.kind === "set" ? null : "#14283A",
+        },
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        dy: {
+          fn: (d) =>
+            d.kind === "set" ? -d.h / 2 + 14 : 0,
+        },
+      },
+    }),
+  ],
+});
+mount(el.dom());
+
+const idx = (id) =>
+  el.getData().nodes.findIndex((n) => n.id === id);
+const button = (label, run) => {
+  const b = document.createElement("button");
+  b.textContent = label;
+  b.style.cssText =
+    "padding:4px 10px;font:12px system-ui;cursor:pointer";
+  b.onclick = run;
+  return b;
+};
+const row = document.createElement("div");
+row.style.cssText =
+  "display:flex;gap:6px;flex-wrap:wrap;margin-top:8px";
+row.append(
+  button("Toggle Alpha in Set B", () => {
+    const i = idx("i1");
+    if (i >= 0)
+      el.control("toggleSet", i).set({ set: "b" });
+  }),
+  button("Extract A ∩ B", () => {
+    const i = idx("a");
+    if (i >= 0)
+      el.control("extract", i).set({ with: "b" });
+  }),
+  button("Union A ∪ B", () => {
+    const i = idx("a");
+    if (i >= 0)
+      el.control("merge", i).set({ with: "b" });
+  }),
+  button("Dissolve Set A", () => {
+    const i = idx("a");
+    if (i >= 0) el.control("dissolve", i).fire();
+  }),
+  button("Undo", () => el.undo()),
+);
+mount(row);
+13:["$","section",null,{"id":"operations","children":[["$","h2",null,{"className":"section","children":"Running set operations from code"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"edit.sets.toggle()"}],", ",["$","code",null,{"className":"inline","children":"edit.sets.union()"}]," and ",["$","code",null,{"className":"inline","children":"edit.sets.intersect()"}]," default to ",["$","code",null,{"className":"inline","children":"gesture: \"commit\""}],", so the three edits run only when ",["$","code",null,{"className":"inline","children":"chart.control()"}]," or ",["$","$L1b",null,{"href":"/marks/sets/ui","children":"Sets UI"}]," fires them. Call ",["$","code",null,{"className":"inline","children":"chart.control()"}]," from your own buttons. In the example below, the edits take the names ",["$","code",null,{"className":"inline","children":"toggleSet"}],", ",["$","code",null,{"className":"inline","children":"merge"}]," and ",["$","code",null,{"className":"inline","children":"extract"}],":"],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.control(\"toggleSet\", itemIndex).set({ set: setKey })"}]," adds the item to the set, or removes the item when the item already belongs. Pass ",["$","code",null,{"className":"inline","children":"{ set, action: \"add\" | \"remove\", members: [i1, i2] }"}]," to add or remove several items in one commit."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.control(\"merge\", keepSetIndex).set({ with: otherSetKey })"}]," moves every member of the other set into the set at ",["$","code",null,{"className":"inline","children":"keepSetIndex"}],", once each, and removes the other set’s node. The union is one undo step."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.control(\"extract\", setIndex).set({ with: otherSetKey })"}]," mints a set node that holds the members the two sets share (",["$","code",null,{"className":"inline","children":"A ∩ B"}],"), in one undo step. The new node takes the values in ",["$","code",null,{"className":"inline","children":"intersect({ defaults })"}],", and an unset ",["$","code",null,{"className":"inline","children":"x"}]," or ",["$","code",null,{"className":"inline","children":"y"}]," takes the mean position of the shared members. When the two sets share no members, the edit leaves the dataset unchanged."]}],"\n"]}]],["$","div",null,{"className":"grid","children":[["$","$L18",".2",{"code":"$1c","title":"Buttons that run set operations through chart.control()","blurb":"Each button runs a named commit edit through chart.control(). Undo reverts the nodes table and the memberships table in one step.","try":"$L1d"}]]}]]}]
+14:["$","$L1e",null,{"children":["$L1f",["$","$L20",null,{"promise":"$@21"}]]}]
+15:["$","$1","h",{"children":[null,[["$","$L22",null,{"children":"$L23"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L24",null,{"children":["$","div",null,{"hidden":true,"children":["$","$25",null,{"fallback":null,"children":"$L26"}]}]}]]}]
+1a:[["$","b",null,{"children":"Drag"}]," Export into the overlap between Quick Win and Strategic. Export joins both sets."," ",["$","b",null,{"children":"Shift-drag"}]," Caching into Strategic. Caching stays in Quick Win and joins Strategic."," ",["$","b",null,{"children":"Alt-drag"}]," Search onto Quick Win’s left side. Search leaves Quick Win and stays in Strategic."]
+1d:[["$","b",null,{"children":"Click"}]," ",["$","b",null,{"children":"Extract A ∩ B"}],". A new set ring appears around Beta, the member that both sets share. ",["$","b",null,{"children":"Click"}]," ",["$","b",null,{"children":"Union A ∪ B"}]," to merge Set B into Set A."," ",["$","b",null,{"children":"Click"}]," ",["$","b",null,{"children":"Undo"}]," to revert the last operation."]
+23:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+1f:null
+27:I[60214,[],"IconMark"]
+21:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L27","3",{}]],"error":null,"digest":"$undefined"}
+26:"$21:metadata"

@@ -1,0 +1,150 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","5104","static/chunks/5104-a9ed4eacabaea0c0.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4998","static/chunks/4998-a25b924019e808e3.js","895","static/chunks/app/agents/co-authoring/openui/page-68278395105184ae.js"],"DocShell"]
+8:I[35814,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","5104","static/chunks/5104-a9ed4eacabaea0c0.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4998","static/chunks/4998-a25b924019e808e3.js","895","static/chunks/app/agents/co-authoring/openui/page-68278395105184ae.js"],"OpenUiDemo"]
+9:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","5104","static/chunks/5104-a9ed4eacabaea0c0.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4998","static/chunks/4998-a25b924019e808e3.js","895","static/chunks/app/agents/co-authoring/openui/page-68278395105184ae.js"],"CodeBlock"]
+14:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+:HL["/_next/static/css/af900da9ba77ab2a.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","agents","co-authoring","openui",""],"i":false,"f":[[["",{"children":["agents",{"children":["co-authoring",{"children":["openui",{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["agents",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["co-authoring",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["openui",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Use OpenUI with React"}],"\n",["$","p",null,{"className":"lead","children":"Register a chart in an OpenUI library and bind the answer to a variable. The model chooses the chart by name. Your app supplies the Elicit.js spec."}],"\n",["$","section",null,{"id":"openui","children":[["$","h2",null,{"className":"section","children":"Try the chart"}],[["$","p",".0",{"children":["Drag the face toward ",["$","strong",null,{"children":"Tense"}]," and watch ",["$","code",null,{"className":"inline","children":"$$answer"}]," change. Click ",["$","strong",null,{"children":"Submit"}],", then ",["$","strong",null,{"children":"Restore Excited"}],". The face moves while the last submission keeps the coordinates you sent."],"className":"intro"}],["$","$L8",".1",{}]],null]}],"\n",["$","section",null,{"id":"install","children":[["$","h2",null,{"className":"section","children":"Connect the chart"}],[["$","p",".0",{"children":"Use React 19 with the matching version of React DOM. Run this command in your app directory.","className":"intro"}],["$","$L9",".1",{"children":["$","code",null,{"className":"language-bash","children":"npm install elicitjs@alpha elicitjs-openui@alpha d3@7 @openuidev/react-lang@1.3 zod@4\n"}]}],["$","p",".2",{"children":["Call ",["$","code",null,{"className":"inline","children":"createElicitChart({ mood: spec })"}]," once outside the React component. The returned component registers the name ",["$","code",null,{"className":"inline","children":"ElicitChart"}],". Pass the component to ",["$","code",null,{"className":"inline","children":"createLibrary"}]," and set ","$La"," to ","$Lb"," for a single chart."],"className":"intro"}],"$Lc","$Ld"],null]}],"\n","$Le","\n","$Lf","\n","$L10"]}],["$L11"],"$L12"]}],{},null,false]},null,false]},null,false]},null,false]},null,false],"$L13",false]],"m":"$undefined","G":["$14",[]],"s":false,"S":true}
+16:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","5104","static/chunks/5104-a9ed4eacabaea0c0.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4998","static/chunks/4998-a25b924019e808e3.js","895","static/chunks/app/agents/co-authoring/openui/page-68278395105184ae.js"],""]
+17:I[30887,[],"OutletBoundary"]
+19:I[13766,[],"AsyncMetadataOutlet"]
+1b:I[30887,[],"ViewportBoundary"]
+1d:I[30887,[],"MetadataBoundary"]
+1e:"$Sreact.suspense"
+a:["$","code",null,{"className":"inline","children":"root"}]
+b:["$","code",null,{"className":"inline","children":"\"ElicitChart\""}]
+15:T931,"use client";
+
+import { useState } from "react";
+import {
+  createLibrary,
+  Renderer,
+} from "@openuidev/react-lang";
+import { createElicitChart } from "elicitjs-openui";
+const calm = { valence: 0.52, arousal: -0.48 };
+
+function emotionSpec() {
+  return {
+    width: 320,
+    height: 320,
+    axes: false,
+    margins: {
+      top: 44,
+      right: 32,
+      bottom: 44,
+      left: 32,
+    },
+    schema: {
+      valence: {
+        type: "quantitative",
+        domain: [-1, 1],
+      },
+      arousal: {
+        type: "quantitative",
+        domain: [-1, 1],
+      },
+    },
+    data: [calm],
+    marks: [
+      {
+        type: "face",
+        size: 27,
+        channels: {
+          x: {
+            field: "valence",
+            edit: {
+              type: "move",
+              channels: ["x", "y"],
+            },
+          },
+          y: { field: "arousal" },
+          mouthCurve: { field: "valence" },
+          eyeScale: { field: "arousal" },
+          browHeight: { field: "arousal" },
+        },
+      },
+    ],
+  };
+}
+
+const spec = emotionSpec();
+
+const library = createLibrary({
+  components: [createElicitChart({ mood: spec })],
+  root: "ElicitChart",
+});
+const response =
+  'root = ElicitChart("mood", $answer, "Submit")';
+
+export default function Mood() {
+  const [rows, setRows] = useState(spec.data);
+  const [saved, setSaved] = useState(null);
+  const [initial, setInitial] = useState({
+    $answer: spec.data,
+  });
+
+  function restore() {
+    const next =
+      initial.$answer !== spec.data
+        ? spec.data
+        : [{ valence: 0.7, arousal: 0.7 }];
+    setRows(next);
+    setInitial({ $answer: next });
+  }
+
+  return (
+    <div>
+      <code>{response}</code>
+
+      <Renderer
+        library={library}
+        response={response}
+        initialState={initial}
+        onStateUpdate={(state) =>
+          setRows(state.$answer)
+        }
+        onAction={(event) =>
+          setSaved(event.params.rows)
+        }
+      />
+
+      <output>$answer · {JSON.stringify(rows)}</output>
+      <output>
+        Last submission ·{" "}
+        {saved
+          ? JSON.stringify(saved)
+          : "No answer yet"}
+      </output>
+      <div>
+        <button onClick={restore}>
+          {initial.$answer !== spec.data
+            ? "Restore Calm"
+            : "Restore Excited"}
+        </button>
+      </div>
+    </div>
+  );
+}
+c:["$","details",".3",{"children":[["$","summary",null,{"children":"Copy the complete React component"}],["$","$L9",null,{"children":["$","code",null,{"className":"language-jsx","children":"$15"}]}]]}]
+d:["$","p",".4",{"children":["Save the component as ",["$","code",null,{"className":"inline","children":"Mood.jsx"}],". Import the default export and render ",["$","code",null,{"className":"inline","children":"Mood"}],". The example draws the draggable face. The demo adds the quadrant labels and colours with CSS."],"className":"intro"}]
+e:["$","section",null,{"id":"generate","children":[["$","h2",null,{"className":"section","children":"Give the model a list of charts"}],[["$","p",".0",{"children":["The keys in ",["$","code",null,{"className":"inline","children":"createElicitChart({ mood: spec, budget: budgetSpec })"}]," supply the chart names for the model. Each value must be an Elicit.js JSON spec. ",["$","$L16",null,{"href":"/agents/sdk/validation","children":"Validate generated specs"}]," before registration. Keep chart names and bindings stable across renders."],"className":"intro"}],["$","p",".1",{"children":["Generate the system prompt from the same library that renders the response. Pass the prompt to your model with the person’s question. The following example checks a completed response before you pass the response to ",["$","code",null,{"className":"inline","children":"Renderer"}],"."],"className":"intro"}],["$","$L9",".2",{"children":["$","code",null,{"className":"language-js","children":"import { createParser } from \"@openuidev/react-lang\";\n\nconst example =\n  'root = ElicitChart(\"mood\", $answer, \"Submit\")';\nconst systemPrompt = library.prompt({\n  examples: [example],\n});\nconst parser = createParser(\n  library.toJSONSchema(),\n  library.root,\n);\nconst result = parser.parse(example);\nconsole.log(result.meta.errors);\n"}]}],["$","p",".3",{"children":["Replace ",["$","code",null,{"className":"inline","children":"example"}]," in ",["$","code",null,{"className":"inline","children":"parser.parse"}]," with the model’s OpenUI Lang text. Ask the model to revise a completed response if ",["$","code",null,{"className":"inline","children":"meta.errors"}]," or ",["$","code",null,{"className":"inline","children":"meta.unresolved"}]," contains entries. When streaming, pass the accumulated text as ",["$","code",null,{"className":"inline","children":"response"}],". Set ",["$","code",null,{"className":"inline","children":"isStreaming"}]," to ",["$","code",null,{"className":"inline","children":"true"}]," until the final chunk arrives. The chart mounts when streaming finishes."],"className":"intro"}]],null]}]
+f:["$","section",null,{"id":"events","children":[["$","h2",null,{"className":"section","children":"Read and restore an answer"}],[["$","table",".0",{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"Argument"}],["$","th",null,{"children":"What the chart does"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"className":"inline","children":"\"mood\""}]}],["$","td",null,{"children":"Selects a spec by the exact name in the registry."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"className":"inline","children":"$$answer"}]}],["$","td",null,{"children":"Binds the chart to an OpenUI variable. A missing or null value takes the seed. An empty array clears the rows."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"className":"inline","children":"\"Submit\""}]}],["$","td",null,{"children":"Labels a button. Omit the third argument to hide the button."}]]}]]}]]}],["$","p",".1",{"children":["Read ",["$","code",null,{"className":"inline","children":"state.$answer"}]," in ",["$","code",null,{"className":"inline","children":"onStateUpdate"}]," after an edit. The value contains all rows after constraints run. For named tables, the value holds an object keyed by table name. To restore an answer, pass ",["$","code",null,{"className":"inline","children":"initialState={{ $answer: savedRows }}"}],". A different snapshot replaces the rows and clears undo history. Keep the saved rows in your host state when restoring them."],"className":"intro"}],["$","p",".2",{"children":["The button calls ",["$","code",null,{"className":"inline","children":"onAction"}]," with ",["$","code",null,{"className":"inline","children":"type: \"elicit.submit\""}],". Read the registered name from ",["$","code",null,{"className":"inline","children":"event.params.chart"}]," and the current rows from ",["$","code",null,{"className":"inline","children":"event.params.rows"}],". The host decides where to send the answer. Unmounting the renderer removes the chart and its listeners."],"className":"intro"}]],null]}]
+10:["$","section",null,{"id":"problems","children":[["$","h2",null,{"className":"section","children":"Check a missing chart or answer"}],[["$","ul",".0",{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"The chart stays blank."}]," Check ",["$","code",null,{"className":"inline","children":"isStreaming"}]," and inspect the errors from ",["$","code",null,{"className":"inline","children":"Renderer"}]," with ",["$","code",null,{"className":"inline","children":"onError"}],". Pass the OpenUI program as plain text without Markdown fences."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"The chart asks for a binding."}]," Use an unquoted variable such as ",["$","code",null,{"className":"inline","children":"$$answer"}],". Check the chart name and the shape of the saved rows."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"A new question shows the previous answer."}]," Give each question its own variable or mount the renderer with a new React ",["$","code",null,{"className":"inline","children":"key"}],"."]}],"\n"]}]],null]}]
+11:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/af900da9ba77ab2a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+12:["$","$L17",null,{"children":["$L18",["$","$L19",null,{"promise":"$@1a"}]]}]
+13:["$","$1","h",{"children":[null,[["$","$L1b",null,{"children":"$L1c"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1d",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1e",null,{"fallback":null,"children":"$L1f"}]}]}]]}]
+1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+18:null
+20:I[60214,[],"IconMark"]
+1a:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L20","3",{}]],"error":null,"digest":"$undefined"}
+1f:"$1a:metadata"

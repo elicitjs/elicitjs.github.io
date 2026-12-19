@@ -1,0 +1,131 @@
+# Co-authoring & exchange
+
+> Source: https://elicitjs.github.io/agents/co-authoring/ · Elicit.js 0.7.0-alpha.2
+
+Use `exchange(chart)` when a person and an agent edit the same chart. Each write records the actor and advances the revision. The host can reject stale replies and check whether the person has finished.
+
+[Install the SDK](https://elicitjs.github.io/agents/sdk.md#install) to use `elicitjs/agent` in your app.
+
+## Choose a host
+
+- [Host actions](https://elicitjs.github.io/agents/co-authoring/actions.md) shows how to create buttons from the edits in a JSON spec.
+- [json-render](https://elicitjs.github.io/agents/co-authoring/json-render.md) shares rows with a React state store.
+- [A2UI](https://elicitjs.github.io/agents/co-authoring/a2ui.md) sends a change or submission to a surface listener.
+- [OpenUI](https://elicitjs.github.io/agents/co-authoring/openui.md) lets a model choose a chart by name and bind rows to a variable.
+- [AG-UI and the AI SDK](https://elicitjs.github.io/agents/co-authoring/ag-ui.md) stream edits between a React chart and an agent.
+
+The three React adapters use full snapshots. Each chart writes an array of rows or an object of named tables after constraints run. Use a distinct binding for each question. Two charts that share a binding must agree on the fields and tables.
+
+Each guide includes a complete component. Run the examples in the browser with a bundler that supports JSX. The demos keep answers in memory. To save an answer, send the rows and a question identifier to your app when the person submits. Restore the rows before the next mount.
+
+For a model that writes individual cells, use `exchange` below. Replacing the entire dataset with `setData` resets undo history and touched cells. A snapshot carries no actor or revision.
+
+## Driving a live chart with exchange(chart)
+
+Use a chart with a key column that contains `Engineering` and a numeric `share` field. Save the revision when you send the rows to the agent. Use that revision when the reply arrives.
+
+Pass a mounted chart to `exchange(chart, options)` to get a handle that connects your UI to an agent over MCP, WebSockets, Server-Sent Events or an in-process React hook.
+
+```js
+import { Elicit } from "elicitjs";
+import { exchange } from "elicitjs/agent";
+
+const chart = Elicit(spec);
+const ex = exchange(chart, {
+  title: "Split the budget",
+  readiness: { requireTouched: 2 },
+});
+
+const { rev } = ex.snapshot();
+const stop = ex.on("change", (ev) => {
+  sendToAgent(ev.rev, ev.actor, ev.readiness);
+});
+
+// Apply agent writes with optimistic concurrency.
+const result = ex.apply(
+  [
+    {
+      op: "set",
+      key: "Engineering",
+      values: { share: 45 },
+    },
+  ],
+  {
+    actor: "agent",
+    baseRev: rev,
+  },
+);
+```
+
+`ex.apply(ops, { actor, baseRev })` accepts one operation or an array and commits every operation inside one undo step, so the person can revert the whole agent turn with a single `chart.undo()`. `actor` defaults to `"agent"`. When `baseRev` differs from `ex.rev`, `ex.apply` writes nothing and returns `{ ok: false, stale: true, rev, data, touched }`.
+
+Each operation in `ops` takes one of these forms:
+
+- `{ control, index?, set }` or `{ control, index?, fire }` drives a named edit through `chart.control`, matching `index` by numeric position or key value.
+- `{ op: "add", table?, row }` appends a row through `chart.apply`.
+- `{ op: "set", table?, index? | key?, values? | field, value? }` updates cells on an existing row through `chart.apply`.
+- `{ op: "remove", table?, index? | key? }` removes a row through `chart.apply`.
+- `{ op: "setStage", stage }` moves the chart to a stage.
+- `{ op: "setDomain", table?, field, domain }` updates a field's schema domain.
+
+`ex.snapshot()` returns `{ rev, by, data, schema, stage, stageLabel, touched, readiness, canUndo, canRedo }`. `ex.describe()` returns the chart's edits, host-renderable `actions`, table names, active stage and `stages` summary. `ex.readback(extra?)` builds a model-ready diff payload using `chart.getTouched()`. Call `ex.destroy()` when the chart unmounts to detach the handle's chart and warning listeners.
+
+## Gating submission with readiness rules
+
+Pass `readiness` to `exchange(chart, { readiness })` to check whether a person's answer is complete before enabling a Submit button or ending an elicitation turn. `ex.readiness()` returns `{ ready, reasons }`, and every `ex.snapshot()` and `change` event carries the same object.
+
+- `requireTouched: true` requires at least one edited row. A number requires at least that many edited rows. An array of field names requires every listed field to have been edited.
+- `includeAgent` defaults to `false`, so agent writes do not satisfy `requireTouched` unless you set `includeAgent: true`.
+- `minRows` and `maxRows` bound the row count across the dataset or per table (`{ nodes: 3, links: 2 }`).
+- `expr` evaluates a safe Elicit.js expression with `(data, tables, touched, stage)` in scope.
+- `check` runs a custom callback receiving `{ data, tables, touched, stage }` and returning `boolean`, a reason string or a list of reason strings.
+
+`exchange` reads touched rows from `chart.getTouched()`, so a person who drags a bar away and back to its starting value still counts as having answered that row.
+
+## Core dataset features used in co-authoring
+
+`exchange(chart)` builds on four core dataset behaviours documented in the main library docs. You can call these directly on any chart or dataset even without `elicitjs/agent`:
+
+- **Row operations (`ds.apply`)** — [`ds.apply(ops, { actor })`](https://elicitjs.github.io/dataset.md#set) adds, updates and removes rows in one undoable transaction while running schema checks, constraints and locks.
+- **Actor attribution (`ChangeInfo`)** — [`change` and `onChange`](https://elicitjs.github.io/dataset.md#shared) pass `(data, info)` where `info` holds `{ actor, step, source, ops? }`. `ds.set`, `ds.setDomain`, `ds.apply` and [`chart.transaction`](https://elicitjs.github.io/editing/history.md#transactions) accept `{ actor }` (`"person"`, `"agent"` or `"seed"`).
+- **Touched cell tracking (`ds.getTouched`)** — [`ds.getTouched()`](https://elicitjs.github.io/dataset.md#shared) returns every row and field edited since seeding, with its last `actor`, and [history snapshots](https://elicitjs.github.io/editing/history.md#transactions) restore touched cells on `undo()` and `redo()`.
+- **Actor-aware row locks (`lock`)** — [`lock` predicates](https://elicitjs.github.io/editing/existence.md#predicate) receive `(datum, index, table, actor)`. A rule such as `(d, i, table, actor) => d.by !== actor` or JSON `{ "expr": "datum.by != actor" }` keeps agent-authored rows read-only for pointer drags while letting the agent revise its own rows.
+
+## API reference
+
+### `exchange(chart, options)`
+
+Wraps a live chart in a transport-agnostic co-authoring protocol for MCP Apps, WebSockets, React hooks or custom agent loops. Tracks monotonic revisions, actor attribution, atomic delta writes, touched cells, runtime warnings and submission readiness.
+
+No JSON form: this is called in JavaScript.
+
+```ts
+exchange(chart, { title?, specId?, chartId?, library?, readiness?, spec?, stageLabels? }) → ExchangeHandle
+ex.snapshot() → ExchangeSnapshot
+ex.apply(ops, { actor?, baseRev? }) → ExchangeApplyResult
+ex.readback(extra?) → ReadbackPayload
+ex.describe() → ExchangeDescription
+ex.readiness() → { ready, reasons }
+ex.warnings() → ExchangeWarning[]
+ex.on("change" | "select", cb) → () => boolean
+ex.destroy() → void
+```
+
+Options:
+
+| Option | Type | Default | Description |
+| --- | --- | --- | --- |
+| `title / specId / chartId / library` | `string \| null` |   | Metadata forwarded to `ex.readback()`. |
+| `readiness` | `ReadinessSpec` |   | Declarative completion rules checked by `ex.readiness()` and attached to every snapshot and change event: `requireTouched` (`boolean \| number \| string[]`), `includeAgent` (default `false`), `minRows`, `maxRows`, `expr` and `check`. |
+| `spec / stageLabels` | `unknown / string[]` |   | Supplies the chart spec or stage label list so `ex.describe()` computes stage counts and `stage:prev` / `stage:next` actions. |
+| `ex.apply(ops, { actor, baseRev })` | `ExchangeOp \| ExchangeOp[]` | `{ actor: "agent" }` | Runs one or more operations in a single undoable transaction: `control` (`set` or `fire`, placing plane `create` controls at an open point when `x` and `y` are omitted), row ops (`add`, `set`, `remove`), `setStage` and `setDomain`. When `baseRev` differs from `ex.rev`, `apply` writes nothing and returns `stale: true` with the current rows. |
+| `ex.describe()` |   |   | Returns the chart’s edits, host-renderable `actions` (`create`, `remove`, discrete `set`, `commit` and `stage`) with live `enabled` state, `choices` and executable `op` objects, plus `tables` and `stages`. |
+
+Returns / emits: An `ExchangeHandle` exposing `rev`, `lastActor`, `snapshot`, `apply`, `readback`, `describe`, `readiness`, `warnings`, `on` and `destroy`. Call `ex.destroy()` when unmounting to detach chart and warning listeners.
+
+## Where next
+
+- **[Agent SDK](https://elicitjs.github.io/agents/sdk.md)** covers scoped catalogs, structured schemas, validation, repair, patching and standalone `readback`.
+- **[Update a card](https://elicitjs.github.io/agents/mcp/updates.md#update)** shows how `elicitjs-mcp` uses `exchange(chart)` to apply delta `ops` in `update_chart`.
+- **[Datasets & linked charts](https://elicitjs.github.io/dataset.md)** documents `ds.apply`, `ds.getTouched` and `ChangeInfo` in full.
+- **[Adding, removing & locking rows](https://elicitjs.github.io/editing/existence.md#predicate)** documents `lock` predicates and context rows.

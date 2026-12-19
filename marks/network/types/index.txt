@@ -1,0 +1,527 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4856","static/chunks/app/marks/network/types/page-9abee7cac5a2d4aa.js"],"DocShell"]
+8:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4856","static/chunks/app/marks/network/types/page-9abee7cac5a2d4aa.js"],"CodeBlock"]
+14:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","marks","network","types",""],"i":false,"f":[[["",{"children":["marks",{"children":["network",{"children":["types",{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["network",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["types",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Network types"}],"\n",["$","p",null,{"className":"lead","children":["A links table states four facts about its links: ",["$","code",null,{"className":"inline","children":"directed"}],", ",["$","code",null,{"className":"inline","children":"multi"}],", ",["$","code",null,{"className":"inline","children":"selfLoops"}]," and ",["$","code",null,{"className":"inline","children":"tree"}],". The four facts combine into the usual kinds of network, from a graph to a multidigraph to a tree. ",["$","code",null,{"className":"inline","children":"edit.network.connect"}]," and ",["$","code",null,{"className":"inline","children":"rewire"}]," add only the links that the facts allow."]}],"\n",["$","section",null,{"id":"kinds","children":[["$","h2",null,{"className":"section","children":"Kinds of network"}],[["$","p",".0",{"children":["A links table states each fact as a key beside ",["$","code",null,{"className":"inline","children":"fields"}],". ",["$","code",null,{"className":"inline","children":"directed"}],", ",["$","code",null,{"className":"inline","children":"multi"}]," and ",["$","code",null,{"className":"inline","children":"selfLoops"}]," set which links one pair of nodes may hold. ",["$","code",null,{"className":"inline","children":"tree"}]," sets the shape that all the links form together:"],"className":"intro"}],["$","$L8",".1",{"children":["$","code",null,{"className":"language-js","children":"tables: {\n  nodes: { fields: { … } },\n  links: {\n    directed: true,\n    multi: true,\n    selfLoops: true,\n    fields: { source: { type: \"source\" }, target: { type: \"target\" } },\n  },\n}\n"}]}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"directed"}]," and ","$L9"," combine into the four usual kinds of network:"],"className":"intro"}],"$La","$Lb","$Lc"],null]}],"\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11"]}],null,"$L12"]}],{},null,false]},null,false]},null,false]},null,false]},null,false],"$L13",false]],"m":"$undefined","G":["$14",[]],"s":false,"S":true}
+15:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4856","static/chunks/app/marks/network/types/page-9abee7cac5a2d4aa.js"],"Example"]
+1b:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4856","static/chunks/app/marks/network/types/page-9abee7cac5a2d4aa.js"],""]
+1e:I[30887,[],"OutletBoundary"]
+20:I[13766,[],"AsyncMetadataOutlet"]
+22:I[30887,[],"ViewportBoundary"]
+24:I[30887,[],"MetadataBoundary"]
+25:"$Sreact.suspense"
+9:["$","code",null,{"className":"inline","children":"multi"}]
+a:["$","div",".3",{"className":"api-table-wrap","children":["$","table",null,{"className":"api-table","children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"kind"}],["$","th",null,{"children":["$","code",null,{"children":"directed"}]}],["$","th",null,{"children":["$","code",null,{"children":"multi"}]}],["$","th",null,{"children":"one pair may have"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":"graph"}],["$","td",null,{"children":["$","code",null,{"children":"false"}]}],["$","td",null,{"children":"—"}],["$","td",null,{"children":"one link"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"digraph"}],["$","td",null,{"children":["$","code",null,{"children":"true"}]}],["$","td",null,{"children":"—"}],["$","td",null,{"children":"one link each way"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"multigraph"}],["$","td",null,{"children":["$","code",null,{"children":"false"}]}],["$","td",null,{"children":["$","code",null,{"children":"true"}]}],["$","td",null,{"children":"any number of links"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"multidigraph"}],["$","td",null,{"children":["$","code",null,{"children":"true"}]}],["$","td",null,{"children":["$","code",null,{"children":"true"}]}],["$","td",null,{"children":"any number, either way"}]]}]]}]]}]}]
+b:["$","p",".4",{"children":[["$","code",null,{"className":"inline","children":"selfLoops: true"}]," allows a link from a node to itself in any of the four kinds, as ",["$","a",null,{"href":"#multi","children":"Parallel links and loops"}]," shows. ",["$","code",null,{"className":"inline","children":"tree: true"}]," makes the links a tree, as ",["$","a",null,{"href":"#tree","children":"A tree"}]," shows."],"className":"intro"}]
+c:["$","p",".5",{"children":["Every edit keeps to the facts. ",["$","code",null,{"className":"inline","children":"connect"}]," and ",["$","code",null,{"className":"inline","children":"rewire"}]," add only the links that the table’s facts allow. A row in ",["$","code",null,{"className":"inline","children":"data"}]," or ",["$","code",null,{"className":"inline","children":"setData"}]," that breaks a fact the table states logs a warning."],"className":"intro"}]
+16:T6dc,const chart = Elicit({
+  width: 460,
+  height: 280,
+  margins: {
+    top: 24,
+    right: 24,
+    bottom: 24,
+    left: 24,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: {
+          type: "categorical",
+          key: true,
+          open: true,
+        },
+        name: {
+          type: "categorical",
+          open: true,
+        },
+        x: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        y: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+      },
+      // `directed: false` makes a graph: a tie has no
+      // direction, and a pair of people holds one tie.
+      ties: {
+        directed: false,
+        fields: {
+          a: { type: "source" },
+          b: { type: "target" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "ana", name: "Ana", x: 18, y: 70 },
+      { id: "ben", name: "Ben", x: 50, y: 82 },
+      { id: "cleo", name: "Cleo", x: 82, y: 66 },
+      { id: "dev", name: "Dev", x: 34, y: 22 },
+      { id: "eli", name: "Eli", x: 70, y: 20 },
+    ],
+    ties: [
+      { a: "ana", b: "ben" },
+      { a: "ben", b: "cleo" },
+      { a: "dev", b: "ana" },
+    ],
+  },
+  marks: [
+    link({
+      inset: 3,
+      stroke: "#94A5B3",
+      strokeWidth: 1.5,
+      edits: [remove({ when: when.alt })],
+    }),
+    node({
+      size: 10,
+      fill: "#50AEB7",
+      edits: [
+        edit.network.connect({ when: when.shift }),
+      ],
+      channels: {
+        x: {
+          field: "x",
+          edit: move({
+            channels: ["x", "y"],
+            when: when.noShift,
+          }),
+        },
+        y: { field: "y" },
+        text: { field: "name" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+d:["$","section",null,{"id":"graph","children":[["$","h2",null,{"className":"section","children":"A graph"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"directed: false"}]," treats a pair as unordered: ",["$","code",null,{"className":"inline","children":"b → a"}]," names the same link as ",["$","code",null,{"className":"inline","children":"a → b"}],", so ",["$","code",null,{"className":"inline","children":"connect"}]," refuses ",["$","code",null,{"className":"inline","children":"b → a"}]," once ",["$","code",null,{"className":"inline","children":"a → b"}]," exists. The links draw without arrowheads. On a table declared ",["$","code",null,{"className":"inline","children":"directed: false"}],", ",["$","code",null,{"className":"inline","children":"edit.network.reverse"}]," leaves the row unchanged and logs a warning."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L15",".1",{"code":"$16","title":"Who knows whom","blurb":"The ties table declares directed: false, so a tie has no direction, and a pair of people holds one tie.","try":[["$","b",null,{"children":"Shift-drag"}]," from Ana to Eli to add a tie. ",["$","b",null,{"children":"Shift-drag"}]," from Ben back to Ana: Ana and Ben already share a tie, so no tie is added. ",["$","b",null,{"children":"Alt-click"}]," a tie to remove it."]}]]}]]}]
+17:T647,const chart = Elicit({
+  width: 460,
+  height: 280,
+  margins: {
+    top: 24,
+    right: 24,
+    bottom: 24,
+    left: 24,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: {
+          type: "categorical",
+          key: true,
+          open: true,
+        },
+        name: {
+          type: "categorical",
+          open: true,
+        },
+        x: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        y: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+      },
+      links: {
+        role: "links",
+        directed: true,
+        fields: {
+          source: { type: "source" },
+          target: { type: "target" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "a", name: "Ana", x: 20, y: 68 },
+      { id: "b", name: "Ben", x: 76, y: 68 },
+      { id: "c", name: "Cleo", x: 48, y: 20 },
+    ],
+    links: [
+      { source: "a", target: "b" },
+      { source: "b", target: "a" },
+      { source: "b", target: "c" },
+    ],
+  },
+  marks: [
+    link({
+      inset: 3,
+      stroke: "#94A5B3",
+      strokeWidth: 1.5,
+      edits: [edit.network.reverse({ when: when.alt })],
+    }),
+    node({
+      size: 10,
+      fill: "#50AEB7",
+      edits: [
+        edit.network.connect({ when: when.shift }),
+      ],
+      channels: {
+        x: {
+          field: "x",
+          edit: move({
+            channels: ["x", "y"],
+            when: when.noShift,
+          }),
+        },
+        y: { field: "y" },
+        text: { field: "name" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+e:["$","section",null,{"id":"directed","children":[["$","h2",null,{"className":"section","children":"A digraph"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"directed: true"}]," draws an arrowhead at the target of each link and bows reciprocal links apart, so ",["$","code",null,{"className":"inline","children":"a → b"}]," and ",["$","code",null,{"className":"inline","children":"b → a"}]," stay readable. ",["$","code",null,{"className":"inline","children":"edit.network.reverse"}]," swaps the two ends of a link on any table not declared ",["$","code",null,{"className":"inline","children":"directed: false"}],"."],"className":"intro"}],["$","p",".1",{"children":["With ",["$","code",null,{"className":"inline","children":"directed"}]," left out, links draw without arrowheads, and ",["$","code",null,{"className":"inline","children":"a → b"}]," and ",["$","code",null,{"className":"inline","children":"b → a"}]," count as two different links, drawn side by side."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L15",".2",{"code":"$17","title":"Directed links","blurb":"The links table declares directed: true, so each link draws an arrowhead at its target, and the two links between Ana and Ben bow apart.","try":[["$","b",null,{"children":"Alt-click"}]," the link from Ben to Cleo to reverse the link. ",["$","b",null,{"children":"Shift-drag"}]," from one node to another to add a link. Add a second link the other way round, and the two links bow apart. ",["$","b",null,{"children":"Drag"}]," a node to move it."]}]]}]]}]
+18:T7ff,const chart = Elicit({
+  width: 460,
+  height: 280,
+  margins: {
+    top: 24,
+    right: 24,
+    bottom: 24,
+    left: 24,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: {
+          type: "categorical",
+          key: true,
+          open: true,
+        },
+        name: {
+          type: "categorical",
+          open: true,
+        },
+        x: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        y: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+      },
+      // `multi: true` makes a multigraph: the table
+      // holds one link for each paper that two people
+      // wrote together.
+      papers: {
+        directed: false,
+        multi: true,
+        fields: {
+          a: { type: "source" },
+          b: { type: "target" },
+          title: {
+            type: "categorical",
+            open: true,
+            default: "New paper",
+          },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "ana", name: "Ana", x: 18, y: 64 },
+      { id: "ben", name: "Ben", x: 80, y: 70 },
+      { id: "cleo", name: "Cleo", x: 50, y: 18 },
+    ],
+    papers: [
+      { a: "ana", b: "ben", title: "Survey design" },
+      { a: "ana", b: "ben", title: "Belief drift" },
+      { a: "ben", b: "ana", title: "Priors" },
+      { a: "ben", b: "cleo", title: "Maps" },
+    ],
+  },
+  marks: [
+    link({
+      inset: 3,
+      stroke: "#94A5B3",
+      strokeWidth: 1.5,
+      edits: [remove({ when: when.alt })],
+      channels: {
+        text: {
+          field: "title",
+          edit: editText(),
+        },
+      },
+    }),
+    node({
+      size: 10,
+      fill: "#50AEB7",
+      edits: [
+        edit.network.connect({ when: when.shift }),
+      ],
+      channels: {
+        x: {
+          field: "x",
+          edit: move({
+            channels: ["x", "y"],
+            when: when.noShift,
+          }),
+        },
+        y: { field: "y" },
+        text: { field: "name" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+f:["$","section",null,{"id":"multigraph","children":[["$","h2",null,{"className":"section","children":"A multigraph"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"multi: true"}]," lets a pair of nodes hold more than one link. With ",["$","code",null,{"className":"inline","children":"directed: false"}],", ",["$","code",null,{"className":"inline","children":"a → b"}]," and ",["$","code",null,{"className":"inline","children":"b → a"}]," count as two links between the same pair, and all the links between two nodes fan apart. Give the links table columns of its own to tell the links apart."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L15",".1",{"code":"$18","title":"Papers written together","blurb":"The papers table declares directed: false and multi: true. Each link stands for one paper, and the title column of the papers table labels the link.","try":[["$","b",null,{"children":"Shift-drag"}]," from Ana to Ben to add a fourth paper: the links fan out to make room. ",["$","b",null,{"children":"Double-click"}]," a label to retitle a paper, and ",["$","b",null,{"children":"Alt-click"}]," a link to remove the paper."]}]]}]]}]
+19:Tabc,const chart = Elicit({
+  width: 560,
+  height: 240,
+  margins: {
+    top: 24,
+    right: 24,
+    bottom: 24,
+    left: 24,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      states: {
+        role: "nodes",
+        fields: {
+          id: {
+            type: "categorical",
+            key: true,
+            open: true,
+          },
+          label: {
+            type: "categorical",
+            open: true,
+          },
+          x: {
+            type: "quantitative",
+            domain: [0, 100],
+          },
+          y: {
+            type: "quantitative",
+            domain: [0, 100],
+          },
+        },
+      },
+      transitions: {
+        role: "links",
+        // The three facts make a multidigraph with
+        // loops. Two events may join the same pair of
+        // states, and an event may lead from a state
+        // back to the same state.
+        directed: true,
+        multi: true,
+        selfLoops: true,
+        fields: {
+          source: { type: "source" },
+          target: { type: "target" },
+          event: {
+            type: "categorical",
+            open: true,
+          },
+        },
+      },
+    },
+  },
+  data: {
+    states: [
+      { id: "locked", label: "Locked", x: 12, y: 62 },
+      { id: "closed", label: "Closed", x: 50, y: 62 },
+      { id: "open", label: "Open", x: 88, y: 62 },
+    ],
+    transitions: [
+      {
+        source: "closed",
+        target: "open",
+        event: "open",
+      },
+      {
+        source: "open",
+        target: "closed",
+        event: "close",
+      },
+      {
+        source: "open",
+        target: "closed",
+        event: "slam",
+      },
+      {
+        source: "closed",
+        target: "locked",
+        event: "lock",
+      },
+      {
+        source: "locked",
+        target: "closed",
+        event: "unlock",
+      },
+      {
+        source: "locked",
+        target: "locked",
+        event: "wrong key",
+      },
+      {
+        source: "closed",
+        target: "closed",
+        event: "knock",
+      },
+    ],
+  },
+  marks: [
+    link({
+      stroke: "#46596B",
+      strokeWidth: 1.5,
+      channels: { text: { field: "event" } },
+      edits: [edit.network.rewire(), editText()],
+    }),
+    sticker({
+      fill: "#ECF3F9",
+      stroke: "#1D4467",
+      cornerRadius: 14,
+      maxWidth: 90,
+      channels: {
+        x: {
+          field: "x",
+          edit: move({
+            channels: ["x", "y"],
+            mode: "relative",
+          }),
+        },
+        y: { field: "y" },
+        text: { field: "label" },
+        ports: {
+          value: true,
+          edit: edit.network.connect({
+            defaults: { event: "event" },
+          }),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+10:["$","section",null,{"id":"multi","children":[["$","h2",null,{"className":"section","children":"Parallel links and loops"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"multi: true"}]," lets ",["$","code",null,{"className":"inline","children":"connect"}]," and ",["$","code",null,{"className":"inline","children":"rewire"}]," add a link between two nodes that already share a link. Under ",["$","code",null,{"className":"inline","children":"curvature: \"auto\""}],", the links between the same two nodes fan apart."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"selfLoops: true"}]," lets ",["$","code",null,{"className":"inline","children":"connect"}]," and ",["$","code",null,{"className":"inline","children":"rewire"}]," link a node to itself. Drag from a port to another port of the same node, or drag off the port and release on the node's body."],"className":"intro"}],["$","p",".2",{"children":["A link from a node to itself draws as a loop. The loop leaves and returns by one edge, or goes round the node from an ",["$","code",null,{"className":"inline","children":"out"}]," port to an ",["$","code",null,{"className":"inline","children":"in"}]," port. Further loops on the same node take the free edges first, then nest outward. ",["$","code",null,{"className":"inline","children":"loopRadius"}]," sets how far a loop reaches from its node, in px, and defaults to ",["$","code",null,{"className":"inline","children":"22"}],"."],"className":"intro"}],["$","p",".3",{"children":["Rows that hold a parallel pair or a loop always draw. With ",["$","code",null,{"className":"inline","children":"multi: false"}]," or ",["$","code",null,{"className":"inline","children":"selfLoops: false"}]," declared, such a row also logs a warning."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L15",".4",{"code":"$19","title":"A state machine","blurb":"The transitions table declares directed, multi and selfLoops. Two events, close and slam, lead from Open to Closed, and the events knock and wrong key lead from a state back to the same state.","try":"$L1a"}]]}]]}]
+1c:T7c5,const chart = Elicit({
+  width: 520,
+  height: 300,
+  margins: {
+    top: 24,
+    right: 24,
+    bottom: 24,
+    left: 24,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: {
+          type: "categorical",
+          key: true,
+          open: true,
+        },
+        name: {
+          type: "categorical",
+          open: true,
+        },
+        x: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        y: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+      },
+      // `tree: true` gives each person at most one
+      // manager, and nobody reports to themselves.
+      reports: {
+        tree: true,
+        fields: {
+          manager: { type: "parent" },
+          person: { type: "child" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "ada", name: "Ada", x: 50, y: 88 },
+      { id: "bo", name: "Bo", x: 25, y: 55 },
+      { id: "cy", name: "Cy", x: 75, y: 55 },
+      { id: "di", name: "Di", x: 12, y: 18 },
+      { id: "ed", name: "Ed", x: 38, y: 18 },
+      { id: "fay", name: "Fay", x: 75, y: 18 },
+      { id: "gus", name: "Gus", x: 92, y: 80 },
+    ],
+    reports: [
+      { manager: "ada", person: "bo" },
+      { manager: "ada", person: "cy" },
+      { manager: "bo", person: "di" },
+      { manager: "bo", person: "ed" },
+      { manager: "cy", person: "fay" },
+    ],
+  },
+  marks: [
+    link({
+      inset: 3,
+      stroke: "#94A5B3",
+      strokeWidth: 1.5,
+      edits: [
+        edit.network.rewire({ channels: ["source"] }),
+      ],
+    }),
+    node({
+      size: 10,
+      fill: "#50AEB7",
+      edits: [
+        edit.network.connect({ when: when.shift }),
+      ],
+      channels: {
+        x: {
+          field: "x",
+          edit: move({
+            channels: ["x", "y"],
+            when: when.noShift,
+          }),
+        },
+        y: { field: "y" },
+        text: { field: "name" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+11:["$","section",null,{"id":"tree","children":[["$","h2",null,{"className":"section","children":"A tree"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"tree: true"}]," declares that the links form a tree: every node has at most one parent, and no node sits under itself. Name the two ends with the column types ",["$","code",null,{"className":"inline","children":"parent"}]," and ",["$","code",null,{"className":"inline","children":"child"}],". ",["$","code",null,{"className":"inline","children":"tree: true"}]," implies ",["$","code",null,{"className":"inline","children":"directed: true"}],", ",["$","code",null,{"className":"inline","children":"multi: false"}]," and ",["$","code",null,{"className":"inline","children":"selfLoops: false"}],", so declaring ",["$","code",null,{"className":"inline","children":"directed: false"}],", ",["$","code",null,{"className":"inline","children":"multi: true"}]," or ",["$","code",null,{"className":"inline","children":"selfLoops: true"}]," beside ",["$","code",null,{"className":"inline","children":"tree: true"}]," throws an error."],"className":"intro"}],["$","$L8",".1",{"children":["$","code",null,{"className":"language-js","children":"reports: {\n  tree: true,\n  fields: {\n    manager: { type: \"parent\" },\n    person: { type: \"child\" },\n  },\n},\n"}]}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"connect"}]," and ",["$","code",null,{"className":"inline","children":"rewire"}]," refuse a link that gives a node a second parent or closes a loop. A dataset holds one tree table. A chart draws the tree with ",["$","code",null,{"className":"inline","children":"link()"}],", as in this example, or as boxes inside boxes, as ",["$","$L1b",null,{"href":"/marks/hierarchy","children":"Hierarchy"}]," shows. ",["$","code",null,{"className":"inline","children":"layout.network.tree"}]," places the nodes of a tree, as ",["$","$L1b",null,{"href":"/marks/network/layouts","children":"Network layouts"}]," shows."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L15",".3",{"code":"$1c","title":"Who reports to whom","blurb":"The reports table declares tree: true and names its ends with a parent column and a child column. connect refuses a link that gives a person a second manager or closes a loop.","try":"$L1d"}]]}]]}]
+12:["$","$L1e",null,{"children":["$L1f",["$","$L20",null,{"promise":"$@21"}]]}]
+13:["$","$1","h",{"children":[null,[["$","$L22",null,{"children":"$L23"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L24",null,{"children":["$","div",null,{"hidden":true,"children":["$","$25",null,{"fallback":null,"children":"$L26"}]}]}]]}]
+1a:[["$","b",null,{"children":"Hover"}]," a state and drag from a port to another state to add a transition, even where a transition already runs. Drag to another port of the same state to add a loop."," ",["$","b",null,{"children":"Double-click"}]," a label to rename the event. ",["$","b",null,{"children":"Hover"}]," a transition and drag an end to another state to move the end, or into empty space to delete the transition."]
+1d:[["$","b",null,{"children":"Shift-drag"}]," from Cy to Gus: Gus now reports to Cy. ",["$","b",null,{"children":"Shift-drag"}]," from Ada to Fay: Fay already has a manager, so no link is added. ",["$","b",null,{"children":"Hover"}]," a link and drag the link's manager end to another person to move the report."]
+23:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+1f:null
+27:I[60214,[],"IconMark"]
+21:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L27","3",{}]],"error":null,"digest":"$undefined"}
+26:"$21:metadata"

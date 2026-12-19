@@ -1,0 +1,405 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","8459","static/chunks/app/marks/hierarchy/page-310009a3ef4a8964.js"],"DocShell"]
+8:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","8459","static/chunks/app/marks/hierarchy/page-310009a3ef4a8964.js"],""]
+9:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","8459","static/chunks/app/marks/hierarchy/page-310009a3ef4a8964.js"],"ApiReference"]
+16:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","marks","hierarchy",""],"i":false,"f":[[["",{"children":["marks",{"children":["hierarchy",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["hierarchy",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Hierarchy"}],"\n",["$","p",null,{"className":"lead","children":["A ",["$","strong",null,{"children":"hierarchy"}]," dataset records which node sits inside which other node. The schema declares a network with a table of nodes and a table declared ",["$","code",null,{"className":"inline","children":"nesting: true"}],", which holds one row for each node inside a container. Each chart picks how to draw the tree: as boxes inside boxes, with ",["$","code",null,{"className":"inline","children":"layout.hierarchy.contain"}]," or a mark’s ",["$","code",null,{"className":"inline","children":"contains"}],", or as links."]}],"\n",["$","p",null,{"children":["For architecture diagrams, statecharts and swimlanes that mix nesting with links, see ",["$","$L8",null,{"href":"/diagrams","children":"Diagrams"}],"."]}],"\n",["$","$L9",null,{"entries":[{"name":"nesting: true","summary":["Declares a network whose nesting rows form a tree: a"," ",["$","code",null,{"className":"inline","children":"nodes"}]," table and a table declared"," ",["$","code",null,{"className":"inline","children":"nesting: true"}]," (or"," ",["$","code",null,{"className":"inline","children":"tree: true"}],"). Each nesting row places one node inside another. A plain ",["$","code",null,{"className":"inline","children":"links"}]," table is optional."],"signatures":["schema: { structure: \"network\", tables: { nodes, nesting: { nesting: true, fields }, links? } }"],"options":[{"name":"nodes","type":"table","default":"required","desc":["Holds one row for each node, and requires a"," ",["$","code",null,{"className":"inline","children":"key: true"}]," column. Under another name, the table takes ",["$","code",null,{"className":"inline","children":"role: \"nodes\""}],"."]},{"name":"nesting","type":"table","default":"required","desc":["Declared as ","$La",", under any name. A column of type ","$Lb"," names the contained node, and a column of type ","$Lc"," names the container. Each node has at most one container. A dataset holds one nesting table. Further columns take a ","$Ld",","," ","$Le"," and ","$Lf",", as in any table."]},{"name":"links","type":"table","default":"none","desc":"$L10"}]}]}],"\n","$L11","\n","$L12","\n","$L13"]}],null,"$L14"]}],{},null,false]},null,false]},null,false]},null,false],"$L15",false]],"m":"$undefined","G":["$16",[]],"s":false,"S":true}
+17:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","8459","static/chunks/app/marks/hierarchy/page-310009a3ef4a8964.js"],"CodeBlock"]
+18:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","8459","static/chunks/app/marks/hierarchy/page-310009a3ef4a8964.js"],"Example"]
+1d:I[30887,[],"OutletBoundary"]
+1f:I[13766,[],"AsyncMetadataOutlet"]
+21:I[30887,[],"ViewportBoundary"]
+23:I[30887,[],"MetadataBoundary"]
+24:"$Sreact.suspense"
+a:["$","code",null,{"className":"inline","children":"{ nesting: true, fields }"}]
+b:["$","code",null,{"className":"inline","children":"child"}]
+c:["$","code",null,{"className":"inline","children":"parent"}]
+d:["$","code",null,{"className":"inline","children":"type"}]
+e:["$","code",null,{"className":"inline","children":"domain"}]
+f:["$","code",null,{"className":"inline","children":"default"}]
+10:["Holds links between nodes, as in a ",["$","a",null,{"href":"/marks/network","children":"network"}],". Beside a nesting table, a ",["$","code",null,{"className":"inline","children":"link()"}]," mark draws nothing until the mark names the links table:"," ",["$","code",null,{"className":"inline","children":"link({ table: \"links\" })"}],"."," ",["$","code",null,{"className":"inline","children":"edit.network.connect()"}]," writes the table named"," ",["$","code",null,{"className":"inline","children":"links"}],". Under any other name, pass the name:"," ",["$","code",null,{"className":"inline","children":"edit.network.connect({ table: \"edges\" })"}],"."]
+19:Td7d,const chart = Elicit({
+  width: 520,
+  height: 340,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: {
+          type: "categorical",
+          key: true,
+          open: true,
+        },
+        label: {
+          type: "categorical",
+          open: true,
+        },
+        kind: {
+          type: "categorical",
+          domain: ["group", "note"],
+        },
+        x: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        y: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        w: {
+          type: "quantitative",
+          domain: [0, 600],
+          default: 130,
+        },
+        h: {
+          type: "quantitative",
+          domain: [0, 400],
+          default: 80,
+        },
+      },
+      nesting: {
+        nesting: true,
+        fields: {
+          child: { type: "child" },
+          parent: { type: "parent" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      {
+        id: "g1",
+        label: "Research",
+        kind: "group",
+        x: 25,
+        y: 60,
+        w: 130,
+        h: 80,
+      },
+      {
+        id: "g2",
+        label: "Build",
+        kind: "group",
+        x: 75,
+        y: 60,
+        w: 130,
+        h: 80,
+      },
+      {
+        id: "n1",
+        label: "Interviews",
+        kind: "note",
+        x: 20,
+        y: 68,
+        w: 88,
+        h: 28,
+      },
+      {
+        id: "n2",
+        label: "Survey",
+        kind: "note",
+        x: 28,
+        y: 50,
+        w: 88,
+        h: 28,
+      },
+      {
+        id: "n3",
+        label: "Prototype",
+        kind: "note",
+        x: 75,
+        y: 60,
+        w: 88,
+        h: 28,
+      },
+      {
+        id: "n4",
+        label: "Drag me in",
+        kind: "note",
+        x: 50,
+        y: 14,
+        w: 88,
+        h: 28,
+      },
+    ],
+    nesting: [
+      { child: "n1", parent: "g1" },
+      { child: "n2", parent: "g1" },
+      { child: "n3", parent: "g2" },
+    ],
+  },
+  constraints: [
+    // Only groups hold other nodes.
+    constraints.contain({
+      parent: (d) => d.kind === "group",
+    }),
+  ],
+  layout: [
+    // `fit: true` sizes each group to enclose its
+    // contents. A note keeps the size in its row.
+    layout.hierarchy.contain({
+      padding: 12,
+      fit: true,
+    }),
+    layout.dodge(),
+  ],
+  marks: [
+    rect({
+      cornerRadius: 6,
+      stroke: "#46596B",
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+        edit.hierarchy.nest(),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+        fill: {
+          fn: (d) =>
+            d.kind === "group" ? "#EDF7F8" : "#EBD6AD",
+        },
+      },
+    }),
+    text({
+      fontSize: 11,
+      channels: {
+        fill: {
+          fn: (d) =>
+            d.kind === "group" ? null : "#14283A",
+        },
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        // `dy` lifts a group's name above the group's
+        // box, which is `h` pixels tall.
+        dy: {
+          fn: (d) =>
+            d.kind === "group" ? -d.h / 2 - 8 : 0,
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+11:["$","section",null,{"id":"schema","children":[["$","h2",null,{"className":"section","children":"Declaring the structure"}],[["$","p",".0",{"children":["Declare a ",["$","code",null,{"className":"inline","children":"nodes"}]," table and a table with ",["$","code",null,{"className":"inline","children":"nesting: true"}]," under ",["$","code",null,{"className":"inline","children":"structure: \"network\""}],". ",["$","code",null,{"className":"inline","children":"tree: true"}]," declares the same fact as ",["$","code",null,{"className":"inline","children":"nesting: true"}],". You may add a plain ",["$","code",null,{"className":"inline","children":"links"}]," table beside the nesting table."],"className":"intro"}],["$","$L17",".1",{"children":["$","code",null,{"className":"language-js","children":"schema: {\n  structure: \"network\",\n  tables: {\n    nodes: {\n      id: {\n        type: \"categorical\",\n        key: true,\n        open: true,\n      },\n      kind: {\n        type: \"categorical\",\n        domain: [\"group\", \"note\"],\n      },\n      x: {\n        type: \"quantitative\",\n        domain: [0, 100],\n      },\n      y: {\n        type: \"quantitative\",\n        domain: [0, 100],\n      },\n      w: {\n        type: \"quantitative\",\n        domain: [0, 600],\n        default: 130,\n      },\n      h: {\n        type: \"quantitative\",\n        domain: [0, 400],\n        default: 80,\n      },\n    },\n    nesting: {\n      nesting: true,\n      fields: {\n        child: { type: \"child\" },\n        parent: { type: \"parent\" },\n      },\n    },\n  },\n},\n"}]}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"getData()"}],", ",["$","code",null,{"className":"inline","children":"onChange"}]," and ",["$","code",null,{"className":"inline","children":"setData"}]," use one array per table. A table you leave out of ",["$","code",null,{"className":"inline","children":"data"}]," starts empty."],"className":"intro"}],["$","p",".3",{"children":["The schema declares only that the nesting rows form a tree. Each chart sets how the tree is drawn. ",["$","code",null,{"className":"inline","children":"layout.hierarchy.contain()"}],", or a mark's ",["$","code",null,{"className":"inline","children":"contains"}],", keeps each container's contents inside the container's box. A chart with neither option draws each node where the node's own columns place it. A chart without containers can draw the tree with a ",["$","code",null,{"className":"inline","children":"link"}]," mark, as ",["$","$L8",null,{"href":"/structure#two-drawings","children":"A tree drawn as boxes and as connectors"}]," does. See ",["$","$L8",null,{"href":"/structure","children":"Structure"}]," for how the tables relate to each other."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L18",".4",{"code":"$19","title":"Notes dropped into groups that fit their contents","blurb":"constraints.contain lets only the rows of kind group hold other nodes. layout.hierarchy.contain({ fit: true }) sizes each group to enclose its notes.","try":"$L1a"}]]}]]}]
+12:["$","section",null,{"id":"nesting","children":[["$","h2",null,{"className":"section","children":"The nesting table"}],[["$","p",".0",{"children":"Declare the nesting table like any other table, with a field map that gives every column a type.","className":"intro"}],["$","p",".1",{"children":["The nesting table requires one column of type ",["$","code",null,{"className":"inline","children":"child"}],", which names the contained node, and one column of type ",["$","code",null,{"className":"inline","children":"parent"}],", which names the container. Both columns reference the nodes table's ",["$","code",null,{"className":"inline","children":"key: true"}]," column, so each value names a node. The column types mark the two ends, so you choose the column names and their order."],"className":"intro"}],["$","$L17",".2",{"children":["$","code",null,{"className":"language-js","children":"nesting: {\n  nesting: true,\n  fields: {\n    // `child` names the contained node, and `parent`\n    // names the container.\n    child: { type: \"child\" },\n    parent: { type: \"parent\" },\n  },\n},\n"}]}],["$","p",".3",{"children":["Each row places one node inside one container. A node that no row names as ",["$","code",null,{"className":"inline","children":"child"}]," sits at the top level. ",["$","code",null,{"className":"inline","children":"nesting: true"}]," allows each node at most one container, and forbids a node from containing itself or any node inside it. Elicit.js drops a row from ",["$","code",null,{"className":"inline","children":"data"}]," or ",["$","code",null,{"className":"inline","children":"setData"}]," that breaks either rule, and logs a warning. Elicit.js also drops, with a warning, a row that names a missing node."],"className":"intro"}],["$","p",".4",{"children":["Add columns to the nesting table to record facts about each membership. Each extra column takes a ",["$","code",null,{"className":"inline","children":"type"}],", a ",["$","code",null,{"className":"inline","children":"domain"}]," and a ",["$","code",null,{"className":"inline","children":"default"}],", as in any other table. A row that a drop creates takes each column's ",["$","code",null,{"className":"inline","children":"default"}],", or the value you pass in ",["$","code",null,{"className":"inline","children":"edit.hierarchy.nest({ defaults })"}],"."],"className":"intro"}],["$","$L17",".5",{"children":["$","code",null,{"className":"language-js","children":"nesting: {\n  nesting: true,\n  fields: {\n    child: { type: \"child\" },\n    parent: { type: \"parent\" },\n    coder: {\n      type: \"categorical\",\n      domain: [\"seed\", \"participant\"],\n      default: \"participant\",\n    },\n  },\n},\n"}]}],["$","p",".6",{"children":["Removing a node removes every node inside it, at every depth, with the nesting rows and links that name those nodes. ",["$","code",null,{"className":"inline","children":"remove({ children: \"keep\" })"}]," instead moves the removed node's contents up to the removed node's parent. See ",["$","$L8",null,{"href":"/marks/hierarchy/editing#add-remove","children":"Adding and removing nodes"}],"."],"className":"intro"}]],null]}]
+1b:Te34,const chart = Elicit({
+  width: 520,
+  height: 320,
+  margins: {
+    top: 20,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      // The tables take names from the data, and `role`
+      // marks `topics` as the nodes table.
+      topics: {
+        role: "nodes",
+        fields: {
+          name: {
+            type: "categorical",
+            key: true,
+            open: true,
+          },
+          kind: {
+            type: "categorical",
+            domain: ["theme", "quote"],
+          },
+          x: {
+            type: "quantitative",
+            domain: [0, 100],
+          },
+          y: {
+            type: "quantitative",
+            domain: [0, 100],
+          },
+          w: {
+            type: "quantitative",
+            domain: [0, 600],
+            default: 130,
+          },
+          h: {
+            type: "quantitative",
+            domain: [0, 400],
+            default: 80,
+          },
+        },
+      },
+      memberships: {
+        nesting: true,
+        fields: {
+          // The `child` and `parent` types mark the two
+          // ends of each membership.
+          quote: { type: "child" },
+          theme: { type: "parent" },
+          // `coder` records who made each membership. A
+          // row that a drop creates takes the
+          // `default`.
+          coder: {
+            type: "categorical",
+            domain: ["seed", "participant"],
+            default: "participant",
+          },
+        },
+      },
+    },
+  },
+  data: {
+    topics: [
+      {
+        name: "Trust",
+        kind: "theme",
+        x: 25,
+        y: 58,
+        w: 130,
+        h: 80,
+      },
+      {
+        name: "Cost",
+        kind: "theme",
+        x: 75,
+        y: 58,
+        w: 130,
+        h: 80,
+      },
+      {
+        name: "\u201cIt just works\u201d",
+        kind: "quote",
+        x: 25,
+        y: 58,
+        w: 104,
+        h: 26,
+      },
+      {
+        name: "\u201cToo pricey\u201d",
+        kind: "quote",
+        x: 75,
+        y: 58,
+        w: 104,
+        h: 26,
+      },
+      {
+        name: "\u201cWho sees my data?\u201d",
+        kind: "quote",
+        x: 50,
+        y: 12,
+        w: 140,
+        h: 26,
+      },
+    ],
+    memberships: [
+      {
+        quote: "\u201cIt just works\u201d",
+        theme: "Trust",
+        coder: "seed",
+      },
+      {
+        quote: "\u201cToo pricey\u201d",
+        theme: "Cost",
+        coder: "seed",
+      },
+    ],
+  },
+  constraints: [
+    constraints.contain({
+      parent: (d) => d.kind === "theme",
+    }),
+  ],
+  layout: [
+    layout.hierarchy.contain({
+      padding: 12,
+      fit: true,
+    }),
+    layout.dodge(),
+  ],
+  marks: [
+    rect({
+      cornerRadius: 6,
+      stroke: "#46596B",
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+        edit.hierarchy.nest(),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+        fill: {
+          fn: (d) =>
+            d.kind === "theme" ? "#EDF7F8" : "#EBD6AD",
+        },
+      },
+    }),
+    text({
+      fontSize: 11,
+      channels: {
+        fill: {
+          fn: (d) =>
+            d.kind === "theme" ? null : "#14283A",
+        },
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "name" },
+        dy: {
+          fn: (d) =>
+            d.kind === "theme" ? -d.h / 2 - 8 : 0,
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+13:["$","section",null,{"id":"naming","children":[["$","h2",null,{"className":"section","children":"Naming the tables"}],[["$","p",".0",{"children":["You can name the tables for your data. Give the nodes table ",["$","code",null,{"className":"inline","children":"role: \"nodes\""}],". A table named ",["$","code",null,{"className":"inline","children":"nodes"}]," needs no ",["$","code",null,{"className":"inline","children":"role"}],", as in the examples above. The nesting table needs only ",["$","code",null,{"className":"inline","children":"nesting: true"}],", under any name."],"className":"intro"}],["$","$L17",".1",{"children":["$","code",null,{"className":"language-js","children":"tables: {\n  topics:      { role: \"nodes\", fields: { … } },\n  memberships: { nesting: true, fields: { … } },\n}\n"}]}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"data"}],", ",["$","code",null,{"className":"inline","children":"getData()"}]," and ",["$","code",null,{"className":"inline","children":"setData"}]," then key the rows by ",["$","code",null,{"className":"inline","children":"topics"}]," and ",["$","code",null,{"className":"inline","children":"memberships"}],". Marks, constraints, layouts and edits find the nodes table by its ",["$","code",null,{"className":"inline","children":"role"}]," and the nesting table by ",["$","code",null,{"className":"inline","children":"nesting: true"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L18",".3",{"code":"$1b","title":"Named tables with a coder column on each membership","blurb":"The schema names the nodes table topics and the nesting table memberships. Dropping a quote into a theme adds a memberships row, and coder takes the column's default, participant.","try":"$L1c"}]]}]]}]
+14:["$","$L1d",null,{"children":["$L1e",["$","$L1f",null,{"promise":"$@20"}]]}]
+15:["$","$1","h",{"children":[null,[["$","$L21",null,{"children":"$L22"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L23",null,{"children":["$","div",null,{"hidden":true,"children":["$","$24",null,{"fallback":null,"children":"$L25"}]}]}]]}]
+1a:[["$","b",null,{"children":"Drag"}]," a note into a group or out of one. ",["$","b",null,{"children":"Drag"}]," a group, and the group’s notes move with it. The data shows the new"," ",["$","code",null,{"className":"inline","children":"nesting"}]," rows and the group’s new"," ",["$","code",null,{"className":"inline","children":"w"}]," and ",["$","code",null,{"className":"inline","children":"h"}],"."]
+1c:[["$","b",null,{"children":"Drag"}]," the loose quote into a theme. The quote’s new"," ",["$","code",null,{"className":"inline","children":"memberships"}]," row sets"," ",["$","code",null,{"className":"inline","children":"coder"}]," to ",["$","code",null,{"className":"inline","children":"participant"}],", and the seeded rows keep ",["$","code",null,{"className":"inline","children":"seed"}],"."]
+22:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+1e:null
+26:I[60214,[],"IconMark"]
+20:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L26","3",{}]],"error":null,"digest":"$undefined"}
+25:"$20:metadata"

@@ -1,0 +1,176 @@
+# Use OpenUI with React
+
+> Source: https://elicitjs.github.io/agents/co-authoring/openui/ · Elicit.js 0.7.0-alpha.2
+
+Register a chart in an OpenUI library and bind the answer to a variable. The model chooses the chart by name. Your app supplies the Elicit.js spec.
+
+## Try the chart
+
+Drag the face toward **Tense** and watch `$answer` change. Click **Submit**, then **Restore Excited**. The face moves while the last submission keeps the coordinates you sent.
+
+## Connect the chart
+
+Use React 19 with the matching version of React DOM. Run this command in your app directory.
+
+```bash
+npm install elicitjs@alpha elicitjs-openui@alpha d3@7 @openuidev/react-lang@1.3 zod@4
+```
+
+Call `createElicitChart({ mood: spec })` once outside the React component. The returned component registers the name `ElicitChart`. Pass the component to `createLibrary` and set `root` to `"ElicitChart"` for a single chart.
+
+Copy the complete React component
+
+```jsx
+"use client";
+
+import { useState } from "react";
+import {
+  createLibrary,
+  Renderer,
+} from "@openuidev/react-lang";
+import { createElicitChart } from "elicitjs-openui";
+const calm = { valence: 0.52, arousal: -0.48 };
+
+function emotionSpec() {
+  return {
+    width: 320,
+    height: 320,
+    axes: false,
+    margins: {
+      top: 44,
+      right: 32,
+      bottom: 44,
+      left: 32,
+    },
+    schema: {
+      valence: {
+        type: "quantitative",
+        domain: [-1, 1],
+      },
+      arousal: {
+        type: "quantitative",
+        domain: [-1, 1],
+      },
+    },
+    data: [calm],
+    marks: [
+      {
+        type: "face",
+        size: 27,
+        channels: {
+          x: {
+            field: "valence",
+            edit: {
+              type: "move",
+              channels: ["x", "y"],
+            },
+          },
+          y: { field: "arousal" },
+          mouthCurve: { field: "valence" },
+          eyeScale: { field: "arousal" },
+          browHeight: { field: "arousal" },
+        },
+      },
+    ],
+  };
+}
+
+const spec = emotionSpec();
+
+const library = createLibrary({
+  components: [createElicitChart({ mood: spec })],
+  root: "ElicitChart",
+});
+const response =
+  'root = ElicitChart("mood", $answer, "Submit")';
+
+export default function Mood() {
+  const [rows, setRows] = useState(spec.data);
+  const [saved, setSaved] = useState(null);
+  const [initial, setInitial] = useState({
+    $answer: spec.data,
+  });
+
+  function restore() {
+    const next =
+      initial.$answer !== spec.data
+        ? spec.data
+        : [{ valence: 0.7, arousal: 0.7 }];
+    setRows(next);
+    setInitial({ $answer: next });
+  }
+
+  return (
+    <div>
+      <code>{response}</code>
+
+      <Renderer
+        library={library}
+        response={response}
+        initialState={initial}
+        onStateUpdate={(state) =>
+          setRows(state.$answer)
+        }
+        onAction={(event) =>
+          setSaved(event.params.rows)
+        }
+      />
+
+      <output>$answer · {JSON.stringify(rows)}</output>
+      <output>
+        Last submission ·{" "}
+        {saved
+          ? JSON.stringify(saved)
+          : "No answer yet"}
+      </output>
+      <div>
+        <button onClick={restore}>
+          {initial.$answer !== spec.data
+            ? "Restore Calm"
+            : "Restore Excited"}
+        </button>
+      </div>
+    </div>
+  );
+}
+```
+
+Save the component as `Mood.jsx`. Import the default export and render `Mood`. The example draws the draggable face. The demo adds the quadrant labels and colours with CSS.
+
+## Give the model a list of charts
+
+The keys in `createElicitChart({ mood: spec, budget: budgetSpec })` supply the chart names for the model. Each value must be an Elicit.js JSON spec. [Validate generated specs](https://elicitjs.github.io/agents/sdk/validation.md) before registration. Keep chart names and bindings stable across renders.
+
+Generate the system prompt from the same library that renders the response. Pass the prompt to your model with the person’s question. The following example checks a completed response before you pass the response to `Renderer`.
+
+```js
+import { createParser } from "@openuidev/react-lang";
+
+const example =
+  'root = ElicitChart("mood", $answer, "Submit")';
+const systemPrompt = library.prompt({
+  examples: [example],
+});
+const parser = createParser(
+  library.toJSONSchema(),
+  library.root,
+);
+const result = parser.parse(example);
+console.log(result.meta.errors);
+```
+
+Replace `example` in `parser.parse` with the model’s OpenUI Lang text. Ask the model to revise a completed response if `meta.errors` or `meta.unresolved` contains entries. When streaming, pass the accumulated text as `response`. Set `isStreaming` to `true` until the final chunk arrives. The chart mounts when streaming finishes.
+
+## Read and restore an answer
+
+| Argument | What the chart does | | --- | --- | | `"mood"` | Selects a spec by the exact name in the registry. | | `$answer` | Binds the chart to an OpenUI variable. A missing or null value takes the seed. An empty array clears the rows. | | `"Submit"` | Labels a button. Omit the third argument to hide the button. |
+
+Read `state.$answer` in `onStateUpdate` after an edit. The value contains all rows after constraints run. For named tables, the value holds an object keyed by table name. To restore an answer, pass `initialState={{ $answer: savedRows }}`. A different snapshot replaces the rows and clears undo history. Keep the saved rows in your host state when restoring them.
+
+The button calls `onAction` with `type: "elicit.submit"`. Read the registered name from `event.params.chart` and the current rows from `event.params.rows`. The host decides where to send the answer. Unmounting the renderer removes the chart and its listeners.
+
+## Check a missing chart or answer
+
+- **The chart stays blank.** Check `isStreaming` and inspect the errors from `Renderer` with `onError`. Pass the OpenUI program as plain text without Markdown fences.
+- **The chart asks for a binding.** Use an unquoted variable such as `$answer`. Check the chart name and the shape of the saved rows.
+- **A new question shows the previous answer.** Give each question its own variable or mount the renderer with a new React `key`.

@@ -1,0 +1,170 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4998","static/chunks/4998-a25b924019e808e3.js","8736","static/chunks/app/agents/co-authoring/a2ui/page-02cbb0c89e8314b2.js"],"DocShell"]
+8:I[91485,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4998","static/chunks/4998-a25b924019e808e3.js","8736","static/chunks/app/agents/co-authoring/a2ui/page-02cbb0c89e8314b2.js"],"A2uiDemo"]
+11:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+:HL["/_next/static/css/af900da9ba77ab2a.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","agents","co-authoring","a2ui",""],"i":false,"f":[[["",{"children":["agents",{"children":["co-authoring",{"children":["a2ui",{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["agents",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["co-authoring",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["a2ui",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Use A2UI with React"}],"\n",["$","p",null,{"className":"lead","children":"Render a chart on an A2UI 1.0 surface. Choose which edits and submissions the host forwards to the agent."}],"\n",["$","section",null,{"id":"a2ui","children":[["$","h2",null,{"className":"section","children":"Try the surface"}],[["$","p",".0",{"children":["Drag the face toward ",["$","strong",null,{"children":"Tense"}]," to send a ",["$","code",null,{"className":"inline","children":"changed"}]," event. Click ",["$","strong",null,{"children":"Set Excited from the model"}]," to change the expression without sending an event. Click ",["$","strong",null,{"children":"Submit"}]," to see the new coordinates in the ",["$","code",null,{"className":"inline","children":"submitted"}]," event."],"className":"intro"}],["$","$L8",".1",{}],["$","p",".2",{"children":["The ",["$","code",null,{"className":"inline","children":"elicitjs-a2ui"}]," workspace registers ",["$","code",null,{"className":"inline","children":"ElicitChart"}]," in an A2UI 1.0 catalog. Bind ",["$","code",null,{"className":"inline","children":"rows"}]," to ",["$","code",null,{"className":"inline","children":"{ \"@path\": \"/answer\" }"}],". The chart writes each edit to the surface’s data model before calling ",["$","code",null,{"className":"inline","children":"onChange"}],". Add ",["$","code",null,{"className":"inline","children":"onSubmit"}]," to show the ",["$","strong",null,{"children":"Submit"}]," button. Both actions in the example read ",["$","code",null,{"className":"inline","children":"context.rows"}]," from ",["$","code",null,{"className":"inline","children":"/answer"}],". The example keeps the events in the browser."],"className":"intro"}]],null]}],"\n","$L9","\n","$La","\n","$Lb","\n","$Lc","\n","$Ld"]}],["$Le"],"$Lf"]}],{},null,false]},null,false]},null,false]},null,false]},null,false],"$L10",false]],"m":"$undefined","G":["$11",[]],"s":false,"S":true}
+12:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4998","static/chunks/4998-a25b924019e808e3.js","8736","static/chunks/app/agents/co-authoring/a2ui/page-02cbb0c89e8314b2.js"],"CodeBlock"]
+15:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","4998","static/chunks/4998-a25b924019e808e3.js","8736","static/chunks/app/agents/co-authoring/a2ui/page-02cbb0c89e8314b2.js"],""]
+16:I[30887,[],"OutletBoundary"]
+18:I[13766,[],"AsyncMetadataOutlet"]
+1a:I[30887,[],"ViewportBoundary"]
+1c:I[30887,[],"MetadataBoundary"]
+1d:"$Sreact.suspense"
+13:Tb8b,"use client";
+
+import { useEffect, useState } from "react";
+import {
+  A2uiSurface,
+  MessageProcessor,
+  catalog,
+} from "elicitjs-a2ui";
+
+const calm = { valence: 0.52, arousal: -0.48 };
+const excited = { valence: 0.7, arousal: 0.7 };
+
+function emotionSpec() {
+  return {
+    width: 320,
+    height: 320,
+    axes: false,
+    margins: {
+      top: 44,
+      right: 32,
+      bottom: 44,
+      left: 32,
+    },
+    schema: {
+      valence: {
+        type: "quantitative",
+        domain: [-1, 1],
+      },
+      arousal: {
+        type: "quantitative",
+        domain: [-1, 1],
+      },
+    },
+    data: [calm],
+    marks: [
+      {
+        type: "face",
+        size: 27,
+        channels: {
+          x: {
+            field: "valence",
+            edit: {
+              type: "move",
+              channels: ["x", "y"],
+            },
+          },
+          y: { field: "arousal" },
+          mouthCurve: { field: "valence" },
+          eyeScale: { field: "arousal" },
+          browHeight: { field: "arousal" },
+        },
+      },
+    ],
+  };
+}
+
+const spec = emotionSpec();
+export default function Mood() {
+  const [surface, setSurface] = useState(null);
+  const [action, setAction] = useState(null);
+  const [rows, setRows] = useState(null);
+  useEffect(() => {
+    const processor = new MessageProcessor([catalog]);
+    const surfaceId = "mood";
+    const rows = { "@path": "/answer" };
+    const event = (name) => ({
+      event: { name, context: { rows } },
+    });
+    processor.processMessages([
+      {
+        version: "1.0",
+        createSurface: {
+          surfaceId,
+          catalogId: catalog.id,
+        },
+      },
+      {
+        version: "1.0",
+        updateComponents: {
+          surfaceId,
+          components: [
+            {
+              id: "root",
+              component: "ElicitChart",
+              spec,
+              rows,
+              onChange: event("changed"),
+              onSubmit: event("submitted"),
+            },
+          ],
+        },
+      },
+    ]);
+    const model =
+      processor.model.surfacesMap.get(surfaceId);
+    const actions = model.onAction.subscribe(setAction);
+    const changes = model.dataModel.subscribe(
+      "/answer",
+      setRows,
+    );
+    setSurface(model);
+    return () => {
+      actions.unsubscribe();
+      changes.unsubscribe();
+      processor.dispose();
+    };
+  }, []);
+  return (
+    <div>
+      {surface && <A2uiSurface surface={surface} />}
+      <output>/answer · {JSON.stringify(rows)}</output>
+      <output>
+        Last event ·{" "}
+        {action
+          ? JSON.stringify({
+              name: action.name,
+              context: action.context,
+            })
+          : "No event yet"}
+      </output>
+      <div>
+        <button
+          disabled={!surface}
+          onClick={() =>
+            surface.dataModel.set("/answer", [excited])
+          }
+        >
+          Set Excited from the model
+        </button>
+      </div>
+    </div>
+  );
+}
+9:["$","section",null,{"id":"install","children":[["$","h2",null,{"className":"section","children":"Connect the chart"}],[["$","p",".0",{"children":"Use React 18 or 19 with the matching version of React DOM. Run this command in your app directory.","className":"intro"}],["$","$L12",".1",{"children":["$","code",null,{"className":"language-bash","children":"npm install elicitjs@alpha elicitjs-a2ui@alpha d3@7\n"}]}],["$","p",".2",{"children":["Create the surface before sending ",["$","code",null,{"className":"inline","children":"updateComponents"}],". Both messages use the same ",["$","code",null,{"className":"inline","children":"surfaceId"}],". Set the root component to ",["$","code",null,{"className":"inline","children":"ElicitChart"}]," and give ",["$","code",null,{"className":"inline","children":"rows"}]," and the event context the same JSON Pointer."],"className":"intro"}],["$","details",".3",{"children":[["$","summary",null,{"children":"Copy the complete React component"}],["$","$L12",null,{"children":["$","code",null,{"className":"language-jsx","children":"$13"}]}]]}],"$L14"],null]}]
+a:["$","section",null,{"id":"events","children":[["$","h2",null,{"className":"section","children":"Handle edits"}],[["$","p",".0",{"children":["Replace ",["$","code",null,{"className":"inline","children":"setAction"}]," in ",["$","code",null,{"className":"inline","children":"model.onAction.subscribe(setAction)"}]," with your handler. To send only final answers, check ",["$","code",null,{"className":"inline","children":"action.name === \"submitted\""}]," and send ",["$","code",null,{"className":"inline","children":"action.context.rows"}],". A2UI 1.0 delivers the action to the listener. The host handles transport."],"className":"intro"}],["$","p",".1",{"children":["An existing array or object of named tables supplies the initial rows. A missing or null value takes the chart seed. A different snapshot from ",["$","code",null,{"className":"inline","children":"model.dataModel.set"}]," replaces the rows and clears undo history. Unsubscribe before disposing of the processor."],"className":"intro"}]],null]}]
+b:["$","section",null,{"id":"messages","children":[["$","h2",null,{"className":"section","children":"Connect the surface to an agent"}],[["$","p",".0",{"children":["The adapter exports ",["$","code",null,{"className":"inline","children":"catalog"}],", ",["$","code",null,{"className":"inline","children":"chartApi"}],", ",["$","code",null,{"className":"inline","children":"ElicitChart"}],", ",["$","code",null,{"className":"inline","children":"MessageProcessor"}]," and ",["$","code",null,{"className":"inline","children":"A2uiSurface"}],". The supplied catalog contains one component. To extend an existing A2UI 1.0 catalog, include the ",["$","code",null,{"className":"inline","children":"ElicitChart"}]," implementation in its component list and use the resulting catalog’s ID in ",["$","code",null,{"className":"inline","children":"createSurface"}],"."],"className":"intro"}],["$","p",".1",{"children":["Give the agent the catalog document from ",["$","code",null,{"className":"inline","children":"catalog.toJson()"}],". The agent sends A2UI 1.0 messages to your host. Pass each batch to ",["$","code",null,{"className":"inline","children":"processor.processMessages"}]," on the same processor. Validate each chart’s ",["$","code",null,{"className":"inline","children":"spec"}]," with ",["$","$L15",null,{"href":"/agents/sdk/validation","children":"validateSpec"}]," before accepting the component."],"className":"intro"}],["$","table",".2",{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"Message"}],["$","th",null,{"children":"What the host needs"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"className":"inline","children":"createSurface"}]}],["$","td",null,{"children":["Choose a unique ",["$","code",null,{"className":"inline","children":"surfaceId"}]," and use ",["$","code",null,{"className":"inline","children":"catalog.id"}]," for ",["$","code",null,{"className":"inline","children":"catalogId"}],"."]}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"className":"inline","children":"updateComponents"}]}],["$","td",null,{"children":["Give the root chart the ID ",["$","code",null,{"className":"inline","children":"root"}],", the component name ",["$","code",null,{"className":"inline","children":"ElicitChart"}],", a JSON ",["$","code",null,{"className":"inline","children":"spec"}]," and a ",["$","code",null,{"className":"inline","children":"rows"}]," binding."]}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"className":"inline","children":"updateDataModel"}]}],["$","td",null,{"children":"Use the same surface ID and the path from the binding. Send the entire row array or object of named tables."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"className":"inline","children":"deleteSurface"}]}],["$","td",null,{"children":"Remove the surface from the host and release the listeners when the conversation ends."}]]}]]}]]}],["$","p",".3",{"children":"To restore a saved answer, send the following message after creating the surface. Use the same path to revise the answer while the surface stays open.","className":"intro"}],["$","$L12",".4",{"children":["$","code",null,{"className":"language-js","children":"processor.processMessages([\n  {\n    version: \"1.0\",\n    updateDataModel: {\n      surfaceId: \"mood\",\n      path: \"/answer\",\n      value: [{ valence: 0.7, arousal: 0.7 }],\n    },\n  },\n]);\n"}]}]],null]}]
+c:["$","section",null,{"id":"payload","children":[["$","h2",null,{"className":"section","children":"Choose which events to forward"}],[["$","p",".0",{"children":["The example names the two events ",["$","code",null,{"className":"inline","children":"changed"}]," and ",["$","code",null,{"className":"inline","children":"submitted"}],". The component’s ",["$","code",null,{"className":"inline","children":"onChange"}]," and ",["$","code",null,{"className":"inline","children":"onSubmit"}]," properties each take an A2UI action. Omit ",["$","code",null,{"className":"inline","children":"onChange"}]," to keep edits in the model until submission. Omit ",["$","code",null,{"className":"inline","children":"onSubmit"}]," to hide the button."],"className":"intro"}],["$","p",".1",{"children":["For a submission, the listener receives the event name, ",["$","code",null,{"className":"inline","children":"surfaceId"}],", ",["$","code",null,{"className":"inline","children":"sourceComponentId"}],", a timestamp and the context you declared. The example binds ",["$","code",null,{"className":"inline","children":"context.rows"}]," to the current answer. The following handler builds a message for your transport."],"className":"intro"}],["$","$L12",".2",{"children":["$","code",null,{"className":"language-js","children":"const listener = model.onAction.subscribe((event) => {\n  if (event.name !== \"submitted\") return;\n  sendToAgent({\n    question: event.surfaceId,\n    component: event.sourceComponentId,\n    answer: event.context.rows,\n  });\n});\n"}]}],["$","p",".3",{"children":["Supply ",["$","code",null,{"className":"inline","children":"sendToAgent"}]," from your app. Call ",["$","code",null,{"className":"inline","children":"listener.unsubscribe()"}]," when removing the surface. For multiple surfaces, dispose of the processor after closing the last one."],"className":"intro"}]],null]}]
+d:["$","section",null,{"id":"problems","children":[["$","h2",null,{"className":"section","children":"Check a missing chart or answer"}],[["$","ul",".0",{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"The surface stays empty."}]," Check the protocol version, catalog ID and root component ID. Create the surface before updating the components."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"The event omits the answer."}]," Bind ",["$","code",null,{"className":"inline","children":"context.rows"}]," and the chart’s ",["$","code",null,{"className":"inline","children":"rows"}]," to the same ",["$","code",null,{"className":"inline","children":"@path"}],". A change to the data model alone sends no event."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"The host receives duplicate submissions."}]," Subscribe once per surface and remove the subscription during cleanup."]}],"\n"]}]],null]}]
+e:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/af900da9ba77ab2a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+f:["$","$L16",null,{"children":["$L17",["$","$L18",null,{"promise":"$@19"}]]}]
+10:["$","$1","h",{"children":[null,[["$","$L1a",null,{"children":"$L1b"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1c",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1d",null,{"fallback":null,"children":"$L1e"}]}]}]]}]
+14:["$","p",".4",{"children":["Save the component as ",["$","code",null,{"className":"inline","children":"Mood.jsx"}],". Import the default export and render ",["$","code",null,{"className":"inline","children":"Mood"}]," in your app. The component draws the draggable face. The demo adds quadrant labels and colours with CSS. For a spec from a model, ",["$","$L15",null,{"href":"/agents/sdk/validation","children":"validate the JSON"}]," before mounting the chart."],"className":"intro"}]
+1b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+17:null
+1f:I[60214,[],"IconMark"]
+19:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L1f","3",{}]],"error":null,"digest":"$undefined"}
+1e:"$19:metadata"

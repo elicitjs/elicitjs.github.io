@@ -1,0 +1,182 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","1536","static/chunks/app/editing/probe/page-310009a3ef4a8964.js"],"DocShell"]
+8:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","1536","static/chunks/app/editing/probe/page-310009a3ef4a8964.js"],"ApiReference"]
+14:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","editing","probe",""],"i":false,"f":[[["",{"children":["editing",{"children":["probe",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["editing",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["probe",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Probe & stages"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"pick: \"probe\""}]," previews an edit before the edit commits. As the pointer moves, the chart draws an uncommitted ghost, and ",["$","code",null,{"className":"inline","children":"getData()"}]," keeps the last committed answer. ",["$","strong",null,{"children":"Stages"}]," split a question into steps. An edit with a numeric ",["$","code",null,{"className":"inline","children":"stage"}]," runs only in that stage, and an edit with no ",["$","code",null,{"className":"inline","children":"stage"}]," runs in every stage. ",["$","code",null,{"className":"inline","children":"nextStage()"}],", ",["$","code",null,{"className":"inline","children":"setStage(n)"}]," and ",["$","code",null,{"className":"inline","children":"getStage()"}]," move and read the stage, ",["$","code",null,{"className":"inline","children":"on(\"stage\", cb)"}]," reports each change, and a staged probe edit moves the chart to the next stage when the edit commits."]}],"\n",["$","$L8",null,{"entries":[{"name":"anyEdit({ pick: \"probe\", stage, advance })","json":["edit"],"summary":["A ",["$","b",null,{"children":"pick"}]," that you give an existing edit. The probe runs the edit twice. On ",["$","code",null,{"className":"inline","children":"hover"}]," or ",["$","code",null,{"className":"inline","children":"drag"}],", Elicit.js keeps the proposal as a preview and draws the preview as an inert ",["$","b",null,{"children":"ghost"}],". On ",["$","code",null,{"className":"inline","children":"click"}]," or ",["$","code",null,{"className":"inline","children":"dragend"}],", Elicit.js commits the same proposal, so the ghost shows exactly what a commit writes. Both gestures commit, so you can drag a knob as well as click to place the knob."],"signatures":["rotate({ pick: \"probe\", stage: 0 })          // line follows the pointer; click sets it","move({ pick: \"probe\", advance: false })      // a knob that tracks then settles","create({ pick: \"probe\", advance: false })    // a tentative dot, made real on click","toggle({ pick: \"probe\", channels: [\"x\",\"y\"] })  // preview a cell being (un)picked"],"options":[{"name":"stage","type":"number","default":"null","desc":"The stage in which the edit runs. Unless advance is false, a commit moves the chart to the next stage, which turns the edit off and keeps the committed value."},{"name":"advance","type":"boolean","default":"true","desc":"$L9"}],"returns":"$La"},{"name":"edit({ stage }) · container.setStage / nextStage / getStage","json":false,"summary":"$Lb","signatures":["move({ stage: 1 })            // active only in stage 1","const chart = Elicit({ stage: 0, ... });","chart.getStage() → number","chart.setStage(n)            // set, emit \"stage\", re-render","chart.nextStage()            // setStage(current + 1), stopping at done: one past the last stage an edit declares","chart.on(\"stage\", (n) => …)  // subscribe; returns an unsubscribe fn"],"options":[{"name":"edit.stage","type":"number","default":"null","desc":"The stage in which the edit runs. When stage is unset, the edit runs in every stage."},{"name":"spec.stage","type":"number","default":"0","desc":"The stage that the chart starts in."},{"name":"spec.stageLabels","type":"string[]","default":"[]","desc":"A caption for each stage. getStageLabel() returns the caption of the current stage."},{"name":"edit.advance","type":"boolean","default":"true","desc":"$Lc"}],"returns":"$Ld"}]}],"\n","$Le","\n","$Lf","\n","$L10","\n","$L11"]}],null,"$L12"]}],{},null,false]},null,false]},null,false]},null,false],"$L13",false]],"m":"$undefined","G":["$14",[]],"s":false,"S":true}
+15:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","1536","static/chunks/app/editing/probe/page-310009a3ef4a8964.js"],"Example"]
+18:I[30887,[],"OutletBoundary"]
+1a:I[13766,[],"AsyncMetadataOutlet"]
+1c:I[30887,[],"ViewportBoundary"]
+1e:I[30887,[],"MetadataBoundary"]
+1f:"$Sreact.suspense"
+9:["Set ",["$","code",null,{"className":"inline","children":"false"}]," so that a commit leaves the stage unchanged. The edit then stays active for repeated answers."]
+a:["A preview never reaches ",["$","code",null,{"className":"inline","children":"onChange"}],", ",["$","code",null,{"className":"inline","children":"getData()"}]," or the dataset’s committed rows. Moving the pointer off the plot discards the proposal. Constraints run on the preview too. The ghost draws a repaired proposal as the constraint repaired it, and a proposal that a constraint rejects clears the ghost."]
+b:["Add ",["$","code",null,{"className":"inline","children":"stage"}]," to any edit factory. One check of the current stage decides which edits respond to gestures, set the cursor, take the plot’s pick order and draw guides."]
+c:["Whether a committed ",["$","a",null,{"href":"#preview","children":"probe"}]," edit moves the chart to the next stage. Set ",["$","code",null,{"className":"inline","children":"false"}]," to answer repeatedly within one stage."]
+d:[["$","code",null,{"className":"inline","children":"setStage"}]," and ",["$","code",null,{"className":"inline","children":"nextStage"}]," fire the ",["$","code",null,{"className":"inline","children":"stage"}]," event and redraw the chart. A stage change also clears the selection and any gesture in progress. An edit outside the current stage takes no gesture, sets no cursor and draws no guide."]
+e:["$","section",null,{"id":"preview","children":[["$","h2",null,{"className":"section","children":"Ghost proposals"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"pick: \"probe\""}]," splits an edit into a preview and a commit. As the pointer moves, the marks draw an inert ",["$","strong",null,{"children":"ghost"}]," of the rows that a commit would write."],"className":"intro"}],["$","p",".1",{"children":["Elicit.js draws the proposal for the whole table, so every mark that draws those rows shows the ghost. ",["$","code",null,{"className":"inline","children":"getData()"}]," and ",["$","code",null,{"className":"inline","children":"onChange"}]," stay unchanged until you commit."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L15",".2",{"code":"const chart = Elicit({\n  width: 380,\n  height: 130,\n  margins: {\n    top: 20,\n    right: 24,\n    bottom: 34,\n    left: 24,\n  },\n  axes: {\n    x: {},\n    y: false,\n  },\n  data: [{ v: 20 }],\n  schema: {\n    v: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n  },\n  constraints: [\n    clamp({\n      min: 0,\n      max: 100,\n      field: \"v\",\n    }),\n  ],\n  marks: [\n    point({\n      id: \"belief\",\n      size: 9,\n      fill: \"#50AEB7\",\n      channels: {\n        x: {\n          field: \"v\",\n          edit: move({\n            pick: \"probe\",\n            advance: false,\n          }),\n        },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\nconst out = document.createElement(\"div\");\nout.style.cssText = \"font:12px ui-monospace,monospace\";\nconst show = () => {\n  out.textContent =\n    \"committed: \" + chart.getData()[0].v.toFixed(0);\n};\nchart.on(\"change\", show);\nshow();\nmount(out);\n","title":"A single value set with a probe","blurb":"move({ pick: 'probe' }) draws a ghost knob that follows the pointer. A click, or the end of a drag, commits the knob's value.","try":[["$","b",null,{"children":"Move"}]," the pointer along the track and ",["$","b",null,{"children":"click"}]," to set the value, or ",["$","b",null,{"children":"drag"}]," the knob. The committed value below the chart changes on each commit."]}]]}]]}]
+f:["$","section",null,{"id":"commit-modes","children":[["$","h2",null,{"className":"section","children":"Two ways to commit"}],[["$","p",".0",{"children":"A probe edit commits on either of two gestures:","className":"intro"}],["$","ol",".1",{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Move, then click"}],": move the pointer without pressing to place the ghost, then click to commit the ghost."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Grab and drag"}],": press on the mark, drag to the value and release."]}],"\n"]}]],null]}]
+16:T455,const chart = Elicit({
+  width: 380,
+  height: 240,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 28,
+    left: 16,
+  },
+  axes: {
+    x: {},
+    y: false,
+  },
+  stage: 0,
+  data: [{ x: 5, mag: 12 }],
+  onChange: (d) => console.log(d[0]),
+  schema: {
+    x: {
+      type: "quantitative",
+      domain: [0, 10],
+    },
+    mag: {
+      type: "quantitative",
+      domain: [0, 14],
+    },
+  },
+  marks: [
+    point({
+      channels: {
+        x: {
+          field: "x",
+          edit: move({ stage: 0 }),
+        },
+        size: {
+          field: "mag",
+          edit: resize({ stage: 1 }),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+const label = document.createElement("div");
+const render = () => {
+  label.textContent = "stage: " + chart.getStage();
+};
+chart.on("stage", render);
+render();
+const btn = document.createElement("button");
+btn.textContent = "Next";
+btn.onclick = () => chart.nextStage();
+const controls = document.createElement("div");
+controls.style.cssText =
+  "margin-top:8px;display:flex;gap:10px;align-items:center";
+controls.append(btn, label);
+mount(controls);
+10:["$","section",null,{"id":"basics","children":[["$","h2",null,{"className":"section","children":"Placing and then sizing a point in two stages"}],[["$","p",".0",{"children":["In stage 0, a drag moves the point along ",["$","code",null,{"className":"inline","children":"x"}],", to say where. In stage 1, a drag resizes the point, to say how confident you are. Only the edit for the current stage responds."],"className":"intro"}],["$","p",".1",{"children":["A staged probe edit moves the chart to the next stage when the edit commits. Set ",["$","code",null,{"className":"inline","children":"advance: false"}]," on the edit to change the stage from your own code instead."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L15",".2",{"code":"$16","title":"A point moved in stage 0 and resized in stage 1","blurb":"move({ stage: 0 }) on x and resize({ stage: 1 }) on size edit the same point mark. The Next button calls chart.nextStage().","try":[["$","b",null,{"children":"Drag"}]," the point sideways. Press ",["$","b",null,{"children":"Next"}],", then ",["$","b",null,{"children":"drag"}]," outward from the point to make the point larger."]}]]}]]}]
+17:T78b,const chart = Elicit({
+  width: 320,
+  height: 320,
+  margins: {
+    top: 20,
+    right: 20,
+    bottom: 20,
+    left: 20,
+  },
+  axes: false,
+  data: [{ r: 0, spread: 0 }],
+  schema: {
+    x: {
+      type: "quantitative",
+      domain: [-1, 1],
+    },
+    y: {
+      type: "quantitative",
+      domain: [-1, 1],
+    },
+    r: {
+      type: "quantitative",
+      domain: [-1, 1],
+    },
+    spread: {
+      type: "quantitative",
+      domain: [0, 1],
+    },
+  },
+  marks: [
+    trendBand({
+      render: "samples",
+      samples: 60,
+      channels: {
+        intercept: { datum: 0 },
+        slope: { field: "r" },
+        slopeSpread: { field: "spread" },
+      },
+    }),
+    trend({
+      id: "belief",
+      handles: false,
+      stroke: "#EE7B5E",
+      strokeWidth: 3,
+      channels: {
+        intercept: { datum: 0 },
+        // In stage 0, `handles: false` leaves no handle
+        // to grab, so the line follows the pointer. A
+        // click sets the slope and moves the chart to
+        // stage 1.
+        slope: {
+          field: "r",
+          edit: edit.trend.slope({
+            pick: "probe",
+            stage: 0,
+          }),
+        },
+        // In stage 1, `slopeSpread` sets the cone's
+        // half-width in slope units, so the cone's edge
+        // passes under the pointer.
+        slopeSpread: {
+          field: "spread",
+          edit: edit.trend.slopeSpread({
+            pick: "probe",
+            stage: 1,
+          }),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+const out = document.createElement("div");
+out.style.cssText =
+  "font:12px ui-monospace,monospace;margin-top:6px";
+const show = () => {
+  const d = chart.getData()[0] || {};
+  out.textContent =
+    "stage " +
+    chart.getStage() +
+    "  ·  committed r=" +
+    (d.r ?? 0).toFixed(2) +
+    " spread=" +
+    (d.spread ?? 0).toFixed(2);
+};
+chart.on("change", show);
+chart.on("stage", show);
+show();
+mount(out);
+11:["$","section",null,{"id":"stages","children":[["$","h2",null,{"className":"section","children":"Probe across stages"}],[["$","p",".0",{"children":["A probe edit with a ",["$","code",null,{"className":"inline","children":"stage"}]," moves the chart to the next stage when the edit commits, unless the edit sets ",["$","code",null,{"className":"inline","children":"advance: false"}],". In this example, ",["$","code",null,{"className":"inline","children":"edit.trend.slope()"}]," sets the slope in stage 0, and ",["$","code",null,{"className":"inline","children":"edit.trend.slopeSpread()"}]," sets the spread in stage 1. Both edits use ",["$","code",null,{"className":"inline","children":"pick: \"probe\""}],", so each click commits a value and moves the chart to the next stage."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L15",".1",{"code":"$17","title":"A trend line aimed in stage 0 and widened into a cone in stage 1","blurb":"In stage 0, edit.trend.slope() sets the slope of the trend line. In stage 1, edit.trend.slopeSpread() opens the confidence cone around the line.","try":[["$","b",null,{"children":"Move"}]," the pointer to aim the line, and ",["$","b",null,{"children":"click"}]," to set the slope. Then ",["$","b",null,{"children":"move"}]," the pointer to open the confidence cone, and ",["$","b",null,{"children":"click"}]," to set the spread."]}]]}]]}]
+12:["$","$L18",null,{"children":["$L19",["$","$L1a",null,{"promise":"$@1b"}]]}]
+13:["$","$1","h",{"children":[null,[["$","$L1c",null,{"children":"$L1d"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1e",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1f",null,{"fallback":null,"children":"$L20"}]}]}]]}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+19:null
+21:I[60214,[],"IconMark"]
+1b:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L21","3",{}]],"error":null,"digest":"$undefined"}
+20:"$1b:metadata"

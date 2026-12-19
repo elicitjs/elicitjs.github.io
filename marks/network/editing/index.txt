@@ -1,0 +1,131 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","341","static/chunks/app/marks/network/editing/page-310009a3ef4a8964.js"],"DocShell"]
+8:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","341","static/chunks/app/marks/network/editing/page-310009a3ef4a8964.js"],"ApiReference"]
+14:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","marks","network","editing",""],"i":false,"f":[[["",{"children":["marks",{"children":["network",{"children":["editing",{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["network",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["editing",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Editing a network"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"edit.network.connect"}]," adds a link, ",["$","code",null,{"className":"inline","children":"edit.network.rewire"}]," moves a link’s ends, and ",["$","code",null,{"className":"inline","children":"edit.network.reverse"}]," swaps a link’s two ends. ",["$","code",null,{"className":"inline","children":"create"}],", ",["$","code",null,{"className":"inline","children":"move"}],", ",["$","code",null,{"className":"inline","children":"editText"}]," and ",["$","code",null,{"className":"inline","children":"remove"}]," edit nodes and links the same way as the rows of any other mark."]}],"\n",["$","$L8",null,{"entries":[{"name":"edit.network.connect(options)","json":["edit.network.connect"],"summary":["Drag from a port’s dot to another node to create a link. Put"," ",["$","code",null,{"className":"inline","children":"connect"}]," on the node mark’s"," ",["$","code",null,{"className":"inline","children":"ports"}]," channel, or in the node mark’s"," ",["$","code",null,{"className":"inline","children":"edits"}],". A dashed link follows the pointer. The new row gets the columns that the ",["$","code",null,{"className":"inline","children":"link"}]," mark’s channels name. A second link between the same two nodes requires"," ",["$","code",null,{"className":"inline","children":"multi: true"}]," on the links table, and a link from a node to itself requires ",["$","code",null,{"className":"inline","children":"selfLoops: true"}],"."],"signatures":["connect({ defaults, threshold, when, stage }) → Edit"],"options":[{"name":"defaults","type":"object","default":"{}","desc":"$L9"},{"name":"threshold","type":"number","default":"28","desc":"$La"},{"name":"when","type":"(ctx) => boolean","default":"null","desc":"$Lb"}]},{"name":"edit.network.rewire(options)","json":["edit.network.rewire"],"summary":"$Lc","signatures":["rewire({ channels, threshold, when, stage }) → Edit"],"options":[{"name":"channels","type":"string[]","default":"[\"source\", \"target\"]","desc":"$Ld"},{"name":"threshold","type":"number","default":"28","desc":"$Le"}]},{"name":"edit.network.reverse(options)","json":["edit.network.reverse"],"summary":"$Lf","signatures":["reverse({ when, stage }) → Edit"],"options":[{"name":"when","type":"(ctx) => boolean","default":"null","desc":"$L10"}]}]}],"\n","$L11"]}],null,"$L12"]}],{},null,false]},null,false]},null,false]},null,false]},null,false],"$L13",false]],"m":"$undefined","G":["$14",[]],"s":false,"S":true}
+15:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","341","static/chunks/app/marks/network/editing/page-310009a3ef4a8964.js"],""]
+18:I[30887,[],"OutletBoundary"]
+1a:I[13766,[],"AsyncMetadataOutlet"]
+1c:I[30887,[],"ViewportBoundary"]
+1e:I[30887,[],"MetadataBoundary"]
+1f:"$Sreact.suspense"
+9:["Sets extra fields on the new link row. The ",["$","code",null,{"className":"inline","children":"defaults"}]," values override the schema’s defaults."]
+a:["Sets how near a node’s centre a drop must land to connect, in px, when no mark draws a shape for the nodes. When a mark draws a shape, a drop inside the outline connects. A drop on a port’s dot also connects, and so does a drop within 8px of the outline when the link has side and offset columns. Those two drops record where the end sits (see"," ",["$","a",null,{"href":"/marks/network/ports#placing","children":"Placing ends on an edge"}],")."]
+b:["Separates ",["$","code",null,{"className":"inline","children":"connect"}]," from"," ",["$","code",null,{"className":"inline","children":"move"}]," on a node mark that carries both: pair"," ",["$","code",null,{"className":"inline","children":"when.shift"}]," on one edit with"," ",["$","code",null,{"className":"inline","children":"when.noShift"}]," on the other. Leave"," ",["$","code",null,{"className":"inline","children":"when"}]," unset on a ",["$","code",null,{"className":"inline","children":"ports"}]," ","channel."]
+c:["Drag a link’s end to reconnect the end. Put ",["$","code",null,{"className":"inline","children":"rewire"}]," ","in a ",["$","code",null,{"className":"inline","children":"link"}]," mark’s ",["$","code",null,{"className":"inline","children":"edits"}],". Hover a link to show a handle at each end. Drop the end on a port’s dot or a node’s edge to point the end at that node and record where the end sits. Drop the end on a node’s body to point the end at that node and let"," ",["$","code",null,{"className":"inline","children":"dock"}]," place the end. Drop the end on empty space to remove the link. Dropped on its own node, the end moves to the new place."," ",["$","code",null,{"className":"inline","children":"rewire"}]," follows the links table’s"," ",["$","code",null,{"className":"inline","children":"multi"}]," and ",["$","code",null,{"className":"inline","children":"selfLoops"}]," the same way as ",["$","code",null,{"className":"inline","children":"connect"}],"."]
+d:"Lists the ends that get a handle."
+e:"Sets how near a node’s centre a release must land, in px, when no mark draws a shape for the nodes."
+f:["Swap a link’s two ends. Put ",["$","code",null,{"className":"inline","children":"reverse"}]," in the"," ",["$","code",null,{"className":"inline","children":"link"}]," mark’s ",["$","code",null,{"className":"inline","children":"edits"}],". A click anywhere along the link fires the edit. When the link’s channels name side and offset columns, those columns swap with the ends, so each node keeps its port. On a links table declared ",["$","code",null,{"className":"inline","children":"directed: false"}],","," ",["$","code",null,{"className":"inline","children":"reverse"}]," logs a warning and leaves the row unchanged."]
+10:["Required when the ",["$","code",null,{"className":"inline","children":"link"}]," mark carries another click edit, such as ",["$","code",null,{"className":"inline","children":"remove"}],"."]
+11:["$","section",null,{"id":"gestures","children":[["$","h2",null,{"className":"section","children":"Building the topology"}],[["$","p",".0",{"children":["Three edits apply only to networks: ",["$","code",null,{"className":"inline","children":"connect"}],", ",["$","code",null,{"className":"inline","children":"rewire"}]," and ",["$","code",null,{"className":"inline","children":"reverse"}],". Nodes and links take every other edit the same way as the rows of any other mark."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"edit.network.connect()"}]," creates a link. Put ",["$","code",null,{"className":"inline","children":"connect"}]," on a ",["$","$L15",null,{"href":"/marks/network/ports#ports","children":["$","code",null,{"className":"inline","children":"ports"}]}]," channel, or in the node mark's ",["$","code",null,{"className":"inline","children":"edits"}]," to drag a link from a node's body. On the body, separate ",["$","code",null,{"className":"inline","children":"connect"}]," from ",["$","code",null,{"className":"inline","children":"move"}]," with ",["$","code",null,{"className":"inline","children":"when"}],": ",["$","code",null,{"className":"inline","children":"connect({ when: when.shift })"}]," beside ",["$","code",null,{"className":"inline","children":"move({ when: when.noShift })"}],". When the links table declares ",["$","code",null,{"className":"inline","children":"selfLoops: true"}],", release on the starting node to draw a loop. When no mark draws a shape for the nodes, a drop within ",["$","code",null,{"className":"inline","children":"threshold"}]," px of a node's centre connects."],"className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"edit.network.rewire()"}]," moves a link's ends to other nodes. When the link has side and offset columns, drag an end along its own node's edge to place the end there. Drop the end on the node's body to let ",["$","code",null,{"className":"inline","children":"dock"}]," place the end. See ",["$","$L15",null,{"href":"/marks/network/ports#placing","children":"Placing ends on an edge"}],"."],"className":"intro"}],["$","p",".3",{"children":[["$","code",null,{"className":"inline","children":"edit.network.reverse()"}]," on the ",["$","code",null,{"className":"inline","children":"link"}]," mark swaps a link's two ends when you click the link. The side and offset columns that the link's channels name swap with the ends, so each node keeps the port where the link meets the node. Every other column keeps its value. Give ",["$","code",null,{"className":"inline","children":"reverse"}]," a ",["$","code",null,{"className":"inline","children":"when"}]," if the ",["$","code",null,{"className":"inline","children":"link"}]," mark carries another click edit. On a links table declared ",["$","code",null,{"className":"inline","children":"directed: false"}],", ",["$","code",null,{"className":"inline","children":"reverse"}]," leaves the row unchanged and logs a warning. When the opposite link already exists and the links table does not declare ",["$","code",null,{"className":"inline","children":"multi: true"}],", ",["$","code",null,{"className":"inline","children":"reverse"}]," also leaves the row unchanged and logs a warning."],"className":"intro"}],["$","p",".4",{"children":[["$","code",null,{"className":"inline","children":"create()"}]," mints a node where you click. The new node gets a value in the nodes table's ",["$","code",null,{"className":"inline","children":"key"}]," column, so you can link the node at once."],"className":"intro"}],["$","p",".5",{"children":[["$","code",null,{"className":"inline","children":"remove()"}]," deletes a node and every link to the node. In a ",["$","$L15",null,{"href":"/marks/hierarchy/editing#add-remove","children":"hierarchy"}],", ",["$","code",null,{"className":"inline","children":"remove()"}]," also deletes the nodes inside the removed node and the links to those nodes. ",["$","code",null,{"className":"inline","children":"remove({ children: \"keep\" })"}]," keeps the nodes inside and moves them up to the removed node’s parent."],"className":"intro"}],"$L16"],"$L17"]}]
+12:["$","$L18",null,{"children":["$L19",["$","$L1a",null,{"promise":"$@1b"}]]}]
+13:["$","$1","h",{"children":[null,[["$","$L1c",null,{"children":"$L1d"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1e",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1f",null,{"fallback":null,"children":"$L20"}]}]}]]}]
+21:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","341","static/chunks/app/marks/network/editing/page-310009a3ef4a8964.js"],"Example"]
+16:["$","p",".6",{"children":[["$","$L15",null,{"href":"/marks/network/ui","children":["$","code",null,{"className":"inline","children":"ui.network()"}]}]," drives these edits from icons and a menu. A ",["$","strong",null,{"children":"+"}]," beside a port adds a linked node, the link and detach icons beside the port connect and disconnect links, and a right-click menu adds a node of a chosen category."],"className":"intro"}]
+22:T794,const chart = Elicit({
+  width: 440,
+  height: 280,
+  margins: {
+    top: 24,
+    right: 24,
+    bottom: 24,
+    left: 24,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: {
+          type: "categorical",
+          key: true,
+          open: true,
+        },
+        name: {
+          type: "categorical",
+          open: true,
+        },
+        x: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        y: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+      },
+      links: {
+        source: { type: "source" },
+        target: { type: "target" },
+        strength: {
+          type: "quantitative",
+          domain: [0, 1],
+          default: 0.5,
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      { id: "a", name: "Ana", x: 20, y: 70 },
+      { id: "b", name: "Ben", x: 70, y: 82 },
+      { id: "c", name: "Cleo", x: 78, y: 26 },
+      { id: "d", name: "Dev", x: 26, y: 20 },
+    ],
+    links: [
+      { source: "a", target: "b", strength: 0.9 },
+      { source: "b", target: "c", strength: 0.3 },
+      { source: "c", target: "d", strength: 0.6 },
+      { source: "d", target: "a", strength: 0.2 },
+    ],
+  },
+  marks: [
+    link({
+      inset: 3,
+      channels: {
+        strokeWidth: {
+          field: "strength",
+          scale: { range: [1, 7] },
+        },
+        stroke: {
+          field: "strength",
+          scale: { scheme: "ddramp" },
+        },
+      },
+      // `rewire` shows a handle at each link's source
+      // end when you hover the link.
+      edits: [
+        edit.network.rewire({ channels: ["source"] }),
+      ],
+    }),
+    node({
+      size: 10,
+      fill: "#20555A",
+      channels: {
+        x: {
+          field: "x",
+          edit: move({ channels: ["x", "y"] }),
+        },
+        y: { field: "y" },
+        text: { field: "name" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+17:["$","div",null,{"className":"grid","children":[["$","$L21",".7",{"code":"$22","title":"Links whose width and colour encode strength","blurb":"The link mark encodes strength with both strokeWidth and stroke, and rewire moves each link's source end.","try":[["$","b",null,{"children":"Drag"}]," a person’s dot to move the person. ",["$","b",null,{"children":"Hover"}]," a link, then drag the handle at the link’s source end onto a different person to start the link from that person."]}]]}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+19:null
+23:I[60214,[],"IconMark"]
+1b:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L23","3",{}]],"error":null,"digest":"$undefined"}
+20:"$1b:metadata"

@@ -1,0 +1,164 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-5362016f87e5f38d.js","8159","static/chunks/8159-35c315613bf72762.js","7177","static/chunks/app/layout-2fc69ae8c2735e69.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","327","static/chunks/app/guides/annotate/page-310009a3ef4a8964.js"],"DocShell"]
+8:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","327","static/chunks/app/guides/annotate/page-310009a3ef4a8964.js"],"ApiReference"]
+18:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/31788e4ba50d28bc.css","style"]
+0:{"P":null,"b":"omPz0oNqXTiuC40xLmmsN","p":"","c":["","guides","annotate",""],"i":false,"f":[[["",{"children":["guides",{"children":["annotate",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/31788e4ba50d28bc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["guides",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["annotate",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Annotations"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"guides.annotate(text, { at })"}]," writes a short note on the chart that says what to do or what a piece means. The annotation sits beside the plot, with a line to the piece that ",["$","code",null,{"className":"inline","children":"at"}]," names. While the pointer is on an editable piece, or while a press is held, the annotation fades out. An edit draws its own annotation with ",["$","code",null,{"className":"inline","children":"guide: { annotate: true }"}],"."]}],"\n",["$","$L8",null,{"entries":[{"name":"guides.annotate(text, options) · guide: { annotate } (on an edit)","json":["guides.annotate"],"summary":["Writes a short annotation about the chart, outside the plot on one side or inside the plot, with a line to the piece that the annotation points at. An annotation beside the plot reserves a band of the margin. An edit’s ",["$","code",null,{"className":"inline","children":["guide: ","{"," annotate ","}"]}]," draws an annotation that points at the edit’s mark."],"signatures":["guides.annotate(text, { at, side, line, show, yield, width, fill, stroke, fontSize }) → Guide","move({ guide: { annotate: true } })                // says the gesture: \"Drag\"","move({ guide: { annotate: \"Drag a bar\" } })","move({ guide: { annotate: { text, at, side, … } } })"],"options":[{"name":"at","type":"{ mark, index } | { x, y } | (ctx) => …","default":"the plot (an edit's annotation: its mark)","desc":["What the annotation points at. ",["$","code",null,{"className":"inline","children":["{"," mark, index ","}"]}]," points at the piece that draws that row. ","$L9"," alone points at the mark’s piece nearest the annotation’s side, or at the whole mark with ","$La",". ","$Lb"," points at a point in data values, and an omitted ","$Lc"," or ","$Ld"," takes the middle of the plot."]},{"name":"side","type":"'top' | 'right' | 'bottom' | 'left' | 'inside'","default":"'right'","desc":"$Le"},{"name":"line","type":"'elbow' | 'straight' | false","default":"'elbow'","desc":"The shape of the line from the annotation to the piece it points at. The line ends in a dot."},{"name":"show","type":"'always' | 'until-used' | 'hover'","default":"'always'","desc":"$Lf"},{"name":"yield","type":"boolean","default":"true","desc":"$L10"},{"name":"width","type":"number","default":"140 beside, 240 above or below","desc":"Where the text wraps, in px."},{"name":"fill / stroke","type":"string | (ctx) => string","default":"theme.guide.annotate, else the axis colours","desc":"$L11"},{"name":"fontSize","type":"number","default":"theme.guide.annotate.fontSize (12)","desc":"The text size, in px."},{"name":"text","type":"string","default":"the gesture","desc":"$L12"}]}]}],"\n","$L13","\n","$L14","\n","$L15"]}],null,"$L16"]}],{},null,false]},null,false]},null,false]},null,false],"$L17",false]],"m":"$undefined","G":["$18",[]],"s":false,"S":true}
+19:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","327","static/chunks/app/guides/annotate/page-310009a3ef4a8964.js"],"CodeBlock"]
+1a:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-5362016f87e5f38d.js","3083","static/chunks/3083-2cec72a7fef16979.js","8645","static/chunks/8645-513f0829e53a7648.js","7483","static/chunks/7483-94239b5ee8e7d49c.js","4256","static/chunks/4256-90eefeb16ce978dc.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-3f358448ff1bb062.js","8252","static/chunks/8252-9fd2166b83719fe9.js","327","static/chunks/app/guides/annotate/page-310009a3ef4a8964.js"],"Example"]
+1d:I[30887,[],"OutletBoundary"]
+1f:I[13766,[],"AsyncMetadataOutlet"]
+21:I[30887,[],"ViewportBoundary"]
+23:I[30887,[],"MetadataBoundary"]
+24:"$Sreact.suspense"
+9:["$","code",null,{"className":"inline","children":["{"," mark ","}"]}]
+a:["$","code",null,{"className":"inline","children":"side: 'inside'"}]
+b:["$","code",null,{"className":"inline","children":["{"," x, y ","}"]}]
+c:["$","code",null,{"className":"inline","children":"x"}]
+d:["$","code",null,{"className":"inline","children":"y"}]
+e:["Where the annotation sits. On a side outside the plot, the annotation reserves a band of the margin on that side, outside the axes and legends. ",["$","code",null,{"className":"inline","children":"'inside'"}]," puts the annotation inside the plot beside its point, on a backing."]
+f:[["$","code",null,{"className":"inline","children":"'until-used'"}]," removes the annotation once an edit of its mark has changed the data. An annotation at no mark waits for any edit, and an edit’s annotation waits for that edit. ",["$","code",null,{"className":"inline","children":"'hover'"}]," draws the annotation only while the pointer is on the chart."]
+10:["With ",["$","code",null,{"className":"inline","children":"true"}],", the annotation fades out while the pointer is on an editable piece or a press is held."]
+11:[["$","code",null,{"className":"inline","children":"fill"}]," sets the text’s colour and ",["$","code",null,{"className":"inline","children":"stroke"}]," the line’s colour."]
+12:["The text of an edit’s annotation. With ",["$","code",null,{"className":"inline","children":"annotate: true"}],", the text is the edit’s gesture: Drag, Click, Double-click or Scroll."]
+13:["$","section",null,{"id":"place","children":[["$","h2",null,{"className":"section","children":"Placing an annotation"}],[["$","p",".0",{"children":["An annotation sits outside the plot on its ",["$","code",null,{"className":"inline","children":"side"}],": ",["$","code",null,{"className":"inline","children":"'right'"}]," (default), ",["$","code",null,{"className":"inline","children":"'top'"}],", ",["$","code",null,{"className":"inline","children":"'bottom'"}]," or ",["$","code",null,{"className":"inline","children":"'left'"}],". A line joins the annotation to the piece that the annotation points at. The chart reserves a band of its margin on that side for the annotation, outside the axes and legends, and the plot shrinks to fit. ",["$","code",null,{"className":"inline","children":"side: 'inside'"}]," puts the annotation inside the plot beside its point, on a backing, and reserves no band."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"at"}]," sets what the annotation points at:"],"className":"intro"}],["$","$L19",".2",{"children":["$","code",null,{"className":"language-js","children":"// Points at the piece that draws row 3 of \"bars\".\nguides.annotate(\"Drag 2025\", {\n  at: {\n    mark: \"bars\",\n    index: 3,\n  },\n});\n// Points at the bar nearest the annotation's side.\nguides.annotate(\"Drag a bar\", { at: { mark: \"bars\" } });\n// Points at x = 100, y = 50, in data values.\nguides.annotate(\"Break-even\", {\n  at: {\n    x: 100,\n    y: 50,\n  },\n});\n// With no `at`, the annotation points at the plot.\nguides.annotate(\"Your forecast\");\n"}]}],["$","p",".3",{"children":[["$","code",null,{"className":"inline","children":"line"}]," sets the line's shape: ",["$","code",null,{"className":"inline","children":"'elbow'"}]," (default), ",["$","code",null,{"className":"inline","children":"'straight'"}],", or ",["$","code",null,{"className":"inline","children":"false"}]," for no line. The text wraps at ",["$","code",null,{"className":"inline","children":"width"}]," px, which defaults to 140 beside the plot and 240 above or below the plot. ",["$","code",null,{"className":"inline","children":"fill"}]," sets the text's colour, ",["$","code",null,{"className":"inline","children":"stroke"}]," the line's colour and ",["$","code",null,{"className":"inline","children":"fontSize"}]," the text size. Set the three for every annotation in ",["$","code",null,{"className":"inline","children":"theme.guide.annotate"}],"."],"className":"intro"}]],null]}]
+1b:T4e7,const chart = Elicit({
+  width: 520,
+  height: 280,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 28,
+    left: 36,
+  },
+  schema: {
+    year: {
+      type: "categorical",
+      domain: ["2022", "2023", "2024", "2025"],
+    },
+    share: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  data: [
+    { year: "2022", share: 34 },
+    { year: "2023", share: 41 },
+    { year: "2024", share: 47 },
+    { year: "2025", share: 50 },
+  ],
+  guides: [
+    // This annotation says what to do, beside the plot.
+    // `show: "until-used"` removes the annotation once
+    // a bar is dragged.
+    guides.annotate("Drag 2025 to your guess", {
+      at: {
+        mark: "bars",
+        index: 3,
+      },
+      side: "right",
+      show: "until-used",
+    }),
+    // This annotation says what a bar means, above the
+    // plot.
+    guides.annotate(
+      "Last year: the most recent count",
+      {
+        at: {
+          mark: "bars",
+          index: 2,
+        },
+        side: "top",
+      },
+    ),
+  ],
+  marks: [
+    barY({
+      id: "bars",
+      fill: "#50AEB7",
+      channels: {
+        x: { field: "year" },
+        y: {
+          field: "share",
+          edit: move(),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+14:["$","section",null,{"id":"show","children":[["$","h2",null,{"className":"section","children":"Showing and hiding an annotation"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"show"}]," sets when the annotation is drawn, and defaults to ",["$","code",null,{"className":"inline","children":"'always'"}],". ",["$","code",null,{"className":"inline","children":"'until-used'"}]," removes the annotation once an edit has changed the data. An annotation at a mark waits for an edit of that mark, and an annotation at no mark waits for any edit. The annotation's band stays reserved, so the plot keeps its size. ",["$","code",null,{"className":"inline","children":"'hover'"}]," draws the annotation only while the pointer is on the chart."],"className":"intro"}],["$","p",".1",{"children":["While the pointer is on an editable piece, or while a press is held, the annotation fades out. The annotation fades back in when the pointer moves off. Set ",["$","code",null,{"className":"inline","children":"yield: false"}]," to keep the annotation drawn."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1a",".2",{"code":"$1b","title":"Annotations that say what to do","blurb":"The right annotation has show: \"until-used\", so the annotation is removed once a bar is dragged. The top annotation stays.","try":[["$","b",null,{"children":"Point"}]," at a bar, and both annotations fade out. ",["$","b",null,{"children":"Drag"}]," a bar, and the right annotation is removed."]}]]}]]}]
+1c:T416,const chart = Elicit({
+  width: 420,
+  height: 280,
+  margins: {
+    top: 14,
+    right: 14,
+    bottom: 28,
+    left: 32,
+  },
+  schema: {
+    x: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    y: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  data: [
+    { x: 20, y: 30 },
+    { x: 45, y: 62 },
+    { x: 78, y: 70 },
+  ],
+  guides: [
+    guides.rule({ y: 50 }),
+    // `side: "inside"` draws the annotation inside the
+    // plot, at a point in data values.
+    guides.annotate("Break-even", {
+      at: {
+        x: 100,
+        y: 50,
+      },
+      side: "inside",
+      line: false,
+    }),
+  ],
+  marks: [
+    point({
+      fill: "#1B3F60",
+      size: 9,
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+      },
+      // `annotate: true` writes the edit's gesture,
+      // Drag, beside the dot nearest the right side.
+      edits: [
+        move({
+          channels: ["x", "y"],
+          guide: { annotate: true },
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+15:["$","section",null,{"id":"edit","children":[["$","h2",null,{"className":"section","children":"An edit's annotation"}],[["$","p",".0",{"children":["An edit draws its own annotation with ",["$","code",null,{"className":"inline","children":"guide: { annotate }"}],". The annotation points at the edit's mark, so set ",["$","code",null,{"className":"inline","children":"at"}]," only to pick a row (",["$","code",null,{"className":"inline","children":"{ index }"}],") or a point. ",["$","code",null,{"className":"inline","children":"annotate: true"}]," writes the edit's gesture: ",["$","code",null,{"className":"inline","children":"Drag"}],", ",["$","code",null,{"className":"inline","children":"Click"}],", ",["$","code",null,{"className":"inline","children":"Double-click"}]," or ",["$","code",null,{"className":"inline","children":"Scroll"}],". A string sets the text. An object takes ",["$","code",null,{"className":"inline","children":"text"}]," and the options above. On an edit's annotation, ",["$","code",null,{"className":"inline","children":"show: 'until-used'"}]," waits for that edit."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1a",".1",{"code":"$1c","title":"An edit annotating its own gesture","blurb":"guide: { annotate: true } on the move edit writes Drag beside the dot nearest the right side. The Break-even annotation sits inside the plot, with line: false.","try":[["$","b",null,{"children":"Drag"}]," a dot. The Drag annotation fades out while the pointer is on a dot."]}]]}]]}]
+16:["$","$L1d",null,{"children":["$L1e",["$","$L1f",null,{"promise":"$@20"}]]}]
+17:["$","$1","h",{"children":[null,[["$","$L21",null,{"children":"$L22"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L23",null,{"children":["$","div",null,{"hidden":true,"children":["$","$24",null,{"fallback":null,"children":"$L25"}]}]}]]}]
+22:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+1e:null
+26:I[60214,[],"IconMark"]
+20:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L26","3",{}]],"error":null,"digest":"$undefined"}
+25:"$20:metadata"
