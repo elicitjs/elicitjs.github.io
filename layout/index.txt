@@ -1,0 +1,813 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","8061","static/chunks/app/layout/page-99fe2cd0e222e13f.js"],"DocShell"]
+8:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","8061","static/chunks/app/layout/page-99fe2cd0e222e13f.js"],""]
+9:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","8061","static/chunks/app/layout/page-99fe2cd0e222e13f.js"],"ApiReference"]
+2b:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/416eeee11e385220.css","style"]
+0:{"P":null,"b":"vdmpzBk0xLO2wjTP_IUtK","p":"","c":["","layout",""],"i":false,"f":[[["",{"children":["layout",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/416eeee11e385220.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["layout",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Layout"}],"\n",["$","p",null,{"className":"lead","children":["A ",["$","strong",null,{"children":"layout"}]," in the ",["$","code",null,{"className":"inline","children":"Elicit"}]," spec's ",["$","code",null,{"className":"inline","children":"layout: [...]"}]," moves and resizes marks in pixel space after each commit, then writes the new positions and sizes back to the rows. ",["$","code",null,{"className":"inline","children":"layout.dodge"}],", ",["$","code",null,{"className":"inline","children":"layout.row"}],", ",["$","code",null,{"className":"inline","children":"layout.column"}],", ",["$","code",null,{"className":"inline","children":"layout.grid"}],", ",["$","code",null,{"className":"inline","children":"layout.pack"}],", ",["$","code",null,{"className":"inline","children":"layout.tidy"}]," and ",["$","code",null,{"className":"inline","children":"layout.custom"}]," work on any table. ",["$","code",null,{"className":"inline","children":"layout.network.layered"}],", ",["$","code",null,{"className":"inline","children":"tree"}],", ",["$","code",null,{"className":"inline","children":"force"}],", ",["$","code",null,{"className":"inline","children":"flow"}],", ",["$","code",null,{"className":"inline","children":"untangled"}],", ",["$","code",null,{"className":"inline","children":"compact"}],", ",["$","code",null,{"className":"inline","children":"hub"}]," and ",["$","code",null,{"className":"inline","children":"readable"}]," place a network's nodes by its links (see ",["$","$L8",null,{"href":"/marks/network/layouts","children":"Network layouts"}],"), ",["$","code",null,{"className":"inline","children":"layout.hierarchy.contain"}]," sizes the containers of a ",["$","$L8",null,{"href":"/marks/hierarchy","children":"hierarchy"}],", and ",["$","code",null,{"className":"inline","children":"layout.sets.contain"}]," and ",["$","code",null,{"className":"inline","children":"layout.sets.arrange"}]," place ",["$","$L8",null,{"href":"/marks/sets","children":"sets"}],"."]}],"\n",["$","$L9",null,{"entries":[{"name":"Built-in layouts","json":["layout.hierarchy.contain","layout.dodge","layout.row","layout.column","layout.grid","layout.pack","layout.tidy"],"summary":["Import ",["$","code",null,{"className":"inline","children":"layout"}]," from ","$La"," and pass layouts in the"," ","$Lb"," spec’s"," ","$Lc",". Each layout moves and resizes marks in pixel space and writes the new positions and sizes back to the rows."],"signatures":["layout.hierarchy.contain({ padding?, fit?, where?, table? }) → Layout","layout.dodge({ gap?, in?, where?, table? }) → Layout","layout.row({ gap?, stretch?, in?, where?, table? }) → Layout","layout.column({ gap?, stretch?, in?, where?, table? }) → Layout","layout.grid({ columns?, gap?, in?, where?, table? }) → Layout","layout.pack({ gap?, keep?, in?, where?, table? }) → Layout","layout.tidy({ snap?, gap?, in?, where?, table? }) → Layout"],"options":[{"name":"contain.table","type":"string","default":"the tree table","desc":"$Ld"},{"name":"contain.where","type":"(d, i, rows) => boolean","default":"all containers","desc":"$Le"},{"name":"contain.padding","type":"number | { top, right, bottom, left }","default":"10","desc":"$Lf"},{"name":"contain.fit","type":"boolean | 'x' | 'y'","default":"false","desc":"$L10"},{"name":"dodge.gap","type":"number","default":"8","desc":"$L11"},{"name":"where","type":"(d, i, rows) => boolean","default":"all rows","desc":"$L12"},{"name":"in","type":"'all' | 'roots' | 'containers' | ((parent, i, rows) => boolean)","default":"'all' (dodge, tidy) / 'containers' (row, column, grid, pack)","desc":"$L13"},{"name":"gap","type":"number","default":"8","desc":"$L14"},{"name":"row.stretch / column.stretch","type":"boolean","default":"false","desc":"$L15"},{"name":"grid.columns","type":"number","default":"as many as fit","desc":"$L16"},{"name":"pack.keep","type":"'distance' | 'angle'","default":"'distance'","desc":"$L17"},{"name":"tidy.snap","type":"number","default":"16","desc":"$L18"},{"name":"tidy.gap","type":"number","default":"8","desc":"$L19"},{"name":"table","type":"string","default":"nodes (hierarchy) or primary table","desc":"$L1a"}]},{"name":"layout.custom(fn, options?)","json":["layout.custom"],"summary":"$L1b","signatures":["layout.custom(({ rows, tables, tree, nodeBox, extentOf, scales, width, height, locked, anchors, yields, preview, shift, shiftTree, write }) => rows | void, { table?, where? }) → Layout"],"options":[{"name":"fn","type":"(ctx) => void","default":"required","desc":"$L1c"},{"name":"ctx.nodeBox(i) / ctx.extentOf(i)","type":"→ { cx, cy, hw, hh } | null","default":"—","desc":"$L1d"},{"name":"ctx.shift(i, dx, dy) / ctx.shiftTree(i, dx, dy)","type":"→ void","default":"—","desc":"Move a row by a pixel offset, alone or with every row nested inside it. A locked row stays where it is."},{"name":"ctx.write(i, patch)","type":"→ void","default":"—","desc":"$L1e"},{"name":"ctx.rows / ctx.tables / ctx.tree","type":"Datum[] / Record<name, Datum[]> / tree","default":"—","desc":"The rows as the earlier layouts left them, every table by name, and the hierarchy’s containment."},{"name":"ctx.locked / ctx.anchors / ctx.yields / ctx.preview","type":"fn | null / Set / Set | null / boolean","default":"—","desc":"$L1f"},{"name":"table","type":"string","default":"primary table","desc":"$L20"},{"name":"where","type":"(d, i, rows) => boolean","default":"all rows","desc":"$L21"}]}]}],"\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28"]}],null,"$L29"]}],{},null,false]},null,false]},null,false],"$L2a",false]],"m":"$undefined","G":["$2b",[]],"s":false,"S":true}
+2c:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","8061","static/chunks/app/layout/page-99fe2cd0e222e13f.js"],"CodeBlock"]
+2d:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","8061","static/chunks/app/layout/page-99fe2cd0e222e13f.js"],"Example"]
+3a:I[30887,[],"OutletBoundary"]
+3c:I[13766,[],"AsyncMetadataOutlet"]
+3e:I[30887,[],"ViewportBoundary"]
+40:I[30887,[],"MetadataBoundary"]
+41:"$Sreact.suspense"
+a:["$","code",null,{"className":"inline","children":"elicitjs"}]
+b:["$","code",null,{"className":"inline","children":"Elicit"}]
+c:["$","code",null,{"className":"inline","children":"layout: [...]"}]
+d:["The links table declared ",["$","code",null,{"className":"inline","children":"nesting: true"}]," (or"," ",["$","code",null,{"className":"inline","children":"tree: true"}],") that records which node sits inside which. Set ",["$","code",null,{"className":"inline","children":"table"}]," only when the schema declares several."]
+e:["Selects the containers that take this ",["$","code",null,{"className":"inline","children":"padding"}]," and"," ",["$","code",null,{"className":"inline","children":"fit"}],". Other containers keep the default padding."," ",["$","code",null,{"className":"inline","children":"constraints.contain"}]," or a mark’s"," ",["$","code",null,{"className":"inline","children":"contains"}]," sets which rows accept a drop."]
+f:"The space in px between a container’s edge and its contents."
+10:["The axes on which each container resizes to enclose its contents:"," ",["$","code",null,{"className":"inline","children":"true"}]," both, ",["$","code",null,{"className":"inline","children":"\"x\""}]," the width only, ",["$","code",null,{"className":"inline","children":"\"y\""}]," the height only, and"," ",["$","code",null,{"className":"inline","children":"false"}]," neither. Any other value logs a warning and falls back to ",["$","code",null,{"className":"inline","children":"false"}],"."]
+11:["The minimum space in px ",["$","code",null,{"className":"inline","children":"layout.dodge"}]," keeps between neighbouring boxes."]
+12:["Selects the rows the layout acts on: the rows that dodge, take a slot or line up. On"," ",["$","code",null,{"className":"inline","children":"hierarchy.contain"}],", ",["$","code",null,{"className":"inline","children":"where"}]," ","selects the containers that take its ",["$","code",null,{"className":"inline","children":"padding"}]," and"," ",["$","code",null,{"className":"inline","children":"fit"}],". The other rows stay where they are. A value other than a function logs a warning, and every row takes part."]
+13:["Sets the sibling groups of a hierarchy the layout works in: the top-level rows, every container’s contents, both, or the contents of each container the predicate selects. On a flat table, ",["$","code",null,{"className":"inline","children":"\"containers\""}]," and a predicate select nothing and log a warning."]
+14:["The space in px between slots in ",["$","code",null,{"className":"inline","children":"row"}],", ",["$","code",null,{"className":"inline","children":"column"}],", ",["$","code",null,{"className":"inline","children":"grid"}]," or ",["$","code",null,{"className":"inline","children":"pack"}],". A negative or non-number ",["$","code",null,{"className":"inline","children":"gap"}]," on any layout logs a warning, and the layout uses the default."]
+15:["Sizes each mark to fill the line crosswise: the container’s inner width in a"," ",["$","code",null,{"className":"inline","children":"column"}],", its inner height in a"," ",["$","code",null,{"className":"inline","children":"row"}],", or the plot’s at the top level. In a container that fits on that axis, the container first fits its widest mark, then the other marks stretch to it. A stretched line keeps every mark on one line. Writes the field of the"," ",["$","code",null,{"className":"inline","children":"width"}]," or ",["$","code",null,{"className":"inline","children":"height"}]," channel, or the far end of an ",["$","code",null,{"className":"inline","children":"x1"}],"/",["$","code",null,{"className":"inline","children":"x2"}]," ","or ",["$","code",null,{"className":"inline","children":"y1"}],"/",["$","code",null,{"className":"inline","children":"y2"}]," pair. On a mark with neither, Elicit.js logs a warning."]
+16:["The number of cells per row in ",["$","code",null,{"className":"inline","children":"layout.grid"}],". Unset, the grid fits as many cells as the width takes. In a container that fits its width, the grid forms the smallest square. A value other than a whole number of 1 or more logs a warning."]
+17:["How a dropped mark moves in to touch the cluster."," ",["$","code",null,{"className":"inline","children":"\"distance\""}]," moves the mark to the nearest free spot."," ",["$","code",null,{"className":"inline","children":"\"angle\""}]," moves the mark along its direction from the cluster’s centre."]
+18:"Mark centres within this distance in px share a row or a column."
+19:["The space in px a mark keeps clear of its neighbours when ",["$","code",null,{"className":"inline","children":"tidy"}]," moves the mark to a free cell."]
+1a:["The table the layout settles in a multi-table schema, by name or role. An unknown name logs a warning, and the layout uses the default table. Scoped layouts (",["$","code",null,{"className":"inline","children":"layout.network.*"}],", ",["$","code",null,{"className":"inline","children":"layout.hierarchy.*"}],") settle their structure’s nodes table, and their ",["$","code",null,{"className":"inline","children":"table"}]," names the links table they follow."]
+1b:["Your own pixel-space layout. ",["$","code",null,{"className":"inline","children":"layout.custom"}]," runs after the built-in layouts, and Elicit.js writes the rows ",["$","code",null,{"className":"inline","children":"fn"}]," moves back to the dataset."]
+1c:["Reads a row’s drawn box with ",["$","code",null,{"className":"inline","children":"ctx.nodeBox(i)"}],", moves the row in plot pixels with ",["$","code",null,{"className":"inline","children":"ctx.shift(i, dx, dy)"}],", or sets its fields with ",["$","code",null,{"className":"inline","children":"ctx.write(i, patch)"}],". Elicit.js ignores the value ",["$","code",null,{"className":"inline","children":"fn"}]," returns."]
+1d:["Return the row’s drawn box and the box of its whole glyph, label included, in plot pixels, or ",["$","code",null,{"className":"inline","children":"null"}]," when no mark draws the row."]
+1e:["Merges the fields of ",["$","code",null,{"className":"inline","children":"patch"}]," into row ",["$","code",null,{"className":"inline","children":"i"}],"."]
+1f:[["$","code",null,{"className":"inline","children":"locked(row, i)"}]," returns ",["$","code",null,{"className":"inline","children":"true"}]," for a locked row, and ",["$","code",null,{"className":"inline","children":"locked"}]," is ",["$","code",null,{"className":"inline","children":"null"}]," when the table locks no rows. ",["$","code",null,{"className":"inline","children":"anchors"}]," holds the rows that hold their place, and ",["$","code",null,{"className":"inline","children":"yields"}]," the rows the gesture moved. ",["$","code",null,{"className":"inline","children":"preview"}]," is ",["$","code",null,{"className":"inline","children":"true"}]," while a drag is in progress."]
+20:"The table to settle, by name or role. In a hierarchy, the table defaults to the hierarchy’s nodes table."
+21:["Selects the rows ",["$","code",null,{"className":"inline","children":"fn"}]," may change. Elicit.js drops changes to every other row."]
+22:["$","section",null,{"id":"model","children":[["$","h2",null,{"className":"section","children":"Layouts and constraints"}],[["$","p",".0",{"children":[["$","$L8",null,{"href":"/constraints","children":"Constraints"}]," and layouts both run when a change commits. Layouts also run when the chart receives rows from outside, such as from ",["$","code",null,{"className":"inline","children":"setData"}],"."],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":["A ",["$","strong",null,{"children":"constraint"}]," checks each proposed change to the dataset's rows, and rejects the change or returns corrected rows. ",["$","code",null,{"className":"inline","children":"maintainSum"}],", ",["$","code",null,{"className":"inline","children":"clamp"}],", ",["$","code",null,{"className":"inline","children":"ordering"}]," and ",["$","code",null,{"className":"inline","children":"constraints.contain"}]," are constraints. A constraint applies in every chart that shares the dataset."]}],"\n",["$","li",null,{"children":["A ",["$","strong",null,{"children":"layout"}]," reads each mark's drawn box in pixels: its width, height, radius or label extent. The layout moves or resizes marks to clear overlaps, fill slots or fit containers. Elicit.js converts the new pixel positions back into the rows' values, in the same undo step as the edit."]}],"\n"]}],["$","p",".2",{"children":["During a drag, ",["$","code",null,{"className":"inline","children":"dodge"}],", ",["$","code",null,{"className":"inline","children":"row"}],", ",["$","code",null,{"className":"inline","children":"column"}],", ",["$","code",null,{"className":"inline","children":"grid"}]," and ",["$","code",null,{"className":"inline","children":"layout.custom"}]," move the neighbouring marks as you drag, eased by ",["$","code",null,{"className":"inline","children":"motion"}],". ",["$","code",null,{"className":"inline","children":"pack"}],", ",["$","code",null,{"className":"inline","children":"tidy"}]," and the network layouts run when you release. The settled rows commit once, on release."],"className":"intro"}],["$","p",".3",{"children":["Elicit.js then runs the settled rows through the table's constraints, so a ",["$","code",null,{"className":"inline","children":"clamp"}]," still holds. If a constraint rejects the settled rows, Elicit.js keeps the layout's rows and logs a ",["$","code",null,{"className":"inline","children":"write-refused"}]," warning."],"className":"intro"}],["$","p",".4",{"children":["A layout moves a row through the scales of the mark's ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," channels. Bind ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," to quantitative fields. On a categorical scale, a moved row stays put or jumps a whole category, and Elicit.js logs a warning."],"className":"intro"}]],null]}]
+2e:T6ea,const chart = Elicit({
+  width: 520,
+  height: 300,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    id: {
+      type: "categorical",
+      key: true,
+    },
+    label: {
+      type: "categorical",
+      open: true,
+    },
+    x: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    y: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    w: {
+      type: "quantitative",
+      domain: [0, 400],
+    },
+    h: {
+      type: "quantitative",
+      domain: [0, 200],
+    },
+  },
+  data: [
+    {
+      id: "a",
+      label: "Clarity",
+      x: 25,
+      y: 65,
+      w: 96,
+      h: 32,
+    },
+    {
+      id: "b",
+      label: "Speed",
+      x: 50,
+      y: 65,
+      w: 96,
+      h: 32,
+    },
+    {
+      id: "c",
+      label: "Cost",
+      x: 75,
+      y: 65,
+      w: 96,
+      h: 32,
+    },
+    {
+      id: "d",
+      label: "Safety",
+      x: 35,
+      y: 32,
+      w: 96,
+      h: 32,
+    },
+    {
+      id: "e",
+      label: "Trust",
+      x: 65,
+      y: 32,
+      w: 96,
+      h: 32,
+    },
+  ],
+  layout: [layout.dodge({ gap: 10 })],
+  marks: [
+    rect({
+      cornerRadius: 6,
+      fill: "#EDF7F8",
+      stroke: "#46596B",
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+      },
+    }),
+    text({
+      fontSize: 11,
+      fill: "#20555A",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+23:["$","section",null,{"id":"dodge","children":[["$","h2",null,{"className":"section","children":"Dodge"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"layout.dodge({ gap, where, in })"}]," pushes overlapping marks apart until ",["$","code",null,{"className":"inline","children":"gap"}]," pixels separate their boxes. ",["$","code",null,{"className":"inline","children":"gap"}]," defaults to ",["$","code",null,{"className":"inline","children":"8"}],". ",["$","code",null,{"className":"inline","children":"layout.dodge"}]," works on any table of positioned marks: cards, scatter points or network nodes."],"className":"intro"}],["$","$L2c",".1",{"children":["$","code",null,{"className":"language-js","children":"layout: [layout.dodge({ gap: 10 })],\n"}]}],["$","p",".2",{"children":"When you drop a mark onto another, the dropped mark holds its place. Each other mark moves the shortest distance that clears the dropped mark. A locked row stays put.","className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2d",".3",{"code":"$2e","title":"Cards spaced by dodge","blurb":"layout.dodge({ gap: 10 }) keeps 10 px between the draggable cards of a flat table.","try":[["$","b",null,{"children":"Drag"}]," a card onto another and release. The other cards move aside to clear the dropped card."]}]]}]]}]
+2f:T54e,const chart = Elicit({
+  width: 520,
+  height: 300,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    id: {
+      type: "categorical",
+      key: true,
+    },
+    label: {
+      type: "categorical",
+      open: true,
+    },
+    x: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    y: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    r: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  data: [
+    { id: "a", label: "Solar", x: 50, y: 50, r: 28 },
+    { id: "b", label: "Wind", x: 50, y: 50, r: 24 },
+    { id: "c", label: "Hydro", x: 50, y: 50, r: 22 },
+    { id: "d", label: "Grid", x: 50, y: 50, r: 20 },
+    { id: "e", label: "Heat", x: 50, y: 50, r: 18 },
+  ],
+  layout: [layout.pack({ gap: 4 })],
+  marks: [
+    point({
+      fill: "#C3B9DF",
+      stroke: "#46596B",
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        size: {
+          field: "r",
+          scale: null,
+        },
+      },
+    }),
+    text({
+      fontSize: 10,
+      fill: "#20555A",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+24:["$","section",null,{"id":"arrange","children":[["$","h2",null,{"className":"section","children":"Slots and packing"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"layout.row"}],", ",["$","code",null,{"className":"inline","children":"layout.column"}]," and ",["$","code",null,{"className":"inline","children":"layout.grid"}]," place marks into slots, and ",["$","code",null,{"className":"inline","children":"layout.pack"}]," gathers marks into a cluster:"],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"layout.row({ gap, stretch, in, where })"}]," places marks left to right and starts a new line at the container's inner width."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"layout.column({ gap, stretch, in, where })"}]," places marks top to bottom and starts a new column at the container's inner height."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"layout.grid({ columns, gap, in, where })"}]," places marks in equal cells, each the size of the largest mark, in reading order."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"layout.pack({ gap, keep, in, where })"}]," moves marks toward each other until ",["$","code",null,{"className":"inline","children":"gap"}]," pixels separate them. When every mark is round, the marks pack as circles. Otherwise they pack as boxes."]}],"\n"]}],["$","p",".2",{"children":["At the top level, the plot's width and height set where a line wraps. In a container that fits its contents on an axis (",["$","code",null,{"className":"inline","children":"fit: true"}],", ",["$","code",null,{"className":"inline","children":"\"x\""}]," or ",["$","code",null,{"className":"inline","children":"\"y\""}],"), a row or column along that axis stays on one line. On a flat table or a network, the arrangement places every row of the table."],"className":"intro"}],["$","p",".3",{"children":[["$","code",null,{"className":"inline","children":"stretch: true"}]," on a row or column sizes each mark to fill the line crosswise. In a ",["$","code",null,{"className":"inline","children":"column"}],", each mark takes the container's inner width. In a ",["$","code",null,{"className":"inline","children":"row"}],", each mark takes the container's inner height. At the top level, the plot's width or height sets the size. In a container that fits on that axis, the container fits its widest mark first, and the other marks stretch to that size in the same pass. A stretched line keeps every mark on one line."],"className":"intro"}],["$","p",".4",{"children":[["$","code",null,{"className":"inline","children":"stretch"}]," writes the field of the mark's ",["$","code",null,{"className":"inline","children":"width"}]," or ",["$","code",null,{"className":"inline","children":"height"}]," channel, or moves the far end of an ",["$","code",null,{"className":"inline","children":"x1"}],"/",["$","code",null,{"className":"inline","children":"x2"}]," or ",["$","code",null,{"className":"inline","children":"y1"}],"/",["$","code",null,{"className":"inline","children":"y2"}]," pair. On a mark with neither, Elicit.js logs a warning and keeps the mark's size. See ",["$","$L8",null,{"href":"/marks/hierarchy/arrange#lists","children":"Lists inside nodes"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2d",".5",{"code":"$2f","title":"Packed circles on a flat table","blurb":"layout.pack({ gap: 4 }) gathers the circles into a cluster with 4 px between neighbours.","try":"$L30"}]]}]]}]
+31:Tde9,const chart = Elicit({
+  width: 560,
+  height: 340,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: {
+          type: "categorical",
+          key: true,
+          open: true,
+        },
+        label: {
+          type: "categorical",
+          open: true,
+        },
+        kind: {
+          type: "categorical",
+          domain: ["lane", "card"],
+        },
+        x: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        y: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        w: {
+          type: "quantitative",
+          domain: [0, 600],
+          default: 150,
+        },
+        h: {
+          type: "quantitative",
+          domain: [0, 600],
+          default: 72,
+        },
+      },
+      nesting: {
+        nesting: true,
+        fields: {
+          child: { type: "child" },
+          parent: { type: "parent" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      {
+        id: "todo",
+        label: "To do",
+        kind: "lane",
+        x: 18,
+        y: 80,
+        w: 150,
+        h: 72,
+      },
+      {
+        id: "doing",
+        label: "Doing",
+        kind: "lane",
+        x: 50,
+        y: 80,
+        w: 150,
+        h: 72,
+      },
+      {
+        id: "done",
+        label: "Done",
+        kind: "lane",
+        x: 82,
+        y: 80,
+        w: 150,
+        h: 72,
+      },
+      {
+        id: "c1",
+        label: "Write brief",
+        kind: "card",
+        x: 18,
+        y: 78,
+        w: 130,
+        h: 28,
+      },
+      {
+        id: "c2",
+        label: "Recruit",
+        kind: "card",
+        x: 18,
+        y: 66,
+        w: 130,
+        h: 28,
+      },
+      {
+        id: "c3",
+        label: "Pilot",
+        kind: "card",
+        x: 50,
+        y: 78,
+        w: 130,
+        h: 28,
+      },
+      {
+        id: "c4",
+        label: "Ethics",
+        kind: "card",
+        x: 82,
+        y: 78,
+        w: 130,
+        h: 28,
+      },
+    ],
+    nesting: [
+      { child: "c1", parent: "todo" },
+      { child: "c2", parent: "todo" },
+      { child: "c3", parent: "doing" },
+      { child: "c4", parent: "done" },
+    ],
+  },
+  constraints: [
+    constraints.contain({
+      parent: (d) => d.kind === "lane",
+      child: (d) => d.kind === "card",
+    }),
+  ],
+  layout: [
+    layout.hierarchy.contain({
+      padding: {
+        top: 30,
+        right: 10,
+        bottom: 10,
+        left: 10,
+      },
+      fit: "y",
+    }),
+    layout.row({
+      in: "roots",
+      gap: 16,
+    }),
+    layout.column({
+      in: (d) => d.kind === "lane",
+      gap: 6,
+    }),
+  ],
+  marks: [
+    rect({
+      cornerRadius: 6,
+      stroke: "#46596B",
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+        edit.hierarchy.nest(),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+        fill: {
+          fn: (d) =>
+            d.kind === "lane" ? "#EDF7F8" : "#FFFFFF",
+        },
+      },
+    }),
+    text({
+      fontSize: 11,
+      fill: "#20555A",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        dy: {
+          fn: (d) =>
+            d.kind === "lane" ? -d.h / 2 + 15 : 0,
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+25:["$","section",null,{"id":"composing","children":[["$","h2",null,{"className":"section","children":"Layouts inside a hierarchy"}],[["$","p",".0",{"children":["In a ",["$","$L8",null,{"href":"/marks/hierarchy","children":"hierarchy"}],", ",["$","code",null,{"className":"inline","children":"in"}]," selects which sibling groups the layout arranges. ",["$","code",null,{"className":"inline","children":"dodge"}],", ",["$","code",null,{"className":"inline","children":"tidy"}],", ",["$","code",null,{"className":"inline","children":"row"}],", ",["$","code",null,{"className":"inline","children":"column"}],", ",["$","code",null,{"className":"inline","children":"grid"}]," and ",["$","code",null,{"className":"inline","children":"pack"}]," take the same values:"],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"containers\""}]," works inside every container. ",["$","code",null,{"className":"inline","children":"row"}],", ",["$","code",null,{"className":"inline","children":"column"}],", ",["$","code",null,{"className":"inline","children":"grid"}]," and ",["$","code",null,{"className":"inline","children":"pack"}]," default to ",["$","code",null,{"className":"inline","children":"\"containers\""}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"roots\""}]," works on the top-level nodes only."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"all\""}]," works on the top-level nodes and inside every container. ",["$","code",null,{"className":"inline","children":"dodge"}]," and ",["$","code",null,{"className":"inline","children":"tidy"}]," default to ",["$","code",null,{"className":"inline","children":"\"all\""}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"(parent, i, rows) => boolean"}]," works inside each container the predicate returns ",["$","code",null,{"className":"inline","children":"true"}]," for."]}],"\n"]}],["$","p",".2",{"children":["A flat table's rows are all top-level rows, and so are the rows of a chart that declares no containment. On those rows, ",["$","code",null,{"className":"inline","children":"\"containers\""}]," and a predicate select nothing, so the layout does nothing and logs a warning."],"className":"intro"}],["$","p",".3",{"children":["Combine layouts in ",["$","code",null,{"className":"inline","children":"layout: [...]"}]," to arrange the top-level nodes one way and each container's contents another. When several ",["$","code",null,{"className":"inline","children":"row"}],", ",["$","code",null,{"className":"inline","children":"column"}],", ",["$","code",null,{"className":"inline","children":"grid"}]," or ",["$","code",null,{"className":"inline","children":"pack"}]," layouts select the same sibling group, the last one in ",["$","code",null,{"className":"inline","children":"layout: [...]"}]," arranges the group."],"className":"intro"}],["$","p",".4",{"children":[["$","code",null,{"className":"inline","children":"layout.hierarchy.contain({ padding, fit })"}]," sets each container's padding and the axes on which the container resizes to enclose its contents. ",["$","code",null,{"className":"inline","children":"fit: true"}]," resizes both axes, ",["$","code",null,{"className":"inline","children":"\"x\""}]," the width only, ",["$","code",null,{"className":"inline","children":"\"y\""}]," the height only, and ",["$","code",null,{"className":"inline","children":"false"}]," neither. ",["$","code",null,{"className":"inline","children":"fit"}]," defaults to ",["$","code",null,{"className":"inline","children":"false"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2d",".5",{"code":"$31","title":"Lanes placed side by side, with cards stacked in each lane","blurb":"layout.row({ in: \"roots\" }) places the lanes side by side. layout.column stacks the cards in each lane, and fit: \"y\" sets the height of each lane to fit its cards.","tall":true,"try":"$L32"}]]}]]}]
+33:T17c8,const chart = Elicit({
+  width: 640,
+  height: 420,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: {
+          type: "categorical",
+          key: true,
+          open: true,
+        },
+        label: {
+          type: "categorical",
+          open: true,
+        },
+        kind: {
+          type: "categorical",
+          domain: ["group", "step", "topic", "note"],
+        },
+        x: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        y: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        w: {
+          type: "quantitative",
+          domain: [0, 600],
+        },
+        h: {
+          type: "quantitative",
+          domain: [0, 400],
+        },
+      },
+      nesting: {
+        nesting: true,
+        fields: {
+          child: { type: "child" },
+          parent: { type: "parent" },
+        },
+      },
+      links: {
+        directed: true,
+        fields: {
+          source: { type: "source" },
+          target: { type: "target" },
+        },
+      },
+    },
+  },
+  // The groups and the note have positions. The steps
+  // and topics have no positions, so each group's
+  // layout places the steps and topics.
+  data: {
+    nodes: [
+      {
+        id: "signup",
+        label: "Sign-up flow",
+        kind: "group",
+        x: 22,
+        y: 55,
+        w: 120,
+        h: 120,
+      },
+      {
+        id: "help",
+        label: "Help topics",
+        kind: "group",
+        x: 68,
+        y: 55,
+        w: 120,
+        h: 120,
+      },
+      {
+        id: "visit",
+        label: "Visit",
+        kind: "step",
+        w: 76,
+        h: 26,
+      },
+      {
+        id: "join",
+        label: "Sign up",
+        kind: "step",
+        w: 76,
+        h: 26,
+      },
+      {
+        id: "verify",
+        label: "Verify",
+        kind: "step",
+        w: 76,
+        h: 26,
+      },
+      {
+        id: "profile",
+        label: "Profile",
+        kind: "step",
+        w: 76,
+        h: 26,
+      },
+      {
+        id: "skip",
+        label: "Skip",
+        kind: "step",
+        w: 76,
+        h: 26,
+      },
+      {
+        id: "done",
+        label: "Done",
+        kind: "step",
+        w: 76,
+        h: 26,
+      },
+      {
+        id: "faq",
+        label: "Help",
+        kind: "topic",
+        w: 76,
+        h: 26,
+      },
+      {
+        id: "account",
+        label: "Account",
+        kind: "topic",
+        w: 76,
+        h: 26,
+      },
+      {
+        id: "billing",
+        label: "Billing",
+        kind: "topic",
+        w: 76,
+        h: 26,
+      },
+      {
+        id: "password",
+        label: "Password",
+        kind: "topic",
+        w: 76,
+        h: 26,
+      },
+      {
+        id: "email",
+        label: "Email",
+        kind: "topic",
+        w: 76,
+        h: 26,
+      },
+      {
+        id: "refunds",
+        label: "Refunds",
+        kind: "topic",
+        w: 76,
+        h: 26,
+      },
+      {
+        id: "note",
+        label: "Where do people drop off?",
+        kind: "note",
+        x: 70,
+        y: 8,
+        w: 190,
+        h: 30,
+      },
+    ],
+    nesting: [
+      { child: "visit", parent: "signup" },
+      { child: "join", parent: "signup" },
+      { child: "verify", parent: "signup" },
+      { child: "profile", parent: "signup" },
+      { child: "skip", parent: "signup" },
+      { child: "done", parent: "signup" },
+      { child: "faq", parent: "help" },
+      { child: "account", parent: "help" },
+      { child: "billing", parent: "help" },
+      { child: "password", parent: "help" },
+      { child: "email", parent: "help" },
+      { child: "refunds", parent: "help" },
+    ],
+    links: [
+      { source: "visit", target: "join" },
+      { source: "join", target: "verify" },
+      { source: "verify", target: "profile" },
+      { source: "verify", target: "skip" },
+      { source: "profile", target: "done" },
+      { source: "skip", target: "done" },
+      { source: "faq", target: "account" },
+      { source: "faq", target: "billing" },
+      { source: "account", target: "password" },
+      { source: "account", target: "email" },
+      { source: "billing", target: "refunds" },
+    ],
+  },
+  constraints: [
+    constraints.contain({
+      parent: (d) => d.kind === "group",
+    }),
+  ],
+  layout: [
+    layout.hierarchy.contain({
+      padding: {
+        top: 30,
+        right: 14,
+        bottom: 14,
+        left: 14,
+      },
+      fit: true,
+    }),
+    // Each layout places only the rows for which
+    // `where` returns `true`.
+    layout.network.layered({
+      table: "links",
+      where: (d) => d.kind === "step",
+      gap: 14,
+      rankGap: 20,
+      place: "all",
+    }),
+    layout.network.tree({
+      table: "links",
+      where: (d) => d.kind === "topic",
+      direction: "right",
+      gap: 8,
+      rankGap: 26,
+      place: "all",
+    }),
+    // `dodge` keeps the groups and the note apart as
+    // the groups grow.
+    layout.dodge({
+      in: "roots",
+      gap: 16,
+    }),
+  ],
+  marks: [
+    rect({
+      cornerRadius: 6,
+      stroke: "#46596B",
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+        fill: {
+          fn: (d) =>
+            d.kind === "group"
+              ? "#F3F6F9"
+              : d.kind === "note"
+                ? "#FFF6DD"
+                : "#DCEAF6",
+        },
+      },
+    }),
+    link({
+      table: "links",
+      stroke: "#46596B",
+      arrow: true,
+    }),
+    text({
+      fontSize: 11,
+      fill: "#20414F",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        dy: {
+          fn: (d) =>
+            d.kind === "group" ? -d.h / 2 + 15 : 0,
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+26:["$","section",null,{"id":"where","children":[["$","h2",null,{"className":"section","children":"Selecting rows with where"}],[["$","p",".0",{"children":["Every layout takes ",["$","code",null,{"className":"inline","children":"where: (d, i, rows) => boolean"}],", which selects the rows the layout acts on. The other rows stay where they are."],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":["On ",["$","code",null,{"className":"inline","children":"layout.dodge"}],", the selected rows dodge."]}],"\n",["$","li",null,{"children":["On ",["$","code",null,{"className":"inline","children":"row"}],", ",["$","code",null,{"className":"inline","children":"column"}],", ",["$","code",null,{"className":"inline","children":"grid"}]," and ",["$","code",null,{"className":"inline","children":"pack"}],", the selected rows take the slots."]}],"\n",["$","li",null,{"children":["On ",["$","code",null,{"className":"inline","children":"tidy"}],", the selected rows line up."]}],"\n",["$","li",null,{"children":"On a network layout, the layout places the selected rows by the links between them."}],"\n",["$","li",null,{"children":["On ",["$","code",null,{"className":"inline","children":"layout.hierarchy.contain"}],", ",["$","code",null,{"className":"inline","children":"where"}]," selects the containers that take its ",["$","code",null,{"className":"inline","children":"padding"}]," and ",["$","code",null,{"className":"inline","children":"fit"}],"."]}],"\n",["$","li",null,{"children":["On ",["$","code",null,{"className":"inline","children":"layout.custom"}],", ",["$","code",null,{"className":"inline","children":"fn"}]," changes only the selected rows."]}],"\n"]}],["$","p",".2",{"children":["Give two layouts different ",["$","code",null,{"className":"inline","children":"where"}]," predicates to lay out two parts of one diagram differently."],"className":"intro"}],["$","p",".3",{"children":["In a hierarchy, a layout that moves a row also moves every row nested inside the row. A container with ",["$","code",null,{"className":"inline","children":"fit: true"}]," grows around the rows that a layout places inside the container."],"className":"intro"}],["$","p",".4",{"children":["A network layout in a hierarchy counts a link from a nested row as a link from the row's nearest ancestor that the layout places. The layout leaves out a link between two rows nested in the same placed row. With no ",["$","code",null,{"className":"inline","children":"where"}],", a network layout places the top-level rows, so links between the contents of two containers place the two containers."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2d",".5",{"code":"$33","title":"Steps and topics placed by separate layouts","blurb":"layout.network.layered({ table: \"links\", where: (d) => d.kind === \"step\" }) places the sign-up steps, and layout.network.tree({ table: \"links\", where: (d) => d.kind === \"topic\" }) places the help topics. layout.dodge({ in: \"roots\" }) keeps the two groups and the note apart.","tall":true,"try":"$L34"}]]}]]}]
+35:T541,const chart = Elicit({
+  width: 520,
+  height: 300,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    id: {
+      type: "categorical",
+      key: true,
+    },
+    label: {
+      type: "categorical",
+      open: true,
+    },
+    x: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    y: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  // The cards sit nearly in rows and columns, and one
+  // card overlaps another.
+  data: [
+    { id: "a", label: "Idea", x: 14, y: 78 },
+    { id: "b", label: "Research", x: 47, y: 82 },
+    { id: "c", label: "Sketch", x: 78, y: 75 },
+    { id: "d", label: "Prototype", x: 12, y: 48 },
+    { id: "e", label: "Test", x: 44, y: 44 },
+    { id: "f", label: "Feedback", x: 80, y: 51 },
+    { id: "g", label: "Ship", x: 15, y: 15 },
+    { id: "h", label: "Docs", x: 24, y: 17 },
+  ],
+  layout: [
+    layout.tidy({
+      snap: 20,
+      gap: 10,
+    }),
+  ],
+  marks: [
+    sticker({
+      fill: "#FBF3E6",
+      stroke: "#6B4A1D",
+      cornerRadius: 6,
+      channels: {
+        x: {
+          field: "x",
+          edit: move({
+            channels: ["x", "y"],
+            mode: "relative",
+          }),
+        },
+        y: { field: "y" },
+        text: { field: "label" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+27:["$","section",null,{"id":"tidy","children":[["$","h2",null,{"className":"section","children":"Tidy"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"layout.tidy({ snap, gap, where, in })"}]," keeps the arrangement you drew and aligns it:"],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":["Mark centres within ",["$","code",null,{"className":"inline","children":"snap"}]," pixels of each other share a row or a column. ",["$","code",null,{"className":"inline","children":"snap"}]," defaults to ",["$","code",null,{"className":"inline","children":"16"}],"."]}],"\n",["$","li",null,{"children":"Three or more rows, or columns, whose gaps nearly agree become evenly spaced."}],"\n",["$","li",null,{"children":["A mark that overlaps another and stands alone in its column moves to the nearest free cell in its row. The move happens only if the mark keeps ",["$","code",null,{"className":"inline","children":"gap"}]," pixels clear of its neighbours there. ",["$","code",null,{"className":"inline","children":"gap"}]," defaults to ",["$","code",null,{"className":"inline","children":"8"}],"."]}],"\n",["$","li",null,{"children":"A locked mark stays put, and its row and column line up on the locked mark."}],"\n"]}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"layout.tidy"}]," works on any table. In a hierarchy, ",["$","code",null,{"className":"inline","children":"in"}]," selects which sibling groups ",["$","code",null,{"className":"inline","children":"tidy"}]," arranges, as for ",["$","code",null,{"className":"inline","children":"dodge"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2d",".3",{"code":"$35","title":"Cards aligned into rows and columns by tidy","blurb":"layout.tidy({ snap: 20, gap: 10 }) aligns the cards into rows and columns and moves Docs off Ship.","try":[["$","b",null,{"children":"Drag"}]," a card near a row and release. The card lines up with the row."]}]]}]]}]
+28:["$","section",null,{"id":"custom","children":[["$","h2",null,{"className":"section","children":"Custom layouts"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"layout.custom(fn, { table?, where? })"}]," runs ",["$","code",null,{"className":"inline","children":"fn"}]," after the built-in layouts, in declared order. ",["$","code",null,{"className":"inline","children":"fn"}]," reads each row's drawn box and moves the row in plot pixels. Elicit.js converts each move back into the row's values through the channels' scales."],"className":"intro"}],["$","$L2c",".1",{"children":["$","code",null,{"className":"language-js","children":"layout: [\n  // Keep every box inside the plot's left and right\n  // edges.\n  layout.custom(({ rows, nodeBox, shift, width }) => {\n    rows.forEach((row, i) => {\n      const box = nodeBox(i);\n      if (!box) return;\n      const cx = Math.max(\n        box.hw,\n        Math.min(width - box.hw, box.cx),\n      );\n      shift(i, cx - box.cx, 0);\n    });\n  }),\n],\n"}]}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"fn"}]," receives one context object:"],"className":"intro"}],["$","ul",".3",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"rows"}]," holds the rows as the earlier layouts left them, and ",["$","code",null,{"className":"inline","children":"tables"}]," holds every table by name."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"nodeBox(i)"}]," returns row ",["$","code",null,{"className":"inline","children":"i"}],"'s drawn box, ",["$","code",null,{"className":"inline","children":"{ cx, cy, hw, hh }"}]," in plot pixels, or ",["$","code",null,{"className":"inline","children":"null"}]," when no mark draws the row. ",["$","code",null,{"className":"inline","children":"extentOf(i)"}]," returns the box of the whole glyph, label included."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"shift(i, dx, dy)"}]," moves row ",["$","code",null,{"className":"inline","children":"i"}]," by a pixel offset. ",["$","code",null,{"className":"inline","children":"shiftTree(i, dx, dy)"}]," also moves every row nested inside row ",["$","code",null,{"className":"inline","children":"i"}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"write(i, patch)"}]," merges the fields of ",["$","code",null,{"className":"inline","children":"patch"}]," into row ",["$","code",null,{"className":"inline","children":"i"}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"width"}]," and ",["$","code",null,{"className":"inline","children":"height"}]," give the plot's size in pixels, and ",["$","code",null,{"className":"inline","children":"scales"}]," holds the chart's scales."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"tree"}]," holds the hierarchy's containment: ",["$","code",null,{"className":"inline","children":"parentOf(i)"}]," and ",["$","code",null,{"className":"inline","children":"childrenOf(i)"}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"locked(row, i)"}]," returns ",["$","code",null,{"className":"inline","children":"true"}]," for a locked row. ",["$","code",null,{"className":"inline","children":"locked"}]," is ",["$","code",null,{"className":"inline","children":"null"}]," when the table locks no rows."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"anchors"}]," holds the rows that hold their place, and ",["$","code",null,{"className":"inline","children":"yields"}]," the rows the gesture moved. ",["$","code",null,{"className":"inline","children":"preview"}]," is ",["$","code",null,{"className":"inline","children":"true"}]," while a drag is in progress."]}],"\n"]}],["$","p",".4",{"children":[["$","code",null,{"className":"inline","children":"shift"}],", ",["$","code",null,{"className":"inline","children":"shiftTree"}]," and ",["$","code",null,{"className":"inline","children":"write"}]," leave a locked row unchanged. With ",["$","code",null,{"className":"inline","children":"where"}],", the three functions also leave unchanged every row for which ",["$","code",null,{"className":"inline","children":"where"}]," returns ",["$","code",null,{"className":"inline","children":"false"}],". Elicit.js reads changes only from those three functions and ignores the value ","$L36"," returns. A layout places rows and keeps the row count, so if ","$L37"," returns an array, Elicit.js logs a ","$L38"," warning. If ","$L39"," throws, Elicit.js skips the pass, keeps the rows as they were and logs a warning."],"className":"intro"}]],null]}]
+29:["$","$L3a",null,{"children":["$L3b",["$","$L3c",null,{"promise":"$@3d"}]]}]
+2a:["$","$1","h",{"children":[null,[["$","$L3e",null,{"children":"$L3f"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L40",null,{"children":["$","div",null,{"hidden":true,"children":["$","$41",null,{"fallback":null,"children":"$L42"}]}]}]]}]
+30:[["$","b",null,{"children":"Drag"}]," a circle to the edge of the cluster and release. The circle slides in until it touches the cluster."]
+32:[["$","b",null,{"children":"Drag"}]," a lane left or right to reorder the lanes. ",["$","b",null,{"children":"Drag"}]," a card within a lane or into another lane. The lane's height changes to fit its cards, and its width stays fixed."]
+34:[["$","b",null,{"children":"Drag"}]," a group. The group's nodes move with the group. ",["$","b",null,{"children":"Drag"}]," a step out and release. The step returns to its rank."]
+36:["$","code",null,{"className":"inline","children":"fn"}]
+37:["$","code",null,{"className":"inline","children":"fn"}]
+38:["$","code",null,{"className":"inline","children":"write-refused"}]
+39:["$","code",null,{"className":"inline","children":"fn"}]
+3f:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+3b:null
+43:I[60214,[],"IconMark"]
+3d:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L43","3",{}]],"error":null,"digest":"$undefined"}
+42:"$3d:metadata"

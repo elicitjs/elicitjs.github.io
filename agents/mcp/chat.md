@@ -1,0 +1,47 @@
+# Asking in a chat
+
+> Source: https://elicitjs.github.io/agents/mcp/chat/ · Elicit.js 0.9.0-alpha.0
+
+In `chat` mode, the agent asks you a question with `ask_with_visual`, and the host draws the chart as a card in the conversation. You and the agent both change the same rows: you through the card, the agent with `update_chart`. Each write moves the chart to a new `rev`, so the server refuses a write made on rows that someone has since changed.
+
+## The card
+
+The card draws the chart live, under the agent's message. A row of buttons sits under the chart:
+
+- **Undo**, **Redo** and **Reset** step through your changes. **Undo** also takes back the agent's last change to the card.
+- **Full screen** and **Float** appear when the host offers those display modes. **Float** keeps the card in a window that stays on screen while the chat scrolls.
+- **Submit** appears when the host accepts a message from the card. **Submit** sends your answer as your next message, and the card stays editable after a submit.
+
+A status line beside the buttons says what happened last: the card saved your rows, the agent changed the chart, or the agent is revising the spec.
+
+The card follows the host's light or dark mode, or the system's mode when the host names none. In dark mode, Elicit.js draws the chart in the `dark` theme with no background of its own, and a spec's own `theme` applies on top. When the mode changes, the card redraws the chart with your rows and stage, and the undo history starts again.
+
+## Reading your answer
+
+Your answer reaches the agent in three ways.
+
+- **The Submit message.** Pressing **Submit** sends a message such as `My answer to "Split the budget" (chart c1): A 40; B 30; C 20; D 10.` The message names each row's value while the card draws one table of 12 rows or fewer. For a larger answer, the message says that you answered.
+- **The context update.** After each change, the card sends the host a summary for the agent's context: the `chartId` and `specId`, the cells that changed from the starting rows, the rows added or removed, and the stage. The summary carries all the rows while there are 50 or fewer. Hosts that support context updates pass the summary with your next message.
+- **`read_chart`.** The agent reads the chart as the server holds the chart now: the `rev`, who changed the chart last, the changes from the starting rows, and every row. Without a `chartId`, `read_chart` lists the 10 newest charts.
+
+The summary and `read_chart` both list the rows that still hold their starting values, for a chart with one table. An unmoved value is the agent's seed, so the agent treats the value as unanswered. A diagram's untouched nodes are not listed.
+
+The [overview's demos](https://elicitjs.github.io/agents/mcp.md#how-it-works) step through a board that you and the agent both edit, and a question from `ask_with_visual` to `read_chart`.
+
+## Follow an agent update
+
+- [Changing the chart from the agent](https://elicitjs.github.io/agents/mcp/updates.md#update)
+- [Changes from you and the agent at the same time](https://elicitjs.github.io/agents/mcp/updates.md#rev)
+- [Fixing a spec before the card draws](https://elicitjs.github.io/agents/mcp/updates.md#checks)
+
+## Drawing a chart again
+
+`ask_with_visual` with a `chartId` draws that chart again, where the call appears in the chat, with the chart's current rows. Add a `spec`, or a `specId` and a `patch`, to change how the chart looks; the rows stay. Two cards of one chart stay in step through the server. The agent draws a chart again when the first card has scrolled far up the chat, or after a write that the first card can't pick up.
+
+## Display modes
+
+`display` on `ask_with_visual` or `update_chart` asks the host to show the card `inline`, `fullscreen` or as `pip`, a floating window. The card requests only a mode that the host lists in its available display modes, and the host decides. Only a card that is still open acts on the request.
+
+## Where charts are kept
+
+The server keeps each chart in its own file in `~/.elicitjs-mcp/charts`, or in the folder that `ELICITJS_MCP_CHARTS` names. A host can run more than one server process, and the files let those processes share each chart. Charts outlast a restart and a new chat, and the server keeps the 50 newest.

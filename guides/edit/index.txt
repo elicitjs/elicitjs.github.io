@@ -1,0 +1,206 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","4871","static/chunks/app/guides/edit/page-99fe2cd0e222e13f.js"],"DocShell"]
+8:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","4871","static/chunks/app/guides/edit/page-99fe2cd0e222e13f.js"],""]
+9:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","4871","static/chunks/app/guides/edit/page-99fe2cd0e222e13f.js"],"ApiReference"]
+14:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/416eeee11e385220.css","style"]
+0:{"P":null,"b":"vdmpzBk0xLO2wjTP_IUtK","p":"","c":["","guides","edit",""],"i":false,"f":[[["",{"children":["guides",{"children":["edit",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/416eeee11e385220.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["guides",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["edit",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Edit guides"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"guide:"}]," on an edit draws the edit's own rules in three parts: ",["$","code",null,{"className":"inline","children":"bounds"}]," draws the edit's constraints, ",["$","code",null,{"className":"inline","children":"catchment"}]," draws how far a proximity pick reaches, and ",["$","code",null,{"className":"inline","children":"track"}]," draws where a handle can travel. The edit already knows its channel, its scale and its constraints, so you repeat none of them. ",["$","code",null,{"className":"inline","children":"guide: true"}]," turns on ",["$","code",null,{"className":"inline","children":"bounds"}]," and ",["$","code",null,{"className":"inline","children":"catchment"}],", and an object turns each part on and restyles the part. ",["$","code",null,{"className":"inline","children":"annotate"}]," writes the edit's gesture beside its mark. See ",["$","$L8",null,{"href":"/guides/annotate","children":"Annotations"}],"."]}],"\n",["$","$L9",null,{"entries":[{"name":"guide (on an edit)","summary":["Draws an edit’s own rules. ",["$","code",null,{"className":"inline","children":"guide: true"}]," turns on ",["$","code",null,{"className":"inline","children":"bounds"}]," and ",["$","code",null,{"className":"inline","children":"catchment"}]," at their defaults. An object turns each part on and restyles the part."],"signatures":["guide: true | false | { bounds, catchment, track, annotate, color }"],"options":[{"name":"bounds","type":"boolean | object","default":"on with guide: true","desc":["Draws the constraint boundaries on the edit’s value channel: a ",["$","code",null,{"className":"inline","children":"clamp"}],"’s band and limit lines, a ",["$","code",null,{"className":"inline","children":"snap"}],"’s stops and a ","$La"," cap."]},{"name":"catchment","type":"boolean | object","default":"on with guide: true","desc":"$Lb"},{"name":"track","type":"boolean | object","default":"off","desc":"$Lc"},{"name":"annotate","type":"boolean | string | object","default":"off","desc":"$Ld"},{"name":"color","type":"string","default":"theme.constraint.color","desc":"$Le"},{"name":"<part>.dash · width · opacity","type":"any","default":"—","desc":"$Lf"}]}]}],"\n","$L10","\n","$L11"]}],null,"$L12"]}],{},null,false]},null,false]},null,false]},null,false],"$L13",false]],"m":"$undefined","G":["$14",[]],"s":false,"S":true}
+15:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","4871","static/chunks/app/guides/edit/page-99fe2cd0e222e13f.js"],"Example"]
+18:I[30887,[],"OutletBoundary"]
+1a:I[13766,[],"AsyncMetadataOutlet"]
+1c:I[30887,[],"ViewportBoundary"]
+1e:I[30887,[],"MetadataBoundary"]
+1f:"$Sreact.suspense"
+a:["$","code",null,{"className":"inline","children":"maintainSum"}]
+b:["Draws the reach of a proximity pick: the radius within which the pointer resolves to a mark. Only an edit whose pick selects a target draws a catchment, and such an edit draws the catchment when ",["$","code",null,{"className":"inline","children":"guide"}]," is unset."]
+c:["Draws where a handle can travel, or a track mark’s whole route, faintly beneath its bar. Turn ",["$","code",null,{"className":"inline","children":"track"}]," on when the mark does not show the handle’s range."]
+d:["Draws an annotation that points at the edit’s mark, with the options of ",["$","code",null,{"className":"inline","children":"guides.annotate"}],". ",["$","code",null,{"className":"inline","children":"true"}]," writes the edit’s gesture."]
+e:["Sets one colour for every part. A part’s own ",["$","code",null,{"className":"inline","children":"color"}]," overrides the guide’s."]
+f:["The stroke dash, width and opacity of one part. ",["$","code",null,{"className":"inline","children":"bounds"}]," also takes ",["$","code",null,{"className":"inline","children":"bandOpacity"}],", ",["$","code",null,{"className":"inline","children":"fontSize"}],", ",["$","code",null,{"className":"inline","children":"tickLength"}]," and ",["$","code",null,{"className":"inline","children":"tickOpacity"}],"."]
+16:T41a,const chart = Elicit({
+  width: 400,
+  height: 260,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 28,
+    left: 36,
+  },
+  data: [
+    { cat: "A", n: 55 },
+    { cat: "B", n: 30 },
+    { cat: "C", n: 70 },
+  ],
+  schema: {
+    cat: {
+      type: "categorical",
+      domain: ["A", "B", "C"],
+    },
+    n: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  // The dataset declares a `clamp` on `n`. An edit of
+  // `n` with `guide: true` draws the `clamp`.
+  constraints: [
+    clamp({
+      field: "n",
+      min: 20,
+      max: 85,
+    }),
+  ],
+  marks: [
+    bar({
+      channels: {
+        x: { field: "cat" },
+        // `guide: true` turns on bounds and catchment.
+        // This edit has no proximity pick, so only the
+        // bounds draw: the band that the `clamp` allows
+        // and a labelled line at each limit. The edit
+        // draws every constraint whose `field` is `n`.
+        y: {
+          field: "n",
+          edit: move({ guide: true }),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+10:["$","section",null,{"id":"edit-bounds","children":[["$","h2",null,{"className":"section","children":"Drawing an edit's constraints"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"guide: true"}]," on an edit turns on ",["$","code",null,{"className":"inline","children":"bounds"}]," and ",["$","code",null,{"className":"inline","children":"catchment"}],". ",["$","code",null,{"className":"inline","children":"bounds"}]," draws every constraint whose ",["$","code",null,{"className":"inline","children":"field"}]," matches the field of the edit's first channel, every constraint that names no field, and the edit's own ",["$","code",null,{"className":"inline","children":"constrain"}],". A constraint written as a bare function draws nothing. An edit of both ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}],", with a ",["$","code",null,{"className":"inline","children":"clamp"}]," on each field, also draws the box that the two clamps allow."],"className":"intro"}],["$","p",".1",{"children":["The bounds follow the edit's axis: the same ",["$","code",null,{"className":"inline","children":"clamp"}]," draws horizontal lines on an edit of ",["$","code",null,{"className":"inline","children":"y"}]," and vertical lines on an edit of ",["$","code",null,{"className":"inline","children":"x"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L15",".2",{"code":"$16","title":"A clamp drawn by a bar's edit","blurb":"guide: true on the move edit draws the band that the clamp allows on n, with a labelled line at 20 and at 85.","try":[["$","b",null,{"children":"Drag"}]," a bar past a limit. The bar stops at the limit line."]}]]}]]}]
+11:["$","section",null,{"id":"parts","children":[["$","h2",null,{"className":"section","children":"Restyling the parts"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"guide: true"}]," turns on ",["$","code",null,{"className":"inline","children":"bounds"}]," and ",["$","code",null,{"className":"inline","children":"catchment"}]," at their defaults. Pass an object to turn each part on or off and to restyle the part."],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"bounds"}]," draws the constraint boundaries: a ",["$","code",null,{"className":"inline","children":"clamp"}],"'s band and limits, a ",["$","code",null,{"className":"inline","children":"snap"}],"'s stops and a ",["$","code",null,{"className":"inline","children":"maintainSum"}]," cap. ",["$","code",null,{"className":"inline","children":"guide: true"}]," turns ",["$","code",null,{"className":"inline","children":"bounds"}]," on."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"catchment"}]," draws the radius within which a proximity pick resolves the pointer to a mark. ",["$","code",null,{"className":"inline","children":"guide: true"}]," turns ",["$","code",null,{"className":"inline","children":"catchment"}]," on. An edit that selects a target (",["$","code",null,{"className":"inline","children":"pick: \"nearest\""}],", ",["$","code",null,{"className":"inline","children":"pick: \"sweep\""}],", ",["$","code",null,{"className":"inline","children":"brushSpan"}],", ",["$","code",null,{"className":"inline","children":"brushRect"}],", ",["$","code",null,{"className":"inline","children":"edit.geo.brush"}],") also draws its catchment when ",["$","code",null,{"className":"inline","children":"guide"}]," is unset. Set ",["$","code",null,{"className":"inline","children":"guide: false"}]," to turn the catchment off."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"track"}]," draws the segment that a handle travels along, for an edited ",["$","code",null,{"className":"inline","children":"x"}]," or ",["$","code",null,{"className":"inline","children":"y"}]," channel that a composite part places with ",["$","code",null,{"className":"inline","children":"frame:"}],". ",["$","code",null,{"className":"inline","children":"track"}]," is off by default. Turn ",["$","code",null,{"className":"inline","children":"track"}]," on where the mark does not show the range, as on ",["$","$L8",null,{"href":"/marks/face#track","children":"a face's parameters"}],". On a ",["$","$L8",null,{"href":"/marks/track#route","children":"track"}],", ",["$","code",null,{"className":"inline","children":"track"}]," draws the whole route faintly beneath the bar, in the bar's own colour."]}],"\n"]}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"bounds"}]," draws a ",["$","code",null,{"className":"inline","children":"snap"}],"'s stops as short ticks at the plot edge, where the axis also sits. Raise ",["$","code",null,{"className":"inline","children":"bounds.tickLength"}]," and ",["$","code",null,{"className":"inline","children":"bounds.tickOpacity"}]," to set the stops apart from the axis ticks."],"className":"intro"}],["$","p",".3",{"children":["Each part takes ",["$","code",null,{"className":"inline","children":"color"}],", ",["$","code",null,{"className":"inline","children":"dash"}],", ",["$","code",null,{"className":"inline","children":"width"}]," and ",["$","code",null,{"className":"inline","children":"opacity"}],". ",["$","code",null,{"className":"inline","children":"bounds"}]," also takes ",["$","code",null,{"className":"inline","children":"bandOpacity"}],", ",["$","code",null,{"className":"inline","children":"fontSize"}],", ",["$","code",null,{"className":"inline","children":"tickLength"}]," and ",["$","code",null,{"className":"inline","children":"tickOpacity"}],". A ",["$","code",null,{"className":"inline","children":"color"}]," on the guide sets the colour of all three parts, and a part's own ",["$","code",null,{"className":"inline","children":"color"}]," overrides the guide's. To restyle the parts on every chart, set ",["$","code",null,{"className":"inline","children":"theme.guide.bounds"}],", ",["$","code",null,{"className":"inline","children":"theme.guide.catchment"}]," and ",["$","code",null,{"className":"inline","children":"theme.guide.track"}],". ",["$","code",null,{"className":"inline","children":"theme.constraint.color"}]," sets the default colour of all three parts."],"className":"intro"}]],"$L17"]}]
+12:["$","$L18",null,{"children":["$L19",["$","$L1a",null,{"promise":"$@1b"}]]}]
+13:["$","$1","h",{"children":[null,[["$","$L1c",null,{"children":"$L1d"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1e",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1f",null,{"fallback":null,"children":"$L20"}]}]}]]}]
+21:T91e,// An object in `guide` turns each part on and restyles
+// the part. `guide: true` turns on bounds and catchment
+// at their defaults.
+const rows = [
+  { x: 30, y: 45 },
+  { x: 60, y: 62 },
+  { x: 84, y: 28 },
+];
+const schema = {
+  x: {
+    type: "quantitative",
+    domain: [0, 100],
+  },
+  y: {
+    type: "quantitative",
+    domain: [0, 100],
+  },
+};
+const bounds = [
+  clamp({
+    field: "y",
+    min: 15,
+    max: 80,
+  }),
+  snap({
+    field: "y",
+    step: 10,
+  }),
+];
+
+// `color` on the guide sets one colour for every part.
+mount(
+  Elicit({
+    width: 300,
+    height: 220,
+    margins: {
+      top: 14,
+      right: 14,
+      bottom: 26,
+      left: 30,
+    },
+    data: rows,
+    schema,
+    constraints: bounds,
+    marks: [
+      point({
+        size: 9,
+        channels: {
+          x: { field: "x" },
+          y: {
+            field: "y",
+            edit: move({
+              pick: "nearest",
+              threshold: 40,
+              guide: {
+                bounds: true,
+                catchment: true,
+                color: "light-dark(#20555A, #7FC4CB)",
+              },
+            }),
+          },
+        },
+      }),
+    ],
+  }).dom(),
+);
+
+// Here each part takes its own style. `snap` stops draw
+// as short ticks at the plot edge, where the axis sits.
+// A larger `tickLength` and `tickOpacity` set the stops
+// apart from the axis ticks.
+mount(
+  Elicit({
+    width: 300,
+    height: 220,
+    margins: {
+      top: 14,
+      right: 14,
+      bottom: 26,
+      left: 30,
+    },
+    data: rows,
+    schema,
+    constraints: bounds,
+    marks: [
+      point({
+        size: 9,
+        channels: {
+          x: { field: "x" },
+          y: {
+            field: "y",
+            edit: move({
+              pick: "nearest",
+              threshold: 40,
+              guide: {
+                bounds: {
+                  color: "light-dark(#A33C25, #EE7B5E)",
+                  dash: "6 2",
+                  width: 1.5,
+                  opacity: 1,
+                  tickLength: 18,
+                  tickOpacity: 0.9,
+                },
+                catchment: {
+                  color: "#94A5B3",
+                  dash: "1 4",
+                  width: 1,
+                  opacity: 0.35,
+                },
+              },
+            }),
+          },
+        },
+      }),
+    ],
+  }).dom(),
+);
+17:["$","div",null,{"className":"grid","children":[["$","$L15",".4",{"code":"$21","title":"Two charts that restyle the bounds and the catchment","blurb":"The left chart sets one colour for the bounds and the catchment. The right chart styles each part separately and sets tickLength to 18 to lengthen the snap ticks.","try":[["$","b",null,{"children":"Move"}]," the pointer near a dot to see the catchment ring, then ",["$","b",null,{"children":"drag"}]," the dot into the band."]}]]}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+19:null
+22:I[60214,[],"IconMark"]
+1b:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L22","3",{}]],"error":null,"digest":"$undefined"}
+20:"$1b:metadata"

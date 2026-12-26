@@ -1,0 +1,336 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","5392","static/chunks/app/widgets/page-99fe2cd0e222e13f.js"],"DocShell"]
+8:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","5392","static/chunks/app/widgets/page-99fe2cd0e222e13f.js"],""]
+9:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","5392","static/chunks/app/widgets/page-99fe2cd0e222e13f.js"],"ApiReference"]
+30:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/416eeee11e385220.css","style"]
+0:{"P":null,"b":"vdmpzBk0xLO2wjTP_IUtK","p":"","c":["","widgets",""],"i":false,"f":[[["",{"children":["widgets",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/416eeee11e385220.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["widgets",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Widgets"}],"\n",["$","p",null,{"className":"lead","children":["A ",["$","strong",null,{"children":"widget"}]," function builds a ready-made elicitation chart for a survey question, such as ",["$","code",null,{"className":"inline","children":"Elicit(widgets.likert({…}))"}],". The function returns an ",["$","code",null,{"className":"inline","children":"ElicitSpec"}]," built from ordinary marks, edits and constraints, and draws the chrome with ",["$","$L8",null,{"href":"/guides#widget-guides","children":"guides"}],". A ",["$","a",null,{"href":"#designs","children":"design"}]," sets how all thirteen widgets are drawn, and ",["$","code",null,{"className":"inline","children":"theme"}]," picks the design. The board and diagram widgets have their own page, ",["$","$L8",null,{"href":"/widgets/diagrams","children":"Diagrams"}],"."]}],"\n",["$","$L9",null,{"entries":[{"name":"widgets.likert · multipleChoice · slider · matrix · lineCone · ranking · allocation · …","json":["widgets.allocation","widgets.histogram","widgets.interval","widgets.labeledValue","widgets.likert","widgets.lineCone","widgets.matrix","widgets.multipleChoice","widgets.probabilityTokens","widgets.ranking","widgets.region","widgets.slider","widgets.thermometer"],"summary":["Import ",["$","code",null,{"className":"inline","children":"widgets"}]," from ",["$","code",null,{"className":"inline","children":"elicitjs"}],". Each widget function returns an ",["$","code",null,{"className":"inline","children":"ElicitSpec"}],", which you pass to ",["$","code",null,{"className":"inline","children":"Elicit"}],". The chart draws one dataset, so ",["$","code",null,{"className":"inline","children":"getData()"}]," returns the answer."],"signatures":["likert({ question, options, value, onChange }) → ElicitSpec","multipleChoice({ question, options, maxChoices, value, onChange }) → ElicitSpec","slider({ question, domain, step, value, format, onChange }) → ElicitSpec","thermometer({ question, domain, step, value, onChange }) → ElicitSpec","matrix({ question, questions, options, value, onChange }) → ElicitSpec","ranking({ question, options, onChange }) → ElicitSpec","allocation({ question, options, total, strategy, step, labels, value, onChange }) → ElicitSpec","histogram({ question, bins, domain, value, onChange }) → ElicitSpec","probabilityTokens({ question, bins, maxTokens, onChange }) → ElicitSpec","interval({ question, category, value: { mean, lo, hi }, domain, symmetric, onChange }) → ElicitSpec","region({ question, domain: { x, y }, value: { x1, x2, y1, y2 }, onChange }) → ElicitSpec","lineCone({ question, xTitle, yTitle, value: { r, spread }, render, samples, seed, onChange }) → ElicitSpec","labeledValue({ question, input, value, domain, label, onChange }) → ElicitSpec"],"options":[{"name":"question","type":"string","default":"''","desc":"$La"},{"name":"onChange","type":"(data) => void","default":"—","desc":"$Lb"},{"name":"width / height / stage / theme","type":"—","default":"per widget","desc":"$Lc"},{"name":"options","type":"any[]","default":"[] / ['A','B','C','D']","desc":"$Ld"},{"name":"value","type":"any","default":"—","desc":"$Le"},{"name":"maxChoices","type":"number","default":"∞","desc":"$Lf"},{"name":"domain / step","type":"[min, max] / number","default":"[0, 100] / —","desc":"$L10"},{"name":"format","type":"string | fn","default":"auto","desc":"$L11"},{"name":"questions","type":"any[]","default":"[]","desc":"$L12"},{"name":"total","type":"number","default":"100","desc":"$L13"},{"name":"strategy","type":"'redistribute' | 'cap'","default":"'redistribute'","desc":"$L14"},{"name":"labels","type":"boolean","default":"false","desc":"$L15"},{"name":"bins / maxTokens","type":"any[] / number","default":"— / 20","desc":"$L16"},{"name":"category","type":"string","default":"'estimate'","desc":"$L17"},{"name":"symmetric","type":"boolean","default":"false","desc":"$L18"},{"name":"xTitle / yTitle","type":"string","default":"'x' / 'y'","desc":"$L19"},{"name":"render / samples / seed","type":"string / number","default":"'samples' / 60 / 7","desc":"$L1a"},{"name":"input / label","type":"'number' | 'text' / string","default":"'number' / 'value'","desc":"$L1b"}],"returns":"$L1c"},{"name":"theme.widget","json":["spec"],"summary":"$L1d","signatures":["theme: \"survey\" | \"surveyBlocks\" | \"surveyLines\"","theme: { extends: \"survey\", widget: { design, accent, corner, … } }"],"options":[{"name":"design","type":"\"ring\" | \"box\" | \"block\" | \"line\" | string","default":"\"ring\"","desc":"$L1e"},{"name":"accent / onAccent","type":"string","default":"\"#2563eb\" / \"#ffffff\"","desc":"The colour of a committed answer, and of the text and ticks drawn on the answer."},{"name":"tint","type":"string","default":"\"#e9f0fe\"","desc":"The wash on a chosen option in the box design, and on a grabbed card in the block design."},{"name":"surface / soft / stroke","type":"string","default":"white / light grey / grey","desc":"The fill of an option box or a card, the fill of a block or a bar's track, and the edge of a box or a card."},{"name":"ring / track","type":"string","default":"\"#cbd5e1\" / \"#e2e8f0\"","desc":"The colour of an empty control, and of a track or a hairline."},{"name":"cellFill / cellStroke","type":"string","default":"\"#f8fafc\" / \"#e2e8f0\"","desc":"The fill and the edge of a matrix cell in the ring design."},{"name":"label / question","type":"string","default":"\"#334155\" / \"#0f172a\"","desc":"The colour of an option's label, and of the prompt."},{"name":"grip / shadow","type":"string","default":"grey / translucent black","desc":"The colour of a ranking card's drag handle, and of the shadow under a lifted card."},{"name":"labelSize / itemSize","type":"number","default":"12 / 13","desc":"The text size of an option's label, and of a list row or a card."},{"name":"questionSize / questionWeight","type":"number","default":"13 / 400","desc":"The prompt's size and weight."},{"name":"radius","type":"number","default":"11","desc":"The radius of a ring or a radio, and half a checkbox's side."},{"name":"corner","type":"number","default":"10","desc":"The corner radius of a box, a block or a card."},{"name":"gap","type":"number","default":"8","desc":"The space between options and between cards."},{"name":"optionHeight / rowHeight","type":"number","default":"74 / 40","desc":"The height of an option in a row of boxes, and of a list row or a card."}]},{"name":"authoring.registerDesign(name, design)","json":false,"summary":"$L1f","signatures":["authoring.registerDesign(name, { extends, list, tiles, option, answer, grid, track, thumb, card, slots, bar, theme })","authoring.designNames() → string[]","authoring.labelNode(text, x, y, tokens, { width, anchor, fill, fontSize, fontWeight }) → node","authoring.checkNode(cx, cy, tokens) → node","authoring.controlNodes(cx, cy, control, selected, tokens) → node[]"],"options":[{"name":"extends","type":"string","default":"\"ring\"","desc":"The design that supplies every part you leave out."},{"name":"list / tiles","type":"boolean","default":"false","desc":"$L20"},{"name":"option","type":"(option, tokens) => node[]","default":"from extends","desc":"Draws one option: its box, its empty control and its label."},{"name":"answer","type":"(option, tokens) => { shape, size, corner, left, top }","default":"from extends","desc":"$L21"},{"name":"grid / slots","type":"(box, tokens) => node[]","default":"from extends","desc":"Draw the chrome around a whole matrix, and the lines between the slots of a ranking list."},{"name":"track / thumb","type":"(track, tokens) => node[] / (tokens) => { size, fill, stroke, strokeWidth }","default":"from extends","desc":"Draws a slider's track, and returns the style of the slider's handle."},{"name":"card","type":"(card, tokens) => part[]","default":"from extends","desc":"$L22"},{"name":"bar","type":"(tokens) => { corner, fillOpacity, track }","default":"from extends","desc":"Returns the style of a bar in the widgets drawn on chart axes."},{"name":"theme","type":"ThemeSpec","default":"—","desc":"$L23"}]}]}],"\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d"]}],null,"$L2e"]}],{},null,false]},null,false]},null,false],"$L2f",false]],"m":"$undefined","G":["$30",[]],"s":false,"S":true}
+31:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","5392","static/chunks/app/widgets/page-99fe2cd0e222e13f.js"],"Example"]
+42:I[30887,[],"OutletBoundary"]
+44:I[13766,[],"AsyncMetadataOutlet"]
+46:I[30887,[],"ViewportBoundary"]
+48:I[30887,[],"MetadataBoundary"]
+49:"$Sreact.suspense"
+a:["The prompt that Elicit.js draws in the chart’s top margin. An empty ",["$","code",null,{"className":"inline","children":"question"}]," draws no prompt."]
+b:["Elicit.js calls ",["$","code",null,{"className":"inline","children":"onChange"}]," with each committed answer. A hover preview does not call ",["$","code",null,{"className":"inline","children":"onChange"}],"."]
+c:["Ordinary spec options that every widget passes through to its spec, so a survey can size and theme every instrument in one place. ",["$","code",null,{"className":"inline","children":"lineCone"}]," sets its own two stages, so ",["$","code",null,{"className":"inline","children":"lineCone"}]," takes no ",["$","code",null,{"className":"inline","children":"stage"}],". An option that a widget does not read logs a warning. See ",["$","a",null,{"href":"/theming","children":"Theming"}]," and ",["$","a",null,{"href":"/editing/probe#basics","children":"Stages"}],"."]
+d:["The choices, placed on a band scale. ",["$","code",null,{"className":"inline","children":"likert"}]," answers with one choice, ",["$","code",null,{"className":"inline","children":"matrix"}]," with one choice for each question and ",["$","code",null,{"className":"inline","children":"multipleChoice"}]," with up to ",["$","code",null,{"className":"inline","children":"maxChoices"}]," choices. These three default to no choices. ",["$","code",null,{"className":"inline","children":"ranking"}]," puts the choices in order, and ",["$","code",null,{"className":"inline","children":"allocation"}]," splits its budget between the choices. Both default to ",["$","code",null,{"className":"inline","children":"['A','B','C','D']"}],"."]
+e:["The starting answer, on every widget that takes one. One value for ",["$","code",null,{"className":"inline","children":"likert"}],", ",["$","code",null,{"className":"inline","children":"slider"}],", ",["$","code",null,{"className":"inline","children":"thermometer"}]," and ",["$","code",null,{"className":"inline","children":"labeledValue"}],". A list for ",["$","code",null,{"className":"inline","children":"multipleChoice"}]," and ",["$","code",null,{"className":"inline","children":"matrix"}],", and one number per option for ",["$","code",null,{"className":"inline","children":"allocation"}]," and one per bin for ",["$","code",null,{"className":"inline","children":"histogram"}],". An object for ",["$","code",null,{"className":"inline","children":"interval"}]," (",["$","code",null,{"className":"inline","children":"{ mean, lo, hi }"}],"), ",["$","code",null,{"className":"inline","children":"region"}]," (",["$","code",null,{"className":"inline","children":"{ x1, x2, y1, y2 }"}],") and ",["$","code",null,{"className":"inline","children":"lineCone"}]," (",["$","code",null,{"className":"inline","children":"{ r, spread }"}],"). A key you leave out keeps its default. ",["$","code",null,{"className":"inline","children":"ranking"}]," and ",["$","code",null,{"className":"inline","children":"probabilityTokens"}]," take none."]
+f:[["$","code",null,{"className":"inline","children":"multipleChoice"}],": the most picks allowed. A ",["$","code",null,{"className":"inline","children":"count()"}]," constraint rejects a pick over the limit."]
+10:["The value range, on every widget that has one: ",["$","code",null,{"className":"inline","children":"slider"}],", ",["$","code",null,{"className":"inline","children":"thermometer"}],", ",["$","code",null,{"className":"inline","children":"labeledValue"}],", ",["$","code",null,{"className":"inline","children":"interval"}],", and ",["$","code",null,{"className":"inline","children":"histogram"}],"’s count axis (default ",["$","code",null,{"className":"inline","children":"[0, 40]"}],"). ",["$","code",null,{"className":"inline","children":"region"}]," takes one per axis, ",["$","code",null,{"className":"inline","children":"{ x, y }"}]," (default ",["$","code",null,{"className":"inline","children":"[0, 10]"}]," each). ",["$","code",null,{"className":"inline","children":"step"}]," sets the increment that a ",["$","code",null,{"className":"inline","children":"slider"}],", ",["$","code",null,{"className":"inline","children":"thermometer"}]," or ",["$","code",null,{"className":"inline","children":"allocation"}]," answer snaps to. An ",["$","code",null,{"className":"inline","children":"allocation"}]," with a ",["$","code",null,{"className":"inline","children":"step"}]," that divides ",["$","code",null,{"className":"inline","children":"total"}]," keeps the sum exact: every share lands on a step."]
+11:[["$","code",null,{"className":"inline","children":"slider"}],": the format of the end labels."]
+12:[["$","code",null,{"className":"inline","children":"matrix"}],": the questions, one for each row."]
+13:[["$","code",null,{"className":"inline","children":"allocation"}],": the amount to split between the ",["$","code",null,{"className":"inline","children":"options"}],". A ",["$","code",null,{"className":"inline","children":"maintainSum"}]," constraint holds the bars to the total in the way that ",["$","code",null,{"className":"inline","children":"strategy"}]," sets."]
+14:[["$","code",null,{"className":"inline","children":"allocation"}],": how the bars keep to ",["$","code",null,{"className":"inline","children":"total"}],", named as on ",["$","code",null,{"className":"inline","children":"maintainSum"}],". With ",["$","code",null,{"className":"inline","children":"'redistribute'"}],", the bars start equal and always sum to ",["$","code",null,{"className":"inline","children":"total"}],", so a drag on one bar adjusts the other bars. With ",["$","code",null,{"className":"inline","children":"'cap'"}],", the bars start at 0 unless ",["$","code",null,{"className":"inline","children":"value"}]," sets them, the sum stays at or under ",["$","code",null,{"className":"inline","children":"total"}],", and a drag stops at the amount left. A ",["$","code",null,{"className":"inline","children":"'cap'"}]," allocation also draws ",["$","code",null,{"className":"inline","children":"guides.remaining"}],", which shows the amount left."]
+15:[["$","code",null,{"className":"inline","children":"allocation"}],": ",["$","code",null,{"className":"inline","children":"true"}]," writes each bar’s value above the bar. The value follows the bar during a drag. The value shows as many decimals as ",["$","code",null,{"className":"inline","children":"step"}]," has, so a whole ",["$","code",null,{"className":"inline","children":"step"}]," shows whole numbers. With no ",["$","code",null,{"className":"inline","children":"step"}],", the value shows up to two decimals."]
+16:[["$","code",null,{"className":"inline","children":"histogram"}]," and ",["$","code",null,{"className":"inline","children":"probabilityTokens"}],": the bins, and the number of tokens that ",["$","code",null,{"className":"inline","children":"probabilityTokens"}]," lets you place."]
+17:[["$","code",null,{"className":"inline","children":"interval"}],": the name of the estimated quantity. ",["$","code",null,{"className":"inline","children":"value"}]," sets the starting estimate and bounds, and defaults to 50%, 30% and 70% of the domain."]
+18:[["$","code",null,{"className":"inline","children":"interval"}],": a drag on one cap mirrors the other cap about the mean. ",["$","code",null,{"className":"inline","children":"symmetric: true"}]," adds ",["$","code",null,{"className":"inline","children":"constraints.symmetric"}]," to the widget’s ",["$","code",null,{"className":"inline","children":"follow"}],", ",["$","code",null,{"className":"inline","children":"ordering"}]," and ",["$","code",null,{"className":"inline","children":"clamp"}],"."]
+19:[["$","code",null,{"className":"inline","children":"lineCone"}],": the two axis titles, drawn on the quadrant frame. ",["$","code",null,{"className":"inline","children":"value"}]," sets the starting correlation ",["$","code",null,{"className":"inline","children":"r"}]," and its width ",["$","code",null,{"className":"inline","children":"spread"}],", which both default to 0."]
+1a:[["$","code",null,{"className":"inline","children":"lineCone"}],": how the cone draws the spread (",["$","code",null,{"className":"inline","children":"'samples'"}],", ",["$","code",null,{"className":"inline","children":"'region'"}]," or ",["$","code",null,{"className":"inline","children":"'gradient'"}],"), the number of sample lines, and the seed that keeps the sample lines the same across renders."]
+1b:[["$","code",null,{"className":"inline","children":"labeledValue"}],": ",["$","code",null,{"className":"inline","children":"input"}]," picks a number or a text answer, and ",["$","code",null,{"className":"inline","children":"label"}]," sets the name drawn beside the answer."]
+1c:["An ",["$","b",null,{"children":"ElicitSpec"}],": an ordinary spec that you can read, change and pass on. Each widget draws its chrome with ",["$","a",null,{"href":"/guides#widget-guides","children":"guides"}],": ",["$","code",null,{"className":"inline","children":"guides.prompt"}],", ",["$","code",null,{"className":"inline","children":"guides.options"}],", ",["$","code",null,{"className":"inline","children":"guides.cellGrid"}],", ",["$","code",null,{"className":"inline","children":"guides.sliderTrack"}]," and ",["$","code",null,{"className":"inline","children":"guides.quadrants"}],". The Likert plain-API version on this page draws the same look with ",["$","code",null,{"className":"inline","children":"guides.custom"}],"."]
+1d:["The widget tokens. Set them through ",["$","code",null,{"className":"inline","children":"theme"}]," on a widget, on ",["$","code",null,{"className":"inline","children":"Elicit"}]," or with ",["$","code",null,{"className":"inline","children":"setTheme"}],". ",["$","code",null,{"className":"inline","children":"design"}]," names the ",["$","a",null,{"href":"#designs","children":"design"}],", and the other tokens set the colours and sizes that the design reads. A widget reads its theme when the widget function builds the spec."]
+1e:["How the widgets are drawn: a built-in design, or one you ",["$","a",null,{"href":"#new-design","children":"registered"}],"."]
+1f:["Adds a design. Every widget draws with the design when ",["$","code",null,{"className":"inline","children":"theme.widget.design"}]," names the design. State the parts you change, and the design takes the other parts from ",["$","code",null,{"className":"inline","children":"extends"}],". See ",["$","a",null,{"href":"#new-design","children":"Adding a design"}],"."]
+20:[["$","code",null,{"className":"inline","children":"list"}]," stacks multiple choice as a list. ",["$","code",null,{"className":"inline","children":"tiles"}]," sizes the plot to the options from ",["$","code",null,{"className":"inline","children":"optionHeight"}],", ",["$","code",null,{"className":"inline","children":"rowHeight"}]," and ",["$","code",null,{"className":"inline","children":"gap"}],"."]
+21:["Returns the answer's ink: a ",["$","code",null,{"className":"inline","children":"dot"}]," or a ",["$","code",null,{"className":"inline","children":"square"}]," on the control, or a ",["$","code",null,{"className":"inline","children":"block"}]," that fills the option."]
+22:["Returns a ranking card's parts, back to front: ",["$","code",null,{"className":"inline","children":"body"}],", ",["$","code",null,{"className":"inline","children":"badge"}],", ",["$","code",null,{"className":"inline","children":"rank"}],", ",["$","code",null,{"className":"inline","children":"label"}],", ",["$","code",null,{"className":"inline","children":"grip"}],". Each part takes ",["$","code",null,{"className":"inline","children":"left"}]," or ",["$","code",null,{"className":"inline","children":"right"}]," and its own paint."]
+23:["Registers a named theme under the design's name, with ",["$","code",null,{"className":"inline","children":"widget.design"}]," set to it."]
+32:T7c5,const options = [
+  "Strongly disagree",
+  "Disagree",
+  "Neutral",
+  "Agree",
+  "Strongly agree",
+];
+const radius = 11;
+
+const prompt = (text) =>
+  guides.custom(({ theme }) => [
+    {
+      type: "text",
+      x: 0,
+      y: -18,
+      text,
+      textAnchor: "start",
+      fontSize: 13,
+      fill: theme.widget.question,
+    },
+  ]);
+
+const rings = () =>
+  guides.custom((ctx) => {
+    const cats = ctx.scales.x.domainConfig || [];
+    const cy = ctx.height / 2;
+    const cxOf = (c) => ctx.scales.x.encode(c);
+    const nodes = [];
+    for (let i = 0; i < cats.length - 1; i++) {
+      nodes.push({
+        type: "line",
+        x1: cxOf(cats[i]) + radius,
+        y1: cy,
+        x2: cxOf(cats[i + 1]) - radius,
+        y2: cy,
+        stroke: "#D9E2E9",
+        strokeWidth: 3,
+        background: true,
+      });
+    }
+    for (const c of cats) {
+      nodes.push({
+        type: "circle",
+        cx: cxOf(c),
+        cy,
+        r: radius,
+        fill: "none",
+        stroke: "#BCC9D4",
+        strokeWidth: 1.5,
+      });
+      nodes.push({
+        type: "text",
+        x: cxOf(c),
+        y: cy + 30,
+        text: String(c),
+        textAnchor: "middle",
+        fontSize: 12,
+        fill: ctx.theme.widget.label,
+      });
+    }
+    return nodes;
+  });
+
+const chart = Elicit({
+  width: 560,
+  height: 130,
+  margins: {
+    top: 34,
+    right: 60,
+    bottom: 44,
+    left: 60,
+  },
+  axes: false,
+  data: [],
+  schema: {
+    choice: {
+      type: "ordinal",
+      domain: options,
+    },
+  },
+  scales: { x: { type: "band" } },
+  constraints: [
+    count({
+      max: 1,
+      strategy: "replace",
+    }),
+  ],
+  guides: [prompt("This tool is easy to use"), rings()],
+  marks: [
+    point({
+      id: "likert",
+      size: radius - 3,
+      fill: "#50AEB7",
+      channels: { x: { field: "choice" } },
+      edits: [
+        create({
+          pick: "probe",
+          channels: ["x"],
+          advance: false,
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+24:["$","section",null,{"id":"likert","children":[["$","h2",null,{"className":"section","children":"Likert scale as a widget and in the plain API"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"widgets.likert"}]," draws the answer as a point on a band scale of options. ",["$","code",null,{"className":"inline","children":"create({ pick: \"probe\" })"}]," previews the answer under the pointer, and a click sets the answer. ",["$","code",null,{"className":"inline","children":"count({ max: 1, strategy: \"replace\" })"}]," keeps one answer, so a new click replaces the old answer. The plain-API version below uses the same mark, edit and constraint, and draws the same look with inline ",["$","code",null,{"className":"inline","children":"guides.custom"}]," helpers."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L31",".1",{"code":"const chart = Elicit(\n  widgets.likert({\n    question: \"This tool is easy to use\",\n    options: [\n      \"Strongly disagree\",\n      \"Disagree\",\n      \"Neutral\",\n      \"Agree\",\n      \"Strongly agree\",\n    ],\n  }),\n);\nmount(chart.dom());\n","title":"A Likert scale built by widgets.likert","blurb":"guides.options draws the rings, the track between the rings and the labels.","try":[["$","b",null,{"children":"Hover"}]," across the scale to preview an answer, then ",["$","b",null,{"children":"click"}]," to set the answer."]}],["$","$L31",".2",{"code":"$32","title":"The Likert scale written in the plain API","blurb":"widgets.likert expands to this spec. The spec uses the same mark, edit and constraint as the widget, and two guides.custom helpers draw the prompt and the rings.","try":"$L33"}]]}]]}]
+25:["$","section",null,{"id":"choice","children":[["$","h2",null,{"className":"section","children":"Multiple choice"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"widgets.multipleChoice"}]," puts a ",["$","code",null,{"className":"inline","children":"toggle()"}]," edit on the options, which creates or removes an answer with one gesture. Click an empty option to pick the option, and click a picked option to take the pick back. ",["$","code",null,{"className":"inline","children":"maxChoices"}]," adds a ",["$","code",null,{"className":"inline","children":"count()"}]," constraint that rejects a pick over the limit."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L31",".1",{"code":"const chart = Elicit(\n  widgets.multipleChoice({\n    question: \"Which apply?\",\n    options: [\"Fast\", \"Cheap\", \"Reliable\", \"Simple\"],\n    maxChoices: 2,\n  }),\n);\nmount(chart.dom());\n","title":"Multiple choice with at most two picks","blurb":"The hover preview shows whether a click will pick an option or take the pick back.","try":[["$","b",null,{"children":"Click"}]," two options to pick them, then ",["$","b",null,{"children":"click"}]," one again to take the pick back."]}]]}]]}]
+26:["$","section",null,{"id":"slider","children":[["$","h2",null,{"className":"section","children":"Slider"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"widgets.slider"}]," draws one knob with a ",["$","code",null,{"className":"inline","children":"move({ pick: \"probe\" })"}]," edit. The knob follows the pointer and settles when you click or release a drag. With ",["$","code",null,{"className":"inline","children":"step"}],", a ",["$","code",null,{"className":"inline","children":"snap()"}]," constraint moves the value to the nearest step."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L31",".1",{"code":"const chart = Elicit(\n  widgets.slider({\n    question: \"How likely is it? (%)\",\n    domain: [0, 100],\n    step: 5,\n    value: 40,\n  }),\n);\nmount(chart.dom());\n","title":"Slider","blurb":"guides.sliderTrack draws the track, the end caps and the value labels.","try":[["$","b",null,{"children":"Move"}]," across the track and ",["$","b",null,{"children":"click"}]," to set the value, or ",["$","b",null,{"children":"drag"}]," the knob."]}]]}]]}]
+27:["$","section",null,{"id":"matrix","children":[["$","h2",null,{"className":"section","children":"Question matrix"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"widgets.matrix"}]," places the questions on a band y scale and the options on a band x scale. ",["$","code",null,{"className":"inline","children":"toggle()"}]," on x and y picks a cell, and ",["$","code",null,{"className":"inline","children":"unique({ field: \"question\", strategy: \"replace\" })"}]," keeps one answer for each question."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L31",".1",{"code":"const chart = Elicit(\n  widgets.matrix({\n    question: \"Rate each aspect\",\n    questions: [\"Speed\", \"Cost\", \"Support\"],\n    options: [\"Poor\", \"OK\", \"Good\", \"Great\"],\n  }),\n);\nmount(chart.dom());\n","title":"Question matrix","blurb":"guides.cellGrid draws the cells and takes no pointer events, so a click on a cell reaches the toggle edit.","try":[["$","b",null,{"children":"Click"}]," a cell in each row to answer the question. ",["$","b",null,{"children":"Click"}]," another cell in the same row to change the answer."]}]]}]]}]
+28:["$","section",null,{"id":"linecone","children":[["$","h2",null,{"className":"section","children":"Line and cone"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"widgets.lineCone"}]," asks a correlation question in two steps. Aim the line and click to set ",["$","code",null,{"className":"inline","children":"r"}],", then open the cone and click to set ",["$","code",null,{"className":"inline","children":"spread"}],". ",["$","code",null,{"className":"inline","children":"getData()"}]," returns ",["$","code",null,{"className":"inline","children":"[{ r, spread }]"}],", and ",["$","code",null,{"className":"inline","children":"on(\"stage\")"}]," reports the current step, with ",["$","code",null,{"className":"inline","children":"2"}]," once both steps are answered."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"widgets.lineCone"}]," builds a ",["$","$L8",null,{"href":"/marks/trend#band","children":["$","code",null,{"className":"inline","children":"trendBand"}]}]," and a ",["$","$L8",null,{"href":"/marks/trend","children":["$","code",null,{"className":"inline","children":"trend"}]}]," on one dataset. A pinned ",["$","code",null,{"className":"inline","children":"intercept: { datum: 0 }"}]," channel fixes the line at the origin, and two ",["$","code",null,{"className":"inline","children":"clamp"}]," constraints keep ",["$","code",null,{"className":"inline","children":"r"}]," between -1 and 1 and ",["$","code",null,{"className":"inline","children":"spread"}]," between 0 and 1. The trend page writes ",["$","$L8",null,{"href":"/marks/trend#correlation","children":"the same spec out"}],". The widget keeps the inner plot square, so the line's angle on screen reads as ",["$","code",null,{"className":"inline","children":"r"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L31",".2",{"code":"const chart = Elicit(\n  widgets.lineCone({\n    question: \"What is the relationship?\",\n    xTitle: \"Exercise amount\",\n    yTitle: \"Body weight\",\n  }),\n);\nmount(chart.dom());\nconst out = document.createElement(\"div\");\nout.style.cssText = \"font:12px ui-monospace,monospace\";\nconst show = () => {\n  const d = chart.getData()[0];\n  out.textContent =\n    \"stage \" +\n    chart.getStage() +\n    \"  ·  r=\" +\n    d.r.toFixed(2) +\n    \"  spread=\" +\n    d.spread.toFixed(2);\n};\nchart.on(\"change\", show);\nchart.on(\"stage\", show);\nshow();\nmount(out);\n","title":"Line and cone","blurb":"guides.quadrants draws the crosshair frame and the high and low labels of each variable.","try":[["$","b",null,{"children":"Move"}]," the pointer to aim the line, and ",["$","b",null,{"children":"click"}],". Then ",["$","b",null,{"children":"move"}]," to open the cone, and ",["$","b",null,{"children":"click"}]," again."]}]]}]]}]
+34:T812,// `widgets.ranking` expands to a spec like this one. A
+// composite draws one card per row, a `rank` edit sits
+// on the card's body, and `motion: true` on the
+// composite eases the card.
+const items = ["Cost", "Speed", "Quality", "Risk"];
+const chart = Elicit({
+  width: 420,
+  height: 238,
+  margins: {
+    top: 34,
+    right: 16,
+    bottom: 4,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    item: {
+      type: "categorical",
+      domain: items,
+    },
+    rank: {
+      type: "ordinal",
+      domain: [1, 2, 3, 4],
+    },
+  },
+  // The band runs down the plot, so rank 1 is at the
+  // top.
+  scales: {
+    y: {
+      type: "band",
+      padding: 0.17,
+      range: [0, 200],
+    },
+  },
+  data: items.map((item, i) => ({
+    item,
+    rank: i + 1,
+  })),
+  effects: {
+    hovered: {
+      outline: false,
+      stroke: "#94a3b8",
+    },
+    grabbed: {
+      stroke: "#2563eb",
+      strokeWidth: 1.5,
+      cursor: "grabbing",
+      filter:
+        "drop-shadow(0 6px 9px rgba(15, 23, 42, 0.18))",
+    },
+  },
+  marks: [
+    composite({
+      id: "card",
+      motion: true,
+      channels: {},
+      parts: [
+        // The body spans the plot and takes the drag.
+        rect({
+          height: 40,
+          cornerRadius: 10,
+          fill: "#ffffff",
+          stroke: "#d5dbe5",
+          channels: {
+            y: {
+              field: "rank",
+              edit: rank({ cursor: "grab" }),
+            },
+          },
+        }),
+        // The rank and the label are inert, so a press
+        // on them reaches the body.
+        text({
+          fill: "#2563eb",
+          fontWeight: 600,
+          channels: {
+            x: { value: 20 },
+            y: { field: "rank" },
+            text: { field: "rank" },
+          },
+        }),
+        text({
+          fill: "#0f172a",
+          fontSize: 13,
+          channels: {
+            x: { value: 40 },
+            y: { field: "rank" },
+            text: { field: "item" },
+            textAnchor: { value: "start" },
+          },
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+29:["$","section",null,{"id":"ranking","children":[["$","h2",null,{"className":"section","children":"Ranking"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"widgets.ranking"}]," draws each option as a card. Drag a card to reorder the list. ",["$","code",null,{"className":"inline","children":"rank()"}]," on the card's body writes the new order each time the card crosses a slot, and the other cards shift by one place. The grabbed card follows the pointer, the other cards ease into their slots, and the grabbed card eases into its own slot when you let go. With reduced motion on, the cards step from slot to slot."],"className":"intro"}],["$","p",".2",{"children":["A ",["$","$L8",null,{"href":"/marks/composite","children":["$","code",null,{"className":"inline","children":"composite"}]}]," draws each card. A ",["$","code",null,{"className":"inline","children":"rect"}]," body carries the ",["$","code",null,{"className":"inline","children":"rank()"}]," edit, and ",["$","code",null,{"className":"inline","children":"text"}]," parts draw the rank and the label on the body. ",["$","code",null,{"className":"inline","children":"motion: true"}]," on the composite eases the card's parts when the order changes. The y channel encodes ",["$","code",null,{"className":"inline","children":"rank"}]," on a band scale of slots, and during a drag Elicit.js draws the grabbed card at the pointer along y. Any mark accepts ",["$","code",null,{"className":"inline","children":"motion: true"}],", and ",["$","$L8",null,{"href":"/start#api","children":["$","code",null,{"className":"inline","children":"spec.motion"}]}]," sets the duration."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L31",".1",{"code":"const chart = Elicit(\n  widgets.ranking({\n    question: \"Rank these priorities\",\n    options: [\"Cost\", \"Speed\", \"Quality\", \"Risk\"],\n  }),\n);\nmount(chart.dom());\n","title":"Ranking","blurb":"The widget draws a card for each option, and a press anywhere on a card grabs the card.","try":[["$","b",null,{"children":"Drag"}]," a card up or down. The other cards move to make room."]}],["$","$L31",".3",{"code":"$34","title":"The ranking written in the plain API","blurb":"A composite draws each card, rank() on the body takes the drag, and motion: true eases the cards.","try":"$L35"}]]}]]}]
+2a:["$","section",null,{"id":"designs","children":[["$","h2",null,{"className":"section","children":"Designs"}],[["$","p",".0",{"children":["A ",["$","strong",null,{"children":"design"}]," sets how every widget draws its parts: the options, the answer inside an option, a slider's track, a ranking card and a bar. Elicit.js ships four designs, and a named theme selects each one:"],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"ring"}],", the default design, draws rings on a track and the answer as a filled dot. The default theme selects ",["$","code",null,{"className":"inline","children":"ring"}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"theme: \"survey\""}]," selects ",["$","code",null,{"className":"inline","children":"box"}],", which draws each option as an outlined box that holds a radio or a checkbox."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"theme: \"surveyBlocks\""}]," selects ",["$","code",null,{"className":"inline","children":"block"}],", which draws the options as soft blocks and turns the chosen block solid."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"theme: \"surveyLines\""}]," selects ",["$","code",null,{"className":"inline","children":"line"}],", which draws controls and hairlines and puts no box around an option."]}],"\n"]}],["$","p",".2",{"children":["Pass the theme to a widget, or call ",["$","code",null,{"className":"inline","children":"setTheme(\"survey\")"}]," once to draw every widget with the survey theme. ",["$","code",null,{"className":"inline","children":"box"}],", ",["$","code",null,{"className":"inline","children":"block"}]," and ",["$","code",null,{"className":"inline","children":"line"}]," stack the options of a multiple-choice question as a list. Every design keeps the same gestures, data and constraints."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L31",".3",{"code":"// `theme: \"survey\"` draws each option as an outlined\n// box that holds a checkbox, and stacks the options as\n// a list.\nconst chart = Elicit(\n  widgets.multipleChoice({\n    question: \"Which apply?\",\n    options: [\"Fast\", \"Cheap\", \"Reliable\", \"Simple\"],\n    maxChoices: 2,\n    value: [\"Fast\"],\n    theme: \"survey\",\n  }),\n);\nmount(chart.dom());\n","title":"theme: \"survey\"","blurb":"The box design draws each option as an outlined box with a checkbox.","try":[["$","b",null,{"children":"Click"}]," a row to pick the option, and ",["$","b",null,{"children":"click"}]," the row again to take the pick back."]}],["$","$L31",".4",{"code":"// `theme: \"surveyBlocks\"` draws the options as soft\n// blocks, and the chosen block turns solid.\nconst chart = Elicit(\n  widgets.likert({\n    question: \"This tool is easy to use\",\n    options: [\n      \"Strongly disagree\",\n      \"Disagree\",\n      \"Neutral\",\n      \"Agree\",\n      \"Strongly agree\",\n    ],\n    value: \"Agree\",\n    theme: \"surveyBlocks\",\n  }),\n);\nmount(chart.dom());\n","title":"theme: \"surveyBlocks\"","blurb":"The block design draws each option as a soft block, and the chosen block turns solid.","try":[["$","b",null,{"children":"Hover"}]," across the blocks to preview an answer, then ",["$","b",null,{"children":"click"}]," to set the answer."]}],["$","$L31",".5",{"code":"// `theme: \"surveyLines\"` draws controls and hairlines,\n// and puts no box around an option.\nconst chart = Elicit(\n  widgets.matrix({\n    question: \"Rate each quality\",\n    questions: [\"Easy to learn\", \"Fast\", \"Reliable\"],\n    options: [\"Poor\", \"Fair\", \"Good\", \"Great\"],\n    value: [{ question: \"Fast\", option: \"Great\" }],\n    theme: \"surveyLines\",\n  }),\n);\nmount(chart.dom());\n","title":"theme: \"surveyLines\"","blurb":"The line design draws a control for each option and hairlines between the rows.","try":"$L36"}]]}]]}]
+2b:["$","section",null,{"id":"styles","children":[["$","h2",null,{"className":"section","children":"Customising styles"}],[["$","p",".0",{"children":["Every widget accepts a ",["$","code",null,{"className":"inline","children":"theme"}],", which restyles the answer ink, the chrome and the affordances together. See ",["$","$L8",null,{"href":"/theming","children":"Theming"}],". ",["$","code",null,{"className":"inline","children":"theme.widget"}]," holds the widget tokens. ",["$","code",null,{"className":"inline","children":"design"}]," names the design, and the other tokens set the colours and sizes that the design reads. Start from a named theme with ",["$","code",null,{"className":"inline","children":"extends"}],", and change the tokens you need."],"className":"intro"}],["$","p",".2",{"children":["The ",["$","code",null,{"className":"inline","children":"design"}]," token and the colour tokens change independently, so any theme can use any design. ",["$","code",null,{"className":"inline","children":"theme: { extends: \"dark\", widget: { design: \"block\" } }"}]," draws blocks in the dark theme's colours."],"className":"intro"}],["$","p",".4",{"children":["For a one-off change to a single widget, edit the widget's ",["$","a",null,{"href":"#likert","children":"plain-API version"}],": repaint the answer mark or replace a guide. The edits and constraints stay the same."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L31",".1",{"code":"// `extends: \"survey\"` starts from the survey theme, and\n// `widget` changes four of its tokens: `accent`,\n// `tint`, `corner` and `rowHeight`.\nconst chart = Elicit(\n  widgets.ranking({\n    question: \"Rank these priorities\",\n    options: [\"Cost\", \"Speed\", \"Quality\", \"Risk\"],\n    theme: {\n      extends: \"survey\",\n      widget: {\n        accent: \"#0f766e\",\n        tint: \"#dff3f0\",\n        corner: 4,\n        rowHeight: 36,\n      },\n    },\n  }),\n);\nmount(chart.dom());\n","title":"A ranking drawn with changed widget tokens","blurb":"The theme sets extends: \"survey\" and changes the accent, tint, corner and rowHeight tokens.","try":[["$","b",null,{"children":"Drag"}]," a card. The card takes the new accent colour, corner and row height."]}],["$","$L31",".3",{"code":"// `themes.survey` restyles this slider. The answer ink,\n// the track and the labels all follow the theme. See\n// /theming.\nconst chart = Elicit(\n  widgets.slider({\n    question: \"How confident are you?\",\n    domain: [0, 100],\n    value: 60,\n    theme: themes.survey,\n  }),\n);\nmount(chart.dom());\n","title":"A slider restyled by a theme","blurb":"widgets.slider({ …, theme: themes.survey }) passes one theme object, which restyles the whole slider.","try":[["$","b",null,{"children":"Drag"}]," the knob. The slider responds as before, and only the look has changed."]}]]}]]}]
+2c:["$","section",null,{"id":"new-design","children":[["$","h2",null,{"className":"section","children":"Adding a design"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"authoring.registerDesign(name, design)"}]," adds a design. The ",["$","code",null,{"className":"inline","children":"design"}]," object holds a drawer for each part that the design changes. Each drawer takes the box to draw in and the widget tokens, and returns ",["$","$L8",null,{"href":"/authoring#custom-mark","children":"scene nodes"}]," in plot pixels. Name the design to start from in ",["$","code",null,{"className":"inline","children":"extends"}],", and the new design takes every part that it leaves out from that design. Every widget then draws with the new design when ",["$","code",null,{"className":"inline","children":"theme.widget.design"}]," names it."],"className":"intro"}],["$","p",".2",{"children":"A design can state these parts:","className":"intro"}],["$","ul",".3",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"option(o, t)"}]," draws one option. ",["$","code",null,{"className":"inline","children":"o"}]," holds the option's box (",["$","code",null,{"className":"inline","children":"x"}],", ",["$","code",null,{"className":"inline","children":"y"}],", ",["$","code",null,{"className":"inline","children":"width"}],", ",["$","code",null,{"className":"inline","children":"height"}],", ",["$","code",null,{"className":"inline","children":"cx"}],", ",["$","code",null,{"className":"inline","children":"cy"}],"), its ",["$","code",null,{"className":"inline","children":"label"}],", ",["$","code",null,{"className":"inline","children":"selected"}],", ",["$","code",null,{"className":"inline","children":"control"}]," (",["$","code",null,{"className":"inline","children":"\"radio\""}]," or ",["$","code",null,{"className":"inline","children":"\"check\""}],") and ",["$","code",null,{"className":"inline","children":"layout"}]," (",["$","code",null,{"className":"inline","children":"\"row\""}],", ",["$","code",null,{"className":"inline","children":"\"list\""}]," or ",["$","code",null,{"className":"inline","children":"\"cell\""}]," for a matrix)."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"answer(o, t)"}]," returns the answer's ink as ",["$","code",null,{"className":"inline","children":"{ shape: \"dot\" | \"square\" | \"block\", size, corner, left, top }"}],". A ",["$","code",null,{"className":"inline","children":"block"}]," fills the option. ",["$","code",null,{"className":"inline","children":"left"}]," and ",["$","code",null,{"className":"inline","children":"top"}]," place a dot or a square on the control."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"grid(g, t)"}]," draws the chrome around a whole matrix. ",["$","code",null,{"className":"inline","children":"slots(l, t)"}]," draws the lines between the slots of a ranking list."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"track(s, t)"}]," draws a slider's track from ",["$","code",null,{"className":"inline","children":"x1"}],", ",["$","code",null,{"className":"inline","children":"x2"}],", ",["$","code",null,{"className":"inline","children":"y"}]," and ",["$","code",null,{"className":"inline","children":"at"}],", the value's pixel. ",["$","code",null,{"className":"inline","children":"thumb(t)"}]," returns the style of the slider's handle."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"card(c, t)"}]," returns a ranking card's parts, back to front: ",["$","code",null,{"className":"inline","children":"body"}],", ",["$","code",null,{"className":"inline","children":"badge"}],", ",["$","code",null,{"className":"inline","children":"rank"}],", ",["$","code",null,{"className":"inline","children":"label"}]," and ",["$","code",null,{"className":"inline","children":"grip"}],". Place each part with ",["$","code",null,{"className":"inline","children":"left"}]," or ",["$","code",null,{"className":"inline","children":"right"}],", measured from the card's edge. The ",["$","code",null,{"className":"inline","children":"body"}]," part takes the drag, and the body's ",["$","code",null,{"className":"inline","children":"hovered"}]," and ",["$","code",null,{"className":"inline","children":"grabbed"}]," styles become the chart's ",["$","$L8",null,{"href":"/effects","children":"effects"}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"bar(t)"}]," returns the style of a bar in the widgets drawn on chart axes: ","$L37","."]}],"\n","$L38","\n","$L39","\n"]}],"$L3a"],"$L3b"]}]
+2d:["$","section",null,{"id":"more","children":[["$","h2",null,{"className":"section","children":"More instruments"}],[["$","p",".0",{"children":["This section shows seven more widgets: allocation, probability tokens, intervals, histograms, regions, thermometers and labelled values. Each of the seven accepts ",["$","code",null,{"className":"inline","children":"question"}],", ",["$","code",null,{"className":"inline","children":"onChange"}],", ",["$","code",null,{"className":"inline","children":"stage"}]," and ",["$","code",null,{"className":"inline","children":"theme"}],". A widget that takes a starting answer reads the answer from ",["$","code",null,{"className":"inline","children":"value"}],", and a widget with a range reads the range from ",["$","code",null,{"className":"inline","children":"domain"}],". ",["$","code",null,{"className":"inline","children":"interval"}]," starts from ",["$","code",null,{"className":"inline","children":"value: { mean, lo, hi }"}],", and ",["$","code",null,{"className":"inline","children":"region"}]," starts from ",["$","code",null,{"className":"inline","children":"value: { x1, x2, y1, y2 }"}]," inside ",["$","code",null,{"className":"inline","children":"domain: { x, y }"}],"."],"className":"intro"}],["$","p",".5",{"children":[["$","code",null,{"className":"inline","children":"interval"}]," draws three ",["$","code",null,{"className":"inline","children":"move()"}]," handles on one row, and ",["$","$L8",null,{"href":"/constraints#follow","children":"constraints"}]," couple the handles. ",["$","code",null,{"className":"inline","children":"follow"}]," carries the caps with the mean, ",["$","code",null,{"className":"inline","children":"ordering"}]," keeps lo ≤ mean ≤ hi, and ",["$","code",null,{"className":"inline","children":"clamp"}]," holds all three values inside ",["$","code",null,{"className":"inline","children":"domain"}],". ",["$","code",null,{"className":"inline","children":"symmetric: true"}]," adds the ",["$","code",null,{"className":"inline","children":"symmetric"}]," constraint, so a drag on one cap mirrors the other cap about the mean."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L31",".1",{"code":"const chart = Elicit(\n  widgets.allocation({\n    question: \"Allocate 100 points\",\n    options: [\"A\", \"B\", \"C\", \"D\"],\n    total: 100,\n  }),\n);\nmount(chart.dom());\n","title":"Allocation","blurb":"maintainSum with strategy: \"redistribute\" spreads each change over the other bars, so the bars keep a fixed sum.","try":[["$","b",null,{"children":"Drag"}]," a bar. The other bars rebalance so that the total stays at 100."]}],["$","$L31",".2",{"code":"// `strategy: \"cap\"` starts each bar at 0 and stops a\n// drag at the points left. `step: 1` snaps each share\n// to a whole point, and `labels` writes each bar's\n// value above the bar.\nconst chart = Elicit(\n  widgets.allocation({\n    question: \"Split 100 points among five factors\",\n    options: [\n      \"Cost\",\n      \"Speed\",\n      \"Safety\",\n      \"Comfort\",\n      \"Range\",\n    ],\n    total: 100,\n    strategy: \"cap\",\n    step: 1,\n    labels: true,\n  }),\n);\nmount(chart.dom());\n","title":"Allocation that counts the points left","blurb":"With strategy: \"cap\", each bar starts at 0 and the bars sum to at most the total. step: 1 snaps each share to a whole point, and labels: true writes each value above its bar.","try":[["$","b",null,{"children":"Drag"}]," up anywhere in a bar's column. The value above the bar follows the drag, and the count of points left at the top right drops. A bar stops when no points are left."]}],["$","$L31",".3",{"code":"const chart = Elicit(\n  widgets.region({\n    question: \"Where do you expect the outcome?\",\n  }),\n);\nmount(chart.dom());\n","title":"Region","blurb":"A rect mark with a brushRect edit draws the 2-D region.","try":[["$","b",null,{"children":"Drag"}]," an edge or a corner to resize the region, or ",["$","b",null,{"children":"drag"}]," the body to move the region."]}],"$L3c","$L3d","$L3e","$L3f","$L40","$L41"]}]]}]
+2e:["$","$L42",null,{"children":["$L43",["$","$L44",null,{"promise":"$@45"}]]}]
+2f:["$","$1","h",{"children":[null,[["$","$L46",null,{"children":"$L47"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L48",null,{"children":["$","div",null,{"hidden":true,"children":["$","$49",null,{"fallback":null,"children":"$L4a"}]}]}]]}]
+33:[["$","b",null,{"children":"Hover"}]," and ",["$","b",null,{"children":"click"}]," as in the widget. Change any line of the spec to customise the chart."]
+35:[["$","b",null,{"children":"Drag"}]," a card by its label. The label is inert, so the press reaches the body."]
+36:[["$","b",null,{"children":"Click"}]," an option in each row to answer the question."]
+37:["$","code",null,{"className":"inline","children":"{ corner, fillOpacity, track }"}]
+38:["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"list"}]," stacks multiple choice as a list. ",["$","code",null,{"className":"inline","children":"tiles"}]," sizes the plot to the options from ",["$","code",null,{"className":"inline","children":"optionHeight"}],", ",["$","code",null,{"className":"inline","children":"rowHeight"}]," and ",["$","code",null,{"className":"inline","children":"gap"}],"."]}]
+39:["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"theme"}]," registers a named theme under the design's name, so ",["$","code",null,{"className":"inline","children":"theme: \"pill\""}]," selects both the design and the theme's tokens."]}]
+3a:["$","p",".4",{"children":["Read colours and sizes from the tokens ",["$","code",null,{"className":"inline","children":"t"}],", so that a theme can change them. ",["$","code",null,{"className":"inline","children":"authoring.labelNode"}],", ",["$","code",null,{"className":"inline","children":"authoring.checkNode"}]," and ",["$","code",null,{"className":"inline","children":"authoring.controlNodes"}]," draw the label, the tick and the empty control that the built-in designs share. A design holds functions, so register the design in JavaScript. A JSON spec then names the design like any built-in one: ",["$","code",null,{"className":"inline","children":"\"theme\": \"pill\""}],"."],"className":"intro"}]
+4b:T4db,// A design states the parts that it changes, and takes
+// the other parts from the design that `extends` names.
+authoring.registerDesign("pill", {
+  extends: "box",
+  // `option` draws each option as a pill with the label
+  // inside.
+  option: (o, t) => [
+    {
+      type: "rect",
+      x: o.x,
+      y: o.y,
+      width: o.width,
+      height: o.height,
+      rx: o.height / 2,
+      fill: t.surface,
+      stroke: o.selected ? t.accent : t.stroke,
+      strokeWidth: 1,
+    },
+    authoring.labelNode(o.label, o.cx, o.cy, t, {
+      width: o.width - 12,
+      fill: o.selected ? t.onAccent : t.label,
+    }),
+  ],
+  // `answer` returns a block that fills the chosen
+  // pill, under the pill's label.
+  answer: (o, t) => ({
+    shape: "block",
+    corner: o.height / 2,
+  }),
+  // `theme` registers `theme: "pill"` with the design's
+  // own tokens.
+  theme: {
+    extends: "survey",
+    widget: {
+      accent: "#0f766e",
+      optionHeight: 40,
+      gap: 6,
+    },
+  },
+});
+
+const chart = Elicit(
+  widgets.likert({
+    question: "How often do you cycle to work?",
+    options: [
+      "Never",
+      "Rarely",
+      "Sometimes",
+      "Often",
+      "Daily",
+    ],
+    value: "Often",
+    theme: "pill",
+  }),
+);
+mount(chart.dom());
+3b:["$","div",null,{"className":"grid","children":[["$","$L31",".1",{"code":"$4b","title":"A pill design","blurb":"The pill design extends box, states two drawers, option and answer, and registers a theme named pill.","try":[["$","b",null,{"children":"Click"}]," a pill to pick the option. Then change ",["$","code",null,{"className":"inline","children":"extends"}]," to ",["$","code",null,{"className":"inline","children":"\"line\""}]," to take the other parts from the line design."]}]]}]
+3c:["$","$L31",".4",{"code":"const chart = Elicit(\n  widgets.interval({\n    question: \"Your estimate and range\",\n    value: {\n      mean: 50,\n      lo: 30,\n      hi: 70,\n    },\n  }),\n);\nmount(chart.dom());\n","title":"Interval","blurb":"A drag on the mean moves the whole interval. A drag on a cap moves one end.","try":[["$","b",null,{"children":"Drag"}]," the centre, and lo and hi follow. ",["$","b",null,{"children":"Drag"}]," a cap, and the mean stays where it is."]}]
+3d:["$","$L31",".6",{"code":"const chart = Elicit(\n  widgets.interval({\n    question: \"Your estimate, ± the same either way\",\n    value: {\n      mean: 50,\n      lo: 35,\n      hi: 65,\n    },\n    symmetric: true,\n  }),\n);\nmount(chart.dom());\n","title":"Symmetric interval","blurb":"widgets.interval({ symmetric: true }) adds the symmetric constraint, so one cap mirrors the other about the mean.","try":[["$","b",null,{"children":"Drag"}]," a cap. The other cap moves the same distance the opposite way. ",["$","b",null,{"children":"Drag"}]," the centre, and the whole interval follows."]}]
+3e:["$","$L31",".7",{"code":"const chart = Elicit(\n  widgets.thermometer({\n    question: \"How likely is rain tomorrow?\",\n    domain: [0, 100],\n    step: 5,\n    value: 40,\n  }),\n);\nmount(chart.dom());\n","title":"Thermometer","blurb":"A vertical bar draws one value. move({ pick: \"probe\" }) sets the value, and step: 5 snaps the value to steps of 5.","try":[["$","b",null,{"children":"Drag"}]," the bar, or ",["$","b",null,{"children":"move"}]," the pointer and ",["$","b",null,{"children":"click"}],". The value snaps to the nearest step."]}]
+3f:["$","$L31",".8",{"code":"const chart = Elicit(\n  widgets.histogram({\n    question: \"How many cups of coffee per day?\",\n    bins: [\"0\", \"1\", \"2\", \"3\", \"4+\"],\n    domain: [0, 40],\n  }),\n);\nmount(chart.dom());\n","title":"Histogram","blurb":"Each bar holds the count of one bin, and a drag on the bar sets the count.","try":[["$","b",null,{"children":"Drag"}]," a bar up or down to set its count."]}]
+40:["$","$L31",".9",{"code":"const chart = Elicit(\n  widgets.probabilityTokens({\n    question:\n      \"Spread 20 tokens over the outcomes you expect\",\n    bins: [\"Low\", \"Med\", \"High\"],\n    maxTokens: 20,\n  }),\n);\nmount(chart.dom());\n","title":"Probability tokens","blurb":"Stacked tokens show how likely each bin is. A create edit with pick: \"probe\" previews a ghost token, a click drops the token, and Alt-click removes a token.","try":[["$","b",null,{"children":"Hover"}]," a bin and ",["$","b",null,{"children":"click"}]," to drop a token. ",["$","b",null,{"children":"Alt-click"}]," a token to remove the token."]}]
+41:["$","$L31",".a",{"code":"const chart = Elicit(\n  widgets.labeledValue({\n    question: \"Your point estimate\",\n    value: 42,\n    domain: [0, 100],\n  }),\n);\nmount(chart.dom());\n","title":"Labelled value","blurb":"A text mark draws the number, and a drag on the number changes the value.","try":[["$","b",null,{"children":"Drag"}]," the number up or down."]}]
+47:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+43:null
+4c:I[60214,[],"IconMark"]
+45:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L4c","3",{}]],"error":null,"digest":"$undefined"}
+4a:"$45:metadata"

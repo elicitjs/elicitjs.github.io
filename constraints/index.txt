@@ -1,0 +1,447 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","6385","static/chunks/app/constraints/page-99fe2cd0e222e13f.js"],"DocShell"]
+8:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","6385","static/chunks/app/constraints/page-99fe2cd0e222e13f.js"],""]
+16:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/416eeee11e385220.css","style"]
+0:{"P":null,"b":"vdmpzBk0xLO2wjTP_IUtK","p":"","c":["","constraints",""],"i":false,"f":[[["",{"children":["constraints",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/416eeee11e385220.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["constraints",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Constraints"}],"\n",["$","p",null,{"className":"lead","children":["A ",["$","strong",null,{"children":"constraint"}]," checks each proposed change to the dataset. The constraint rejects the change or returns corrected rows. Elicit.js runs every constraint on every edit from every mark, and every mark draws the corrected rows on the next render. Declare constraints in ",["$","code",null,{"className":"inline","children":"constraints: [...]"}]," on the ",["$","code",null,{"className":"inline","children":"Elicit"}]," spec, or on ",["$","code",null,{"className":"inline","children":"Elicit.dataset"}]," to share them across ",["$","$L8",null,{"href":"/dataset","children":"several charts"}],"."]}],"\n",["$","p",null,{"children":"Elicit.js provides these constraints:"}],"\n",["$","ul",null,{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"clamp"}]," bounds a field to ",["$","code",null,{"className":"inline","children":"[min, max]"}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"snap"}]," rounds a field to a grid of spacing ",["$","code",null,{"className":"inline","children":"step"}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"maintainSum"}]," caps or fixes the sum of a field at ",["$","code",null,{"className":"inline","children":"total"}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"count"}]," caps the number of rows."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"unique"}]," caps the number of rows that share a key."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"ordering"}]," keeps fields of one row in order, such as lo ≤ mean ≤ hi."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"monotonic"}]," keeps a field rising, or falling, along another field."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"spacing"}]," keeps adjacent values of a field a minimum distance apart."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"follow"}]," moves columns by the amount a lead column moved."]}],"\n","$L9","\n","$La","\n","$Lb","\n"]}],"\n","$Lc","\n","$Ld","\n","$Le","\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13"]}],null,"$L14"]}],{},null,false]},null,false]},null,false],"$L15",false]],"m":"$undefined","G":["$16",[]],"s":false,"S":true}
+17:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","6385","static/chunks/app/constraints/page-99fe2cd0e222e13f.js"],"ApiReference"]
+2c:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","6385","static/chunks/app/constraints/page-99fe2cd0e222e13f.js"],"Example"]
+33:I[30887,[],"OutletBoundary"]
+35:I[13766,[],"AsyncMetadataOutlet"]
+37:I[30887,[],"ViewportBoundary"]
+39:I[30887,[],"MetadataBoundary"]
+3a:"$Sreact.suspense"
+9:["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"symmetric"}]," mirrors one column of a pair about a centre column."]}]
+a:["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"contain"}]," limits nesting in a ",["$","$L8",null,{"href":"/marks/hierarchy","children":"hierarchy"}],"."]}]
+b:["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"constraints.custom"}]," defines your own rule."]}]
+c:["$","$L17",null,{"entries":[{"name":"Built-in constraints","json":["constraints.clamp","constraints.maintainSum","constraints.count","constraints.unique","constraints.snap","constraints.ordering","constraints.monotonic","constraints.spacing","constraints.follow","constraints.symmetric","constraints.contain"],"summary":["Import ",["$","code",null,{"className":"inline","children":"constraints"}]," from ",["$","code",null,{"className":"inline","children":"elicitjs"}]," and list them in ",["$","code",null,{"className":"inline","children":"constraints: [...]"}]," on the ",["$","code",null,{"className":"inline","children":"Elicit"}]," spec or on ",["$","code",null,{"className":"inline","children":"Elicit.dataset"}],". A constraint there checks every edit from every mark and every ",["$","code",null,{"className":"inline","children":"ds.set"}]," write. An edit’s ",["$","code",null,{"className":"inline","children":"constrain"}]," option runs a constraint on that edit alone. Constraints read rows and declared domains, never pixels."],"signatures":["clamp({ min, max, field, table }) → Constraint","maintainSum({ total, field, strategy, table }) → Constraint","count({ max, strategy, table }) → Constraint","unique({ field, max, strategy, table }) → Constraint","snap({ field, step, origin, table }) → Constraint","ordering({ field, strategy, table }) → Constraint","monotonic({ field, along, direction, series, table }) → Constraint","spacing({ field, min, series, table }) → Constraint","follow({ field, lead, table }) → Constraint","symmetric({ field, about, table }) → Constraint","contain({ parent, child, maxDepth, maxChildren, table }) → Constraint"],"options":[{"name":"table","type":"string","default":"the primary table","desc":["The table the rule checks, by name or by role. Every constraint takes ",["$","code",null,{"className":"inline","children":"table"}],". ",["$","code",null,{"className":"inline","children":"contain"}]," defaults to the schema’s one tree links table. A name that matches no table warns, and the rule runs on the primary table."]},{"name":"clamp.min / max","type":"number | Date","default":"field domain","desc":["Bounds every changed cell of ",["$","code",null,{"className":"inline","children":"field"}]," to ",["$","code",null,{"className":"inline","children":"[min, max]"}],". An omitted bound defaults to the field’s declared domain."]},{"name":"clamp.field","type":"string | string[]","default":"the edited column","desc":["The column or columns to bound. ",["$","code",null,{"className":"inline","children":"clamp"}]," bounds every cell the proposed change wrote in those columns, including a neighbour another constraint pushed."]},{"name":"maintainSum.total","type":"number","default":"—","desc":"The sum the field’s rows are held to."},{"name":"maintainSum.field","type":"string","default":"the edited column","desc":"The column summed. Context rows stay out of the sum and keep their values."},{"name":"maintainSum.strategy","type":"'cap' | 'normalize' | 'redistribute'","default":"'cap'","desc":[["$","code",null,{"className":"inline","children":"cap"}]," stops the touched row where the sum reaches ",["$","code",null,{"className":"inline","children":"total"}],", so the sum stays at or below ",["$","code",null,{"className":"inline","children":"total"}],". ",["$","code",null,{"className":"inline","children":"normalize"}]," scales every row so the sum equals ",["$","code",null,{"className":"inline","children":"total"}],". ",["$","code",null,{"className":"inline","children":"redistribute"}]," keeps the edited value and scales the other rows in proportion to fill the rest."]},{"name":"count.max","type":"number","default":"required","desc":["The most rows the table holds, context rows uncounted. ",["$","code",null,{"className":"inline","children":"count"}]," checks each edit that adds rows. Without ",["$","code",null,{"className":"inline","children":"max"}],", ",["$","code",null,{"className":"inline","children":"count"}]," warns and accepts every edit."]},{"name":"count.strategy","type":"'replace' | 'reject'","default":"'replace'","desc":"$L18"},{"name":"unique.field","type":"string | string[]","default":"the edited column","desc":"The key column. A list of columns makes a composite key, such as one key per (x, y) cell."},{"name":"unique.max / strategy","type":"number / string","default":"1 / 'reject'","desc":"$L19"},{"name":"snap.step / origin","type":"number / number | Date","default":"1 / 0","desc":"$L1a"},{"name":"snap.field","type":"string | string[]","default":"the edited column","desc":"$L1b"},{"name":"ordering.field","type":"string[]","default":"—","desc":"$L1c"},{"name":"ordering.strategy","type":"'push' | 'reject'","default":"'push'","desc":"$L1d"},{"name":"monotonic.field / along","type":"string","default":"the edited column / row order","desc":"$L1e"},{"name":"monotonic.direction","type":"'up' | 'down'","default":"'up'","desc":"$L1f"},{"name":"spacing.field / min","type":"string / number","default":"the edited column / 1","desc":"$L20"},{"name":"follow.field / lead","type":"string[] / string","default":"—","desc":"$L21"},{"name":"symmetric.field / about","type":"[string, string] / string","default":"—","desc":"$L22"},{"name":"monotonic.series / spacing.series","type":"string | null","default":"null","desc":"Groups rows by this field and checks each group alone, such as each line of a multi-series chart."},{"name":"contain.parent / child","type":"(d, i, rows) => boolean","default":"—","desc":"$L23"},{"name":"contain.maxDepth / maxChildren","type":"number","default":"∞","desc":"$L24"}],"returns":"$L25"},{"name":"constraints.custom(apply, meta?)","json":["constraints.custom"],"summary":"$L26","signatures":["constraints.custom(({ data, oldData, activeIndex, active, field, fields, value, domain, table, tables, tablesBefore }) => result, meta?) → Constraint"],"options":[{"name":"return number","type":"—","default":"—","desc":"$L27"},{"name":"return object","type":"—","default":"—","desc":"Merges the object’s fields into the active row."},{"name":"return array","type":"—","default":"—","desc":"Replaces the table’s rows, for a rule across rows such as a sum, a key or a row count."},{"name":"return false","type":"—","default":"—","desc":"Rejects the proposed change."},{"name":"return true / undefined","type":"—","default":"—","desc":"Accepts the proposed change unchanged."},{"name":"meta.field","type":"string | string[]","default":"the edited column","desc":"$L28"},{"name":"meta.table","type":"string","default":"the primary table","desc":"The table the rule checks, by role or name."},{"name":"meta.type","type":"string","default":"'custom'","desc":"The rule’s name, reported as the descriptor’s type."},{"name":"meta.options","type":"object","default":"{}","desc":"$L29"},{"name":"meta.guide","type":"function","default":"—","desc":"$L2a"}],"returns":"$L2b"}]}]
+d:["$","section",null,{"id":"sum","children":[["$","h2",null,{"className":"section","children":"Fixed total"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"maintainSum"}]," holds the sum of ",["$","code",null,{"className":"inline","children":"field"}]," to ",["$","code",null,{"className":"inline","children":"total"}],". ",["$","code",null,{"className":"inline","children":"strategy"}]," sets how:"],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"cap\""}],", the default, stops the touched row where the sum reaches ",["$","code",null,{"className":"inline","children":"total"}],". The other rows keep their values."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"normalize\""}]," scales every row so the sum equals ",["$","code",null,{"className":"inline","children":"total"}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"\"redistribute\""}]," keeps the edited value and scales the other rows to fill the rest of ",["$","code",null,{"className":"inline","children":"total"}],"."]}],"\n"]}],["$","p",".2",{"children":["Elicit.js leaves ",["$","$L8",null,{"href":"/editing/existence#context","children":"context rows"}]," out of the sum."],"className":"intro"}],["$","p",".3",{"children":[["$","code",null,{"className":"inline","children":"guide: true"}]," on the edit draws a dashed tick over each bar, at the highest value the bar can reach."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2c",".4",{"code":"const chart = Elicit({\n  width: 380,\n  height: 260,\n  margins: {\n    top: 14,\n    right: 14,\n    bottom: 26,\n    left: 30,\n  },\n  guides: [\n    guides.rule({\n      y: 25,\n      label: \"even split (25)\",\n    }),\n  ],\n  data: [\"A\", \"B\", \"C\", \"D\"].map((c) => ({\n    x: c,\n    y: 25,\n  })),\n  // Constraints check every edit, from any mark.\n  constraints: [\n    clamp({\n      field: \"y\",\n      min: 0,\n    }),\n    maintainSum({\n      field: \"y\",\n      total: 100,\n    }),\n  ],\n  schema: {\n    x: {\n      type: \"categorical\",\n      domain: [\"A\", \"B\", \"C\", \"D\"],\n    },\n    y: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n  },\n  marks: [\n    bar({\n      fill: \"#50AEB7\",\n      channels: {\n        x: { field: \"x\" },\n        y: {\n          field: \"y\",\n          edit: move({ guide: true }),\n        },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Bars capped by a total","blurb":"maintainSum caps the dragged bar so y sums to at most 100. clamp keeps y at 0 or above, and a rule guide marks the even split at 25.","try":[["$","b",null,{"children":"Drag"}]," a bar down, then drag another bar up. The second bar stops at its dashed tick, where the total reaches 100."]}]]}]]}]
+e:["$","section",null,{"id":"clamp","children":[["$","h2",null,{"className":"section","children":"Bounds and grids"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"clamp"}]," bounds a field to ",["$","code",null,{"className":"inline","children":"[min, max]"}],". ",["$","code",null,{"className":"inline","children":"clamp"}]," bounds the column that ",["$","code",null,{"className":"inline","children":"field"}]," names. When ",["$","code",null,{"className":"inline","children":"field"}]," is omitted, ",["$","code",null,{"className":"inline","children":"clamp"}]," bounds the column that the edit writes. An omitted bound defaults to the field's declared domain. ",["$","code",null,{"className":"inline","children":"field"}]," also takes a list, so one ",["$","code",null,{"className":"inline","children":"clamp"}]," bounds every column of a glyph."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"snap"}]," rounds a field to the nearest multiple of ",["$","code",null,{"className":"inline","children":"step"}]," from ",["$","code",null,{"className":"inline","children":"origin"}],". A temporal field stays a ",["$","code",null,{"className":"inline","children":"Date"}],", and ",["$","code",null,{"className":"inline","children":"step"}]," counts milliseconds."],"className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"clamp"}]," and ",["$","code",null,{"className":"inline","children":"snap"}]," correct every cell the proposed change wrote, including a neighbour that ",["$","code",null,{"className":"inline","children":"ordering"}]," or ",["$","code",null,{"className":"inline","children":"monotonic"}]," pushed. A stack edge writes two rows, and ",["$","code",null,{"className":"inline","children":"snap"}]," rounds both, so the stack keeps its total."],"className":"intro"}],["$","p",".3",{"children":[["$","code",null,{"className":"inline","children":"guide: true"}]," on the edit draws the ",["$","code",null,{"className":"inline","children":"clamp"}]," bounds during a drag. With ",["$","code",null,{"className":"inline","children":"pick: \"nearest\""}],", the guide also draws the pick's catchment ring."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2c",".4",{"code":"const chart = Elicit({\n  width: 380,\n  height: 260,\n  margins: {\n    top: 14,\n    right: 14,\n    bottom: 26,\n    left: 30,\n  },\n  data: [\n    { x: \"A\", y: 20 },\n    { x: \"B\", y: 45 },\n    { x: \"C\", y: 30 },\n    { x: \"D\", y: 60 },\n  ],\n  constraints: [\n    clamp({\n      field: \"y\",\n      min: 0,\n      max: 90,\n    }),\n  ],\n  schema: {\n    x: {\n      type: \"categorical\",\n      domain: [\"A\", \"B\", \"C\", \"D\"],\n    },\n    y: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n  },\n  marks: [\n    bar({\n      fill: \"#50AEB7\",\n      channels: {\n        x: { field: \"x\" },\n        y: {\n          field: \"y\",\n          edit: move({\n            pick: \"nearest\",\n            threshold: 40,\n            guide: true,\n          }),\n        },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A clamped drag that draws its bounds","blurb":"clamp bounds y to 0–90. guide: true draws the bounds and the catchment ring of the nearest pick.","try":[["$","b",null,{"children":"Drag"}]," up from anywhere in a bar's column. The bar stops at 90."]}]]}]]}]
+f:["$","section",null,{"id":"unique","children":[["$","h2",null,{"className":"section","children":"Unique keys"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"unique"}]," caps the number of rows that share a key at ",["$","code",null,{"className":"inline","children":"max"}],", which defaults to 1. ",["$","code",null,{"className":"inline","children":"field"}]," names one column as the key, or a list of columns as a composite key. With ",["$","code",null,{"className":"inline","children":"field: [\"x\", \"y\"]"}],", each (x, y) cell holds at most ",["$","code",null,{"className":"inline","children":"max"}]," rows."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"unique"}]," checks every edit that adds a row to a key, such as a ",["$","code",null,{"className":"inline","children":"create"}]," or a ",["$","code",null,{"className":"inline","children":"move"}],". The default ",["$","code",null,{"className":"inline","children":"strategy: \"reject\""}]," rejects the edit. ",["$","code",null,{"className":"inline","children":"\"replace\""}]," keeps the touched row and removes the row already at the key."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2c",".2",{"code":"const chart = Elicit({\n  width: 380,\n  height: 260,\n  margins: {\n    top: 14,\n    right: 14,\n    bottom: 26,\n    left: 30,\n  },\n  data: [\n    { x: \"A\", y: 40 },\n    { x: \"C\", y: 60 },\n  ],\n  constraints: [\n    unique({\n      field: \"x\",\n      max: 1,\n    }),\n  ],\n  schema: {\n    x: {\n      type: \"categorical\",\n      domain: [\"A\", \"B\", \"C\", \"D\"],\n    },\n    y: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n  },\n  marks: [\n    bar({\n      fill: \"#1B3F60\",\n      channels: {\n        x: { field: \"x\" },\n        y: {\n          field: \"y\",\n          edit: move(),\n        },\n      },\n      edits: [create({ defaults: { y: 20 } })],\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"At most one bar in each category","blurb":"create mints a bar wherever you click. unique({ field: \"x\" }) rejects a second bar in a category.","try":[["$","b",null,{"children":"Click"}]," an empty column to add a bar. A click above an existing bar adds nothing."]}],["$","$L2c",".3",{"code":"const chart = Elicit({\n  width: 400,\n  height: 320,\n  data: [\n    { x: \"A\", y: \"Low\", group: \"alpha\" },\n    { x: \"B\", y: \"Mid\", group: \"beta\" },\n    { x: \"C\", y: \"High\", group: \"gamma\" },\n  ],\n  constraints: [\n    unique({\n      field: [\"x\", \"y\"],\n      max: 1,\n    }),\n  ],\n  schema: {\n    x: {\n      type: \"categorical\",\n      domain: [\"A\", \"B\", \"C\"],\n    },\n    y: {\n      type: \"ordinal\",\n      domain: [\"Low\", \"Mid\", \"High\"],\n    },\n    group: {\n      type: \"ordinal\",\n      domain: [\"alpha\", \"beta\", \"gamma\"],\n    },\n  },\n  marks: [\n    point({\n      size: 12,\n      channels: {\n        x: { field: \"x\" },\n        y: { field: \"y\" },\n        fill: { field: \"group\" },\n      },\n      edits: [\n        move({ channels: [\"x\", \"y\"] }),\n        create({ defaults: { group: \"alpha\" } }),\n        remove({ when: when.alt }),\n      ],\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A composite key on a grid of categories","blurb":"unique({ field: [\"x\", \"y\"] }) allows one point per (x, y) cell.","try":[["$","b",null,{"children":"Drag"}]," a point to an empty cell. A drag onto a filled cell is rejected. ",["$","b",null,{"children":"Click"}]," an empty cell to add a point. ",["$","b",null,{"children":[["$","kbd",null,{"children":"Alt"}],"+click"]}]," a point to delete the point."]}]]}]]}]
+2d:T5c9,const chart = Elicit({
+  width: 320,
+  height: 260,
+  margins: {
+    top: 20,
+    right: 20,
+    bottom: 30,
+    left: 44,
+  },
+  axes: {
+    y: {},
+    x: false,
+  },
+  schema: {
+    q: {
+      type: "categorical",
+      domain: ["2027 GDP"],
+    },
+    lo: {
+      type: "quantitative",
+      domain: [0, 10],
+    },
+    mean: {
+      type: "quantitative",
+      domain: [0, 10],
+    },
+    hi: {
+      type: "quantitative",
+      domain: [0, 10],
+    },
+  },
+  data: [{ q: "2027 GDP", lo: 2, mean: 4, hi: 6 }],
+  // `ordering` keeps lo ≤ mean ≤ hi, whichever handle
+  // you drag.
+  constraints: [
+    ordering({ field: ["lo", "mean", "hi"] }),
+  ],
+  marks: [
+    // The rule, the two ticks and the point draw the
+    // fields of one row.
+    ruleY({
+      channels: {
+        x: { field: "q" },
+        y1: { field: "lo" },
+        y2: { field: "hi" },
+      },
+      stroke: "#94A5B3",
+      strokeWidth: 2,
+    }),
+    tickY({
+      channels: {
+        x: { field: "q" },
+        y: {
+          field: "lo",
+          edit: move(),
+        },
+      },
+      stroke: "#6F8294",
+    }),
+    tickY({
+      channels: {
+        x: { field: "q" },
+        y: {
+          field: "hi",
+          edit: move(),
+        },
+      },
+      stroke: "#6F8294",
+    }),
+    point({
+      size: 7,
+      fill: "#50AEB7",
+      channels: {
+        x: { field: "q" },
+        y: {
+          field: "mean",
+          edit: move(),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+10:["$","section",null,{"id":"ordering","children":[["$","h2",null,{"className":"section","children":"Field order in a row"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"ordering"}]," keeps the listed fields of one row in order: ",["$","code",null,{"className":"inline","children":"[\"lo\", \"mean\", \"hi\"]"}]," keeps lo ≤ mean ≤ hi. An error bar draws its caps and mean as three marks over three fields of one row. ",["$","code",null,{"className":"inline","children":"ordering"}]," holds the order whichever of the three handles you drag."],"className":"intro"}],["$","p",".1",{"children":["With the default ",["$","code",null,{"className":"inline","children":"strategy: \"push\""}],", the dragged field keeps its value and pushes each field it passes. ",["$","code",null,{"className":"inline","children":"\"reject\""}]," rejects the edit. Use ",["$","code",null,{"className":"inline","children":"\"reject\""}]," when the bounds are given and only the estimate between them moves."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2c",".2",{"code":"$2d","title":"An interval that stays in order","blurb":"ordering({ field: [\"lo\", \"mean\", \"hi\"] }) holds across the rule, the two ticks and the point.","try":[["$","b",null,{"children":"Drag"}]," the low cap up past the mean. The mean rises with the low cap, and the high cap rises once the low cap reaches the high cap."]}]]}]]}]
+2e:T5e4,const chart = Elicit({
+  width: 320,
+  height: 260,
+  margins: {
+    top: 20,
+    right: 20,
+    bottom: 30,
+    left: 44,
+  },
+  axes: {
+    y: {},
+    x: false,
+  },
+  schema: {
+    q: {
+      type: "categorical",
+      domain: ["2027 GDP"],
+    },
+    lo: {
+      type: "quantitative",
+      domain: [0, 10],
+    },
+    mean: {
+      type: "quantitative",
+      domain: [0, 10],
+    },
+    hi: {
+      type: "quantitative",
+      domain: [0, 10],
+    },
+  },
+  data: [{ q: "2027 GDP", lo: 2.5, mean: 4, hi: 7 }],
+  constraints: [
+    // Drag the mean, and `lo` and `hi` move with the
+    // mean.
+    follow({
+      field: ["lo", "hi"],
+      lead: "mean",
+    }),
+    ordering({ field: ["lo", "mean", "hi"] }),
+    clamp({ field: ["lo", "mean", "hi"] }),
+  ],
+  marks: [
+    ruleY({
+      channels: {
+        x: { field: "q" },
+        y1: { field: "lo" },
+        y2: { field: "hi" },
+      },
+      stroke: "#94A5B3",
+      strokeWidth: 2,
+    }),
+    tickY({
+      channels: {
+        x: { field: "q" },
+        y: {
+          field: "lo",
+          edit: move(),
+        },
+      },
+      stroke: "#6F8294",
+    }),
+    tickY({
+      channels: {
+        x: { field: "q" },
+        y: {
+          field: "hi",
+          edit: move(),
+        },
+      },
+      stroke: "#6F8294",
+    }),
+    point({
+      size: 7,
+      fill: "#50AEB7",
+      channels: {
+        x: { field: "q" },
+        y: {
+          field: "mean",
+          edit: move(),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+11:["$","section",null,{"id":"follow","children":[["$","h2",null,{"className":"section","children":"Coupled fields"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"follow"}]," moves each column in ",["$","code",null,{"className":"inline","children":"field"}]," by the amount the ",["$","code",null,{"className":"inline","children":"lead"}]," column moved. With ",["$","code",null,{"className":"inline","children":"follow({ field: ['lo', 'hi'], lead: 'mean' })"}],", a drag on the mean moves the whole interval. A drag on an end moves that end alone, because ",["$","code",null,{"className":"inline","children":"follow"}]," skips a column the edit wrote. Each handle has a ",["$","code",null,{"className":"inline","children":"move()"}]," edit."],"className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"symmetric"}]," sets one column of a pair to the mirror of the other column about a centre column. With ",["$","code",null,{"className":"inline","children":"symmetric({ field: ['lo', 'hi'], about: 'mean' })"}],", a drag on one end moves the other end to the same distance on the opposite side of the mean. ",["$","code",null,{"className":"inline","children":"field"}]," takes exactly two columns. When the centre column moves, ",["$","code",null,{"className":"inline","children":"symmetric"}]," changes nothing."],"className":"intro"}],["$","p",".3",{"children":["List the coupling constraints first, in the order ",["$","code",null,{"className":"inline","children":"[follow, symmetric, ordering, clamp]"}],". Elicit.js runs constraints in list order, so ",["$","code",null,{"className":"inline","children":"follow"}]," and ",["$","code",null,{"className":"inline","children":"symmetric"}]," set the coupled values, then ",["$","code",null,{"className":"inline","children":"ordering"}]," and ",["$","code",null,{"className":"inline","children":"clamp"}]," correct the result."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2c",".1",{"code":"$2e","title":"A range that follows its mean","blurb":"follow({ field: [\"lo\", \"hi\"], lead: \"mean\" }) moves the ends with the mean. ordering and clamp keep the three fields in order and inside 0–10.","try":"$L2f"}],"$L30"]}]]}]
+31:T417,const chart = Elicit({
+  width: 420,
+  height: 260,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 32,
+    left: 42,
+  },
+  schema: {
+    year: {
+      type: "quantitative",
+      domain: [2025, 2032],
+    },
+    p: {
+      type: "quantitative",
+      domain: [0, 1],
+    },
+  },
+  data: [
+    { year: 2025, p: 0.05 },
+    { year: 2026, p: 0.12 },
+    { year: 2027, p: 0.2 },
+    { year: 2028, p: 0.34 },
+    { year: 2029, p: 0.45 },
+    { year: 2030, p: 0.6 },
+    { year: 2031, p: 0.72 },
+    { year: 2032, p: 0.8 },
+  ],
+  // A cumulative probability only rises with year.
+  // `monotonic` pushes the points a drag crosses, so
+  // the curve never dips.
+  constraints: [
+    monotonic({
+      field: "p",
+      along: "year",
+    }),
+    clamp({
+      min: 0,
+      max: 1,
+      field: "p",
+    }),
+  ],
+  marks: [
+    lineY({
+      stroke: "#50AEB7",
+      handleSize: 5,
+      channels: {
+        x: { field: "year" },
+        y: {
+          field: "p",
+          edit: move(),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+12:["$","section",null,{"id":"monotonic","children":[["$","h2",null,{"className":"section","children":"Monotonic curves"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"monotonic"}]," keeps ",["$","code",null,{"className":"inline","children":"field"}]," non-decreasing along ",["$","code",null,{"className":"inline","children":"along"}],", or non-increasing with ",["$","code",null,{"className":"inline","children":"direction: \"down\""}],". Use ",["$","code",null,{"className":"inline","children":"monotonic"}]," for a cumulative distribution, a survival function or a dose–response curve. When a drag moves a point past its neighbours, ",["$","code",null,{"className":"inline","children":"monotonic"}]," pushes those neighbours to the point's value."],"className":"intro"}],["$","p",".2",{"children":["A ",["$","$L8",null,{"href":"/editing/existence#seed","children":"locked"}]," row keeps its value. The dragged value stops at the nearest locked row on each side, so the push stops at the locked row."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2c",".1",{"code":"$31","title":"A curve that only rises","blurb":"monotonic({ field: \"p\", along: \"year\" }) keeps the cumulative probability p non-decreasing across years. clamp keeps p inside 0–1.","try":[["$","b",null,{"children":"Drag"}]," a middle point up. The points to the right of the dragged point rise to its value. ",["$","b",null,{"children":"Drag"}]," the point down, and the points to its left drop instead."]}]]}]]}]
+32:T4c7,const chart = Elicit({
+  width: 420,
+  height: 170,
+  margins: {
+    top: 20,
+    right: 24,
+    bottom: 34,
+    left: 24,
+  },
+  axes: {
+    x: {},
+    y: false,
+  },
+  schema: {
+    grade: {
+      type: "categorical",
+      domain: ["D", "C", "B", "A"],
+    },
+    at: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  data: [
+    { grade: "D", at: 50 },
+    { grade: "C", at: 65 },
+    { grade: "B", at: 78 },
+    { grade: "A", at: 90 },
+  ],
+  // Two thresholds at one value look like one, and the
+  // top one catches every later grab. `spacing` keeps
+  // them at least `min` apart, in data units, so the
+  // gap holds at any chart size.
+  constraints: [
+    spacing({
+      field: "at",
+      min: 8,
+    }),
+    clamp({
+      min: 0,
+      max: 100,
+      field: "at",
+    }),
+  ],
+  marks: [
+    tickX({
+      strokeWidth: 2,
+      stroke: "#50AEB7",
+      channels: {
+        x: {
+          field: "at",
+          edit: move(),
+        },
+      },
+    }),
+    text({
+      dy: -14,
+      stroke: "light-dark(white, #132536)",
+      strokeWidth: 3,
+      fontSize: 11,
+      channels: {
+        x: { field: "at" },
+        text: { field: "grade" },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+13:["$","section",null,{"id":"spacing","children":[["$","h2",null,{"className":"section","children":"Minimum spacing"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"spacing"}]," keeps adjacent values of ",["$","code",null,{"className":"inline","children":"field"}]," at least ",["$","code",null,{"className":"inline","children":"min"}]," apart, in data units. Use ",["$","code",null,{"className":"inline","children":"spacing"}]," for values that must stay distinct: the thresholds of a scale, the breakpoints of a piecewise curve, the tiers of a rubric. Two thresholds at one value read as one threshold. The top threshold then takes every press, so the two thresholds can no longer be separated."],"className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"spacing"}]," keeps the whole chain inside the field's domain. With three thresholds beyond the dragged one, the dragged threshold stops ",["$","code",null,{"className":"inline","children":"3 × min"}]," from the domain's edge, which leaves room for the three it pushes."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L2c",".1",{"code":"$32","title":"Thresholds that stay apart","blurb":"spacing({ field: \"at\", min: 8 }) keeps the grade boundaries at least 8 points apart.","try":[["$","b",null,{"children":"Drag"}]," a threshold into its neighbour. The dragged threshold pushes the neighbour, and the push carries down the line. The push keeps the values sorted, so ",["$","code",null,{"className":"inline","children":"at"}]," needs no ",["$","code",null,{"className":"inline","children":"ordering"}],"."]}]]}]]}]
+14:["$","$L33",null,{"children":["$L34",["$","$L35",null,{"promise":"$@36"}]]}]
+15:["$","$1","h",{"children":[null,[["$","$L37",null,{"children":"$L38"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L39",null,{"children":["$","div",null,{"hidden":true,"children":["$","$3a",null,{"fallback":null,"children":"$L3b"}]}]}]]}]
+18:["What an edit past ",["$","code",null,{"className":"inline","children":"max"}]," does. ",["$","code",null,{"className":"inline","children":"replace"}]," removes the oldest rows and keeps the newest ",["$","code",null,{"className":"inline","children":"max"}],", every context row and every locked row. ",["$","code",null,{"className":"inline","children":"reject"}]," rejects the edit."]
+19:[["$","code",null,{"className":"inline","children":"max"}]," sets how many rows share a key. ",["$","code",null,{"className":"inline","children":"reject"}]," rejects the edit. ",["$","code",null,{"className":"inline","children":"replace"}]," keeps the touched row and removes the row already at the key."]
+1a:[["$","code",null,{"className":"inline","children":"step"}]," sets the grid spacing, and ",["$","code",null,{"className":"inline","children":"origin"}]," the value the grid starts from. ",["$","code",null,{"className":"inline","children":"snap"}]," rounds the field to the nearest grid value, for slider steps or waffle cells."]
+1b:["The column or columns to round. ",["$","code",null,{"className":"inline","children":"snap"}]," rounds every cell the proposed change wrote in those columns, so both rows of a stack edge land on the grid. A temporal cell stays a ",["$","code",null,{"className":"inline","children":"Date"}],", and ",["$","code",null,{"className":"inline","children":"step"}]," counts milliseconds."]
+1c:["The columns of one row, in the order they keep: ",["$","code",null,{"className":"inline","children":"[\"lo\", \"mean\", \"hi\"]"}]," keeps lo ≤ mean ≤ hi. ",["$","code",null,{"className":"inline","children":"ordering"}]," requires at least two columns."]
+1d:[["$","code",null,{"className":"inline","children":"push"}]," keeps the dragged field’s value and pushes each field it passes, so the interval moves. ",["$","code",null,{"className":"inline","children":"reject"}]," rejects the edit. Use ",["$","code",null,{"className":"inline","children":"reject"}]," when the bounds are given and only the estimate between them moves."]
+1e:[["$","code",null,{"className":"inline","children":"field"}]," sets the column that runs one way, and ",["$","code",null,{"className":"inline","children":"along"}]," the column that orders the rows. ",["$","code",null,{"className":"inline","children":"ordering"}]," orders the fields of one row; ",["$","code",null,{"className":"inline","children":"monotonic"}]," orders one field across rows. A row appended to the table takes its place by its ",["$","code",null,{"className":"inline","children":"along"}]," value. Without ",["$","code",null,{"className":"inline","children":"along"}],", ",["$","code",null,{"className":"inline","children":"monotonic"}]," reads rows in table order."]
+1f:[["$","code",null,{"className":"inline","children":"up"}]," keeps the field non-decreasing, as in a CDF. ",["$","code",null,{"className":"inline","children":"down"}]," keeps the field non-increasing, as in a survival curve."]
+20:[["$","code",null,{"className":"inline","children":"spacing"}]," keeps adjacent values of ",["$","code",null,{"className":"inline","children":"field"}]," at least ",["$","code",null,{"className":"inline","children":"min"}]," apart, in data units. The push keeps the values sorted, so a field with ",["$","code",null,{"className":"inline","children":"spacing"}]," needs no ",["$","code",null,{"className":"inline","children":"ordering"}],"."]
+21:["When ",["$","code",null,{"className":"inline","children":"lead"}]," moves, each column in ",["$","code",null,{"className":"inline","children":"field"}]," moves by the same amount. ",["$","code",null,{"className":"inline","children":"follow"}]," skips a column the edit wrote, so a drag on an end moves that end alone. ",["$","code",null,{"className":"inline","children":"follow"}]," requires both options."]
+22:["When one column of the pair moves, ",["$","code",null,{"className":"inline","children":"symmetric"}]," sets the other column to the mirror value about the ",["$","code",null,{"className":"inline","children":"about"}]," column. List ",["$","code",null,{"className":"inline","children":"symmetric"}]," after ",["$","code",null,{"className":"inline","children":"follow"}]," and before ",["$","code",null,{"className":"inline","children":"ordering"}]," and ",["$","code",null,{"className":"inline","children":"clamp"}],"."]
+23:["Predicates over the ",["$","code",null,{"className":"inline","children":"nodes"}]," table of a"," ",["$","a",null,{"href":"/marks/hierarchy","children":"hierarchy"}],". ",["$","code",null,{"className":"inline","children":"parent"}]," selects the rows that hold others, and ",["$","code",null,{"className":"inline","children":"child"}]," the rows that nest inside a container."]
+24:[["$","code",null,{"className":"inline","children":"maxDepth"}]," caps the nesting depth, with a root at 0. ",["$","code",null,{"className":"inline","children":"maxChildren"}]," caps the direct children per container. Rows from ",["$","code",null,{"className":"inline","children":"data"}]," or"," ",["$","code",null,{"className":"inline","children":"setData()"}]," that break the rule stay, and one warning names them. ",["$","code",null,{"className":"inline","children":"contain"}]," rejects an edit only for a break the edit adds."]
+25:["A ",["$","b",null,{"children":"Constraint"}],". Elicit.js runs the constraint on the proposed rows of every edit."]
+26:["Defines your own constraint, as ",["$","code",null,{"className":"inline","children":"edit.custom"}]," and ",["$","code",null,{"className":"inline","children":"guides.custom"}]," define an edit and a guide. Every constraint is a descriptor, ",["$","code",null,{"className":"inline","children":"{ type, field?, options, apply }"}],". Without ",["$","code",null,{"className":"inline","children":"field"}],", the rule reads the column the edit writes. ",["$","code",null,{"className":"inline","children":"apply"}]," takes a context of rows and domains and returns one of the shapes below. ",["$","code",null,{"className":"inline","children":"tables"}]," holds the dataset’s tables, including the rows that the same change writes to other tables. ",["$","code",null,{"className":"inline","children":"tablesBefore"}]," holds the tables as they were before the change."]
+27:["Sets the active row’s ",["$","code",null,{"className":"inline","children":"field"}]," to the number."]
+28:["The column the rule checks, or an ordered list of columns. Without ",["$","code",null,{"className":"inline","children":"field"}],", the rule reads the column the edit writes."]
+29:["The rule’s settings, stored on the descriptor for a ",["$","code",null,{"className":"inline","children":"guide"}]," to read."]
+2a:["A function that draws the constraint’s bounds when an edit sets ",["$","code",null,{"className":"inline","children":"guide: true"}],"."]
+2b:["A ",["$","b",null,{"children":"Constraint"}],". In the context, ",["$","code",null,{"className":"inline","children":"active"}]," holds the row the gesture touched and ",["$","code",null,{"className":"inline","children":"domain"}]," the declared domain of ",["$","code",null,{"className":"inline","children":"field"}],"."]
+2f:[["$","b",null,{"children":"Drag"}]," the mean. The interval keeps its width. ",["$","b",null,{"children":"Drag"}]," a cap. The cap moves alone, so the interval becomes lopsided."]
+3c:T636,const chart = Elicit({
+  width: 320,
+  height: 260,
+  margins: {
+    top: 20,
+    right: 20,
+    bottom: 30,
+    left: 44,
+  },
+  axes: {
+    y: {},
+    x: false,
+  },
+  schema: {
+    q: {
+      type: "categorical",
+      domain: ["2027 GDP"],
+    },
+    lo: {
+      type: "quantitative",
+      domain: [0, 10],
+    },
+    mean: {
+      type: "quantitative",
+      domain: [0, 10],
+    },
+    hi: {
+      type: "quantitative",
+      domain: [0, 10],
+    },
+  },
+  data: [{ q: "2027 GDP", lo: 2, mean: 4, hi: 6 }],
+  constraints: [
+    follow({
+      field: ["lo", "hi"],
+      lead: "mean",
+    }),
+    // Drag one end, and the other end mirrors the drag
+    // about the mean.
+    symmetric({
+      field: ["lo", "hi"],
+      about: "mean",
+    }),
+    ordering({ field: ["lo", "mean", "hi"] }),
+    clamp({ field: ["lo", "mean", "hi"] }),
+  ],
+  marks: [
+    ruleY({
+      channels: {
+        x: { field: "q" },
+        y1: { field: "lo" },
+        y2: { field: "hi" },
+      },
+      stroke: "#94A5B3",
+      strokeWidth: 2,
+    }),
+    tickY({
+      channels: {
+        x: { field: "q" },
+        y: {
+          field: "lo",
+          edit: move(),
+        },
+      },
+      stroke: "#6F8294",
+    }),
+    tickY({
+      channels: {
+        x: { field: "q" },
+        y: {
+          field: "hi",
+          edit: move(),
+        },
+      },
+      stroke: "#6F8294",
+    }),
+    point({
+      size: 7,
+      fill: "#50AEB7",
+      channels: {
+        x: { field: "q" },
+        y: {
+          field: "mean",
+          edit: move(),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+30:["$","$L2c",".4",{"code":"$3c","title":"A symmetric interval","blurb":"The previous chart, with symmetric({ field: [\"lo\", \"hi\"], about: \"mean\" }) added after follow.","try":[["$","b",null,{"children":"Drag"}]," the low cap down. The high cap rises by the same amount. ",["$","b",null,{"children":"Drag"}]," the mean. The interval moves with the mean and stays symmetric."]}]
+38:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+34:null
+3d:I[60214,[],"IconMark"]
+36:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L3d","3",{}]],"error":null,"digest":"$undefined"}
+3b:"$36:metadata"

@@ -1,0 +1,290 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","2828","static/chunks/app/marks/sets/ui/page-99fe2cd0e222e13f.js"],"DocShell"]
+8:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","2828","static/chunks/app/marks/sets/ui/page-99fe2cd0e222e13f.js"],""]
+9:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","2828","static/chunks/app/marks/sets/ui/page-99fe2cd0e222e13f.js"],"ApiReference"]
+10:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/416eeee11e385220.css","style"]
+0:{"P":null,"b":"vdmpzBk0xLO2wjTP_IUtK","p":"","c":["","marks","sets","ui",""],"i":false,"f":[[["",{"children":["marks",{"children":["sets",{"children":["ui",{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/416eeee11e385220.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["sets",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["ui",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Sets UI"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"ui.sets()"}]," adds controls from the ",["$","$L8",null,{"href":"/ui","children":"UI layer"}]," that add and remove memberships, merge, intersect and subtract sets, and dissolve a set, with no modifier keys. Attach ",["$","code",null,{"className":"inline","children":"ui.sets()"}]," after you create the chart. Each control fires a named edit declared on the spec, so constraints and undo apply to every change a control makes."]}],"\n",["$","$L9",null,{"entries":[{"name":"ui.sets()","json":false,"summary":["A UI preset that you attach with ",["$","code",null,{"className":"inline","children":"ui.attach(chart, [ui.sets()])"}],". Shows membership chips on a hovered or selected item, union, intersect, subtract and dissolve buttons on a set, and a bar with add and remove menus and a New set button when two or more items are selected."],"signatures":["ui.sets(options?)"],"options":[{"name":"table","type":"string","default":"sole sets table","desc":"The sets table to read."},{"name":"items","type":"boolean","default":"true","desc":"Shows membership chips on a hovered or selected item."},{"name":"sets","type":"boolean","default":"true","desc":"Shows union, intersect, subtract and dissolve buttons on a hovered or selected set."},{"name":"selection","type":"boolean","default":"true","desc":"Shows the batch bar, which adds or removes the selected items or puts them in a new set, when two or more items are selected."},{"name":"reach","type":"number","default":"20","desc":"$La"},{"name":"edits","type":"{ toggle?, union?, intersect?, difference?, group?, remove? }","default":"auto","desc":"$Lb"}]}]}],"\n","$Lc","\n","$Ld"]}],null,"$Le"]}],{},null,false]},null,false]},null,false]},null,false]},null,false],"$Lf",false]],"m":"$undefined","G":["$10",[]],"s":false,"S":true}
+11:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","2828","static/chunks/app/marks/sets/ui/page-99fe2cd0e222e13f.js"],"CodeBlock"]
+12:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","2828","static/chunks/app/marks/sets/ui/page-99fe2cd0e222e13f.js"],"Example"]
+15:I[30887,[],"OutletBoundary"]
+17:I[13766,[],"AsyncMetadataOutlet"]
+19:I[30887,[],"ViewportBoundary"]
+1b:I[30887,[],"MetadataBoundary"]
+1c:"$Sreact.suspense"
+a:"The distance in px from the pointer within which a hover control appears for an item or set."
+b:["Names the edit for each control. Without ",["$","code",null,{"className":"inline","children":"edits"}],", ",["$","code",null,{"className":"inline","children":"ui.sets()"}]," finds each edit by type."]
+13:T13c2,const chart = Elicit({
+  width: 560,
+  height: 340,
+  margins: {
+    top: 28,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: {
+          type: "categorical",
+          key: true,
+          open: true,
+        },
+        label: {
+          type: "categorical",
+          open: true,
+          default: "Shared",
+        },
+        kind: {
+          type: "categorical",
+          domain: ["set", "item"],
+          default: "item",
+        },
+        x: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        y: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        w: {
+          type: "quantitative",
+          domain: [0, 600],
+          default: 120,
+        },
+        h: {
+          type: "quantitative",
+          domain: [0, 400],
+          default: 72,
+        },
+      },
+      memberships: {
+        sets: true,
+        fields: {
+          set: { type: "set" },
+          member: { type: "member" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      {
+        id: "a",
+        label: "Research",
+        kind: "set",
+        x: 30,
+        y: 55,
+        w: 160,
+        h: 110,
+      },
+      {
+        id: "b",
+        label: "Design",
+        kind: "set",
+        x: 70,
+        y: 55,
+        w: 160,
+        h: 110,
+      },
+      {
+        id: "i1",
+        label: "Interviews",
+        kind: "item",
+        x: 20,
+        y: 55,
+        w: 86,
+        h: 26,
+      },
+      {
+        id: "i2",
+        label: "Prototype",
+        kind: "item",
+        x: 50,
+        y: 55,
+        w: 86,
+        h: 26,
+      },
+      {
+        id: "i3",
+        label: "Tokens",
+        kind: "item",
+        x: 80,
+        y: 55,
+        w: 86,
+        h: 26,
+      },
+    ],
+    memberships: [
+      { set: "a", member: "i1" },
+      { set: "a", member: "i2" },
+      { set: "b", member: "i2" },
+      { set: "b", member: "i3" },
+    ],
+  },
+  constraints: [
+    constraints.sets({
+      set: (d) => d.kind === "set",
+      member: (d) => d.kind === "item",
+      maxDepth: 1,
+    }),
+  ],
+  layout: [
+    layout.sets.contain({
+      padding: {
+        top: 28,
+        right: 14,
+        bottom: 14,
+        left: 14,
+      },
+      fit: true,
+    }),
+    layout.sets.arrange({
+      gap: 10,
+      margin: 14,
+    }),
+  ],
+  marks: [
+    rect({
+      id: "sets",
+      where: (d) => d.kind === "set",
+      cornerRadius: 10,
+      fillOpacity: 0.14,
+      strokeWidth: 1.8,
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+        edit.remove({
+          name: "dissolve",
+          gesture: "commit",
+        }),
+        edit.sets.union({
+          name: "merge",
+          gesture: "commit",
+        }),
+        edit.sets.intersect({
+          name: "extract",
+          gesture: "commit",
+          defaults: {
+            kind: "set",
+            label: "Intersection",
+            w: 110,
+            h: 68,
+          },
+        }),
+        edit.sets.difference({
+          name: "subtract",
+          gesture: "commit",
+          defaults: {
+            kind: "set",
+            label: "Difference",
+            w: 110,
+            h: 68,
+          },
+        }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+        fill: { field: "label" },
+        stroke: { field: "label" },
+      },
+    }),
+    rect({
+      id: "items",
+      where: (d) => d.kind === "item",
+      cornerRadius: 13,
+      fill: "#FFFFFF",
+      stroke: "#46596B",
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+        edit.sets.assign({ when: edit.when.plain }),
+        edit.sets.join({ when: edit.when.shift }),
+        edit.sets.leave({ when: edit.when.alt }),
+        edit.sets.toggle({
+          name: "toggleSet",
+          gesture: "commit",
+        }),
+        edit.sets.group({
+          name: "group",
+          gesture: "commit",
+          defaults: {
+            kind: "set",
+            label: "New set",
+            w: 110,
+            h: 68,
+          },
+        }),
+        select(),
+        brushSelect(),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+      },
+    }),
+    text({
+      fontSize: 11,
+      avoidOverlap: true,
+      channels: {
+        fill: {
+          fn: (d) =>
+            d.kind === "set" ? null : "#14283A",
+        },
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        dy: {
+          fn: (d) =>
+            d.kind === "set" ? -d.h / 2 + 14 : 0,
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+ui.attach(chart, [ui.sets()], { motion: true });
+c:["$","section",null,{"id":"overlay","children":[["$","h2",null,{"className":"section","children":"Controls that appear on hover and selection"}],[["$","p",".0",{"children":["Attach ",["$","code",null,{"className":"inline","children":"ui.sets()"}]," through ",["$","code",null,{"className":"inline","children":"ui.attach()"}],":"],"className":"intro"}],["$","$L11",".1",{"children":["$","code",null,{"className":"language-js","children":"ui.attach(chart, [ui.sets()], { motion: true });\n"}]}],["$","ul",".2",{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Item chips"}]," appear when you hover or select an item, one chip for each set. ",["$","code",null,{"className":"inline","children":"✓"}]," marks a set that the item belongs to, and ",["$","code",null,{"className":"inline","children":"+"}]," marks every other set. A click on a chip fires ",["$","code",null,{"className":"inline","children":"edit.sets.toggle"}],". A chip is disabled when a constraint refuses the change, or when the item belongs to the set through a nested set."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Set buttons"}]," appear at a set’s top-right corner when you hover or select the set: Union (",["$","code",null,{"className":"inline","children":"∪"}],"), Intersect (",["$","code",null,{"className":"inline","children":"∩"}],"), Subtract (",["$","code",null,{"className":"inline","children":"∖"}],") and Dissolve (a trash icon). Each menu disables the sets for which the edit would change nothing or break a constraint. The Dissolve button appears only when the constraints accept the removal."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"The batch bar"}]," opens at the bottom of the chart when you select two or more items with ",["$","code",null,{"className":"inline","children":"edit.select()"}]," or ",["$","code",null,{"className":"inline","children":"edit.brushSelect()"}],". The bar adds every selected item to a set, or removes every selected item from a set, in one commit. Each menu shows how many of the selected items belong to a set, such as ",["$","code",null,{"className":"inline","children":"Research (2 of 3)"}],". ",["$","strong",null,{"children":"New set"}]," mints a set that holds the selected items. When a constraint refuses the commit, the bar shows a message."]}],"\n"]}]],["$","div",null,{"className":"grid","children":[["$","$L12",".3",{"code":"$13","title":"A sets chart with ui.sets() controls attached","blurb":"ui.sets() shows membership chips on a hovered item, and union, intersect, subtract and dissolve buttons on a hovered set. Selecting two or more items with brushSelect() opens the batch bar, whose New set button runs edit.sets.group().","try":"$L14"}]]}]]}]
+d:["$","section",null,{"id":"needs","children":[["$","h2",null,{"className":"section","children":"What the spec declares"}],[["$","p",".0",{"children":["Each control in ",["$","code",null,{"className":"inline","children":"ui.sets()"}]," finds a named edit on the chart by the edit’s type. When the spec declares no named edit for an action, ",["$","code",null,{"className":"inline","children":"ui.sets()"}]," leaves out the action’s control."],"className":"intro"}],["$","table",".1",{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"Control"}],["$","th",null,{"children":"Edit"}],["$","th",null,{"children":"Mark that takes the edit"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":"Item toggle chips & batch bar"}],["$","td",null,{"children":["$","code",null,{"className":"inline","children":"edit.sets.toggle({ name, gesture: \"commit\" })"}]}],["$","td",null,{"children":"item mark"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"New set button in the batch bar"}],["$","td",null,{"children":["$","code",null,{"className":"inline","children":"edit.sets.group({ name, gesture: \"commit\", defaults })"}]}],["$","td",null,{"children":"item mark"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["Union menu (",["$","code",null,{"className":"inline","children":"∪"}],")"]}],["$","td",null,{"children":["$","code",null,{"className":"inline","children":"edit.sets.union({ name, gesture: \"commit\" })"}]}],["$","td",null,{"children":"set mark"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["Intersect menu (",["$","code",null,{"className":"inline","children":"∩"}],")"]}],["$","td",null,{"children":["$","code",null,{"className":"inline","children":"edit.sets.intersect({ name, gesture: \"commit\", defaults })"}]}],["$","td",null,{"children":"set mark"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["Subtract menu (",["$","code",null,{"className":"inline","children":"∖"}],")"]}],["$","td",null,{"children":["$","code",null,{"className":"inline","children":"edit.sets.difference({ name, gesture: \"commit\", defaults })"}]}],["$","td",null,{"children":"set mark"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"Dissolve button"}],["$","td",null,{"children":["$","code",null,{"className":"inline","children":"edit.remove({ name, gesture: \"commit\" })"}]}],["$","td",null,{"children":"set mark"}]]}],["$","tr",null,{"children":[["$","td",null,{"children":"Multi-select batch bar"}],["$","td",null,{"children":[["$","code",null,{"className":"inline","children":"edit.select()"}]," / ",["$","code",null,{"className":"inline","children":"edit.brushSelect()"}]]}],["$","td",null,{"children":"item mark"}]]}]]}]]}],["$","p",".2",{"children":["To pick each edit by name, pass ",["$","code",null,{"className":"inline","children":"edits: { toggle, union, intersect, difference, group, remove }"}]," to ",["$","code",null,{"className":"inline","children":"ui.sets()"}],". Without ",["$","code",null,{"className":"inline","children":"edits"}],", ",["$","code",null,{"className":"inline","children":"ui.sets()"}]," takes the first named edit of each type."],"className":"intro"}],["$","p",".3",{"children":[["$","code",null,{"className":"inline","children":"ui.sets()"}]," lists every node that holds a member. ",["$","code",null,{"className":"inline","children":"constraints.sets({ set })"}]," adds the empty sets: each node for which ",["$","code",null,{"className":"inline","children":"set"}]," returns ",["$","code",null,{"className":"inline","children":"true"}]," takes a chip before the node holds a member."],"className":"intro"}]],null]}]
+e:["$","$L15",null,{"children":["$L16",["$","$L17",null,{"promise":"$@18"}]]}]
+f:["$","$1","h",{"children":[null,[["$","$L19",null,{"children":"$L1a"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1b",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1c",null,{"fallback":null,"children":"$L1d"}]}]}]]}]
+14:[["$","b",null,{"children":"Hover"}]," Interviews and click ",["$","b",null,{"children":"+ Design"}],". Interviews joins Design and stays in Research. ",["$","b",null,{"children":"Hover"}]," Research, then click ",["$","code",null,{"className":"inline","children":"∪"}]," to merge a set into Research, ",["$","code",null,{"className":"inline","children":"∩"}]," to extract an intersection,"," ",["$","code",null,{"className":"inline","children":"∖"}]," to extract the members outside another set, or the trash icon to dissolve Research. ",["$","b",null,{"children":"Drag"}]," across empty space to select several items, then click ",["$","b",null,{"children":"New set"}]," to put the selected items in a set of their own."]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+16:null
+1e:I[60214,[],"IconMark"]
+18:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L1e","3",{}]],"error":null,"digest":"$undefined"}
+1d:"$18:metadata"

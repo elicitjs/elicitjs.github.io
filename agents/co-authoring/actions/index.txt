@@ -1,0 +1,173 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","3495","static/chunks/3495-da075f53e4ece275.js","4464","static/chunks/app/agents/co-authoring/actions/page-3ab1ce4c4b6c06fa.js"],"DocShell"]
+8:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","3495","static/chunks/3495-da075f53e4ece275.js","4464","static/chunks/app/agents/co-authoring/actions/page-3ab1ce4c4b6c06fa.js"],""]
+9:I[91485,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","3495","static/chunks/3495-da075f53e4ece275.js","4464","static/chunks/app/agents/co-authoring/actions/page-3ab1ce4c4b6c06fa.js"],"ActionsDemo"]
+12:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/416eeee11e385220.css","style"]
+:HL["/_next/static/css/af900da9ba77ab2a.css","style"]
+0:{"P":null,"b":"vdmpzBk0xLO2wjTP_IUtK","p":"","c":["","agents","co-authoring","actions",""],"i":false,"f":[[["",{"children":["agents",{"children":["co-authoring",{"children":["actions",{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/416eeee11e385220.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["agents",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["co-authoring",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["actions",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Host actions"}],"\n",["$","p",null,{"className":"lead","children":"Build a toolbar from the named edits in a chart. The host draws the buttons and Elicit.js checks which actions can run."}],"\n",["$","section",null,{"id":"actions","children":[["$","h2",null,{"className":"section","children":"Try the toolbar"}],[["$","p",".0",{"children":["Drag the ",["$","$L8",null,{"href":"/marks/face","children":"face"}]," to the right to turn a frown into a smile. Drag up to widen the eyes and raise the eyebrows. ",["$","strong",null,{"children":"Add face"}]," selects the new face. ",["$","strong",null,{"children":"Remove face"}]," deletes the selected face."],"className":"intro"}],["$","$L9",".1",{}]],null]}],"\n",["$","section",null,{"id":"install","children":[["$","h2",null,{"className":"section","children":"Connect the chart"}],[["$","p",".0",{"children":[["$","$L8",null,{"href":"/agents/sdk#install","children":"Install the SDK"}]," in your React app. Declare a ",["$","code",null,{"className":"inline","children":"create"}]," edit and a ",["$","code",null,{"className":"inline","children":"remove"}]," edit with ",["$","code",null,{"className":"inline","children":"gesture: \"commit\""}],". Give each edit a name. The example uses ",["$","code",null,{"className":"inline","children":"addFace"}]," and ",["$","code",null,{"className":"inline","children":"removeFace"}],"."],"className":"intro"}],["$","p",".1",{"children":"The face draws several parts for one row. A transparent point under each face gives the remove action a row to check. The host selects the new row after creation.","className":"intro"}],"$La","$Lb"],null]}],"\n","$Lc","\n","$Ld","\n","$Le"]}],["$Lf"],"$L10"]}],{},null,false]},null,false]},null,false]},null,false]},null,false],"$L11",false]],"m":"$undefined","G":["$12",[]],"s":false,"S":true}
+13:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","229","static/chunks/229-80b64791176a1aba.js","7353","static/chunks/7353-f0f71ca432bd4e58.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","3495","static/chunks/3495-da075f53e4ece275.js","4464","static/chunks/app/agents/co-authoring/actions/page-3ab1ce4c4b6c06fa.js"],"CodeBlock"]
+15:I[30887,[],"OutletBoundary"]
+17:I[13766,[],"AsyncMetadataOutlet"]
+19:I[30887,[],"ViewportBoundary"]
+1b:I[30887,[],"MetadataBoundary"]
+1c:"$Sreact.suspense"
+14:Tb3d,"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { Elicit, compile } from "elicitjs";
+import { exchange } from "elicitjs/agent";
+
+const calm = { valence: 0.52, arousal: -0.48 };
+
+function emotionSpec(edits = []) {
+  return {
+    width: 320,
+    height: 320,
+    axes: false,
+    margins: {
+      top: 44,
+      right: 32,
+      bottom: 44,
+      left: 32,
+    },
+    schema: {
+      valence: {
+        type: "quantitative",
+        domain: [-1, 1],
+      },
+      arousal: {
+        type: "quantitative",
+        domain: [-1, 1],
+      },
+    },
+    data: [calm],
+    marks: [
+      {
+        type: "face",
+        size: 27,
+        channels: {
+          x: {
+            field: "valence",
+            edit: {
+              type: "move",
+              channels: ["x", "y"],
+            },
+          },
+          y: { field: "arousal" },
+          mouthCurve: { field: "valence" },
+          eyeScale: { field: "arousal" },
+          browHeight: { field: "arousal" },
+        },
+        edits,
+      },
+    ],
+  };
+}
+
+const editable = emotionSpec([
+  { type: "select" },
+  {
+    type: "create",
+    name: "addFace",
+    gesture: "commit",
+    channels: ["x", "y"],
+  },
+]);
+editable.marks.unshift({
+  type: "point",
+  size: 1,
+  channels: {
+    x: { field: "valence" },
+    y: { field: "arousal" },
+    fill: { value: "transparent" },
+  },
+  edits: [
+    {
+      type: "remove",
+      name: "removeFace",
+      gesture: "commit",
+    },
+  ],
+});
+
+export default function Mood() {
+  const host = useRef(null);
+  const [view, setView] = useState(null);
+  useEffect(() => {
+    const group = Elicit.charts(compile(editable));
+    const data = group.dataset;
+    const ex = exchange(group, { spec: editable });
+    const node = host.current;
+    node.replaceChildren(
+      Object.values(group.charts)[0].dom(),
+    );
+    function run(action) {
+      const count = data.getData().length;
+      ex.apply(action.op, { actor: "person" });
+      if (
+        action.kind === "create" &&
+        data.getData().length > count
+      )
+        data.select(count);
+    }
+    const refresh = () =>
+      setView({
+        actions: ex.describe().actions,
+        rows: data.getData(),
+        run,
+      });
+    ex.on("change", refresh);
+    ex.on("select", refresh);
+    refresh();
+    return () => {
+      ex.destroy();
+      group.destroy();
+      node.replaceChildren();
+    };
+  }, []);
+  return (
+    <div>
+      <div>
+        {view?.actions.map((a) => (
+          <button
+            key={a.id}
+            disabled={!a.enabled}
+            title={a.reason}
+            onClick={() => view.run(a)}
+          >
+            {a.label}
+          </button>
+        ))}
+      </div>
+      <div ref={host} />
+      <output>
+        {view?.rows.length
+          ? JSON.stringify(view.rows)
+          : "Add a face to start again."}
+      </output>
+    </div>
+  );
+}
+a:["$","details",".2",{"children":[["$","summary",null,{"children":"Copy the complete React component"}],["$","$L13",null,{"children":["$","code",null,{"className":"language-jsx","children":"$14"}]}]]}]
+b:["$","p",".3",{"children":["Save the component as ",["$","code",null,{"className":"inline","children":"Mood.jsx"}],". Import the default export and render ",["$","code",null,{"className":"inline","children":"Mood"}]," in your app. The component draws the draggable face. The demo adds quadrant labels and colours with CSS. For a spec from a model, ",["$","$L8",null,{"href":"/agents/sdk/validation","children":"validate the JSON"}]," before mounting the chart."],"className":"intro"}]
+c:["$","section",null,{"id":"events","children":[["$","h2",null,{"className":"section","children":"Handle edits"}],[["$","p",".0",{"children":["Call ",["$","code",null,{"className":"inline","children":"ex.apply"}]," with ",["$","code",null,{"className":"inline","children":"actor: \"person\""}]," for button clicks. Refresh the buttons on both ",["$","code",null,{"className":"inline","children":"change"}]," and ",["$","code",null,{"className":"inline","children":"select"}],". The cleanup function releases the exchange listeners and destroys the charts."],"className":"intro"}]],null]}]
+d:["$","section",null,{"id":"descriptors","children":[["$","h2",null,{"className":"section","children":"Read the available actions"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"ex.describe()"}]," turns named ",["$","code",null,{"className":"inline","children":"gesture: \"commit\""}]," edits and ",["$","code",null,{"className":"inline","children":"stageLabels"}]," into an ",["$","code",null,{"className":"inline","children":"actions"}]," array so a host can render toolbar buttons for custom mark specs and composite glyphs without widget presets."],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"kind"}]," classifies each action as ",["$","code",null,{"className":"inline","children":"\"create\""}],", ",["$","code",null,{"className":"inline","children":"\"remove\""}],", ",["$","code",null,{"className":"inline","children":"\"set\""}],", ",["$","code",null,{"className":"inline","children":"\"commit\""}]," or ",["$","code",null,{"className":"inline","children":"\"stage\""}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"scope"}]," marks chart-wide actions (",["$","code",null,{"className":"inline","children":"\"chart\""}],", such as adding a row or changing stages) apart from selection-gated actions (",["$","code",null,{"className":"inline","children":"\"selection\""}],", such as removing a row or changing a discrete field on the selected mark)."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"enabled"}]," reflects live selection, row locks, stage gating and whether the edit changes data on the selected row."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"choices"}]," lists the discrete domain values for a ",["$","code",null,{"className":"inline","children":"\"set\""}]," action read from ",["$","code",null,{"className":"inline","children":"chart.control(name).accepts()"}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"op"}]," holds the ",["$","code",null,{"className":"inline","children":"ExchangeOp"}]," to pass to ",["$","code",null,{"className":"inline","children":"ex.apply(action.op, { actor: \"person\" })"}]," when the person clicks the button or picks a choice."]}],"\n"]}],["$","p",".2",{"children":["Pass ",["$","code",null,{"className":"inline","children":"spec"}]," or ",["$","code",null,{"className":"inline","children":"stageLabels"}]," to ",["$","code",null,{"className":"inline","children":"exchange(chart, { spec })"}]," so ",["$","code",null,{"className":"inline","children":"ex.describe()"}]," populates ",["$","code",null,{"className":"inline","children":"stages"}]," (",["$","code",null,{"className":"inline","children":"{ current, count, labels, canPrev, canNext }"}],") and appends ",["$","code",null,{"className":"inline","children":"stage:prev"}]," and ",["$","code",null,{"className":"inline","children":"stage:next"}]," actions. Subscribe to ",["$","code",null,{"className":"inline","children":"ex.on(\"select\", cb)"}]," alongside ",["$","code",null,{"className":"inline","children":"ex.on(\"change\", cb)"}]," to re-render selection-gated toolbar controls when the person selects or clears a mark. When ",["$","code",null,{"className":"inline","children":"ex.apply"}]," fires a plane ",["$","code",null,{"className":"inline","children":"create"}]," control without ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}],", ",["$","code",null,{"className":"inline","children":"exchange"}]," chooses an unoccupied inner plot point from ",["$","code",null,{"className":"inline","children":"chart.scene()"}]," and ",["$","code",null,{"className":"inline","children":"chart.metrics()"}],"."],"className":"intro"}]],null]}]
+e:["$","section",null,{"id":"controls","children":[["$","h2",null,{"className":"section","children":"Choose a control for each action"}],[["$","table",".0",{"children":[["$","thead",null,{"children":["$","tr",null,{"children":[["$","th",null,{"children":"Action"}],["$","th",null,{"children":"What to render"}]]}]}],["$","tbody",null,{"children":[["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"className":"inline","children":"create"}]}],["$","td",null,{"children":"A button that fires the supplied operation. Select the appended row if the next action needs a selection."}]]}],["$","tr",null,{"children":[["$","td",null,{"children":[["$","code",null,{"className":"inline","children":"remove"}]," or ",["$","code",null,{"className":"inline","children":"commit"}]]}],["$","td",null,{"children":["A button with ",["$","code",null,{"className":"inline","children":"label"}]," as its text and ",["$","code",null,{"className":"inline","children":"reason"}]," as the explanation when disabled."]}]]}],["$","tr",null,{"children":[["$","td",null,{"children":[["$","code",null,{"className":"inline","children":"set"}]," with ",["$","code",null,{"className":"inline","children":"choices"}]]}],["$","td",null,{"children":["A picker that shows ",["$","code",null,{"className":"inline","children":"value"}]," and passes the chosen value in ",["$","code",null,{"className":"inline","children":"set"}],". Preserve the type of each choice."]}]]}],["$","tr",null,{"children":[["$","td",null,{"children":["$","code",null,{"className":"inline","children":"stage"}]}],["$","td",null,{"children":"Back and Next buttons beside the current stage label."}]]}]]}]]}],["$","p",".1",{"children":["For a group from ",["$","code",null,{"className":"inline","children":"Elicit.charts"}],", pass the group to ",["$","code",null,{"className":"inline","children":"exchange"}]," and keep the ",["$","code",null,{"className":"inline","children":"chart"}]," property in each operation. Use ",["$","code",null,{"className":"inline","children":"action.id"}]," for the React key. The host can group controls by ",["$","code",null,{"className":"inline","children":"action.chart"}],"."],"className":"intro"}],["$","$L13",".2",{"children":["$","code",null,{"className":"language-js","children":"function choose(ex, action, index) {\n  if (!action.enabled || !action.op) return;\n  const set = action.choices[index];\n  return ex.apply(\n    {\n      ...action.op,\n      set,\n    },\n    { actor: \"person\" },\n  );\n}\n"}]}],["$","p",".3",{"children":["If a button stays disabled, read ",["$","code",null,{"className":"inline","children":"action.reason"}]," after the latest selection. Check that the selected row belongs to the action’s table. A lock or an inactive stage can also disable an edit. If a button never appears, check the edit’s ",["$","code",null,{"className":"inline","children":"name"}]," and ",["$","code",null,{"className":"inline","children":"gesture"}],". The host handles inline text editing separately."],"className":"intro"}]],null]}]
+f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/af900da9ba77ab2a.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+10:["$","$L15",null,{"children":["$L16",["$","$L17",null,{"promise":"$@18"}]]}]
+11:["$","$1","h",{"children":[null,[["$","$L19",null,{"children":"$L1a"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1b",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1c",null,{"fallback":null,"children":"$L1d"}]}]}]]}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+16:null
+1e:I[60214,[],"IconMark"]
+18:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L1e","3",{}]],"error":null,"digest":"$undefined"}
+1d:"$18:metadata"

@@ -1,0 +1,284 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","666","static/chunks/app/marks/sets/arrange/page-99fe2cd0e222e13f.js"],"DocShell"]
+8:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","666","static/chunks/app/marks/sets/arrange/page-99fe2cd0e222e13f.js"],"ApiReference"]
+e:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/416eeee11e385220.css","style"]
+0:{"P":null,"b":"vdmpzBk0xLO2wjTP_IUtK","p":"","c":["","marks","sets","arrange",""],"i":false,"f":[[["",{"children":["marks",{"children":["sets",{"children":["arrange",{"children":["__PAGE__",{}]}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/416eeee11e385220.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["sets",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["arrange",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Arranging & labels"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"layout.sets.arrange()"}]," groups members that share sets, and moves each non-member out of a set’s container. ",["$","code",null,{"className":"inline","children":"avoidOverlap: true"}]," on ",["$","code",null,{"className":"inline","children":"plot.text()"}]," moves set titles apart from each other, from item labels and from overlapping borders."]}],"\n",["$","$L8",null,{"entries":[{"name":"layout.sets.arrange()","json":["layout.sets.arrange"],"summary":"Places the items of a sets table. Groups members that belong to the same sets, moves each non-member out of a set’s rect or circle, and moves apart overlapping items and sets that share no member.","signatures":["layout.sets.arrange(options?)"],"options":[{"name":"table","type":"string","default":"sole sets table","desc":"The sets table to read."},{"name":"where","type":"(d, i, rows) => boolean","default":"all non-sets","desc":["Returns ",["$","code",null,{"className":"inline","children":"true"}]," for the item rows that the layout moves."]},{"name":"gap","type":"number","default":"8","desc":"Minimum space in px between neighbouring items."},{"name":"margin","type":"number","default":"12","desc":"The space in px between a set’s edge and each non-member, and between two sets that share no member."},{"name":"place","type":"\"all\" | \"new\"","default":"\"all\"","desc":[["$","code",null,{"className":"inline","children":"\"all\""}]," may move every item. ","$L9"," moves only rows that arrive without a position."]}]}]}],"\n","$La","\n","$Lb"]}],null,"$Lc"]}],{},null,false]},null,false]},null,false]},null,false]},null,false],"$Ld",false]],"m":"$undefined","G":["$e",[]],"s":false,"S":true}
+f:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","666","static/chunks/app/marks/sets/arrange/page-99fe2cd0e222e13f.js"],"Example"]
+12:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","666","static/chunks/app/marks/sets/arrange/page-99fe2cd0e222e13f.js"],"CodeBlock"]
+13:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","666","static/chunks/app/marks/sets/arrange/page-99fe2cd0e222e13f.js"],""]
+14:I[30887,[],"OutletBoundary"]
+16:I[13766,[],"AsyncMetadataOutlet"]
+18:I[30887,[],"ViewportBoundary"]
+1a:I[30887,[],"MetadataBoundary"]
+1b:"$Sreact.suspense"
+9:["$","code",null,{"className":"inline","children":"\"new\""}]
+10:T129a,const chart = Elicit({
+  width: 560,
+  height: 340,
+  margins: {
+    top: 24,
+    right: 16,
+    bottom: 16,
+    left: 16,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      nodes: {
+        id: {
+          type: "categorical",
+          key: true,
+          open: true,
+        },
+        label: {
+          type: "categorical",
+          open: true,
+        },
+        kind: {
+          type: "categorical",
+          domain: ["set", "item"],
+        },
+        x: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        y: {
+          type: "quantitative",
+          domain: [0, 100],
+        },
+        w: {
+          type: "quantitative",
+          domain: [0, 600],
+          default: 130,
+        },
+        h: {
+          type: "quantitative",
+          domain: [0, 400],
+          default: 76,
+        },
+      },
+      memberships: {
+        sets: true,
+        fields: {
+          set: { type: "set" },
+          member: { type: "member" },
+        },
+      },
+    },
+  },
+  data: {
+    nodes: [
+      {
+        id: "s1",
+        label: "Frontend",
+        kind: "set",
+        x: 26,
+        y: 60,
+        w: 150,
+        h: 100,
+      },
+      {
+        id: "s2",
+        label: "Backend",
+        kind: "set",
+        x: 74,
+        y: 60,
+        w: 150,
+        h: 100,
+      },
+      {
+        id: "s3",
+        label: "Security",
+        kind: "set",
+        x: 50,
+        y: 24,
+        w: 150,
+        h: 90,
+      },
+      {
+        id: "n1",
+        label: "UI Kit",
+        kind: "item",
+        x: 20,
+        y: 64,
+        w: 74,
+        h: 26,
+      },
+      {
+        id: "n2",
+        label: "Routing",
+        kind: "item",
+        x: 32,
+        y: 50,
+        w: 74,
+        h: 26,
+      },
+      {
+        id: "n3",
+        label: "API",
+        kind: "item",
+        x: 68,
+        y: 64,
+        w: 74,
+        h: 26,
+      },
+      {
+        id: "n4",
+        label: "Auth",
+        kind: "item",
+        x: 50,
+        y: 38,
+        w: 74,
+        h: 26,
+      },
+      {
+        id: "n5",
+        label: "Audit",
+        kind: "item",
+        x: 50,
+        y: 18,
+        w: 74,
+        h: 26,
+      },
+      // Docs starts between Frontend and Backend and
+      // belongs to neither set, so
+      // `layout.sets.arrange()` moves Docs out of both.
+      {
+        id: "n6",
+        label: "Docs",
+        kind: "item",
+        x: 50,
+        y: 60,
+        w: 74,
+        h: 26,
+      },
+    ],
+    memberships: [
+      { set: "s1", member: "n1" },
+      { set: "s1", member: "n2" },
+      { set: "s2", member: "n3" },
+      { set: "s1", member: "n4" },
+      { set: "s2", member: "n4" },
+      { set: "s3", member: "n4" },
+      { set: "s3", member: "n5" },
+    ],
+  },
+  constraints: [
+    constraints.sets({
+      set: (d) => d.kind === "set",
+      member: (d) => d.kind === "item",
+      maxDepth: 1,
+    }),
+  ],
+  layout: [
+    layout.sets.contain({
+      padding: {
+        top: 28,
+        right: 14,
+        bottom: 14,
+        left: 14,
+      },
+      fit: true,
+    }),
+    layout.sets.arrange({
+      gap: 10,
+      margin: 14,
+    }),
+  ],
+  marks: [
+    rect({
+      id: "sets",
+      where: (d) => d.kind === "set",
+      cornerRadius: 10,
+      fillOpacity: 0.13,
+      strokeWidth: 1.8,
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+        fill: { field: "label" },
+        stroke: { field: "label" },
+      },
+    }),
+    rect({
+      id: "items",
+      where: (d) => d.kind === "item",
+      cornerRadius: 12,
+      fill: "#FFFFFF",
+      stroke: "#46596B",
+      edits: [
+        move({
+          channels: ["x", "y"],
+          mode: "relative",
+        }),
+        edit.sets.assign({ when: edit.when.plain }),
+        edit.sets.join({ when: edit.when.shift }),
+        edit.sets.leave({ when: edit.when.alt }),
+      ],
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        width: {
+          field: "w",
+          scale: null,
+        },
+        height: {
+          field: "h",
+          scale: null,
+        },
+      },
+    }),
+    text({
+      fontSize: 11,
+      avoidOverlap: true,
+      channels: {
+        fill: {
+          fn: (d) =>
+            d.kind === "set" ? null : "#14283A",
+        },
+        x: { field: "x" },
+        y: { field: "y" },
+        text: { field: "label" },
+        dy: {
+          fn: (d) =>
+            d.kind === "set" ? -d.h / 2 + 14 : 0,
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+a:["$","section",null,{"id":"arrange","children":[["$","h2",null,{"className":"section","children":"Clearing false overlaps"}],[["$","p",".0",{"children":"A fitted container covers the bounding box of the set’s members. When an item joins a second set across the chart, the second set’s container stretches and can cover items outside the set.","className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"layout.sets.arrange({ gap, margin })"}]," runs on the seed data and after every commit that changes memberships or moves an item:"],"className":"intro"}],["$","ul",".2",{"children":["\n",["$","li",null,{"children":"Items that share sets move toward each other."}],"\n",["$","li",null,{"children":["Overlapping items move apart until ",["$","code",null,{"className":"inline","children":"gap"}]," px separates them."]}],"\n",["$","li",null,{"children":["Each item that does not belong to a set moves out of the set’s rectangle or circle, to ",["$","code",null,{"className":"inline","children":"margin"}]," px past the edge."]}],"\n",["$","li",null,{"children":["Two sets that share no member move apart until ",["$","code",null,{"className":"inline","children":"margin"}]," px separates the containers."]}],"\n",["$","li",null,{"children":"A drag of a set container moves the set’s members by the same distance, and the layout leaves the moved members where the drag put them."}],"\n"]}],["$","p",".3",{"children":"The layout moves an item only when the move clears an overlap or makes the sets clearly smaller. A drawing with no overlap to clear keeps its positions, so an edit moves the items near the change and leaves the rest. In a crowded plot, some overlaps can remain.","className":"intro"}],["$","p",".4",{"children":["With ",["$","code",null,{"className":"inline","children":"place: \"new\""}],", the layout moves only rows that arrive without an ",["$","code",null,{"className":"inline","children":"x"}]," or ",["$","code",null,{"className":"inline","children":"y"}]," value. Every row that has a position stays where it is."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$Lf",".5",{"code":"$10","title":"Items arranged by membership, with set titles placed in open corners","blurb":"The seed data places Docs between Frontend and Backend, and Docs belongs to neither set. layout.sets.arrange() moves Docs out of both containers, and avoidOverlap places each set title in an open corner.","tall":true,"try":"$L11"}]]}]]}]
+b:["$","section",null,{"id":"labels","children":[["$","h2",null,{"className":"section","children":"Non-overlapping titles"}],[["$","p",".0",{"children":["Overlapping containers place their titles along the same top edge or arc, so the titles can collide. Set ",["$","code",null,{"className":"inline","children":"avoidOverlap: true"}]," on ",["$","code",null,{"className":"inline","children":"plot.text()"}]," to move colliding labels 4 px apart, or set a number for the gap in px. The labels move on screen only, and the rows keep their values:"],"className":"intro"}],["$","$L12",".1",{"children":["$","code",null,{"className":"language-js","children":"plot.text({\n  avoidOverlap: true,\n  fontSize: 11,\n  channels: {\n    x: { field: \"x\" },\n    y: { field: \"y\" },\n    text: { field: \"label\" },\n    dy: {\n      fn: (d) => (d.kind === \"set\" ? -d.h / 2 + 14 : 0),\n    },\n  },\n});\n"}]}],["$","p",".2",{"children":["A label centred on its own node stays on the node. A title that ",["$","code",null,{"className":"inline","children":"dx"}]," or ",["$","code",null,{"className":"inline","children":"dy"}]," offsets to a container’s edge moves to the clearest corner of a rect, or the clearest point on a circle’s arc. The title then moves away from any label that the title still overlaps. ",["$","$L13",null,{"href":"/marks/text","children":"Text"}]," lists every label option."],"className":"intro"}]],null]}]
+c:["$","$L14",null,{"children":["$L15",["$","$L16",null,{"promise":"$@17"}]]}]
+d:["$","$1","h",{"children":[null,[["$","$L18",null,{"children":"$L19"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1b",null,{"fallback":null,"children":"$L1c"}]}]}]]}]
+11:[["$","b",null,{"children":"Shift-drag"}]," UI Kit into Security. Security grows to hold UI Kit, and the items outside Security move out of the container. ",["$","b",null,{"children":"Drag"}]," Frontend. Frontend’s members move with the container."]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+15:null
+1d:I[60214,[],"IconMark"]
+17:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L1d","3",{}]],"error":null,"digest":"$undefined"}
+1c:"$17:metadata"

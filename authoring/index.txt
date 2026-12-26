@@ -1,0 +1,275 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","200","static/chunks/app/authoring/page-99fe2cd0e222e13f.js"],"DocShell"]
+8:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","200","static/chunks/app/authoring/page-99fe2cd0e222e13f.js"],""]
+9:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","200","static/chunks/app/authoring/page-99fe2cd0e222e13f.js"],"ApiReference"]
+26:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/416eeee11e385220.css","style"]
+0:{"P":null,"b":"vdmpzBk0xLO2wjTP_IUtK","p":"","c":["","authoring",""],"i":false,"f":[[["",{"children":["authoring",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/416eeee11e385220.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["authoring",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Authoring SDK"}],"\n",["$","p",null,{"className":"lead","children":["The ",["$","code",null,{"className":"inline","children":"authoring"}]," namespace extends Elicit.js with new marks, edits and gestures. A mark resolves its channels with ",["$","code",null,{"className":"inline","children":"authoring.encodeChannel"}]," and ",["$","code",null,{"className":"inline","children":"resolveStyle"}],". An edit is built with ",["$","code",null,{"className":"inline","children":"authoring.makeEdit"}]," and converts the pointer with ",["$","code",null,{"className":"inline","children":"invertChannel"}],". ",["$","code",null,{"className":"inline","children":"authoring.registerDriver"}]," registers a lifecycle that spans several pointer events. An edit goes on a channel (",["$","code",null,{"className":"inline","children":"y: { field, edit: move() }"}],") or in a mark's ",["$","code",null,{"className":"inline","children":"edits: [...]"}],". ",["$","$L8",null,{"href":"/concepts","children":"Core concepts"}]," describes the model that these functions extend, and ",["$","$L8",null,{"href":"/editing","children":"Editing"}]," lists the stock edits."]}],"\n",["$","$L9",null,{"entries":[{"name":"Mark SDK","json":false,"summary":["The functions that every mark factory builds on. Import each function as ",["$","code",null,{"className":"inline","children":"authoring.encodeChannel"}],", or by its bare name from ",["$","code",null,{"className":"inline","children":"elicitjs/authoring"}],". The dataset holds the rows and the schema declares each domain, so a mark holds neither ",["$","code",null,{"className":"inline","children":"data"}]," nor a domain."],"signatures":["authoring.normalizeMarkOptions(options, { mark, allow }?) → options","authoring.encodeChannel(scales, channels, name, datum, fallback?, index?, data?) → any","authoring.encodeAngle(scales, channels, name, datum, fallback?, index?, data?) → number","authoring.resolveStyle(scales, channels, datum, defaults?, index?, data?) → style"],"options":[{"name":"build(data, scales, width, height, ctx?)","type":"required","default":"—","desc":"$La"},{"name":"authoring.normalizeMarkOptions","type":"fn","default":"—","desc":"$Lb"},{"name":"discreteScale","type":"'band' | 'point'","default":"—","desc":"The scale that the mark needs for a discrete field: 'band' for a mark that fills an interval, such as a bar, and 'point' for a mark at one position, such as a point or a line. Leave discreteScale unset on a mark that only draws spans, such as a rule."},{"name":"channels / edits / id","type":"passthrough","default":"—","desc":"Accept these options on the factory and pass them through. A mark that drops edits takes no gestures. Constraints go on the dataset spec, and a mark given constraints warns."},{"name":"xKey / yKey","type":"string","default":"from channels","desc":"The field names that edits and constraints read back, usually the fields of the x and y channels."},{"name":"pointerEvents","type":"per-node","default":"engine","desc":"$Lc"}],"returns":"$Ld"},{"name":"Edit SDK","json":false,"summary":"$Le","signatures":["makeEdit(spec) → Edit","custom(fn, options) → Edit","invertChannel(ch, pointer, center?) → value","recenterSpan(node, chA, chB, pointer) → { a, b }","markCenter(node) → { x, y }","schemaDefaults(schema) → Datum","nearestMark(marks, x, y, threshold) → index | null","registerDriver({ name, onEvent, sessionKeys?, options?, wants?, selects? })"],"options":[{"name":"makeEdit(spec)","type":"→ Edit","default":"—","desc":"$Lf"},{"name":"apply(ctx)","type":"fn","default":"—","desc":"$L10"},{"name":"EditContext","type":"ctx","default":"—","desc":"$L11"},{"name":"cardinality","type":"'append' | 'appendMany' | 'toggle' | 'delete'","default":"—","desc":"Tells constraints which row is active when the edit changes the dataset's shape, as a create or a remove does."},{"name":"inverts","type":"boolean","default":"false","desc":"$L12"},{"name":"inline","type":"boolean","default":"false","desc":"$L13"},{"name":"name","type":"string","default":"null","desc":"$L14"},{"name":"scope","type":"'line' | 'stack' | 'waffle' | 'trend' | 'network' | 'geo' | 'axis' | 'legend' | 'scale'","default":"null","desc":"$L15"},{"name":"invertChannel","type":"fn","default":"—","desc":"Converts the pointer into a data value through one resolved channel, as the stock move does. Use invertChannel in place of calling scale.invert yourself."}],"returns":"$L16"},{"name":"Drivers — authoring.registerDriver","json":false,"summary":"$L17","signatures":["registerDriver({ name, onEvent(ctx), sessionKeys?, options?, wants?(edit), selects? })"],"options":[{"name":"wants(edit)","type":"→ boolean","default":"—","desc":"$L18"},{"name":"onEvent(ctx)","type":"→ boolean","default":"—","desc":"$L19"},{"name":"runEdit / previewEdit","type":"(edit, index) → boolean","default":"—","desc":"runEdit applies the edit through the constraints and commits the result as an undo step. previewEdit applies the edit the same way and parks the result as an uncommitted preview."},{"name":"selects","type":"boolean","default":"false","desc":"$L1a"}],"returns":"$L1b"}]}],"\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23"]}],null,"$L24"]}],{},null,false]},null,false]},null,false],"$L25",false]],"m":"$undefined","G":["$26",[]],"s":false,"S":true}
+27:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","200","static/chunks/app/authoring/page-99fe2cd0e222e13f.js"],"Example"]
+2d:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","200","static/chunks/app/authoring/page-99fe2cd0e222e13f.js"],"CodeBlock"]
+34:I[30887,[],"OutletBoundary"]
+36:I[13766,[],"AsyncMetadataOutlet"]
+38:I[30887,[],"ViewportBoundary"]
+3a:I[30887,[],"MetadataBoundary"]
+3b:"$Sreact.suspense"
+a:["Returns ",["$","code",null,{"className":"inline","children":"FeatureNode[]"}],": ",["$","code",null,{"className":"inline","children":"circle"}],", ",["$","code",null,{"className":"inline","children":"rect"}],", ",["$","code",null,{"className":"inline","children":"line"}],", ",["$","code",null,{"className":"inline","children":"path"}]," and ",["$","code",null,{"className":"inline","children":"text"}]," nodes. Resolve every position and style through ",["$","code",null,{"className":"inline","children":"encodeChannel"}]," and ",["$","code",null,{"className":"inline","children":"resolveStyle"}],", in place of calling ",["$","code",null,{"className":"inline","children":"scale(d[key])"}]," yourself. A mark that joins another table reads ",["$","code",null,{"className":"inline","children":"tables"}],", ",["$","code",null,{"className":"inline","children":"schema"}]," and the mark’s own ",["$","code",null,{"className":"inline","children":"table"}]," from ",["$","code",null,{"className":"inline","children":"ctx"}],"."]
+b:["Call ",["$","code",null,{"className":"inline","children":"normalizeMarkOptions"}]," at the top of the factory. The function rewrites top-level shorthands such as ",["$","code",null,{"className":"inline","children":"fill"}]," and ",["$","code",null,{"className":"inline","children":"size"}]," into ",["$","code",null,{"className":"inline","children":"channels.*.value"}],", and warns on an unknown option."]
+c:["Leave ",["$","code",null,{"className":"inline","children":"pointerEvents"}]," unset on the mark’s nodes, so Elicit.js can turn pointer events off on a mark that no edit can grab. Set ",["$","code",null,{"className":"inline","children":"pointerEvents"}]," per node on a glyph’s decoration, such as a path drawn over the handles, so the decoration lets drags through to the handles."]
+d:["A feature object that Elicit.js builds and draws. A mark in the line family also sets ",["$","code",null,{"className":"inline","children":"seriesKey"}],", ",["$","code",null,{"className":"inline","children":"order"}]," and ",["$","code",null,{"className":"inline","children":"supportsSeries: true"}],"."]
+e:["The functions that build edit descriptors, and the helpers that the stock edits use to convert the pointer and pick a target. Use the first of these that does what you need: a stock edit, then ",["$","code",null,{"className":"inline","children":"custom"}],", then ",["$","code",null,{"className":"inline","children":"makeEdit"}],", then ",["$","code",null,{"className":"inline","children":"registerDriver"}],"."]
+f:["Fills a partial spec into a full descriptor. ",["$","code",null,{"className":"inline","children":"gesture"}]," defaults to ",["$","code",null,{"className":"inline","children":"\"drag\""}],", ",["$","code",null,{"className":"inline","children":"pick"}]," to ",["$","code",null,{"className":"inline","children":"\"direct\""}],", and ",["$","code",null,{"className":"inline","children":"channels"}]," to ",["$","code",null,{"className":"inline","children":"null"}],", which takes the channel that the edit is placed on. A key that the descriptor does not know passes through onto the edit. A custom driver reads its per-edit options from those keys, as the built-in ",["$","code",null,{"className":"inline","children":"edgeInset"}]," does."]
+10:["Reads ",["$","code",null,{"className":"inline","children":"ctx"}]," and returns one of three results. A ",["$","b",null,{"children":"datum"}]," replaces the row at ",["$","code",null,{"className":"inline","children":"index"}],". A ",["$","b",null,{"children":"full array"}]," replaces the whole table. ",["$","code",null,{"className":"inline","children":"undefined"}]," changes nothing. Never mutate ",["$","code",null,{"className":"inline","children":"ctx.data"}],"."]
+11:["The context that ",["$","code",null,{"className":"inline","children":"apply"}]," receives. The context holds ",["$","code",null,{"className":"inline","children":"data"}],", ",["$","code",null,{"className":"inline","children":"datum"}],", ",["$","code",null,{"className":"inline","children":"index"}],", ",["$","code",null,{"className":"inline","children":"pointer"}],", ",["$","code",null,{"className":"inline","children":"node"}],", ",["$","code",null,{"className":"inline","children":"event"}],", the resolved ",["$","code",null,{"className":"inline","children":"channels"}],", ",["$","code",null,{"className":"inline","children":"markChannels"}],", ",["$","code",null,{"className":"inline","children":"scales"}],", ",["$","code",null,{"className":"inline","children":"schema"}],", ",["$","code",null,{"className":"inline","children":"marks"}]," and more."]
+12:["Declares that the edit converts the ",["$","b",null,{"children":"pointer"}]," back through a channel’s scale, so that the scale must convert pixels back into values. Set ",["$","code",null,{"className":"inline","children":"inverts"}]," on any edit that reads ",["$","code",null,{"className":"inline","children":"ctx.pointer"}],". The dead-drag guard reads ",["$","code",null,{"className":"inline","children":"inverts"}]," in place of a list of edit types."]
+13:["Declares that the edit opens an inline text editor over the mark on a double-click. You type, then Enter or a blur commits and Escape cancels. ",["$","code",null,{"className":"inline","children":"editText"}]," sets ",["$","code",null,{"className":"inline","children":"inline"}],"."]
+14:["The name that ",["$","code",null,{"className":"inline","children":"chart.control(name)"}]," calls the edit by. See ",["$","a",null,{"href":"/editing/external-controls","children":"External controls"}],"."]
+15:["The mark family that the edit needs. Put the family in the edit’s name, as in ",["$","code",null,{"className":"inline","children":"edit.line.*"}],". Elicit.js warns when the edit sits on a mark of another family."]
+16:["Descriptors that Elicit.js routes to the pointer events. Put a lifecycle that spans several events in a ",["$","b",null,{"children":"driver"}],", in place of an ",["$","code",null,{"className":"inline","children":"if (pick === …)"}]," branch."]
+17:["A driver runs a lifecycle across several pointer events, such as ",["$","code",null,{"className":"inline","children":"hover"}],", ",["$","code",null,{"className":"inline","children":"drag"}]," and ",["$","code",null,{"className":"inline","children":"click"}],". The built-in drivers include ",["$","code",null,{"className":"inline","children":"nearest"}],", ",["$","code",null,{"className":"inline","children":"sweep"}],", ",["$","code",null,{"className":"inline","children":"draw"}],", ",["$","code",null,{"className":"inline","children":"brush"}],", ",["$","code",null,{"className":"inline","children":"probe"}]," and ",["$","code",null,{"className":"inline","children":"plane"}],". Register a new driver when the stock ",["$","code",null,{"className":"inline","children":"pick"}]," values leave out the lifecycle you need."]
+18:["Claims an edit by capability, such as a relative slide. An edit whose ",["$","code",null,{"className":"inline","children":"pick"}]," equals the driver’s ",["$","code",null,{"className":"inline","children":"name"}]," reaches the driver without ",["$","code",null,{"className":"inline","children":"wants"}],", so ",["$","code",null,{"className":"inline","children":"wants"}]," never tests ",["$","code",null,{"className":"inline","children":"pick"}],"."]
+19:["Returns ",["$","code",null,{"className":"inline","children":"true"}]," when the event changed something that needs a commit or a redraw. ",["$","code",null,{"className":"inline","children":"ctx"}]," holds ",["$","code",null,{"className":"inline","children":"event"}],", ",["$","code",null,{"className":"inline","children":"edits"}],", ",["$","code",null,{"className":"inline","children":"marks"}],", ",["$","code",null,{"className":"inline","children":"session"}],", ",["$","code",null,{"className":"inline","children":"preview"}],", ",["$","code",null,{"className":"inline","children":"runEdit"}]," and ",["$","code",null,{"className":"inline","children":"previewEdit"}],"."]
+1a:["Set ",["$","code",null,{"className":"inline","children":"selects: true"}]," when the driver writes a selection into ",["$","code",null,{"className":"inline","children":"session"}],". The driver’s edits then draw a catchment ring."]
+1b:[["$","code",null,{"className":"inline","children":"registerDriver"}]," replaces the built-in driver of the same ",["$","code",null,{"className":"inline","children":"name"}],", or adds a new ",["$","code",null,{"className":"inline","children":"pick"}]," value."]
+28:T84e,// A minimal mark factory. `square` follows the same
+// contract as `point` and `bar`.
+function square(options = {}) {
+  const opts = authoring.normalizeMarkOptions(options, {
+    mark: "square",
+    allow: [],
+  });
+  const { channels = {} } = opts;
+  return {
+    // `markCommon` passes `id`, `edits`, `table`,
+    // `tip`, `clip` and the other common options
+    // through unchanged.
+    ...authoring.markCommon(opts),
+    type: "square",
+    channels,
+    discreteScale: "point",
+    ...authoring.positionalKeys(channels),
+    build(data, scales, width, height) {
+      return data.map((d, i) => {
+        const style = authoring.resolveStyle(
+          scales,
+          channels,
+          d,
+          { fill: "#50AEB7" },
+          i,
+          data,
+        );
+        const cx = authoring.encodeChannel(
+          scales,
+          channels,
+          "x",
+          d,
+          width / 2,
+          i,
+          data,
+        );
+        const cy = authoring.encodeChannel(
+          scales,
+          channels,
+          "y",
+          d,
+          height / 2,
+          i,
+          data,
+        );
+        const r = authoring.encodeChannel(
+          scales,
+          channels,
+          "size",
+          d,
+          8,
+          i,
+          data,
+        );
+        const side = Math.max(0, r * 2);
+        return {
+          type: "rect",
+          x: cx - side / 2,
+          y: cy - side / 2,
+          width: side,
+          height: side,
+          ...style,
+          data: d,
+          index: i,
+        };
+      });
+    },
+  };
+}
+
+const chart = Elicit({
+  width: 380,
+  height: 240,
+  margins: {
+    top: 14,
+    right: 14,
+    bottom: 26,
+    left: 30,
+  },
+  data: [
+    { x: 25, y: 40 },
+    { x: 55, y: 70 },
+    { x: 80, y: 35 },
+  ],
+  schema: {
+    x: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    y: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  marks: [
+    square({
+      size: 9,
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+      },
+      edits: [move({ channels: ["x", "y"] })],
+    }),
+  ],
+});
+mount(chart.dom());
+1c:["$","section",null,{"id":"custom-mark","children":[["$","h2",null,{"className":"section","children":"A custom mark"}],[["$","p",".0",{"children":["A mark draws the rows of the chart’s dataset. The mark factory returns a feature object, and ",["$","code",null,{"className":"inline","children":"build(data, scales, width, height, ctx?)"}]," is the object’s only required method."],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":["Call ",["$","code",null,{"className":"inline","children":"normalizeMarkOptions"}]," first."]}],"\n",["$","li",null,{"children":["Resolve every channel through ",["$","code",null,{"className":"inline","children":"encodeChannel"}]," and ",["$","code",null,{"className":"inline","children":"resolveStyle"}],"."]}],"\n",["$","li",null,{"children":["Spread ",["$","code",null,{"className":"inline","children":"authoring.markCommon(opts)"}]," to pass ",["$","code",null,{"className":"inline","children":"id"}],", ",["$","code",null,{"className":"inline","children":"edits"}],", ",["$","code",null,{"className":"inline","children":"table"}],", ",["$","code",null,{"className":"inline","children":"tip"}],", ",["$","code",null,{"className":"inline","children":"clip"}],", ",["$","code",null,{"className":"inline","children":"motion"}],", ",["$","code",null,{"className":"inline","children":"contains"}]," and ",["$","code",null,{"className":"inline","children":"where"}]," through unchanged."]}],"\n",["$","li",null,{"children":["Set ",["$","code",null,{"className":"inline","children":"discreteScale"}]," when discrete data needs a band or a point scale."]}],"\n",["$","li",null,{"children":["Set ",["$","code",null,{"className":"inline","children":"type"}]," on the feature. Every feature carries a ",["$","code",null,{"className":"inline","children":"type"}],", and the example sets ",["$","code",null,{"className":"inline","children":"\"square\""}],"."]}],"\n",["$","li",null,{"children":["Leave mark-wide ",["$","code",null,{"className":"inline","children":"pointerEvents"}]," unset. Elicit.js turns off pointer events on a mark that no edit can grab."]}],"\n"]}],["$","p",".2",{"children":["To let a datum’s ",["$","$L8",null,{"href":"/concepts#derived","children":["derived channels (",["$","code",null,{"className":"inline","children":"{ fn }"}],")"]}]," see their row index and the dataset, pass the optional ",["$","code",null,{"className":"inline","children":"index"}]," and ",["$","code",null,{"className":"inline","children":"data"}]," arguments when you resolve per datum: ",["$","code",null,{"className":"inline","children":"authoring.resolveStyle(scales, channels, d, defaults, i, data)"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L27",".3",{"code":"$28","title":"A custom square mark","blurb":"square() calls authoring.normalizeMarkOptions, resolves each row through encodeChannel and resolveStyle, and returns one rect node per row. The stock move() drags the squares because each node carries data and index.","try":"$L29"}]]}]]}]
+1d:["$","section",null,{"id":"edit-ladder","children":[["$","h2",null,{"className":"section","children":"Choosing how to build an edit"}],[["$","p",".0",{"children":"Use the first of these four that does what you need:","className":"intro"}],["$","ol",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"move"}],", ",["$","code",null,{"className":"inline","children":"resize"}],", ",["$","code",null,{"className":"inline","children":"create"}]," and the other stock edits cover the behaviours that Elicit.js already has."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"custom(fn)"}]," wraps a one-off ",["$","code",null,{"className":"inline","children":"apply"}],", with the default gesture and pick."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"makeEdit(spec)"}]," builds the full descriptor, so you set ",["$","code",null,{"className":"inline","children":"type"}],", ",["$","code",null,{"className":"inline","children":"pick"}],", ",["$","code",null,{"className":"inline","children":"cardinality"}],", ",["$","code",null,{"className":"inline","children":"name"}]," and the other keys."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"registerDriver"}]," adds a lifecycle that spans several events, under a new ",["$","code",null,{"className":"inline","children":"pick"}]," value."]}],"\n"]}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"apply"}]," reads ",["$","code",null,{"className":"inline","children":"ctx"}]," and returns a result without changing ",["$","code",null,{"className":"inline","children":"ctx"}],": a new datum, a new array, or ",["$","code",null,{"className":"inline","children":"undefined"}],". Use ",["$","code",null,{"className":"inline","children":"invertChannel"}]," in place of calling ",["$","code",null,{"className":"inline","children":"scale.invert"}]," yourself."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L27",".3",{"code":"// `custom(fn)` wraps a one-off `apply` and keeps the\n// default gesture and pick.\nconst bumpY = custom((ctx) => {\n  if (!ctx.datum) return undefined;\n  const y = ctx.scales.y.invertValue(ctx.pointer.y);\n  return {\n    ...ctx.datum,\n    y: Math.round(y),\n  };\n});\n\nconst chart = Elicit({\n  width: 380,\n  height: 240,\n  margins: {\n    top: 14,\n    right: 14,\n    bottom: 26,\n    left: 30,\n  },\n  data: [\n    { x: 30, y: 40 },\n    { x: 70, y: 65 },\n  ],\n  schema: {\n    x: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n    y: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n  },\n  marks: [\n    point({\n      fill: \"#1B3F60\",\n      size: 9,\n      channels: {\n        x: {\n          field: \"x\",\n          edit: move(),\n        },\n        y: { field: \"y\" },\n      },\n      edits: [bumpY],\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A one-off apply written with custom(fn)","blurb":"custom(fn) wraps fn as the edit's apply. A drag on a dot sets y from the pointer, and the stock move() on x sets x.","try":[["$","b",null,{"children":"Drag"}]," a dot. The custom edit sets y from the pointer, and move() on x sets x."]}],["$","$L27",".4",{"code":"const snapDrag = authoring.makeEdit({\n  type: \"snapDrag\",\n  gesture: \"drag\",\n  channels: [\"y\"],\n  apply: (ctx) => {\n    const ch = ctx.channels[0];\n    const v = authoring.invertChannel(ch, ctx.pointer);\n    if (v === undefined || !ctx.datum) return undefined;\n    return {\n      ...ctx.datum,\n      [ch.field]: Math.round(v / 10) * 10,\n    };\n  },\n});\nconst chart = Elicit({\n  width: 360,\n  height: 240,\n  margins: {\n    top: 16,\n    right: 16,\n    bottom: 28,\n    left: 34,\n  },\n  data: [{ cat: \"A\", n: 40 }],\n  schema: {\n    cat: {\n      type: \"categorical\",\n      domain: [\"A\"],\n    },\n    n: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n  },\n  marks: [\n    point({\n      fill: \"#50AEB7\",\n      size: 10,\n      channels: {\n        x: { field: \"cat\" },\n        y: { field: \"n\" },\n      },\n      edits: [snapDrag],\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A snapping drag built with makeEdit and invertChannel","blurb":"makeEdit sets the edit's type and channels list. apply converts the pointer through the y channel with invertChannel and rounds the value to the nearest 10.","try":"$L2a"}]]}]]}]
+1e:["$","section",null,{"id":"apply-array","children":[["$","h2",null,{"className":"section","children":"When apply returns a full array"}],[["$","p",".0",{"children":["Most edits return one datum, which replaces the row at ",["$","code",null,{"className":"inline","children":"index"}],". An edit that changes the whole dataset, such as a reorder, a create or a remove, returns a new array. The stock ",["$","code",null,{"className":"inline","children":"rank()"}]," returns an array: a drag moves the row to the rank under the pointer and shifts the rows in between by one place, so the ranks stay unique."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L27",".1",{"code":"const chart = Elicit({\n  width: 360,\n  height: 260,\n  margins: {\n    top: 16,\n    right: 16,\n    bottom: 28,\n    left: 80,\n  },\n  data: [\n    { item: \"A\", rank: 1 },\n    { item: \"B\", rank: 2 },\n    { item: \"C\", rank: 3 },\n  ],\n  schema: {\n    item: {\n      type: \"categorical\",\n      domain: [\"A\", \"B\", \"C\"],\n    },\n    rank: {\n      type: \"ordinal\",\n      domain: [1, 2, 3],\n    },\n  },\n  marks: [\n    point({\n      fill: \"#1B3F60\",\n      size: 9,\n      channels: {\n        x: { value: 40 },\n        y: {\n          field: \"rank\",\n          edit: rank(),\n        },\n      },\n    }),\n    text({\n      fontSize: 13,\n      channels: {\n        x: { value: 56 },\n        y: { field: \"rank\" },\n        text: { field: \"item\" },\n        textAnchor: { value: \"start\" },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Reordering rows with rank(), which returns an array","blurb":"rank is ordinal, so y takes a point scale with one slot per rank. A drag moves a row to another rank and shifts the rows in between. Your own makeEdit can return [...ctx.data] the same way.","try":[["$","b",null,{"children":"Drag"}]," a point to another rank."]}]]}]]}]
+2b:T840,// The driver highlights the mark nearest the pointer on
+// hover, and a click runs the edit on that mark.
+authoring.registerDriver({
+  name: "clickNearest",
+  // The driver owns these keys in the shared
+  // per-feature session, and `clear()` nulls only these
+  // keys.
+  sessionKeys: ["px", "py", "threshold", "hoverIndex"],
+  selects: true,
+  onEvent({ event, edits, marks, session, runEdit }) {
+    const threshold = 48;
+    if (event.type === "hover") {
+      session.set({
+        px: event.x,
+        py: event.y,
+        threshold,
+        hoverIndex: authoring.nearestMark(
+          marks,
+          event.x,
+          event.y,
+          threshold,
+        ),
+      });
+      return true;
+    }
+    if (event.type === "hoverout") {
+      session.clear();
+      return true;
+    }
+    if (event.type === "click") {
+      const index = authoring.nearestMark(
+        marks,
+        event.x,
+        event.y,
+        threshold,
+      );
+      if (index == null) return false;
+      let changed = false;
+      for (const e of edits) {
+        if (e.gesture === "click" && runEdit(e, index))
+          changed = true;
+      }
+      return changed;
+    }
+    return false;
+  },
+});
+
+const bump = authoring.makeEdit({
+  type: "bump",
+  pick: "clickNearest",
+  gesture: "click",
+  channels: ["y"],
+  guide: true,
+  apply: (ctx) => {
+    if (!ctx.datum) return undefined;
+    const field = ctx.channels[0].field;
+    return {
+      ...ctx.datum,
+      [field]: Math.min(
+        100,
+        (ctx.datum[field] || 0) + 10,
+      ),
+    };
+  },
+});
+
+const chart = Elicit({
+  width: 380,
+  height: 240,
+  margins: {
+    top: 14,
+    right: 14,
+    bottom: 26,
+    left: 30,
+  },
+  data: [
+    { x: 25, y: 30 },
+    { x: 55, y: 55 },
+    { x: 80, y: 40 },
+  ],
+  schema: {
+    x: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    y: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  marks: [
+    point({
+      fill: "#50AEB7",
+      size: 9,
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+      },
+      edits: [bump],
+    }),
+  ],
+});
+mount(chart.dom());
+1f:["$","section",null,{"id":"drivers","children":[["$","h2",null,{"className":"section","children":"Register a driver"}],[["$","p",".0",{"children":["The stock ",["$","code",null,{"className":"inline","children":"pick"}]," values (",["$","code",null,{"className":"inline","children":"direct"}],", ",["$","code",null,{"className":"inline","children":"nearest"}],", ",["$","code",null,{"className":"inline","children":"plane"}],", ",["$","code",null,{"className":"inline","children":"probe"}],", ",["$","code",null,{"className":"inline","children":"sweep"}],", …) cover most lifecycles. For a new lifecycle, register a driver. An edit reaches a driver by naming the driver in ",["$","code",null,{"className":"inline","children":"pick"}],", as in ",["$","code",null,{"className":"inline","children":"pick: \"clickNearest\""}],". Each edit reaches exactly one driver: the driver whose ",["$","code",null,{"className":"inline","children":"name"}]," equals the edit's ",["$","code",null,{"className":"inline","children":"pick"}],", else the first driver whose ",["$","code",null,{"className":"inline","children":"wants(edit)"}]," returns ",["$","code",null,{"className":"inline","children":"true"}],". ",["$","code",null,{"className":"inline","children":"wants"}]," claims an edit by capability, such as a relative slide, and never tests ",["$","code",null,{"className":"inline","children":"pick"}],"."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"onEvent"}]," receives hover, click and drag events. ",["$","code",null,{"className":"inline","children":"runEdit"}]," and ",["$","code",null,{"className":"inline","children":"previewEdit"}]," apply an edit through the dataset's constraints, as a stock edit does. ",["$","code",null,{"className":"inline","children":"runEdit"}]," commits the result as an undo step, and ",["$","code",null,{"className":"inline","children":"previewEdit"}]," parks the result as an uncommitted preview."],"className":"intro"}],["$","p",".2",{"children":["Declare ",["$","code",null,{"className":"inline","children":"sessionKeys"}],". Every driver on the mark shares one per-feature session, and a driver's ",["$","code",null,{"className":"inline","children":"session.clear()"}]," nulls only that driver's keys. Declare ",["$","code",null,{"className":"inline","children":"options"}]," for each setting that the driver reads off the edit, or Elicit.js warns that the setting is an unknown option. Set ",["$","code",null,{"className":"inline","children":"selects: true"}]," when the driver writes a selection into the session, so the driver's edits draw a catchment ring. Set ",["$","code",null,{"className":"inline","children":"targetsRow: true"}]," when the driver only chooses a row, so that ",["$","code",null,{"className":"inline","children":"chart.control(name, index)"}]," can run the driver's edits on a named row."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L27",".3",{"code":"$2b","title":"A clickNearest driver that raises the nearest dot on a click","blurb":"registerDriver adds the clickNearest driver, and makeEdit({ pick: \"clickNearest\" }) routes the bump edit to that driver. Hovering highlights the nearest dot, and a click adds 10 to the dot's y.","try":"$L2c"}]]}]]}]
+20:["$","section",null,{"id":"glyphs","children":[["$","h2",null,{"className":"section","children":"Building a glyph from a group of marks"}],[["$","p",".0",{"children":["When each handle of a glyph writes its own field of a row, build the glyph as a ",["$","$L8",null,{"href":"/marks/composite","children":["$","code",null,{"className":"inline","children":"composite"}]}],": ordinary marks that draw the same rows. A direct pick then sends each handle’s drag to the handle’s own field. Put several handles on one feature over one datum only when the handles’ positions are derived rather than stored as fields. In that case, tag each handle’s node with ",["$","code",null,{"className":"inline","children":"channel"}]," and wrap the handle’s edit in ",["$","code",null,{"className":"inline","children":"claimEdge(edit, name)"}],", so the edit takes only the handle that ",["$","code",null,{"className":"inline","children":"name"}]," names."],"className":"intro"}],["$","p",".1",{"children":["Put a plane gesture that acts on the whole dataset, such as ",["$","code",null,{"className":"inline","children":"create"}]," or ",["$","code",null,{"className":"inline","children":"rotate"}],", on exactly one mark. When two marks carry the same plane edit, the edit fires twice per click."],"className":"intro"}]],null]}]
+21:["$","section",null,{"id":"helpers","children":[["$","h2",null,{"className":"section","children":"Helpers to reuse"}],[["$","p",".0",{"children":["Import helpers by name from ",["$","code",null,{"className":"inline","children":"elicitjs/authoring"}]," or use the ",["$","code",null,{"className":"inline","children":"authoring"}]," namespace from ",["$","code",null,{"className":"inline","children":"elicitjs"}],"."],"className":"intro"}],["$","$L2d",".1",{"children":["$","code",null,{"className":"language-js","children":"import {\n  categorySlot,\n  positionalKeys,\n} from \"elicitjs/authoring\";\n\n// In build(data, scales), place a bar inside its\n// category.\nconst { xKey } = positionalKeys(channels);\nconst { start, width } = categorySlot(\n  scales,\n  channels,\n  \"x\",\n  d,\n  xKey,\n  i,\n  data,\n);\n"}]}],["$","h3",".2",{"children":"Position and scale"}],["$","ul",".3",{"children":["\n",["$","li",null,{"children":["Use ",["$","code",null,{"className":"inline","children":"positionalKeys(channels)"}]," for the mark's ",["$","code",null,{"className":"inline","children":"xKey"}]," and ",["$","code",null,{"className":"inline","children":"yKey"}],". Read the field that groups rows into series with ",["$","code",null,{"className":"inline","children":"seriesFieldOf(channels)"}],". For a directional mark, ",["$","code",null,{"className":"inline","children":"resolveValueAxis(channels, scales, options)"}]," returns ",["$","code",null,{"className":"inline","children":"\"x\""}]," or ",["$","code",null,{"className":"inline","children":"\"y\""}],"."]}],"\n",["$","li",null,{"children":["Call ",["$","code",null,{"className":"inline","children":"encodeValue(scales, channels, name, value)"}]," to place a computed value such as a fitted mean. Use ",["$","code",null,{"className":"inline","children":"baselineOf(scale)"}]," for the pixel nearest zero in the scale's range."]}],"\n",["$","li",null,{"children":["Check ",["$","code",null,{"className":"inline","children":"isDiscrete(scale)"}]," for a category scale and ",["$","code",null,{"className":"inline","children":"isBand(scale)"}]," for one that gives each category a width. Read a row's category with ",["$","code",null,{"className":"inline","children":"categoryOf(channels, name, d, key, i, data)"}],"."]}],"\n",["$","li",null,{"children":["For a whole band, use ",["$","code",null,{"className":"inline","children":"bandStartOf(scale, value)"}]," and ",["$","code",null,{"className":"inline","children":"bandwidthOf(scale)"}],". For grouped bars, ",["$","code",null,{"className":"inline","children":"categorySlot"}]," includes the offset within the band."]}],"\n",["$","li",null,{"children":["For a radial mark, ",["$","code",null,{"className":"inline","children":"angularBand(scale, value)"}]," returns the category's angular interval. ",["$","code",null,{"className":"inline","children":"arcSpine(cx, cy, radius, startDeg, endDeg)"}]," returns the path of an arc between two angles."]}],"\n",["$","li",null,{"children":["Call ",["$","code",null,{"className":"inline","children":"projectPoint(projection, lon, lat)"}]," for a map position. Skip the point if the result is ",["$","code",null,{"className":"inline","children":"null"}],"."]}],"\n"]}],["$","h3",".4",{"children":"Appearance and text"}],["$","ul",".5",{"children":["\n",["$","li",null,{"children":["Read the chart theme with ",["$","code",null,{"className":"inline","children":"themeOf(scales)"}],". Use ",["$","code",null,{"className":"inline","children":"markDefaults(scales, name, fallbacks)"}]," for a mark's defaults and ",["$","code",null,{"className":"inline","children":"resolveHandles(scales, options)"}]," for the handles' size, colours, visibility and grab behaviour."]}],"\n",["$","li",null,{"children":["Resolve a glyph with ",["$","code",null,{"className":"inline","children":"resolveSymbol(scales, channels, d, i, data)"}],". Pass the glyph to ",["$","code",null,{"className":"inline","children":"symbolNode(glyph, cx, cy, size)"}]," to centre the glyph on the point."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"resolveFormat(format)"}]," turns a callback or a d3 format string into a formatter. Measure a label's width with ",["$","code",null,{"className":"inline","children":"measureText(text, font)"}],". Use ","$L2e"," for lines or ","$L2f"," for the padded dimensions of a sticker."]}],"\n"]}],"$L30","$L31","$L32","$L33"],null]}]
+22:["$","section",null,{"id":"custom-geometry","children":[["$","h2",null,{"className":"section","children":"Custom geometry and picking"}],[["$","p",".0",{"children":["Keep the calculations that only your mark needs in the mark's ",["$","code",null,{"className":"inline","children":"build"}]," function. For example, sample a fitted curve in data units and place each sample with ",["$","code",null,{"className":"inline","children":"encodeValue"}],". Draw the line through those points, so the drawn line and the picking follow the same curve."],"className":"intro"}],["$","p",".1",{"children":["For a grouped bar, ",["$","code",null,{"className":"inline","children":"categorySlot"}]," returns the bar's start and width. For a stack, the built-in ",["$","$L8",null,{"href":"/marks/bar","children":"bar"}]," and ",["$","$L8",null,{"href":"/marks/arc","children":"arc"}]," marks take the ",["$","code",null,{"className":"inline","children":"stack"}]," channel. When you build your own stack, compute each segment's bounds and keep the row indices in stacking order."],"className":"intro"}],["$","p",".2",{"children":["Use ",["$","$L8",null,{"href":"/editing/external-controls","children":["$","code",null,{"className":"inline","children":"chart.hit(point, { reach })"}]}]," to find the node under a pointer. In a driver, ",["$","code",null,{"className":"inline","children":"nearestMark(marks, x, y, threshold)"}]," returns the row index of the nearest mark. Write your own distance function when your mark needs a different picking rule."],"className":"intro"}]],null]}]
+23:["$","section",null,{"id":"where-next","children":[["$","h2",null,{"className":"section","children":"Where next"}],[["$","ul",".0",{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":["$","$L8",null,{"href":"/marks/bar","children":"Marks"}]}]," documents ",["$","code",null,{"className":"inline","children":"point"}],", ",["$","code",null,{"className":"inline","children":"bar"}],", ",["$","code",null,{"className":"inline","children":"rule"}]," and the other stock marks, whose source you can copy."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":["$","$L8",null,{"href":"/editing","children":"Editing"}]}]," covers the stock gestures, pick modes, stages and history."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":["$","$L8",null,{"href":"/marks/composite","children":"Composite"}]}]," builds multi-handle glyphs from grouped marks."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":["$","$L8",null,{"href":"/constraints","children":"Constraints"}]}]," lists the dataset rules that check each result of your ",["$","code",null,{"className":"inline","children":"apply"}],"."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":["$","$L8",null,{"href":"/editing/gestures#custom","children":"Gestures · Custom"}]}]," shows more ",["$","code",null,{"className":"inline","children":"custom(fn)"}]," patterns with ",["$","code",null,{"className":"inline","children":"when"}],"."]}],"\n"]}]],null]}]
+24:["$","$L34",null,{"children":["$L35",["$","$L36",null,{"promise":"$@37"}]]}]
+25:["$","$1","h",{"children":[null,[["$","$L38",null,{"children":"$L39"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L3a",null,{"children":["$","div",null,{"hidden":true,"children":["$","$3b",null,{"fallback":null,"children":"$L3c"}]}]}]]}]
+29:[["$","b",null,{"children":"Drag"}]," a square. move() writes x and y, as on a point."]
+2a:[["$","b",null,{"children":"Drag"}]," the point. n takes only multiples of 10."]
+2c:[["$","b",null,{"children":"Hover"}]," near a dot, then ",["$","b",null,{"children":"click"}]," to add 10 to the dot’s y."]
+2e:["$","code",null,{"className":"inline","children":"wrapText(text, { maxWidth })"}]
+2f:["$","code",null,{"className":"inline","children":"noteBox(text, options)"}]
+30:["$","h3",".6",{"children":"Edits and picking"}]
+31:["$","ul",".7",{"children":["\n",["$","li",null,{"children":["Use ",["$","code",null,{"className":"inline","children":"resolveMarkNode(ctx)"}]," for the picked node and ",["$","code",null,{"className":"inline","children":"markCenter(node)"}]," for its centre. For a multi-handle mark, ",["$","code",null,{"className":"inline","children":"claimEdge(edit, name)"}]," restricts the edit to the matching tagged handle. ",["$","code",null,{"className":"inline","children":"grabsNode(edit, node)"}]," checks whether an edit acts on a node, and ",["$","code",null,{"className":"inline","children":"nodeForRow(nodes, edit, row)"}]," finds the row's node that the edit acts on."]}],"\n",["$","li",null,{"children":["Use ",["$","code",null,{"className":"inline","children":"pickThreshold(edit)"}]," with ",["$","code",null,{"className":"inline","children":"nearestMark"}],", ",["$","code",null,{"className":"inline","children":"nearestSeries"}]," or ",["$","code",null,{"className":"inline","children":"nearestMarkOnAxis"}]," to limit how far a pick can reach."]}],"\n",["$","li",null,{"children":["Invert a pointer with ",["$","code",null,{"className":"inline","children":"invertChannel"}]," or move an interval with ",["$","code",null,{"className":"inline","children":"recenterSpan"}],". Use ",["$","code",null,{"className":"inline","children":"linearInvert(px, start, end, lo, hi)"}]," for a straight track with its own pixel range. Read the choices for a cycle with ",["$","code",null,{"className":"inline","children":"discreteDomain(channel, schema)"}],"."]}],"\n",["$","li",null,{"children":["Start a row with ",["$","code",null,{"className":"inline","children":"schemaDefaults(schema)"}],". For a pointer gesture, ",["$","code",null,{"className":"inline","children":"mintDatum(ctx)"}]," mints a row from the schema defaults and also fills in the values that the gesture sets. Use ",["$","code",null,{"className":"inline","children":"nextCategory(data, field, domain)"}]," for a free category or ",["$","code",null,{"className":"inline","children":"nextSeriesKey(data, seriesField, schema)"}]," to start a line."]}],"\n",["$","li",null,{"children":["Report an unsupported option with ",["$","code",null,{"className":"inline","children":"warn(code, key, message, { at: option })"}],". Choose a ",["$","$L8",null,{"href":"/warnings","children":"warning code"}],", and reuse one key for every report of the same problem, so Elicit.js prints the warning once."]}],"\n"]}]
+32:["$","p",".8",{"children":["To restyle the built-in ",["$","$L8",null,{"href":"/widgets","children":"widgets"}],", register a design: ",["$","$L8",null,{"href":"/widgets#new-design","children":["$","code",null,{"className":"inline","children":"authoring.registerDesign"}]}],"."],"className":"intro"}]
+33:["$","p",".9",{"children":["For a custom edit that creates rows, set ",["$","code",null,{"className":"inline","children":"cardinality: \"append\""}]," so a constraint can tell which row is new. For an edit that converts the pointer back through a scale, set ",["$","code",null,{"className":"inline","children":"inverts: true"}]," so the dead-drag guard can check that the channel's scale converts pixels back. To drive an edit from your own UI, give the edit a ",["$","code",null,{"className":"inline","children":"name"}]," and call ",["$","$L8",null,{"href":"/editing/external-controls","children":["$","code",null,{"className":"inline","children":"chart.control(name)"}]}],"."],"className":"intro"}]
+39:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+35:null
+3d:I[60214,[],"IconMark"]
+37:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L3d","3",{}]],"error":null,"digest":"$undefined"}
+3c:"$37:metadata"

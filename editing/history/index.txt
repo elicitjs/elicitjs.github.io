@@ -1,0 +1,109 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","422","static/chunks/app/editing/history/page-99fe2cd0e222e13f.js"],"DocShell"]
+8:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","422","static/chunks/app/editing/history/page-99fe2cd0e222e13f.js"],"ApiReference"]
+17:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/416eeee11e385220.css","style"]
+0:{"P":null,"b":"vdmpzBk0xLO2wjTP_IUtK","p":"","c":["","editing","history",""],"i":false,"f":[[["",{"children":["editing",{"children":["history",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/416eeee11e385220.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["editing",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["history",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"History & undo"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"chart.undo()"}]," and ",["$","code",null,{"className":"inline","children":"chart.redo()"}]," step back and forward one gesture at a time. Each step restores the data rows, the schema's domains and the chart size."]}],"\n",["$","$L8",null,{"entries":[{"name":"chart.undo() · chart.redo()","json":false,"summary":"Every chart on a dataset shares the dataset’s history. An undo restores the snapshot from before the last gesture or group of writes.","signatures":["chart.transaction(run, { actor? }?) → void","chart.transaction({ actor? }?) → () => void","chart.undo() → boolean","chart.redo() → boolean","chart.canUndo() → boolean","chart.canRedo() → boolean"],"options":[{"name":"transaction(run, options?) / transaction(options?)","type":"→ void / () => void","default":"—","desc":["Groups several writes into one undo step. Pass a synchronous callback, or call the returned function to close the group when your gesture ends. Pass ",["$","code",null,{"className":"inline","children":"{ actor }"}]," (",["$","code",null,{"className":"inline","children":"'person'"}]," or ",["$","code",null,{"className":"inline","children":"'agent'"}],") to attribute the transaction."]},{"name":"gesture","type":"—","default":"—","desc":"A drag commits on every pointer move, so a history of single commits would replay the drag backwards one pixel at a time. Elicit.js opens a transaction when a gesture starts and closes the transaction when the gesture ends. The first commit inside the transaction records the state from before the gesture, once. A click, a keyboard nudge and a typed commit each make their own step."},{"name":"undo() / redo()","type":"→ boolean","default":"—","desc":"$L9"},{"name":"canUndo() / canRedo()","type":"→ boolean","default":"—","desc":"$La"},{"name":"what a snapshot holds","type":"data + schema + size + touched","default":"—","desc":"$Lb"},{"name":"a new edit drops the redo branch","type":"—","default":"—","desc":"History keeps one line of steps. Undo twice and then edit, and the two undone steps are gone."},{"name":"setData() clears it","type":"—","default":"—","desc":"$Lc"},{"name":"depth","type":"100 gestures","default":"—","desc":"History keeps the last 100 steps and drops the oldest step first."}],"returns":"$Ld"},{"name":"Keyboard editing","json":false,"summary":"$Le","options":[{"name":"Arrow keys","type":"—","default":"—","desc":"$Lf"},{"name":"Shift + arrow","type":"—","default":"—","desc":"Moves the mark 10% of the axis length. On a band or point scale, Shift+arrow steps one category, as an arrow does."},{"name":"focusOutline","type":"boolean","default":"true","desc":"$L10"},{"name":"Constraints & locks apply","type":"—","default":"—","desc":"$L11"},{"name":"Each key press is one undo step","type":"—","default":"—","desc":"A key press has no drag start or drag end to group its commits, so each press commits as its own transaction. Three arrow presses take three undos."}],"returns":"$L12"}]}],"\n","$L13","\n","$L14"]}],null,"$L15"]}],{},null,false]},null,false]},null,false]},null,false],"$L16",false]],"m":"$undefined","G":["$17",[]],"s":false,"S":true}
+18:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","422","static/chunks/app/editing/history/page-99fe2cd0e222e13f.js"],"Example"]
+1a:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","422","static/chunks/app/editing/history/page-99fe2cd0e222e13f.js"],""]
+1b:I[30887,[],"OutletBoundary"]
+1d:I[13766,[],"AsyncMetadataOutlet"]
+1f:I[30887,[],"ViewportBoundary"]
+21:I[30887,[],"MetadataBoundary"]
+22:"$Sreact.suspense"
+9:["Returns ",["$","code",null,{"className":"inline","children":"true"}]," when the history moved, and ",["$","code",null,{"className":"inline","children":"false"}]," at the end of the stack. Both fire the ordinary ",["$","code",null,{"className":"inline","children":"change"}]," event, so a ",["$","code",null,{"className":"inline","children":"change"}]," listener receives an undo as new data."]
+a:["Use ",["$","code",null,{"className":"inline","children":"canUndo()"}]," and ",["$","code",null,{"className":"inline","children":"canRedo()"}]," for a button’s disabled state. Check both again on ",["$","code",null,{"className":"inline","children":"change"}],", which fires after an edit, an undo and a redo. Check both yourself after ",["$","code",null,{"className":"inline","children":"setData()"}],"."]
+b:["A snapshot holds the rows, the schema, the chart size and the dataset’s touched cells (",["$","code",null,{"className":"inline","children":"getTouched()"}],"). ",["$","code",null,{"className":"inline","children":"edit.axis.*"}]," writes the schema’s ",["$","b",null,{"children":"domain"}]," and can grow the chart, so undoing a category addition restores the domain, the rows and the size together."]
+c:["A reseed sets a new starting point, so ",["$","code",null,{"className":"inline","children":"setData()"}]," clears the history. Undoing past a reseed would bring back rows that the caller replaced, under a ",["$","a",null,{"href":"/editing/existence#seed","children":"lock"}]," that no longer covers those rows."]
+d:["The ",["$","b",null,{"children":"dataset"}]," owns the history. Charts over one dataset share one history, so an undo steps back the last gesture in any of the charts. An undo restores a chart’s size on the chart whose size changed. Charts over separate datasets each keep their own history. See ",["$","a",null,{"href":"/dataset#history","children":"Datasets & linked charts"}],"."]
+e:"Tab moves focus to each SVG mark that accepts a click or an arrow key. Enter and Space activate a click edit. An arrow key runs the same edit as a drag. A mark with a click edit exposes the button role. A mark that accepts only arrow keys exposes a labelled group."
+f:["Move the focused mark along each axis that carries an edit. On a ",["$","b",null,{"children":"continuous"}]," scale, one press moves the mark 1% of the axis length. On a ",["$","b",null,{"children":"band"}]," or ",["$","b",null,{"children":"point"}]," scale, one press steps one category, so a ranking moves by rank."]
+10:["The SVG renderer traces the focused mark with the hover outline. In forced colours, the browser draws the focus ring. Set ",["$","code",null,{"className":"inline","children":"focusOutline"}]," to ",["$","code",null,{"className":"inline","children":"false"}]," if you supply a focus indicator. Tab and the arrow keys still work."]
+11:["A nudge runs the same edit and the same dataset invariants as a drag, so Elicit.js clamps, snaps and repairs a nudge as it does a drag. A ",["$","a",null,{"href":"/editing/existence#seed","children":"locked"}]," row takes no keyboard focus."]
+12:["A nudge moves the value one step, as a short drag would. A nudge reaches ",["$","code",null,{"className":"inline","children":"move()"}],", ",["$","code",null,{"className":"inline","children":"slide()"}],", ",["$","code",null,{"className":"inline","children":"resize()"}]," and ",["$","code",null,{"className":"inline","children":"rotate()"}]," with a ",["$","code",null,{"className":"inline","children":"direct"}],", ",["$","code",null,{"className":"inline","children":"nearest"}]," or ",["$","code",null,{"className":"inline","children":"sweep"}]," pick, and ",["$","code",null,{"className":"inline","children":"edit.stack.edge()"}],". An edit with a ",["$","code",null,{"className":"inline","children":"plane"}]," or ",["$","code",null,{"className":"inline","children":"probe"}]," pick and the brush edits take no nudge."]
+19:T5e7,const chart = Elicit({
+  width: 420,
+  height: 240,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 30,
+    left: 40,
+  },
+  schema: {
+    q: ["Q1", "Q2", "Q3", "Q4"],
+    n: [0, 100],
+  },
+  data: [
+    { q: "Q1", n: 40 },
+    { q: "Q2", n: 55 },
+    { q: "Q3", n: 35 },
+    { q: "Q4", n: 60 },
+  ],
+  marks: [
+    barY({
+      channels: {
+        x: "q",
+        y: {
+          field: "n",
+          edit: move(),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+
+// `transaction` groups the four writes, so one Undo
+// restores all four quarters.
+const level = document.createElement("button");
+level.textContent = "Set all to 50";
+level.onclick = () =>
+  chart.transaction(() => {
+    chart
+      .getData()
+      .forEach((row, index) =>
+        chart.set("n", 50, { index }),
+      );
+  });
+
+const controls = document.createElement("div");
+controls.style.cssText =
+  "display:flex;gap:8px;margin-top:10px;font:12px system-ui";
+const undo = document.createElement("button");
+const redo = document.createElement("button");
+undo.textContent = "↶ Undo";
+redo.textContent = "↷ Redo";
+undo.onclick = () => chart.undo();
+redo.onclick = () => chart.redo();
+
+// `canUndo()` and `canRedo()` set whether each button
+// is enabled. `change` fires after an edit, an undo and
+// a redo, so `sync` runs after each one.
+const sync = () => {
+  undo.disabled = !chart.canUndo();
+  redo.disabled = !chart.canRedo();
+};
+chart.on("change", sync);
+sync();
+
+controls.append(level, undo, redo);
+mount(controls);
+13:["$","section",null,{"id":"undo","children":[["$","h2",null,{"className":"section","children":"Gesture-level undo & redo"}],[["$","p",".0",{"children":"Elicit.js opens a history transaction when a gesture starts and closes the transaction when the gesture ends, so a whole drag makes one undo step.","className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"undo()"}]," and ",["$","code",null,{"className":"inline","children":"redo()"}]," return ",["$","code",null,{"className":"inline","children":"true"}]," when the history moved, and ",["$","code",null,{"className":"inline","children":"false"}]," at the end of the history. Each step that moves fires ",["$","code",null,{"className":"inline","children":"change"}]," once."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L18",".2",{"code":"$19","title":"A bar chart with Undo and Redo buttons","blurb":"chart.undo() and chart.redo() step the answer back and forward. canUndo() and canRedo() set whether each button is enabled.","try":[["$","b",null,{"children":"Drag"}]," a bar, then press ",["$","b",null,{"children":"Undo"}],". Press ",["$","b",null,{"children":"Set all to 50"}],", then press ",["$","b",null,{"children":"Undo"}]," once to restore all four bars."]}]]}]]}]
+14:["$","section",null,{"id":"transactions","children":[["$","h2",null,{"className":"section","children":"Transaction boundaries & snapshots"}],[["$","p",".0",{"children":["Use ",["$","$L1a",null,{"href":"/editing/external-controls#transaction","children":["$","code",null,{"className":"inline","children":"chart.transaction(run, { actor })"}]}]," to group the writes from your own controls into one undo step and optionally attribute the step to ",["$","code",null,{"className":"inline","children":"\"person\""}]," or ",["$","code",null,{"className":"inline","children":"\"agent\""}],". ",["$","code",null,{"className":"inline","children":"transaction"}]," requires a synchronous callback, and throws a ",["$","code",null,{"className":"inline","children":"TypeError"}]," for an async one. Each write inside the callback still fires ",["$","code",null,{"className":"inline","children":"change"}],". If the callback throws, Elicit.js closes the group, and one undo reverts the writes that completed."],"className":"intro"}],["$","p",".1",{"children":["A snapshot holds the data rows, the schema’s domains (added categories, rescaled axes), the chart size and the touched cells reported by ",["$","$L1a",null,{"href":"/dataset#shared","children":["$","code",null,{"className":"inline","children":"getTouched()"}]}],"."],"className":"intro"}],["$","ul",".2",{"children":["\n",["$","li",null,{"children":[["$","strong",null,{"children":"Gesture unit"}],": a drag, a sweep, a category addition and a keyboard nudge each make one transaction."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Redo branch"}],": a new edit after an undo drops the redo branch."]}],"\n",["$","li",null,{"children":[["$","strong",null,{"children":"Reseed"}],": ",["$","code",null,{"className":"inline","children":"chart.setData()"}]," sets a new baseline and clears both stacks. ",["$","code",null,{"className":"inline","children":"setData()"}]," fires no ",["$","code",null,{"className":"inline","children":"change"}],", so refresh your buttons after calling ",["$","code",null,{"className":"inline","children":"setData()"}],"."]}],"\n"]}]],null]}]
+15:["$","$L1b",null,{"children":["$L1c",["$","$L1d",null,{"promise":"$@1e"}]]}]
+16:["$","$1","h",{"children":[null,[["$","$L1f",null,{"children":"$L20"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L21",null,{"children":["$","div",null,{"hidden":true,"children":["$","$22",null,{"fallback":null,"children":"$L23"}]}]}]]}]
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+1c:null
+24:I[60214,[],"IconMark"]
+1e:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L24","3",{}]],"error":null,"digest":"$undefined"}
+23:"$1e:metadata"

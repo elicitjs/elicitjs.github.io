@@ -1,0 +1,90 @@
+# Mobile & touch
+
+> Source: https://elicitjs.github.io/mobile/ · Elicit.js 0.9.0-alpha.0
+>
+> Examples name keywords bare (`barY`, `move()`) and call the docs' `mount(node)`. In your code, destructure them from `plot`, `edit`, `elements` or `constraints`, and append `chart.dom()` to the page.
+
+Every chart takes touch input as well as mouse input, with no option to set. The same edits run under a finger, and Elicit.js adapts targets, taps, scrolling and hover for a finger. This page lists what changes on a touch screen, and which gestures a phone cannot reach.
+
+## Example: A scatter plot that fits a phone screen
+
+responsive: "scale" fits the chart to the screen. The small points take move() on x and y, and guides.crosshair() reads out the position under the finger.
+
+Try: On a phone, **press** near a point to read its position on the crosshair. **Drag** the point to move it. **Swipe** beside the chart to scroll the page.
+
+```javascript
+const chart = Elicit({
+  width: 360,
+  height: 240,
+  responsive: "scale",
+  margins: {
+    top: 14,
+    right: 14,
+    bottom: 28,
+    left: 36,
+  },
+  schema: {
+    hours: {
+      type: "quantitative",
+      domain: [0, 12],
+    },
+    score: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  data: [
+    { hours: 2, score: 35 },
+    { hours: 4, score: 52 },
+    { hours: 7, score: 68 },
+    { hours: 10, score: 81 },
+  ],
+  guides: [guides.crosshair({ format: ".0f" })],
+  marks: [
+    point({
+      fill: "#EE7B5E",
+      size: 5,
+      channels: {
+        x: { field: "hours" },
+        y: { field: "score" },
+      },
+      edits: [move({ channels: ["x", "y"] })],
+    }),
+  ],
+});
+mount(chart.dom());
+```
+
+## Fitting the screen
+
+Set `responsive: "scale"` or `responsive: "reflow"` so that the chart fits a narrow phone screen in place of running off its edge. See [Responsive sizing](https://elicitjs.github.io/sizing.md).
+
+## Grabbing small marks
+
+On a touch screen, Elicit.js gives each small editable mark an invisible target about 44px across: points, handles, thin bars, lines and curves. A press takes the mark under the finger, or else the nearest mark whose target holds the finger. Large marks and text keep their own size as a target.
+
+A touch press that moves up to 10px still counts as a tap, so `cycle`, `toggle` and click-to-add edits take a finger's tap.
+
+In a dense chart, a tap near a mark takes the mark in place of the empty space beside the mark.
+
+## Scrolling past a chart
+
+A drag that starts on an editable mark edits the mark, and the page stays still. A drag on the plot of a chart with a plane gesture (`draw`, `sweep`, `nearest`, `probe`) also runs the gesture and keeps the page still. A swipe anywhere else scrolls the page.
+
+A chart with a plane gesture that fills the screen leaves no place to start a scroll. Keep such a chart shorter than the screen, or leave a margin beside the chart.
+
+## Pressing in place of hovering
+
+A touch screen reports no hover. Tips and the crosshair show while your finger rests on the chart and hide when you lift the finger, so press a mark to read the mark's tip. Set `touch: false` on [`guides.tip`](https://elicitjs.github.io/guides/tooltips.md#tips) or [`guides.crosshair`](https://elicitjs.github.io/guides/tooltips.md#crosshair) to show the guide only for a mouse.
+
+A `probe` edit draws the change as a ghost while you drag, and commits the change when you lift the finger. A tap commits the change at once. When the edit sets a `stage`, each commit also moves the chart to the next stage, unless the edit sets `advance: false`.
+
+The [UI layer](https://elicitjs.github.io/ui.md) shows its icons and grips on the selected row as well as on the hovered row. Give the mark a `select()` edit, then tap a mark to show the mark's controls, and drag a grip with your finger.
+
+## Gestures that need a keyboard or a wheel
+
+- A phone cannot reach an edit gated on a key, such as `when: when.shift`. Leave ungated every edit that a phone user needs.
+- `edit.view.zoom` zooms when a mouse wheel turns, which a phone cannot do. A pinch does not zoom the chart.
+- Arrow-key nudging requires a keyboard.
+
+A double tap counts as a double click, so `dblclick` edits run on a phone.

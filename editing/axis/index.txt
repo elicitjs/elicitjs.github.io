@@ -1,0 +1,569 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","1439","static/chunks/app/editing/axis/page-99fe2cd0e222e13f.js"],"DocShell"]
+8:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","1439","static/chunks/app/editing/axis/page-99fe2cd0e222e13f.js"],"ApiReference"]
+35:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/416eeee11e385220.css","style"]
+0:{"P":null,"b":"vdmpzBk0xLO2wjTP_IUtK","p":"","c":["","editing","axis",""],"i":false,"f":[[["",{"children":["editing",{"children":["axis",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/416eeee11e385220.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["editing",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["axis",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Axes and view: rescale, zoom & pan"}],"\n",["$","p",null,{"className":"lead","children":["An ",["$","code",null,{"className":"inline","children":"edit"}]," on an axis writes the field's ",["$","strong",null,{"children":"domain"}]," on the schema, where an edit on a mark writes a value in a row. ",["$","code",null,{"className":"inline","children":"edit.axis.scale()"}]," lets you drag the ends of a numeric axis, and ",["$","code",null,{"className":"inline","children":"edit.scale.categories()"}]," adds, renames and removes the categories of a categorical axis. The edits in the chart's ",["$","code",null,{"className":"inline","children":"view"}]," zoom and pan the whole plot, ",["$","code",null,{"className":"inline","children":"chart.view"}]," drives the same zoom and pan from your own controls, and ",["$","code",null,{"className":"inline","children":"chart.setDomain(field, domain)"}]," writes a single field's domain directly."]}],"\n",["$","$L8",null,{"entries":[{"name":"edit.axis.scale(options)","json":["edit.axis.scale"],"summary":["Lets you drag a handle at either end of a numeric or temporal axis. The drag writes a new ",["$","code",null,{"className":"inline","children":"[min, max]"}]," domain for the axis’s fields, and the opposite end keeps its value."],"signatures":["edit.axis.scale({ field, mode }) → Edit"],"options":[{"name":"field","type":"string","default":"all on axis","desc":["The schema field whose domain the edit writes. Defaults to every field on the axis’s scale, such as the ",["$","code",null,{"className":"inline","children":"mean"}],", ",["$","code",null,{"className":"inline","children":"lo"}]," and ",["$","code",null,{"className":"inline","children":"hi"}]," of an error bar."]},{"name":"mode","type":"'rescale'|'grow'","default":"'rescale'","desc":"$L9"}],"returns":"$La"},{"name":"edit.scale.categories(options)","json":["edit.scale.categories"],"summary":"$Lb","signatures":["edit.scale.categories({ field, mode }) → Edit[]"],"options":[{"name":"field","type":"string","default":"every field on the axis","desc":"The categorical field whose domain the edit writes, with the field's rows on a rename or a removal. Defaults to every field on the scale."},{"name":"mode","type":"'rescale'|'grow'","default":"'rescale'","desc":"$Lc"}],"returns":"$Ld"},{"name":"view","summary":"$Le","signatures":["Elicit({ view: { edits: [edit.view.zoom(), edit.view.pan()] }, … })"],"options":[{"name":"edits","type":"Edit[]","default":"—","desc":"The view's edits. A view edit placed on a mark or an axis logs an edit-never-fires warning. Place every view edit here."}]},{"name":"edit.view.zoom(options)","json":["edit.view.zoom"],"summary":"$Lf","signature":"edit.view.zoom({ channels, factor, limit, minSpan, min, max, mode, when }) → Edit","options":[{"name":"channels","type":"('x' | 'y')[]","default":"['x', 'y']","desc":"The axes that the zoom moves. With both axes, one factor scales both domains."},{"name":"factor","type":"number","default":"1.2","desc":"$L10"},{"name":"limit","type":"'declared' | [lo, hi] | false","default":"'declared'","desc":"$L11"},{"name":"minSpan","type":"number","default":"—","desc":"$L12"},{"name":"min","type":"number","default":"—","desc":"$L13"},{"name":"max","type":"number","default":"—","desc":"$L14"},{"name":"mode","type":"'domain' | 'magnify'","default":"'domain'","desc":"$L15"},{"name":"when","type":"(ctx) => boolean","default":"—","desc":"$L16"}],"returns":"$L17"},{"name":"edit.view.pan(options)","json":["edit.view.pan"],"summary":"$L18","signature":"edit.view.pan({ channels, limit, when }) → Edit","options":[{"name":"channels","type":"('x' | 'y')[]","default":"['x', 'y']","desc":"The axes that the pan moves."},{"name":"limit","type":"'declared' | [lo, hi] | false","default":"'declared'","desc":"$L19"},{"name":"when","type":"(ctx) => boolean","default":"—","desc":"$L1a"}],"returns":"$L1b"},{"name":"clip","summary":"$L1c","signatures":["Elicit({ clip: true | false, … })","Elicit({ clip: { padding: 6 }, … })","Elicit({ clip: { padding: { top: 4, bottom: 4 } }, … })","text({ clip: false, … })   // on a mark"],"options":[{"name":"clip","type":"boolean | { padding }","default":"on with zoom or pan","desc":"$L1d"},{"name":"padding","type":"number | { top, right, bottom, left }","default":"0","desc":"How far past the plot area the marks still draw, in pixels: one number for every side, or a number per side."},{"name":"clip (on a mark)","type":"boolean","default":"follows the chart","desc":"$L1e"}]},{"name":"chart.view","json":false,"summary":"$L1f","signatures":["chart.view.zoomBy(factor, aboutOrOptions?) → boolean","chart.view.panBy(dx, dy, options?) → boolean","chart.view.reset(options?) → boolean","chart.view.get() → ViewState"],"options":[{"name":"zoomBy(factor, aboutOrOptions?)","type":"(number, Point | ViewZoomByOptions) → boolean","default":"—","desc":"$L20"},{"name":"panBy(dx, dy, options?)","type":"(number, number, ViewPanByOptions) → boolean","default":"—","desc":"$L21"},{"name":"reset(options?)","type":"({ channels? }) → boolean","default":"—","desc":"$L22"},{"name":"get()","type":"() → ViewState","default":"—","desc":"$L23"}],"returns":"$L24"},{"name":"chart.setDomain(field, domain, options)","json":false,"summary":"$L25","signatures":["chart.setDomain(\"x\", [20, 40])   // → true","chart.setDomain(\"x\", null)       // restore the declared domain","chart.setDomain(\"weight\", [0, 5], { table: \"links\" })"],"options":[{"name":"field","type":"string","default":"—","desc":"$L26"},{"name":"domain","type":"any[] | null","default":"—","desc":"$L27"},{"name":"options.table","type":"string","default":"the primary table","desc":"The table that declares the field."}],"returns":"$L28"}]}],"\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32"]}],null,"$L33"]}],{},null,false]},null,false]},null,false]},null,false],"$L34",false]],"m":"$undefined","G":["$35",[]],"s":false,"S":true}
+36:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","1439","static/chunks/app/editing/axis/page-99fe2cd0e222e13f.js"],"Example"]
+37:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","1439","static/chunks/app/editing/axis/page-99fe2cd0e222e13f.js"],""]
+46:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","1439","static/chunks/app/editing/axis/page-99fe2cd0e222e13f.js"],"CodeBlock"]
+47:I[30887,[],"OutletBoundary"]
+49:I[13766,[],"AsyncMetadataOutlet"]
+4b:I[30887,[],"ViewportBoundary"]
+4d:I[30887,[],"MetadataBoundary"]
+4e:"$Sreact.suspense"
+9:[["$","code",null,{"className":"inline","children":"rescale"}]," keeps the chart’s size, so the marks move closer together or further apart. ",["$","code",null,{"className":"inline","children":"grow"}]," keeps the pixels per unit and resizes the chart instead."]
+a:["An ",["$","b",null,{"children":"Edit"}]," with ",["$","code",null,{"className":"inline","children":"target: \"domain\""}],". The edit’s ",["$","code",null,{"className":"inline","children":"apply"}]," returns ",["$","code",null,{"className":"inline","children":["{"," domains, resize? ","}"]}],". Elicit.js writes the new domain to the schema, and in grow mode also resizes the chart."]
+b:"Adds, renames and removes the categories of a categorical or ordinal scale, from any element that draws the scale: an axis or a legend. Double-click the ＋ to type a new category, double-click a label or a swatch to type a new name, and click the × beside a label to remove its category. A rename or a removal writes every column on the scale, in every table that the scale draws."
+c:[["$","code",null,{"className":"inline","children":"rescale"}]," keeps the chart’s size, so each band narrows as you add a category. ",["$","code",null,{"className":"inline","children":"grow"}]," keeps each band’s pixel width and resizes the chart by one band per category, such as when a 5-point Likert scale grows to 7 points."]
+d:["An ",["$","b",null,{"children":"array of three Edits"}],", each with ",["$","code",null,{"className":"inline","children":"type: \"scale.categories\""}]," and ",["$","code",null,{"className":"inline","children":"target: \"domain\""}],". Each edit’s ",["$","code",null,{"className":"inline","children":"action"}]," names its control: ",["$","code",null,{"className":"inline","children":"\"add\""}],", ",["$","code",null,{"className":"inline","children":"\"rename\""}]," or ",["$","code",null,{"className":"inline","children":"\"remove\""}],". A rename relabels the rows in the category, and a removal deletes those rows. An add creates no rows. In grow mode, an add or a removal also resizes the chart."]
+e:["A spec option that holds the edits on the view: ",["$","code",null,{"className":"inline","children":"edit.view.zoom()"}]," and ",["$","code",null,{"className":"inline","children":"edit.view.pan()"}],". The view edits move the ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," domains as a window, and on a map the ",["$","code",null,{"className":"inline","children":"lon"}]," and ",["$","code",null,{"className":"inline","children":"lat"}]," domains. A view edit reads no axis, so the view zooms and pans a chart with ",["$","code",null,{"className":"inline","children":"axes: false"}],"."]
+f:["Narrows or widens the view on the mouse wheel, about the value under the pointer. The zoom writes the schema’s domains, and every row keeps its values. Declare the zoom in the view: ",["$","code",null,{"className":"inline","children":"view: { edits: [edit.view.zoom()] }"}],"."]
+10:["The factor by which one wheel notch, 100 px of wheel travel, scales the span. Scrolling up divides the span by ",["$","code",null,{"className":"inline","children":"factor"}],", and scrolling down multiplies the span by ",["$","code",null,{"className":"inline","children":"factor"}],"."]
+11:["The widest domain that a zoom-out reaches: the field’s domain as declared in the schema, an explicit ",["$","code",null,{"className":"inline","children":"[lo, hi]"}],", or ",["$","code",null,{"className":"inline","children":"false"}]," for no limit."]
+12:["The narrowest span that a zoom-in reaches, in data units. Use ",["$","code",null,{"className":"inline","children":"minSpan"}]," with one channel. With both channels, use ",["$","code",null,{"className":"inline","children":"max"}],"."]
+13:["The lowest zoom level, as a multiple of the declared view. ",["$","code",null,{"className":"inline","children":"0.5"}]," shows twice the declared span and also requires ",["$","code",null,{"className":"inline","children":"limit: false"}],"."]
+14:["The highest zoom level, as a multiple of the declared view. ",["$","code",null,{"className":"inline","children":"8"}]," stops at eight times the declared size."]
+15:[["$","code",null,{"className":"inline","children":"domain"}]," moves positions and keeps every pixel size. ",["$","code",null,{"className":"inline","children":"magnify"}]," also scales sizes, text, strokes and layout gaps with the view."]
+16:["Runs the zoom only when ",["$","code",null,{"className":"inline","children":"when"}]," returns ",["$","code",null,{"className":"inline","children":"true"}],", such as ",["$","code",null,{"className":"inline","children":"when.alt"}]," for a wheel with Alt held. Declare one zoom per channel, with ",["$","code",null,{"className":"inline","children":"when.alt"}]," on one and ",["$","code",null,{"className":"inline","children":"when.noAlt"}]," on the other, to zoom the axes separately."]
+17:["An ",["$","b",null,{"children":"Edit"}]," scoped to ",["$","code",null,{"className":"inline","children":"view"}],". The zoom acts on continuous scales, numeric or temporal. Elicit.js records a burst of wheel ticks as one undo step."]
+18:["Moves the view when you drag the plot. The pan writes the schema’s domains, and every row keeps its values. Declare the pan beside ",["$","code",null,{"className":"inline","children":"edit.view.zoom()"}],": ",["$","code",null,{"className":"inline","children":"view: { edits: [edit.view.zoom(), edit.view.pan()] }"}],"."]
+19:["The bound on the pan: the field’s domain as declared in the schema, an explicit ",["$","code",null,{"className":"inline","children":"[lo, hi]"}],", or ",["$","code",null,{"className":"inline","children":"false"}]," for no limit. At the bound, the view stops and keeps its span."]
+1a:["Runs the pan only when ",["$","code",null,{"className":"inline","children":"when"}]," returns ",["$","code",null,{"className":"inline","children":"true"}],", such as ",["$","code",null,{"className":"inline","children":"when.shift"}]," to pan only with Shift held."]
+1b:["An ",["$","b",null,{"children":"Edit"}]," scoped to ",["$","code",null,{"className":"inline","children":"view"}],". The pan acts on continuous scales, numeric or temporal. A press on a mark with an edit of its own runs that mark’s edit. Elicit.js records one drag as one undo step."]
+1c:["A spec option that clips the marks to the plot area, axis to axis. Only the part of a mark inside the clip takes a press or shows a tip. Guides drawn at data positions are clipped with the marks. Axes, legends, tooltips and marks with ",["$","code",null,{"className":"inline","children":"clip: false"}]," draw in the margins."]
+1d:["Defaults to on when the view declares ",["$","code",null,{"className":"inline","children":"edit.view.zoom()"}]," or ",["$","code",null,{"className":"inline","children":"edit.view.pan()"}],", and to off otherwise. The object form turns clipping on."]
+1e:[["$","code",null,{"className":"inline","children":"false"}]," draws the mark past the clip. On a ",["$","code",null,{"className":"inline","children":"composite"}],", ",["$","code",null,{"className":"inline","children":"clip: false"}]," applies to every part."]
+1f:["Zooms, pans, resets and reads the plot’s view from outside the chart, using the same clamping and focal-point math as ",["$","code",null,{"className":"inline","children":"edit.view.zoom()"}]," and ",["$","code",null,{"className":"inline","children":"edit.view.pan()"}],". Every write commits all affected axes in one undo step and one ",["$","code",null,{"className":"inline","children":"change"}]," event."]
+20:["Scales the view by ",["$","code",null,{"className":"inline","children":"factor"}]," (",["$","code",null,{"className":"inline","children":"> 1"}]," zooms in, ",["$","code",null,{"className":"inline","children":"< 1"}]," zooms out). The second argument takes a focal point ",["$","code",null,{"className":"inline","children":"{ x, y }"}]," in plot pixels (default: the plot’s centre) or ",["$","code",null,{"className":"inline","children":"{ channels, about, limit, minSpan, min, max }"}],". Omitted options inherit from the chart’s declared ",["$","code",null,{"className":"inline","children":"edit.view.zoom()"}],", falling back to ",["$","code",null,{"className":"inline","children":"channels: ['x', 'y']"}]," and ",["$","code",null,{"className":"inline","children":"limit: 'declared'"}],"."]
+21:["Slides the view by ",["$","code",null,{"className":"inline","children":"dx"}]," and ",["$","code",null,{"className":"inline","children":"dy"}]," plot pixels, matching the direction of ",["$","code",null,{"className":"inline","children":"edit.view.pan()"}],". ",["$","code",null,{"className":"inline","children":"options"}]," accepts ",["$","code",null,{"className":"inline","children":"{ channels, limit }"}]," and inherits from the chart’s declared ",["$","code",null,{"className":"inline","children":"edit.view.pan()"}]," when omitted."]
+22:["Restores the moved axes (or only ",["$","code",null,{"className":"inline","children":"options.channels"}],") to their declared schema domains in one undo step."]
+23:["Returns ",["$","code",null,{"className":"inline","children":"{ level, levels, domains, zoomed }"}],". ",["$","code",null,{"className":"inline","children":"level"}]," reports the zoom multiple relative to the declared view, ",["$","code",null,{"className":"inline","children":"levels"}]," and ",["$","code",null,{"className":"inline","children":"domains"}]," hold cloned per-axis values (",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}],", or ",["$","code",null,{"className":"inline","children":"lon"}]," and ",["$","code",null,{"className":"inline","children":"lat"}]," on a map), and ",["$","code",null,{"className":"inline","children":"zoomed"}]," reports whether any axis differs from its declared domain."]
+24:[["$","code",null,{"className":"inline","children":"zoomBy"}],", ",["$","code",null,{"className":"inline","children":"panBy"}]," and ",["$","code",null,{"className":"inline","children":"reset"}]," return ",["$","code",null,{"className":"inline","children":"true"}]," when any domain changed and ",["$","code",null,{"className":"inline","children":"false"}]," otherwise. Invalid arguments or calls on a destroyed chart return ",["$","code",null,{"className":"inline","children":"false"}]," and log a warning."]
+25:["Writes a field’s domain from outside the chart, such as from a zoom button or a reset control. The write commits as a wheel tick or a pan does: as one undo step that fires ",["$","code",null,{"className":"inline","children":"change"}],", and every chart on the dataset redraws."]
+26:["The schema field whose domain ",["$","code",null,{"className":"inline","children":"setDomain"}]," writes. ",["$","code",null,{"className":"inline","children":"setDomain"}]," writes that one field, with the domain as given."]
+27:["The new domain, or ",["$","code",null,{"className":"inline","children":"null"}]," for the domain declared in the schema. On a field declared with no domain, ",["$","code",null,{"className":"inline","children":"null"}]," removes a domain that an earlier call wrote."]
+28:[["$","code",null,{"className":"inline","children":"true"}]," when ",["$","code",null,{"className":"inline","children":"setDomain"}]," writes the domain. ",["$","code",null,{"className":"inline","children":"false"}],", with a warning, when the table declares no such field or the domain does not fit the field’s type: ",["$","code",null,{"className":"inline","children":"[min, max]"}]," for a numeric or temporal field, a list of distinct values for a categorical one. ",["$","code",null,{"className":"inline","children":"false"}],", with no warning, when the domain already matches, or when ",["$","code",null,{"className":"inline","children":"null"}]," finds no domain to restore or remove."]
+29:["$","section",null,{"id":"numeric","children":[["$","h2",null,{"className":"section","children":"Dragging a numeric axis to rescale it"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"axisX({ edit: edit.axis.scale() })"}]," adds a draggable handle at each end of the axis. Drag a handle toward the middle to widen the domain, so the marks move closer together in the same chart. Drag the handle outward to narrow the domain. The opposite end keeps its value. The grid, guides and marks redraw on the new domain, and every row keeps its values."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"mode: \"grow\""}]," keeps the pixels per unit and resizes the chart instead."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L36",".2",{"code":"const chart = Elicit({\n  width: 420,\n  height: 280,\n  margins: {\n    top: 16,\n    right: 18,\n    bottom: 40,\n    left: 44,\n  },\n  data: [\n    { x: 20, y: 30 },\n    { x: 55, y: 65 },\n    { x: 90, y: 20 },\n  ],\n  schema: {\n    x: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n    y: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n  },\n  axes: false,\n  marks: [\n    gridX(),\n    axisY(),\n    axisX({\n      title: \"x\",\n      edit: edit.axis.scale(),\n    }),\n    point({\n      fill: \"#8A78C0\",\n      size: 7,\n      channels: {\n        x: { field: \"x\" },\n        y: { field: \"y\" },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"An x-axis rescaled in place by its end handles","blurb":"Dragging a handle writes a new domain for x to the schema. The grid and the points redraw on the new domain.","try":[["$","b",null,{"children":"Drag"}]," the blue handle at either end of the x-axis. The opposite end keeps its value, and the points move to the new scale."]}],["$","$L36",".3",{"code":"const chart = Elicit({\n  width: 360,\n  height: 260,\n  margins: {\n    top: 16,\n    right: 18,\n    bottom: 40,\n    left: 44,\n  },\n  data: [\n    { x: 20, y: 30 },\n    { x: 90, y: 55 },\n  ],\n  schema: {\n    x: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n    y: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n  },\n  axes: false,\n  marks: [\n    axisY(),\n    axisX({\n      title: \"x\",\n      edit: edit.axis.scale({ mode: \"grow\" }),\n    }),\n    point({\n      fill: \"#315228\",\n      size: 7,\n      channels: {\n        x: { field: \"x\" },\n        y: { field: \"y\" },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"An axis drag that resizes the chart","blurb":"With mode: 'grow', the axis keeps its pixels per unit, so the chart grows or shrinks to fit the new domain.","try":[["$","b",null,{"children":"Drag"}]," the handle at the right end of the x-axis. The chart grows or shrinks, and the points keep their spacing."]}]]}]]}]
+2a:["$","section",null,{"id":"categorical","children":[["$","h2",null,{"className":"section","children":"Adding, renaming and removing categories"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"axisX({ edit: edit.scale.categories() })"}]," adds three controls to a categorical axis:"],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":"Double-click a label to type a new name. The rename also relabels every row in that category."}],"\n",["$","li",null,{"children":"Click the × beside a label to remove the category. The removal also deletes every row in that category."}],"\n",["$","li",null,{"children":"Double-click the ＋ after the last label to type a new category. The new category starts with no rows."}],"\n"]}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"edit.scale.categories()"}]," returns an array of three edits, and each edit's ",["$","code",null,{"className":"inline","children":"action"}]," names its control: ",["$","code",null,{"className":"inline","children":"\"add\""}],", ",["$","code",null,{"className":"inline","children":"\"rename\""}]," or ",["$","code",null,{"className":"inline","children":"\"remove\""}],". Pass a subset, and the axis draws only those controls. ",["$","code",null,{"className":"inline","children":"edit.scale.categories().filter((e) => e.action !== \"add\")"}]," renames and removes, and draws no ＋."],"className":"intro"}],["$","p",".3",{"children":["The edit writes the domain of the ",["$","strong",null,{"children":"scale"}],", so a ",["$","$L37",null,{"href":"/editing/legend#domain-authoring","children":"legend"}]," that draws the same scale takes the same edit. When one scale draws several columns or tables, a rename or a removal writes all of them."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L36",".4",{"code":"const chart = Elicit({\n  width: 420,\n  height: 280,\n  margins: {\n    top: 16,\n    right: 18,\n    bottom: 48,\n    left: 44,\n  },\n  data: [\n    { cat: \"Apples\", v: 6 },\n    { cat: \"Pears\", v: 9 },\n    { cat: \"Plums\", v: 4 },\n  ],\n  schema: {\n    cat: {\n      type: \"categorical\",\n      domain: [\"Apples\", \"Pears\", \"Plums\"],\n    },\n    v: {\n      type: \"quantitative\",\n      domain: [0, 12],\n    },\n  },\n  axes: false,\n  marks: [\n    axisY(),\n    axisX({ edit: edit.scale.categories() }),\n    bar({\n      fill: \"#50AEB7\",\n      channels: {\n        x: { field: \"cat\" },\n        y: { field: \"v\" },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A category axis with controls to add, rename and remove","blurb":"axisX takes edit.scale.categories(), so each fruit's label can be renamed or removed, and the ＋ adds a fruit.","try":[["$","b",null,{"children":"Double-click"}]," ＋ to add a category, ",["$","b",null,{"children":"double-click"}]," a label to rename the category, or ",["$","b",null,{"children":"click"}]," × to remove the category and its bar."]}],["$","$L36",".5",{"code":"const chart = Elicit({\n  width: 320,\n  height: 240,\n  margins: {\n    top: 16,\n    right: 18,\n    bottom: 46,\n    left: 40,\n  },\n  data: [\n    { step: \"1\", n: 3 },\n    { step: \"2\", n: 6 },\n    { step: \"3\", n: 9 },\n    { step: \"4\", n: 5 },\n    { step: \"5\", n: 2 },\n  ],\n  schema: {\n    step: {\n      type: \"ordinal\",\n      domain: [\"1\", \"2\", \"3\", \"4\", \"5\"],\n    },\n    n: {\n      type: \"quantitative\",\n      domain: [0, 12],\n    },\n  },\n  axes: false,\n  marks: [\n    axisY(),\n    axisX({\n      edit: edit.scale.categories({ mode: \"grow\" }),\n    }),\n    bar({\n      fill: \"#2B5D87\",\n      channels: {\n        x: { field: \"step\" },\n        y: { field: \"n\" },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A Likert scale that widens the chart as points are added","blurb":"With mode: 'grow', each band keeps its width, and the chart grows by one band for each point you add. A 5-point scale extends to 7 points at the same bar width.","try":"$L38"}]]}]]}]
+39:T5fb,const chart = Elicit({
+  width: 420,
+  height: 280,
+  margins: {
+    top: 16,
+    right: 18,
+    bottom: 32,
+    left: 40,
+  },
+  schema: {
+    x: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    y: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  data: [
+    { x: 12, y: 20 },
+    { x: 24, y: 42 },
+    { x: 38, y: 35 },
+    { x: 47, y: 58 },
+    { x: 55, y: 51 },
+    { x: 63, y: 70 },
+    { x: 71, y: 64 },
+    { x: 86, y: 82 },
+  ],
+  // The wheel zooms x and y by one factor, about the
+  // value under the pointer.
+  view: { edits: [edit.view.zoom()] },
+  marks: [
+    point({
+      fill: "#8A78C0",
+      size: 6,
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+      },
+      edits: [move({ channels: ["x", "y"] })],
+    }),
+  ],
+});
+mount(chart.dom());
+
+// `chart.view` zooms and resets both axes in one undo
+// step, reusing the view's `edit.view.zoom()` limits.
+const controls = document.createElement("div");
+controls.style.cssText =
+  "display:flex;gap:8px;margin-top:10px;font:12px system-ui";
+const addButton = (label, onclick) => {
+  const b = document.createElement("button");
+  b.textContent = label;
+  b.onclick = onclick;
+  b.style.cssText =
+    "padding:4px 10px;border:1px solid #BCC9D4;border-radius:6px;background:transparent;color:inherit;cursor:pointer";
+  controls.append(b);
+};
+addButton("Zoom in", () => chart.view.zoomBy(2));
+addButton("Zoom out", () => chart.view.zoomBy(0.5));
+addButton("Reset", () => chart.view.reset());
+mount(controls);
+2b:["$","section",null,{"id":"wheel","children":[["$","h2",null,{"className":"section","children":"Zooming with the wheel"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"edit.view.zoom()"}]," zooms the plot on the mouse wheel. Declare the zoom in the spec's ",["$","code",null,{"className":"inline","children":"view"}],": ",["$","code",null,{"className":"inline","children":"view: { edits: [edit.view.zoom()] }"}],". Scroll up to zoom in and down to zoom out. The value under the pointer keeps its position."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"edit.view.zoom()"}]," scales the ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}]," domains by one factor. Set ",["$","code",null,{"className":"inline","children":"channels: [\"x\"]"}]," or ",["$","code",null,{"className":"inline","children":"channels: [\"y\"]"}]," to zoom one axis and keep the other axis's domain. A view edit reads no axis, so a chart with ",["$","code",null,{"className":"inline","children":"axes: false"}]," zooms in the same way."],"className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"limit"}]," sets the widest domain that a zoom-out reaches, and defaults to ",["$","code",null,{"className":"inline","children":"\"declared\""}],", the domain that the schema declares. With the default, you can always scroll back to the full declared view and no further. Set ",["$","code",null,{"className":"inline","children":"limit"}]," to ",["$","code",null,{"className":"inline","children":"[lo, hi]"}]," for another bound, or to ",["$","code",null,{"className":"inline","children":"false"}]," for none. ",["$","code",null,{"className":"inline","children":"min"}]," and ",["$","code",null,{"className":"inline","children":"max"}]," set the lowest and highest zoom levels, as multiples of the declared view: ",["$","code",null,{"className":"inline","children":"max: 8"}]," stops at eight times the declared size."],"className":"intro"}],["$","p",".3",{"children":["Elicit.js records a burst of wheel ticks as one step in ",["$","$L37",null,{"href":"/editing/history","children":"history"}],", so one undo restores the domain from before you scrolled. Each tick fires ",["$","code",null,{"className":"inline","children":"change"}],", and ",["$","code",null,{"className":"inline","children":"chart.getSchema()"}]," returns the current domain. The dataset holds the schema, so ",["$","$L37",null,{"href":"/dataset","children":"charts that share a dataset"}]," zoom together."],"className":"intro"}],["$","p",".4",{"children":["Zoom acts on numeric and temporal axes, and on ",["$","$L37",null,{"href":"/marks/geo#zoom-pan","children":"a map"}],", where the zoom moves the ",["$","code",null,{"className":"inline","children":"lon"}]," and ",["$","code",null,{"className":"inline","children":"lat"}]," domains. An edit on a mark converts the pointer through the zoomed scale, so a drag writes the value under the pointer at every zoom level. A zoom changes only the drawn window. The declared domain still bounds each value, so you can drag a point past the edge of the window, and the plot clips the point at the edge. The buttons in this example call ",["$","code",null,{"className":"inline","children":"chart.view.zoomBy"}]," and ",["$","code",null,{"className":"inline","children":"chart.view.reset"}]," (see ",["$","a",null,{"href":"#programmatic-view","children":"below"}],")."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L36",".5",{"code":"$39","title":"Zooming both axes with the wheel and with buttons","blurb":"The view declares edit.view.zoom(). Zoom in and Zoom out scale both axes about the centre of the view, and Reset restores the declared domains.","try":"$L3a"}]]}]]}]
+3b:T8a3,// The line shows a year of weekly rainfall. Zoom in,
+// then drag the plot to pan along the year.
+const data = d3.range(53).map((week) => ({
+  week,
+  rain: Math.round(
+    40 +
+      25 * Math.sin(week / 8) +
+      10 * Math.cos(week / 3),
+  ),
+}));
+
+const chart = Elicit({
+  width: 460,
+  height: 260,
+  margins: {
+    top: 16,
+    right: 18,
+    bottom: 32,
+    left: 40,
+  },
+  schema: {
+    week: {
+      type: "quantitative",
+      domain: [0, 52],
+    },
+    rain: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  data,
+  // Zoom and pan both write the `week` domain, so each
+  // starts from the domain that the other left.
+  // `channels: ["x"]` keeps the y domain fixed.
+  view: {
+    edits: [
+      edit.view.zoom({
+        channels: ["x"],
+        minSpan: 4,
+      }),
+      edit.view.pan({ channels: ["x"] }),
+    ],
+  },
+  marks: [
+    lineY({
+      stroke: "#2B5D87",
+      strokeWidth: 2,
+      channels: {
+        x: { field: "week" },
+        y: { field: "rain" },
+      },
+    }),
+    point({
+      fill: "#2B5D87",
+      size: 4,
+      channels: {
+        x: { field: "week" },
+        y: {
+          field: "rain",
+          edit: move(),
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+
+// `chart.view.zoomBy()` inherits `channels: ["x"]` and
+// `minSpan: 4` from `edit.view.zoom()` above.
+const controls = document.createElement("div");
+controls.style.cssText =
+  "display:flex;gap:8px;align-items:center;margin-top:10px;font:12px system-ui";
+const addButton = (label, onclick) => {
+  const b = document.createElement("button");
+  b.textContent = label;
+  b.onclick = onclick;
+  b.style.cssText =
+    "padding:4px 10px;border:1px solid #BCC9D4;border-radius:6px;background:transparent;color:inherit;cursor:pointer";
+  controls.append(b);
+};
+addButton("Zoom in", () => chart.view.zoomBy(2));
+addButton("Zoom out", () => chart.view.zoomBy(0.5));
+addButton("Reset", () => chart.view.reset());
+const readout = document.createElement("span");
+controls.append(readout);
+mount(controls);
+
+const show = () => {
+  const [lo, hi] = chart.view.get().domains.x;
+  readout.textContent = `weeks ${lo.toFixed(1)} – ${hi.toFixed(1)}`;
+};
+chart.on("change", show);
+show();
+2c:["$","section",null,{"id":"pan","children":[["$","h2",null,{"className":"section","children":"Panning by dragging"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"edit.view.pan()"}]," moves the view when you drag the plot. Declare the pan in ",["$","code",null,{"className":"inline","children":"view.edits"}]," beside the zoom. The view follows the pointer on both axes, and ",["$","code",null,{"className":"inline","children":"channels: [\"x\"]"}]," pans along ",["$","code",null,{"className":"inline","children":"x"}]," only."],"className":"intro"}],["$","p",".1",{"children":"A press on a mark with an edit of its own still edits that mark. A press anywhere else on the plot pans.","className":"intro"}],["$","p",".2",{"children":["A pan stops at the declared domain and keeps the span of the view. ",["$","code",null,{"className":"inline","children":"limit"}]," takes the same values as on ",["$","code",null,{"className":"inline","children":"edit.view.zoom()"}],". Elicit.js records one drag as one undo step."],"className":"intro"}],["$","p",".3",{"children":"Zoom and pan write the same domains, so each starts from the domain that the other left. You can scroll to zoom in the middle of a pan.","className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L36",".4",{"code":"$3b","title":"Zooming and panning a year of weekly rainfall","blurb":"The view declares edit.view.zoom() and edit.view.pan() with channels: [\"x\"], so both move the week axis only. The buttons zoom about the centre of the view.","try":"$L3c"}]]}]]}]
+3d:Tcd5,// The nodes are the steps of a process. The layout
+// places the steps, and the links follow the steps.
+const chart = Elicit({
+  width: 520,
+  height: 380,
+  margins: {
+    top: 12,
+    right: 12,
+    bottom: 12,
+    left: 12,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      steps: {
+        role: "nodes",
+        fields: {
+          id: {
+            type: "categorical",
+            key: true,
+            open: true,
+          },
+          label: {
+            type: "categorical",
+            open: true,
+          },
+          w: {
+            type: "quantitative",
+            domain: [70, 220],
+          },
+          x: {
+            type: "quantitative",
+            domain: [0, 100],
+          },
+          y: {
+            type: "quantitative",
+            domain: [0, 100],
+          },
+        },
+      },
+      flows: {
+        role: "links",
+        directed: true,
+        fields: {
+          source: { type: "source" },
+          target: { type: "target" },
+        },
+      },
+    },
+  },
+  data: {
+    steps: [
+      { id: "ask", label: "Ask the question", w: 120 },
+      {
+        id: "draw",
+        label: "Draw a first guess",
+        w: 120,
+      },
+      { id: "show", label: "Show the data", w: 120 },
+      {
+        id: "revise",
+        label: "Revise the guess",
+        w: 120,
+      },
+      {
+        id: "save",
+        label: "Save both answers",
+        w: 120,
+      },
+    ],
+    flows: [
+      { source: "ask", target: "draw" },
+      { source: "draw", target: "show" },
+      { source: "draw", target: "save" },
+      { source: "show", target: "revise" },
+      { source: "revise", target: "save" },
+    ],
+  },
+  // `"magnify"` scales boxes, text, strokes and the
+  // layout's gaps with the view. `max: 6` stops at six
+  // times the declared size.
+  view: {
+    edits: [
+      edit.view.zoom({
+        mode: "magnify",
+        max: 6,
+      }),
+      edit.view.pan(),
+    ],
+  },
+  marks: [
+    link({
+      stroke: "#46596B",
+      strokeWidth: 1.5,
+      curve: "orthogonal",
+    }),
+    sticker({
+      id: "step",
+      fill: "#ECF3F9",
+      stroke: "#1D4467",
+      cornerRadius: 10,
+      maxWidth: 220,
+      edits: [editText({ multiline: true })],
+      channels: {
+        x: {
+          field: "x",
+          edit: move({
+            channels: ["x", "y"],
+            mode: "relative",
+          }),
+        },
+        y: { field: "y" },
+        // The `w` field sets the width, so a grip
+        // writes the same value at any zoom.
+        width: {
+          field: "w",
+          scale: { range: [70, 220] },
+        },
+        text: { field: "label" },
+      },
+    }),
+  ],
+  layout: [
+    layout.network.layered({
+      direction: "down",
+      gap: 18,
+      rankGap: 26,
+    }),
+  ],
+});
+mount(chart.dom());
+
+ui.attach(chart, [
+  ui.handles({ on: { mark: "step" } }),
+]);
+
+// The readout shows the zoom level: the declared span
+// divided by the current span.
+const readout = document.createElement("div");
+readout.style.cssText =
+  "margin-top:8px;font:12px system-ui";
+mount(readout);
+const show = () => {
+  const [lo, hi] =
+    chart.getSchema().tables.steps.fields.x.domain;
+  readout.textContent = `zoom ${Math.round((100 / (hi - lo)) * 100)}%`;
+};
+chart.on("change", show);
+show();
+2d:["$","section",null,{"id":"magnify","children":[["$","h2",null,{"className":"section","children":"Zooming sizes and text"}],[["$","p",".0",{"children":["A zoom changes the domain, so in the default mode, ",["$","code",null,{"className":"inline","children":"\"domain\""}],", only positions move. A ",["$","code",null,{"className":"inline","children":"size"}],", ",["$","code",null,{"className":"inline","children":"width"}],", ",["$","code",null,{"className":"inline","children":"height"}]," or font size in pixels keeps its size on screen at every zoom level."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"edit.view.zoom({ mode: \"magnify\" })"}]," scales every pixel length with the view. Each size you write applies at the declared domain. At twice the zoom, a box, its text, its stroke and its corner radius all draw twice as large. Axes, legends and ",["$","code",null,{"className":"inline","children":"ui"}]," grips keep their size."],"className":"intro"}],["$","p",".2",{"children":["A size encoded from a field stays a value in the row. Elicit.js grows the range of each length scale by the zoom level, so a drag converts a drawn length into the same value at any zoom level. For a ",["$","code",null,{"className":"inline","children":"width"}]," scale that converts 1 unit to 1 pixel at the declared domain, 40 pixels of grip travel at twice the zoom write 20 units."],"className":"intro"}],["$","p",".3",{"children":["A ",["$","$L37",null,{"href":"/layout","children":"layout"}]," also reads its ",["$","code",null,{"className":"inline","children":"gap"}],", ",["$","code",null,{"className":"inline","children":"rankGap"}]," and ",["$","code",null,{"className":"inline","children":"padding"}]," at the declared size. Zooming in spreads the rows and grows the gaps by the same factor. The positions that the layout wrote to the rows keep their values."],"className":"intro"}],["$","p",".4",{"children":["Use magnify mode on both axes, as ",["$","code",null,{"className":"inline","children":"channels"}]," defaults to. With ",["$","code",null,{"className":"inline","children":"channels: [\"x\"]"}],", widths follow the zoom and heights keep their size, so shapes stretch."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L36",".5",{"code":"$3d","title":"A board of notes zoomed in magnify mode","blurb":"edit.view.zoom() takes mode: \"magnify\", so the notes, their text and the layout's gaps grow with the view. The chart sets axes: false and places the notes with layout.network.layered().","try":"$L3e"}]]}]]}]
+3f:T7cc,// Each shape stores its edges as fields, `x0` to `x1`
+// and `y0` to `y1`. The edges are positions, so the
+// edges move with the zoom and the shape grows between
+// them.
+const data = [
+  { kind: "box", x0: 10, x1: 40, y0: 60, y1: 85 },
+  { kind: "box", x0: 52, x1: 70, y0: 30, y1: 52 },
+  { kind: "box", x0: 85, x1: 112, y0: 66, y1: 90 },
+  { kind: "circle", x0: 20, x1: 36, y0: 18, y1: 34 },
+  { kind: "circle", x0: 76, x1: 86, y0: 10, y1: 20 },
+  { kind: "circle", x0: 94, x1: 114, y0: 24, y1: 44 },
+];
+
+const chart = Elicit({
+  // The plot spans 360 × 300 px for 120 × 100 units,
+  // which gives 3 px a unit on both axes. A square in
+  // data units draws square on screen.
+  width: 400,
+  height: 340,
+  margins: {
+    top: 12,
+    right: 8,
+    bottom: 28,
+    left: 32,
+  },
+  schema: {
+    kind: {
+      type: "categorical",
+      domain: ["box", "circle"],
+    },
+    x0: {
+      type: "quantitative",
+      domain: [0, 120],
+    },
+    x1: {
+      type: "quantitative",
+      domain: [0, 120],
+    },
+    y0: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+    y1: {
+      type: "quantitative",
+      domain: [0, 100],
+    },
+  },
+  data,
+  view: {
+    edits: [
+      edit.view.zoom({ max: 8 }),
+      edit.view.pan(),
+    ],
+  },
+  marks: [
+    rect({
+      channels: {
+        x1: { field: "x0" },
+        x2: { field: "x1" },
+        y1: { field: "y0" },
+        y2: { field: "y1" },
+        fill: {
+          field: "kind",
+          scale: { range: ["#E8D3A9", "#A9CFC4"] },
+        },
+        // A corner radius of at least half the side
+        // draws a circle.
+        cornerRadius: {
+          fn: (d) => (d.kind === "circle" ? 999 : 6),
+        },
+      },
+      stroke: "#5E6E7C",
+      strokeWidth: 1,
+      // `mode: "relative"` keeps the shape's offset
+      // from the point you grabbed.
+      edits: [
+        move({
+          channels: ["x1", "x2", "y1", "y2"],
+          mode: "relative",
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+2e:["$","section",null,{"id":"data-sizes","children":[["$","h2",null,{"className":"section","children":"Sizes in data units"}],[["$","p",".0",{"children":["In the default ",["$","code",null,{"className":"inline","children":"\"domain\""}]," mode, a shape still grows with the zoom when its rows store the shape's edges as fields. Each edge is a position, and a position moves with the zoom, so a shape drawn between its edges grows as you zoom in. Elicit.js scales no size in this mode."],"className":"intro"}],["$","p",".1",{"children":["A ",["$","code",null,{"className":"inline","children":"rect"}]," with ",["$","code",null,{"className":"inline","children":"x1"}],"/",["$","code",null,{"className":"inline","children":"x2"}]," and ",["$","code",null,{"className":"inline","children":"y1"}],"/",["$","code",null,{"className":"inline","children":"y2"}]," spans those values on the zoomed scales, so the rect grows as you zoom in. A corner radius of at least half the side draws a circle. Give the plot the same pixels per unit on both axes, so a circle stays round. Text and strokes keep their pixel size."],"className":"intro"}],["$","p",".2",{"children":["Drag a shape with ",["$","code",null,{"className":"inline","children":"move({ channels: [\"x1\", \"x2\", \"y1\", \"y2\"], mode: \"relative\" })"}],". The relative ",["$","code",null,{"className":"inline","children":"move"}]," shifts both edges by the same amount on each axis, so the shape keeps its size."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L36",".3",{"code":"$3f","title":"Boxes and circles in data units","blurb":"The rect mark draws each shape between the fields x0 and x1 and the fields y0 and y1, and the view declares zoom and pan.","try":"$L40"}]]}]]}]
+41:T770,// The daily highs reach both ends of the domain, 0 and
+// 40. `padding` lets a point on the edge draw whole.
+//     `clip: false` on the text mark draws the latest
+//     reading's label in the margin.
+const data = d3.range(30).map((day) => ({
+  day,
+  high: Math.max(
+    0,
+    Math.min(
+      40,
+      Math.round(
+        20 + 18 * Math.sin(day / 3) + 6 * Math.cos(day),
+      ),
+    ),
+  ),
+}));
+
+const W = 460,
+  H = 260;
+const margins = {
+  top: 16,
+  right: 72,
+  bottom: 32,
+  left: 40,
+};
+
+const chart = Elicit({
+  width: W,
+  height: H,
+  margins,
+  schema: {
+    day: {
+      type: "quantitative",
+      domain: [0, 29],
+    },
+    high: {
+      type: "quantitative",
+      domain: [0, 40],
+    },
+  },
+  data,
+  // The clip spans the plot, grown by 6 px on every
+  // side.
+  clip: { padding: 6 },
+  view: {
+    edits: [
+      edit.view.zoom({
+        channels: ["x"],
+        minSpan: 5,
+      }),
+      edit.view.pan({ channels: ["x"] }),
+    ],
+  },
+  marks: [
+    lineY({
+      stroke: "#EE7B5E",
+      strokeWidth: 2,
+      channels: {
+        x: { field: "day" },
+        y: { field: "high" },
+      },
+    }),
+    point({
+      fill: "#EE7B5E",
+      size: 6,
+      channels: {
+        x: { field: "day" },
+        y: {
+          field: "high",
+          edit: move(),
+        },
+      },
+    }),
+    // The label sits 8 px past the plot's right edge,
+    // at the latest day's value. `clip: false` lets the
+    // label draw in the margin.
+    text({
+      clip: false,
+      textAnchor: "start",
+      fontSize: 12,
+      fill: "light-dark(#A33C25, #EE7B5E)",
+      channels: {
+        x: {
+          value: W - margins.left - margins.right + 8,
+        },
+        y: { field: "high" },
+        text: {
+          fn: (d, i, rows) =>
+            i === rows.length - 1
+              ? `${d.high}° today`
+              : "",
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+2f:["$","section",null,{"id":"clip","children":[["$","h2",null,{"className":"section","children":"Clipping to the plot"}],[["$","p",".0",{"children":"A chart that zooms or pans clips its marks to the plot area, axis to axis. Elicit.js hides the part of a mark past an axis, and only the part inside the plot takes a press or shows a tip. Guides drawn at data positions are clipped with the marks: reference lines, regions and edit guides, with their labels. Axes, legends and tooltips still draw in the margins.","className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"clip"}]," defaults to on when the view declares ",["$","code",null,{"className":"inline","children":"edit.view.zoom()"}]," or ",["$","code",null,{"className":"inline","children":"edit.view.pan()"}],", and to off otherwise. Set ",["$","code",null,{"className":"inline","children":"clip: false"}]," on the spec to turn clipping off, or ",["$","code",null,{"className":"inline","children":"clip: true"}]," to clip a chart with neither edit."],"className":"intro"}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"clip: { padding: 6 }"}]," clips to the plot area grown by 6 pixels, so a point on the edge of the domain draws whole. Pass one number for every side, or ",["$","code",null,{"className":"inline","children":"{ top, right, bottom, left }"}]," for each side. The object form turns clipping on."],"className":"intro"}],["$","p",".3",{"children":["Set ",["$","code",null,{"className":"inline","children":"clip: false"}]," on a mark to draw the mark past the clip, such as a label in the margin. Outside the plot, the mark also takes a press and shows a tip. On a ",["$","code",null,{"className":"inline","children":"composite"}],", ",["$","code",null,{"className":"inline","children":"clip: false"}]," applies to every part."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L36",".4",{"code":"$41","title":"A padded clip and a label drawn in the margin","blurb":"The spec sets clip: { padding: 6 }, so a point at 0 or 40 draws whole. The text mark sets clip: false, so the latest reading's label draws in the right margin.","try":"$L42"}]]}]]}]
+30:["$","section",null,{"id":"modifier","children":[["$","h2",null,{"className":"section","children":"One axis at a time"}],[["$","p",".0",{"children":["A plain wheel runs every ",["$","code",null,{"className":"inline","children":"edit.view.zoom()"}]," in the view. To zoom one axis at a time, declare one zoom per axis with ",["$","code",null,{"className":"inline","children":"channels"}],", and give each zoom a ",["$","code",null,{"className":"inline","children":"when"}]," that tests a modifier key: ",["$","code",null,{"className":"inline","children":"when.noAlt"}]," on one and ",["$","code",null,{"className":"inline","children":"when.alt"}]," on the other."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"minSpan"}]," sets the narrowest span that a zoom-in reaches, in data units. In this example, the month axis stops at a span of three months, and the value axis at ten units."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L36",".2",{"code":"// The line shows a forecast over 24 months. The plain\n// wheel zooms the months, and Alt + wheel zooms the\n// values.\nconst data = d3.range(25).map((m) => ({\n  month: m,\n  value: 50 + 20 * Math.sin(m / 4) + m * 0.8,\n}));\n\nconst chart = Elicit({\n  width: 440,\n  height: 260,\n  margins: {\n    top: 16,\n    right: 18,\n    bottom: 32,\n    left: 40,\n  },\n  schema: {\n    month: {\n      type: \"quantitative\",\n      domain: [0, 24],\n    },\n    value: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n  },\n  data,\n  view: {\n    edits: [\n      edit.view.zoom({\n        channels: [\"x\"],\n        when: when.noAlt,\n        minSpan: 3,\n      }),\n      edit.view.zoom({\n        channels: [\"y\"],\n        when: when.alt,\n        minSpan: 10,\n      }),\n    ],\n  },\n  marks: [\n    lineY({\n      stroke: \"#1B3F60\",\n      strokeWidth: 2,\n      channels: {\n        x: { field: \"month\" },\n        y: {\n          field: \"value\",\n          edit: move(),\n        },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Zooming time with the wheel and values with Alt","blurb":"The view declares one zoom on x with when.noAlt and one zoom on y with when.alt. minSpan sets how far each zoom narrows its axis.","try":[["$","b",null,{"children":"Scroll"}]," to zoom the months, or ",["$","b",null,{"children":"Alt + scroll"}]," to zoom the values. ",["$","b",null,{"children":"Drag"}]," a point on the line to change its value."]}]]}]]}]
+31:["$","section",null,{"id":"programmatic-view","children":[["$","h2",null,{"className":"section","children":"Zooming and panning from your own controls"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"chart.view"}]," drives the plot's view from buttons, keyboard shortcuts or host code, using the same domain math as ",["$","code",null,{"className":"inline","children":"edit.view.zoom()"}]," and ",["$","code",null,{"className":"inline","children":"edit.view.pan()"}],". Each call writes every moved axis atomically as one undo step and fires ",["$","code",null,{"className":"inline","children":"change"}]," once, and every chart on the dataset redraws."],"className":"intro"}],["$","ul",".1",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.view.zoomBy(factor, aboutOrOptions?)"}]," scales the view by ",["$","code",null,{"className":"inline","children":"factor"}],": a value above ",["$","code",null,{"className":"inline","children":"1"}]," zooms in, and a value below ",["$","code",null,{"className":"inline","children":"1"}]," zooms out. Pass a ",["$","code",null,{"className":"inline","children":"{ x, y }"}]," point in plot pixels as the second argument to zoom about that pixel instead of the centre of the plot, or pass an options object ",["$","code",null,{"className":"inline","children":"{ channels, about, limit, minSpan, min, max }"}],". Any omitted option inherits from the chart's declared ",["$","code",null,{"className":"inline","children":"edit.view.zoom()"}],", falling back to ",["$","code",null,{"className":"inline","children":"channels: [\"x\", \"y\"]"}]," and ",["$","code",null,{"className":"inline","children":"limit: \"declared\""}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.view.panBy(dx, dy, options?)"}]," shifts the view by ",["$","code",null,{"className":"inline","children":"dx"}]," and ",["$","code",null,{"className":"inline","children":"dy"}]," plot pixels, in the same direction as ",["$","code",null,{"className":"inline","children":"edit.view.pan()"}],": a positive ",["$","code",null,{"className":"inline","children":"dx"}]," moves the marks right and slides the domain left. Pass ",["$","code",null,{"className":"inline","children":"{ channels, limit }"}]," to override the declared ",["$","code",null,{"className":"inline","children":"edit.view.pan()"}]," options."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.view.reset(options?)"}]," restores every moved axis to its declared domain in one undo step. Pass ",["$","code",null,{"className":"inline","children":"{ channels }"}]," to reset only ",["$","code",null,{"className":"inline","children":"[\"x\"]"}]," or ",["$","code",null,{"className":"inline","children":"[\"y\"]"}],"."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"chart.view.get()"}]," returns ",["$","code",null,{"className":"inline","children":"{ level, levels, domains, zoomed }"}]," without mutating the chart. ",["$","code",null,{"className":"inline","children":"level"}]," reports the zoom multiple relative to the declared view (",["$","code",null,{"className":"inline","children":"1"}]," at the declared view), ",["$","code",null,{"className":"inline","children":"levels"}]," and ",["$","code",null,{"className":"inline","children":"domains"}]," report each axis (",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}],", or ",["$","code",null,{"className":"inline","children":"lon"}]," and ",["$","code",null,{"className":"inline","children":"lat"}]," on a map), and ",["$","code",null,{"className":"inline","children":"zoomed"}]," reports whether any axis differs from its declared domain."]}],"\n"]}],["$","p",".2",{"children":[["$","code",null,{"className":"inline","children":"chart.view"}]," moves the domains even when the spec omits ",["$","code",null,{"className":"inline","children":"view.edits"}],", so you can attach zoom buttons to a chart that leaves the wheel free for page scrolling. ",["$","code",null,{"className":"inline","children":"zoomBy"}],", ",["$","code",null,{"className":"inline","children":"panBy"}]," and ",["$","code",null,{"className":"inline","children":"reset"}]," return ","$L43"," when at least one domain changed, and ","$L44"," when the view already sat at its bound or declared domain."],"className":"intro"}],"$L45"],null]}]
+32:["$","section",null,{"id":"set-domain","children":[["$","h2",null,{"className":"section","children":"Setting a domain from outside the chart"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"chart.setDomain(field, domain)"}]," writes one field's domain directly when you know the exact domain you want, or when the field is categorical. The write commits as a wheel tick, a pan or a ",["$","code",null,{"className":"inline","children":"chart.view"}]," call does: as one undo step that fires ",["$","code",null,{"className":"inline","children":"change"}],", and every chart on the dataset redraws. Pass ",["$","code",null,{"className":"inline","children":"null"}]," to restore the domain declared in the schema."],"className":"intro"}],["$","p",".1",{"children":"On a numeric or temporal field, an edit accepts any value in the smallest interval that holds both the declared domain and the current domain. A narrower domain zooms in and keeps the declared bound on values. A wider domain lets values reach its ends.","className":"intro"}],["$","p",".2",{"children":["If the domain already matches, ",["$","code",null,{"className":"inline","children":"setDomain"}]," returns ",["$","code",null,{"className":"inline","children":"false"}]," without a warning, a ",["$","code",null,{"className":"inline","children":"change"}]," event or an undo step."],"className":"intro"}],["$","p",".3",{"children":[["$","code",null,{"className":"inline","children":"setDomain"}]," returns ",["$","code",null,{"className":"inline","children":"false"}]," and logs a warning when the table declares no such field, or when the domain does not fit the field's type. A numeric or temporal field takes ",["$","code",null,{"className":"inline","children":"[min, max]"}],". A categorical or ordinal field takes a list of distinct values. Pass ",["$","code",null,{"className":"inline","children":"{ table }"}]," to name a field of a table other than the primary one."],"className":"intro"}],["$","$L46",".4",{"children":["$","code",null,{"className":"language-js","children":"chart.setDomain(\"week\", [10, 26]);\nchart.setDomain(\"week\", null);\n"}]}]],null]}]
+33:["$","$L47",null,{"children":["$L48",["$","$L49",null,{"promise":"$@4a"}]]}]
+34:["$","$1","h",{"children":[null,[["$","$L4b",null,{"children":"$L4c"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L4d",null,{"children":["$","div",null,{"hidden":true,"children":["$","$4e",null,{"fallback":null,"children":"$L4f"}]}]}]]}]
+38:[["$","b",null,{"children":"Double-click"}]," ＋ to add a point. The chart widens, and the bars keep their width. ",["$","b",null,{"children":"Click"}]," × to remove a point and narrow the chart again."]
+3a:[["$","b",null,{"children":"Scroll"}]," over the plot, or ",["$","b",null,{"children":"click"}]," Zoom in. The axes narrow about the pointer or about the centre. ",["$","b",null,{"children":"Drag"}]," a point at any zoom level to move it."]
+3c:[["$","b",null,{"children":"Scroll"}],", or ",["$","b",null,{"children":"click"}]," Zoom in, to narrow the weeks. ",["$","b",null,{"children":"Drag"}]," the plot to pan along the year, or ",["$","b",null,{"children":"drag"}]," a point to change its rainfall."]
+3e:[["$","b",null,{"children":"Scroll"}]," to zoom, and the notes grow with the view. ",["$","b",null,{"children":"Drag"}]," the plot to pan, ",["$","b",null,{"children":"drag"}]," a note to move the note, or ",["$","b",null,{"children":"drag"}]," a grip on a note's side to resize the note."]
+40:[["$","b",null,{"children":"Scroll"}]," to zoom, and the shapes grow between their edges. ",["$","b",null,{"children":"Drag"}]," the plot to pan, or ",["$","b",null,{"children":"drag"}]," a shape to move it."]
+42:[["$","b",null,{"children":"Scroll"}]," to zoom and ",["$","b",null,{"children":"drag"}]," the plot to pan. ",["$","b",null,{"children":"Drag"}]," the last point, and the label in the margin follows the point's value."]
+43:["$","code",null,{"className":"inline","children":"true"}]
+44:["$","code",null,{"className":"inline","children":"false"}]
+45:["$","$L46",".3",{"children":["$","code",null,{"className":"language-js","children":"chart.view.zoomBy(2);\nchart.view.zoomBy(1.5, {\n  x: 120,\n  y: 80,\n});\nchart.view.panBy(-40, 0);\nconst { level, zoomed } = chart.view.get();\nchart.view.reset();\n"}]}]
+4c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+48:null
+50:I[60214,[],"IconMark"]
+4a:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L50","3",{}]],"error":null,"digest":"$undefined"}
+4f:"$4a:metadata"

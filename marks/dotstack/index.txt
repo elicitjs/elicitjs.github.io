@@ -1,0 +1,105 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","6585","static/chunks/app/marks/dotstack/page-99fe2cd0e222e13f.js"],"DocShell"]
+8:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","6585","static/chunks/app/marks/dotstack/page-99fe2cd0e222e13f.js"],"ApiReference"]
+11:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/416eeee11e385220.css","style"]
+0:{"P":null,"b":"vdmpzBk0xLO2wjTP_IUtK","p":"","c":["","marks","dotstack",""],"i":false,"f":[[["",{"children":["marks",{"children":["dotstack",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/416eeee11e385220.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["dotstack",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Stacked dots"}],"\n",["$","p",null,{"className":"lead","children":[["$","code",null,{"className":"inline","children":"dotStack"}]," draws a ",["$","strong",null,{"children":"dot histogram"}],": each row draws one token, and the tokens in one slot stack into a countable column. A ",["$","code",null,{"className":"inline","children":"create"}]," edit adds a token to the slot where the reader clicks, and a ",["$","code",null,{"className":"inline","children":"remove"}]," edit deletes the clicked token. The answer is the number of tokens in each slot: ",["$","code",null,{"className":"inline","children":"data.filter(d => d.bin === b).length"}],"."]}],"\n",["$","$L8",null,{"entries":[{"name":"dotStack(options) · dotStackY(options) · dotStackX(options)","json":["plot.dotStack","plot.dotStackY","plot.dotStackX"],"summary":["Import ",["$","code",null,{"className":"inline","children":"plot"}]," from ",["$","code",null,{"className":"inline","children":"elicitjs"}],". The category axis takes a band or point scale over the discrete slots. ",["$","code",null,{"className":"inline","children":"dotStackY"}]," stacks the tokens upward, with the slots on x. ",["$","code",null,{"className":"inline","children":"dotStackX"}]," stacks the tokens rightward, with the slots on y. A bare ",["$","code",null,{"className":"inline","children":"dotStack"}]," reads the direction from its channels: the slot channel’s axis holds the categories, and the tokens stack along the other axis."],"signatures":["dotStack({ channels, orientation, size, gap, ghost, label, edits, id }) → Mark"],"options":[{"name":"channels","type":"object","default":"{}","desc":["One category channel, on a band or point axis. The field’s ",["$","code",null,{"className":"inline","children":"domain"}]," lists the slots. Without a declared domain, the slots follow the distinct values in the data."]},{"name":"image","type":"string | (d) => string | ChannelSpec","default":"—","desc":"$L9"},{"name":"orientation","type":"'vertical' | 'horizontal'","default":"from the channel map","desc":"$La"},{"name":"size","type":"number","default":"7","desc":"$Lb"},{"name":"gap","type":"number","default":"2","desc":"Sets the gap between stacked tokens, in px, along the stack direction."},{"name":"ghost","type":"boolean","default":"true","desc":"Draws a faint open ring at the next free position in each slot, to show where a click drops a token."},{"name":"label","type":"boolean","default":"false","desc":"Draws each slot's count past the end of the slot's column."}],"channels":[{"name":"x / y","type":"band | point","desc":"Encode the slot. The other axis counts the stacked tokens."}],"returns":"$Lc"}]}],"\n","$Ld","\n","$Le"]}],null,"$Lf"]}],{},null,false]},null,false]},null,false]},null,false],"$L10",false]],"m":"$undefined","G":["$11",[]],"s":false,"S":true}
+12:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","6585","static/chunks/app/marks/dotstack/page-99fe2cd0e222e13f.js"],"Example"]
+17:I[30887,[],"OutletBoundary"]
+19:I[13766,[],"AsyncMetadataOutlet"]
+1b:I[30887,[],"ViewportBoundary"]
+1d:I[30887,[],"MetadataBoundary"]
+1e:"$Sreact.suspense"
+9:["The shape's background image: a URL painted inside each shape in place of the fill. Takes ",["$","code",null,{"className":"inline","children":"fit"}],", ",["$","code",null,{"className":"inline","children":"position"}]," and ",["$","code",null,{"className":"inline","children":"repeat"}]," as channel params, as in CSS. See ",["$","a",null,{"href":"/marks/image#settings","children":"Image"}],"."]
+a:["Sets the direction the tokens stack. ",["$","code",null,{"className":"inline","children":"dotStackY"}]," and ",["$","code",null,{"className":"inline","children":"dotStackX"}]," fix the direction. Otherwise the direction follows the slot channel you bind, as on ",["$","code",null,{"className":"inline","children":"bar"}]," and ",["$","code",null,{"className":"inline","children":"waffle"}],"."]
+b:["Sets the token radius in px. Each token takes ",["$","code",null,{"className":"inline","children":"2·size + gap"}]," px along the stack, so ",["$","code",null,{"className":"inline","children":"size"}]," takes one constant for every token. A field or a function on ",["$","code",null,{"className":"inline","children":"size"}]," triggers a warning, and the tokens draw at 7 px."]
+c:["A ",["$","b",null,{"children":"mark"}]," that draws one ",["$","code",null,{"className":"inline","children":"circle"}]," per token, plus the ghost rings and the count labels when ",["$","code",null,{"className":"inline","children":"ghost"}]," and ",["$","code",null,{"className":"inline","children":"label"}]," are on."]
+13:T5ae,const bins = [
+  0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1,
+];
+const chart = Elicit({
+  width: 560,
+  height: 240,
+  margins: {
+    top: 16,
+    right: 16,
+    bottom: 28,
+    left: 16,
+  },
+  axes: {
+    x: {},
+    y: false,
+  },
+  data: [],
+  schema: {
+    bin: {
+      type: "categorical",
+      domain: bins,
+    },
+  },
+  scales: { x: { type: "point" } },
+  constraints: [
+    count({
+      max: 20,
+      strategy: "reject",
+    }),
+  ],
+  marks: [
+    dotStack({
+      id: "tokens",
+      channels: { x: { field: "bin" } },
+      edits: [
+        // Hovering previews the token, and a click
+        // commits the token. `advance: false` keeps the
+        // stage, so each click drops another token.
+        create({
+          pick: "probe",
+          channels: ["x"],
+          advance: false,
+          when: when.noAlt,
+        }),
+        // `pick: "probe"` raises the interaction plane
+        // above the tokens, so a click reaches the
+        // plane and no token. `remove` finds the token
+        // nearest the click with `pick: "nearest"`.
+        remove({
+          pick: "nearest",
+          when: when.alt,
+        }),
+      ],
+    }),
+  ],
+});
+mount(chart.dom());
+const out = document.createElement("div");
+out.style.cssText = "font:12px ui-monospace,monospace";
+const show = () => {
+  out.textContent =
+    "committed tokens: " +
+    chart.getData().length +
+    " / 20";
+};
+chart.on("change", show);
+show();
+mount(out);
+d:["$","section",null,{"id":"basics","children":[["$","h2",null,{"className":"section","children":"Dropping tokens"}],[["$","p",".0",{"children":["With ",["$","code",null,{"className":"inline","children":"create({ gesture: \"click\", channels: [\"x\"] })"}],", a click on the plot drops a token into the slot whose centre lies nearest the click. With ",["$","code",null,{"className":"inline","children":"remove()"}],", a click on a token deletes the token. The ",["$","code",null,{"className":"inline","children":"count()"}]," constraint caps the total number of tokens."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L12",".1",{"code":"const bins = [\n  0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1,\n];\nconst chart = Elicit({\n  width: 560,\n  height: 260,\n  margins: {\n    top: 20,\n    right: 16,\n    bottom: 28,\n    left: 16,\n  },\n  axes: {\n    x: {},\n    y: false,\n  },\n  data: [\n    { bin: 0.3 },\n    { bin: 0.3 },\n    { bin: 0.3 },\n    { bin: 0.4 },\n    { bin: 0.4 },\n    { bin: 0.5 },\n  ],\n  onChange: (d) => console.log(\"tokens:\", d.length),\n  schema: {\n    bin: {\n      type: \"categorical\",\n      domain: bins,\n    },\n  },\n  scales: { x: { type: \"point\" } },\n  constraints: [count({ max: 25 })],\n  marks: [\n    dotStack({\n      channels: { x: { field: \"bin\" } },\n      edits: [\n        create({\n          gesture: \"click\",\n          channels: [\"x\"],\n        }),\n        remove(),\n      ],\n      label: true,\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Probability tokens dropped into eleven bins","blurb":"x takes a point scale over eleven bins from 0 to 1, and count({ max: 25 }) caps the budget at 25 tokens.","try":[["$","b",null,{"children":"Click"}]," the plot to add a token, or ",["$","b",null,{"children":"click"}]," a dot to remove the dot."]}],["$","$L12",".2",{"code":"$13","title":"A preview token that follows the pointer until a click commits it","blurb":"create({ pick: \"probe\" }) previews the token at the pointer, and a click commits the token.","try":[["$","b",null,{"children":"Hover"}]," a bin to preview a dot, ","$L14"," to commit the dot, or ","$L15"," a dot to remove the dot."]}],"$L16"]}]]}]
+e:["$","section",null,{"id":"orientation","children":[["$","h2",null,{"className":"section","children":"Orientation"}],[["$","p",".0",{"children":["Put the slots on ",["$","code",null,{"className":"inline","children":"y"}],", and the tokens stack rightward. ",["$","code",null,{"className":"inline","children":"dotStackY"}]," and ",["$","code",null,{"className":"inline","children":"dotStackX"}]," fix the direction. A bare ",["$","code",null,{"className":"inline","children":"dotStack"}]," reads the direction from its channels: the slot channel's axis holds the categories, and the tokens stack along the other axis. ",["$","code",null,{"className":"inline","children":"orientation: \"horizontal\" | \"vertical\""}]," sets the direction explicitly, as on ",["$","code",null,{"className":"inline","children":"bar"}]," and ",["$","code",null,{"className":"inline","children":"waffle"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L12",".1",{"code":"const bins = [\n  \"never\",\n  \"rarely\",\n  \"sometimes\",\n  \"often\",\n  \"always\",\n];\nconst chart = Elicit({\n  width: 460,\n  height: 260,\n  margins: {\n    top: 16,\n    right: 16,\n    bottom: 28,\n    left: 84,\n  },\n  data: [\n    { bin: \"rarely\" },\n    { bin: \"rarely\" },\n    { bin: \"sometimes\" },\n    { bin: \"sometimes\" },\n    { bin: \"sometimes\" },\n    { bin: \"often\" },\n  ],\n  onChange: (d) => console.log(\"tokens:\", d.length),\n  schema: {\n    bin: {\n      type: \"ordinal\",\n      domain: bins,\n    },\n  },\n  scales: { y: { type: \"point\" } },\n  marks: [\n    dotStackX({\n      size: 8,\n      fill: \"#2B5D87\",\n      // The category is on y, so tokens stack along x.\n      channels: { y: { field: \"bin\" } },\n      edits: [\n        create({\n          gesture: \"click\",\n          channels: [\"y\"],\n        }),\n        remove(),\n      ],\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Tokens that stack rightward","blurb":"dotStackX places the slots on y, and each column grows from the left edge.","try":[["$","b",null,{"children":"Click"}]," a row to add a token, or ",["$","b",null,{"children":"click"}]," a token to remove the token."]}]]}]]}]
+f:["$","$L17",null,{"children":["$L18",["$","$L19",null,{"promise":"$@1a"}]]}]
+10:["$","$1","h",{"children":[null,[["$","$L1b",null,{"children":"$L1c"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L1d",null,{"children":["$","div",null,{"hidden":true,"children":["$","$1e",null,{"fallback":null,"children":"$L1f"}]}]}]]}]
+14:["$","b",null,{"children":"click"}]
+15:["$","b",null,{"children":"Alt-click"}]
+16:["$","$L12",".3",{"code":"const cats = [\"A\", \"B\", \"C\", \"D\"];\nconst chart = Elicit({\n  width: 420,\n  height: 240,\n  margins: {\n    top: 16,\n    right: 16,\n    bottom: 28,\n    left: 16,\n  },\n  axes: {\n    x: {},\n    y: false,\n  },\n  data: [{ bin: \"A\" }, { bin: \"B\" }, { bin: \"B\" }],\n  schema: {\n    bin: {\n      type: \"categorical\",\n      domain: cats,\n    },\n  },\n  scales: { x: { type: \"band\" } },\n  constraints: [\n    unique({\n      field: \"bin\",\n      max: 5,\n      strategy: \"reject\",\n    }),\n  ],\n  marks: [\n    dotStack({\n      channels: { x: { field: \"bin\" } },\n      edits: [\n        create({\n          gesture: \"click\",\n          channels: [\"x\"],\n        }),\n        remove(),\n      ],\n      label: true,\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Columns capped at five tokens by unique","blurb":"unique({ field: \"bin\", max: 5 }) rejects a sixth token in any column."}]
+1c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+18:null
+20:I[60214,[],"IconMark"]
+1a:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L20","3",{}]],"error":null,"digest":"$undefined"}
+1f:"$1a:metadata"

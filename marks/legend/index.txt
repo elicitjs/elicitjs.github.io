@@ -1,0 +1,363 @@
+1:"$Sreact.fragment"
+2:I[64997,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"ThemeProvider"]
+3:I[14757,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"TooltipProvider"]
+4:I[88866,["5191","static/chunks/5191-b062a46bb3f3bef3.js","489","static/chunks/489-b356bd9778872543.js","8986","static/chunks/8986-355912aed662c31d.js","3709","static/chunks/3709-cb68c2ba74912cc8.js","4839","static/chunks/4839-aac73b29262b93b4.js","8159","static/chunks/8159-9827fa5ce9eb33d5.js","7177","static/chunks/app/layout-79260a4a2a7d65e4.js"],"SiteShell"]
+5:I[99630,[],""]
+6:I[1380,[],""]
+7:I[2605,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","7457","static/chunks/app/marks/legend/page-99fe2cd0e222e13f.js"],"DocShell"]
+8:I[45871,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","7457","static/chunks/app/marks/legend/page-99fe2cd0e222e13f.js"],"ApiReference"]
+1e:I[15718,[],""]
+:HL["/_next/static/media/22a5144ee8d83bca-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/630c17af355fa44e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7d4881bb7e1bf84d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/css/2e0b78cf1726b94b.css","style"]
+:HL["/_next/static/css/416eeee11e385220.css","style"]
+0:{"P":null,"b":"vdmpzBk0xLO2wjTP_IUtK","p":"","c":["","marks","legend",""],"i":false,"f":[[["",{"children":["marks",{"children":["legend",{"children":["__PAGE__",{}]}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2e0b78cf1726b94b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/css/416eeee11e385220.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"className":"__variable_8eaea4 __variable_8c25df __variable_d39f85","children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L2",null,{"children":["$","$L3",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]}]}]]}],{"children":["marks",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["legend",["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L7",null,{"children":[["$","h1",null,{"children":"Legend"}],"\n",["$","p",null,{"className":"lead","children":["A ",["$","strong",null,{"children":"legend"}]," draws a key for one ",["$","strong",null,{"children":"encoding"}],", the pairing of a non-positional channel such as ",["$","code",null,{"className":"inline","children":"fill"}],", ",["$","code",null,{"className":"inline","children":"size"}]," or ",["$","code",null,{"className":"inline","children":"symbol"}]," with a field. Declare the legend on the channel with ",["$","code",null,{"className":"inline","children":"fill: { field, legend: true }"}],", or compose ",["$","code",null,{"className":"inline","children":"legendColor()"}],", ",["$","code",null,{"className":"inline","children":"legendSize()"}]," or ",["$","code",null,{"className":"inline","children":"legendSymbol()"}],". The legend reserves space on its side and shrinks the plot, so the legend never overlaps the marks. With an edit, the legend becomes a picker: click a swatch to set a category, or drag the ramp handle to set a value."]}],"\n",["$","$L8",null,{"entries":[{"name":"ChannelSpec.legend · legendColor · legendSize · legendSymbol","json":["elements.legendColor","elements.legendSize","elements.legendSymbol","legend"],"summary":["A legend draws a key for one ",["$","b",null,{"children":"encoding"}],", the pairing of a channel with a field. Request the legend on the channel with ",["$","code",null,{"className":"inline","children":["fill: ","{"," field, legend: true ","}"]}],", for the whole chart with ",["$","code",null,{"className":"inline","children":"legends: true"}],", or by composing an element. The key takes the channel’s form: swatches for a discrete scale, a colour ramp, graduated circles for ",["$","code",null,{"className":"inline","children":"size"}],", a fan for ","$L9",", or a stack of segments for ","$La",". The legend reserves space on its side and shrinks the plot, so the legend never overlaps the marks. Import ","$Lb"," from ","$Lc","."],"signatures":["fill: { field, legend: true | { anchor, title, edit, … } | false }","legends: true   ·   legends: { fill: { anchor: 'top' }, size: false }","legendColor({ field, anchor, … }) → ChartElement   ·   legendSize · legendSymbol"],"options":[{"name":"channel","type":"'fill'|'stroke'|'size'|'symbol'|'opacity'|'theta'|'strokeWidth'|'strokeDash'","default":"'fill'","desc":"The channel whose scale the legend draws. legendSize sets 'size' and legendSymbol sets 'symbol'. legendColor takes 'fill' or 'stroke', and on any other channel warns and draws 'fill'. A legend declared on a channel takes that channel. A legend requested on a channel outside this list warns and draws nothing. The axis draws the key for x and y."},{"name":"anchor","type":"'right'|'left'|'top'|'bottom'","default":"'right'","desc":"The side the legend is drawn on. On the left or right, the items stack in a column. On the top or bottom, the items run in a row."},{"name":"orientation","type":"'vertical' | 'horizontal'","default":"from anchor","desc":"The direction of the swatches or the ramp, which defaults to vertical on the left and right and to horizontal on the top and bottom."},{"name":"edit / edits","type":"Edit | Edit[]","default":"—","desc":"The edit that makes the legend a picker. edit.legend.category() sets a category when you click a swatch. edit.legend.value() sets a value when you drag the ramp handle."},{"name":"field","type":"string","default":"the channel's field","desc":"The field of the encoding that the legend keys. A legend declared on a channel takes the channel's field. Set field on a composed legend when the channel carries more than one encoding. When the channel carries two encodings and field is unset, the legend draws the first encoding and warns, naming both fields."},{"name":"table","type":"string","default":"the primary table","desc":"The name of the table that holds the field, in a multi-table schema."},{"name":"row","type":"number | (data, { selection }) => number","default":"selection ?? (single row ? 0 : none)","desc":"The row that the picker writes. Unset, the picker writes each selected row (from edit.select or chart.select), else the only row of a one-row table. A number or an array of numbers sets fixed rows. A function returns the row from the data and the selection."},{"name":"title","type":"string | false","default":"the encoded field's name","desc":"The caption above the legend. title defaults to the name of the encoded field. false removes the caption."},{"name":"swatchSize / gap / labelWidth","type":"number","default":"14 / 6 / auto","desc":"The swatch size, the gap between items and the label column's width, in px. Unset, swatchSize and gap take the theme's legend tokens. labelWidth defaults to the measured width of the longest label."},{"name":"rampLength / rampThickness","type":"number","default":"140 / 12","desc":"The ramp's length and thickness in px."},{"name":"ticks","type":"number | interval","default":"4","desc":"The approximate tick count of a continuous legend. A temporal scale also takes a d3 time interval."},{"name":"tickValues","type":"any[]","default":"—","desc":"$Ld"},{"name":"tickFormat","type":"string | fn","default":"auto","desc":"The format of the tick labels: a d3-format string or a function."},{"name":"stroke / fill / fontSize","type":"string / number","default":"theme","desc":"stroke outlines the swatches, fill colours the labels and fontSize sets the label size. Each option defaults to the theme's legend token."},{"name":"handleColor / handleSize","type":"string / number","default":"theme / 5","desc":"The colour and radius of the ramp handle that edit.legend.value() drags. The legend draws the handle only when the legend has an edit."},{"name":"id","type":"string","default":"—","desc":"An identifier that stays the same across renders, as on every mark."}]},{"name":"edit.legend.category · edit.legend.value","json":["edit.legend.category","edit.legend.value"],"summary":"$Le","signatures":["edit.legend.category() → Edit   (click a swatch; writes node.category)","edit.legend.value() → Edit      (drag the handle; maps to [lo,hi])"],"options":[{"name":"—","type":"EditOptions","default":"—","desc":"A legend keys one encoding, so each picker writes the field of that encoding and takes no field option. Both pickers take the edit options that every edit takes, such as name, stage, when and constrain."}]}]}],"\n","$Lf","\n","$L10","\n","$L11","\n","$L12","\n","$L13","\n","$L14","\n","$L15","\n","$L16","\n","$L17","\n","$L18","\n","$L19","\n","$L1a","\n","$L1b"]}],null,"$L1c"]}],{},null,false]},null,false]},null,false]},null,false],"$L1d",false]],"m":"$undefined","G":["$1e",[]],"s":false,"S":true}
+1f:I[42155,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","7457","static/chunks/app/marks/legend/page-99fe2cd0e222e13f.js"],"Example"]
+20:I[83119,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","7457","static/chunks/app/marks/legend/page-99fe2cd0e222e13f.js"],"CodeBlock"]
+24:I[65587,["5191","static/chunks/5191-b062a46bb3f3bef3.js","507","static/chunks/507-3dbfebbcafa9afe2.js","489","static/chunks/489-b356bd9778872543.js","3003","static/chunks/3003-f02f204f1c04e7eb.js","4839","static/chunks/4839-aac73b29262b93b4.js","1256","static/chunks/1256-8a747b57a1a67230.js","1443","static/chunks/1443-5615032063f8c32f.js","9317","static/chunks/9317-53c647cdf349d940.js","9171","static/chunks/9171-d427c28b4fc4e24f.js","9620","static/chunks/9620-c82665fb559b9e29.js","9377","static/chunks/9377-92a4f1da16dc75db.js","8252","static/chunks/8252-59b67ef4664ce446.js","7457","static/chunks/app/marks/legend/page-99fe2cd0e222e13f.js"],""]
+28:I[30887,[],"OutletBoundary"]
+2a:I[13766,[],"AsyncMetadataOutlet"]
+2c:I[30887,[],"ViewportBoundary"]
+2e:I[30887,[],"MetadataBoundary"]
+2f:"$Sreact.suspense"
+9:["$","code",null,{"className":"inline","children":"theta"}]
+a:["$","code",null,{"className":"inline","children":"strokeWidth"}]
+b:["$","code",null,{"className":"inline","children":"elements"}]
+c:["$","code",null,{"className":"inline","children":"elicitjs"}]
+d:["The exact tick values of a continuous legend. ",["$","code",null,{"className":"inline","children":"tickValues"}]," overrides ",["$","code",null,{"className":"inline","children":"ticks"}],". On a temporal scale, give Dates or timestamps."]
+e:["The legend pickers. Each picker commits through the dataset like any other edit. ",["$","code",null,{"className":"inline","children":"edit.legend.category()"}]," writes the category of the swatch you click. ",["$","code",null,{"className":"inline","children":"edit.legend.value()"}]," writes the value at the ramp handle you drag. Pass a picker to a legend’s ",["$","code",null,{"className":"inline","children":"edit"}]," option, and the legend supplies its own channel to the picker."]
+f:["$","section",null,{"id":"legends-key","children":[["$","h2",null,{"className":"section","children":"Requesting a legend"}],[["$","p",".0",{"children":"Elicit.js builds one scale per encoding, and a legend draws the key for one scale.","className":"intro"}],["$","p",".1",{"children":"Three requests make a legend, from most to least specific:","className":"intro"}],["$","ol",".2",{"children":["\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"legendColor({ field: \"group\" })"}]," composes the legend as an element."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"fill: { field: \"group\", legend: { anchor: \"bottom\" } }"}]," requests the legend on the channel."]}],"\n",["$","li",null,{"children":[["$","code",null,{"className":"inline","children":"legends: true"}]," requests a legend for every encoding on a legendable channel."]}],"\n"]}],["$","p",".3",{"children":["A request higher in the list overrides the requests below it. In the object form, ",["$","code",null,{"className":"inline","children":"legends: { fill: { anchor: \"top\" }, size: false }"}],", Elicit.js draws legends only for the channels set to an object, here ",["$","code",null,{"className":"inline","children":"fill"}],", and skips each channel set to ",["$","code",null,{"className":"inline","children":"false"}],". ",["$","code",null,{"className":"inline","children":"legend: false"}]," on a channel suppresses the legend for that one encoding, also under ",["$","code",null,{"className":"inline","children":"legends: true"}],"."],"className":"intro"}],["$","p",".4",{"children":["Unlike ",["$","code",null,{"className":"inline","children":"axes"}],", ",["$","code",null,{"className":"inline","children":"legends"}]," defaults to off, because each legend reserves layout space and shrinks the plot."],"className":"intro"}],["$","p",".5",{"children":"When two marks encode the same field on the same channel, the two marks share one scale and one legend. When two marks encode different fields on one channel, Elicit.js builds two scales and draws two legends. On a colour channel, the two legends take different colour families.","className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1f",".6",{"code":"const chart = Elicit({\n  width: 420,\n  height: 240,\n  margins: {\n    top: 16,\n    right: 16,\n    bottom: 30,\n    left: 34,\n  },\n  data: [\n    { cat: \"A\", n: 40, team: \"north\" },\n    { cat: \"B\", n: 65, team: \"south\" },\n    { cat: \"C\", n: 28, team: \"north\" },\n  ],\n  schema: {\n    cat: {\n      type: \"categorical\",\n      domain: [\"A\", \"B\", \"C\"],\n    },\n    n: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n    team: {\n      type: \"categorical\",\n      domain: [\"north\", \"south\"],\n    },\n  },\n  // `legends: true` draws one legend per encoding. To\n  // set options per channel, write `legends: { fill: {\n  // anchor: \"top\" }, size: false }`.\n  legends: true,\n  marks: [\n    bar({\n      channels: {\n        x: { field: \"cat\" },\n        y: {\n          field: \"n\",\n          edit: move(),\n        },\n        fill: { field: \"team\" },\n      },\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A legend for each encoding, requested with legends: true","blurb":"legends: true requests a legend for each encoding on a legendable channel. The bars encode team on fill, so the chart draws one colour legend."}]]}]]}]
+10:["$","section",null,{"id":"discrete","children":[["$","h2",null,{"className":"section","children":"A discrete colour legend"}],[["$","p",".0",{"children":["On a discrete scale, ",["$","code",null,{"className":"inline","children":"legendColor()"}]," draws a swatch for each category. In this example the legend names no ",["$","code",null,{"className":"inline","children":"field"}],", and ",["$","code",null,{"className":"inline","children":"fill"}]," carries one encoding, so the legend draws that encoding's scale. ",["$","code",null,{"className":"inline","children":"anchor"}]," sets the side the legend is drawn on. The plot shrinks to make room for the legend."],"className":"intro"}],["$","p",".1",{"children":[["$","code",null,{"className":"inline","children":"title"}]," defaults to the encoded field's name."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1f",".2",{"code":"const chart = Elicit({\n  width: 380,\n  height: 220,\n  margins: {\n    top: 20,\n    right: 16,\n    bottom: 30,\n    left: 40,\n  },\n  data: [\n    { group: \"North\", value: 12 },\n    { group: \"South\", value: 8 },\n    { group: \"East\", value: 15 },\n    { group: \"West\", value: 6 },\n  ],\n  schema: {\n    group: {\n      type: \"categorical\",\n      domain: [\"North\", \"South\", \"East\", \"West\"],\n    },\n    value: {\n      type: \"quantitative\",\n      domain: [0, 16],\n    },\n  },\n  marks: [\n    barY({\n      channels: {\n        x: { field: \"group\" },\n        y: { field: \"value\" },\n        fill: { field: \"group\" },\n      },\n    }),\n    // The legend reserves a band on the right, and the\n    // bars shrink to make room for the band.\n    legendColor({ anchor: \"right\" }),\n  ],\n});\nmount(chart.dom());\n","title":"Colour swatches in a band beside the plot","blurb":"fill encodes the categorical field group, so the legend draws a swatch per category. The legend reserves a band on the right, and the bars shrink to fit the narrower plot."}]]}]]}]
+11:["$","section",null,{"id":"ramp","children":[["$","h2",null,{"className":"section","children":"A continuous colour ramp"}],[["$","p",".0",{"children":["A quantitative ",["$","code",null,{"className":"inline","children":"fill"}]," takes a ",["$","code",null,{"className":"inline","children":"sequential"}]," colour scale, so ",["$","code",null,{"className":"inline","children":"legendColor()"}]," draws a gradient ramp with ticks."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1f",".1",{"code":"const chart = Elicit({\n  width: 380,\n  height: 240,\n  margins: {\n    top: 20,\n    right: 16,\n    bottom: 32,\n    left: 44,\n  },\n  data: [\n    { hour: 0, temp: 4 },\n    { hour: 3, temp: 6 },\n    { hour: 6, temp: 9 },\n    { hour: 9, temp: 16 },\n    { hour: 12, temp: 24 },\n    { hour: 15, temp: 27 },\n    { hour: 18, temp: 19 },\n    { hour: 21, temp: 11 },\n  ],\n  schema: {\n    hour: {\n      type: \"quantitative\",\n      domain: [0, 24],\n    },\n    temp: {\n      type: \"quantitative\",\n      domain: [0, 30],\n    },\n  },\n  marks: [\n    point({\n      size: 8,\n      channels: {\n        x: { field: \"hour\" },\n        y: { field: \"temp\" },\n        // `temp` is quantitative, so `fill` takes a\n        // sequential scale and the legend draws a\n        // gradient ramp with ticks.\n        fill: { field: \"temp\" },\n      },\n    }),\n    legendColor({ anchor: \"right\" }),\n  ],\n});\nmount(chart.dom());\n","title":"Gradient ramp","blurb":"fill encodes the quantitative field temp, so the legend draws a gradient ramp."}]]}]]}]
+12:["$","section",null,{"id":"size","children":[["$","h2",null,{"className":"section","children":"A size legend"}],[["$","p",".0",{"children":["On a quantitative ",["$","code",null,{"className":"inline","children":"size"}]," field, ",["$","code",null,{"className":"inline","children":"legendSize()"}]," draws a circle at each tick value, from smallest to largest."],"className":"intro"}],["$","p",".1",{"children":["The legend takes each radius from the channel's scale. ",["$","code",null,{"className":"inline","children":"size"}]," defaults to a linear scale on the ",["$","strong",null,{"children":"radius"}],", so a drag of one length changes the value by the same amount anywhere on the scale. Set ",["$","code",null,{"className":"inline","children":"scale: \"sqrt\""}]," on the channel to make a circle's area grow linearly with the value, the convention for a chart that people only read. The legend draws through whichever scale the channel takes."],"className":"intro"}],["$","$L20",".2",{"children":["$","code",null,{"className":"language-js","children":"size: {\n  field: \"people\",\n  scale: \"sqrt\",\n},\n"}]}],["$","p",".4",{"children":["On a categorical ",["$","code",null,{"className":"inline","children":"size"}]," field, the legend draws one dot per category, at the category's radius."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1f",".3",{"code":"const rows = [\n  { city: \"A\", x: 20, y: 70, people: 120 },\n  { city: \"B\", x: 55, y: 40, people: 640 },\n  { city: \"C\", x: 85, y: 76, people: 980 },\n  { city: \"D\", x: 38, y: 22, people: 320 },\n];\nconst chart = Elicit({\n  width: 400,\n  height: 230,\n  margins: {\n    top: 20,\n    right: 20,\n    bottom: 24,\n    left: 24,\n  },\n  axes: false,\n  data: rows,\n  schema: {\n    city: {\n      type: \"categorical\",\n      domain: [\"A\", \"B\", \"C\", \"D\"],\n    },\n    x: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n    y: {\n      type: \"quantitative\",\n      domain: [0, 100],\n    },\n    people: {\n      type: \"quantitative\",\n      domain: [0, 1000],\n    },\n  },\n  marks: [\n    point({\n      fill: \"#50AEB7\",\n      fillOpacity: 0.5,\n      channels: {\n        x: { field: \"x\" },\n        y: { field: \"y\" },\n        size: { field: \"people\" },\n      },\n    }),\n    legendSize({ anchor: \"right\" }),\n  ],\n});\nmount(chart.dom());\n","title":"Graduated circles","blurb":"The legend draws a circle at each tick value of people, sized by the scale that sizes the dots."}]]}]]}]
+21:T420,const rows = [
+  { site: "A", x: 60, bearing: 20, flow: 2 },
+  { site: "B", x: 140, bearing: 75, flow: 6 },
+  { site: "C", x: 220, bearing: 130, flow: 9 },
+];
+const chart = Elicit({
+  width: 460,
+  height: 210,
+  margins: {
+    top: 18,
+    right: 18,
+    bottom: 22,
+    left: 22,
+  },
+  axes: false,
+  data: rows,
+  schema: {
+    site: {
+      type: "categorical",
+      domain: ["A", "B", "C"],
+    },
+    x: {
+      type: "quantitative",
+      domain: [0, 280],
+    },
+    bearing: {
+      type: "quantitative",
+      domain: [0, 180],
+    },
+    flow: {
+      type: "quantitative",
+      domain: [0, 10],
+    },
+  },
+  marks: [
+    // Each site's needle points at its bearing, and the
+    // needle's stroke width encodes flow.
+    needle({
+      channels: {
+        x: { field: "x" },
+        y: { value: 90 },
+        theta: {
+          field: "bearing",
+          legend: { anchor: "right" },
+        },
+        strokeWidth: {
+          field: "flow",
+          legend: { anchor: "right" },
+        },
+      },
+    }),
+  ],
+});
+mount(chart.dom());
+13:["$","section",null,{"id":"angle-width","children":[["$","h2",null,{"className":"section","children":"Theta and stroke width"}],[["$","p",".0",{"children":["Each legendable channel draws a key in the channel's own form. A ",["$","code",null,{"className":"inline","children":"theta"}]," legend draws a fan of spokes, one at the bearing of each tick value. A ",["$","code",null,{"className":"inline","children":"strokeWidth"}]," legend draws a stack of segments, one at the thickness of each tick value. Both legends convert the tick values through the channel's scale, so the key matches the marks."],"className":"intro"}],["$","p",".2",{"children":["The legendable channels are ",["$","code",null,{"className":"inline","children":"fill"}],", ",["$","code",null,{"className":"inline","children":"stroke"}],", ",["$","code",null,{"className":"inline","children":"size"}],", ",["$","code",null,{"className":"inline","children":"symbol"}],", ",["$","code",null,{"className":"inline","children":"opacity"}],", ",["$","code",null,{"className":"inline","children":"theta"}],", ",["$","code",null,{"className":"inline","children":"strokeWidth"}]," and ",["$","code",null,{"className":"inline","children":"strokeDash"}],". When a channel's ",["$","code",null,{"className":"inline","children":"legend"}]," requests a legend on any other channel, Elicit.js draws no legend and warns. ",["$","code",null,{"className":"inline","children":"legends: true"}]," skips those channels without a warning. The axis draws the key for ",["$","code",null,{"className":"inline","children":"x"}]," and ",["$","code",null,{"className":"inline","children":"y"}],". ",["$","code",null,{"className":"inline","children":"angle"}]," rotates a mark in place and takes no legend."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1f",".1",{"code":"$21","title":"A fan of bearings and a stack of widths for one needle mark","blurb":"The needle encodes bearing on theta and flow on strokeWidth. Each channel declares its own legend."}]]}]]}]
+14:["$","section",null,{"id":"bottom","children":[["$","h2",null,{"className":"section","children":"Placing the legend on any side"}],[["$","p",".0",{"children":["With ",["$","code",null,{"className":"inline","children":"anchor: 'bottom'"}]," or ",["$","code",null,{"className":"inline","children":"anchor: 'top'"}],", the legend lays the swatches out in a row and reserves space on that side. The legend starts past the chart's margin on that side, so the row clears the x-axis labels. A row wider than the plot wraps onto the next line."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1f",".1",{"code":"const chart = Elicit({\n  width: 380,\n  height: 240,\n  margins: {\n    top: 20,\n    right: 20,\n    bottom: 30,\n    left: 40,\n  },\n  data: [\n    { x: 1, y: 3, group: \"A\" },\n    { x: 2, y: 5, group: \"B\" },\n    { x: 3, y: 2, group: \"C\" },\n    { x: 4, y: 6, group: \"A\" },\n    { x: 5, y: 4, group: \"B\" },\n    { x: 6, y: 7, group: \"C\" },\n  ],\n  schema: {\n    x: {\n      type: \"quantitative\",\n      domain: [0, 7],\n    },\n    y: {\n      type: \"quantitative\",\n      domain: [0, 8],\n    },\n    group: {\n      type: \"categorical\",\n      domain: [\"A\", \"B\", \"C\"],\n    },\n  },\n  marks: [\n    point({\n      size: 7,\n      channels: {\n        x: { field: \"x\" },\n        y: { field: \"y\" },\n        fill: { field: \"group\" },\n      },\n    }),\n    // `anchor: \"bottom\"` lays the swatches out in a\n    // row. The legend starts past the bottom margin, so\n    // the row clears the x axis.\n    legendColor({ anchor: \"bottom\" }),\n  ],\n});\nmount(chart.dom());\n","title":"Legend on the bottom","blurb":"anchor: 'bottom' lays the swatches out in a row below the x axis, and the plot's height shrinks to make room."}]]}]]}]
+15:["$","section",null,{"id":"picker","children":[["$","h2",null,{"className":"section","children":"A category picker"}],[["$","p",".0",{"children":["With ",["$","code",null,{"className":"inline","children":"edit: edit.legend.category()"}],", a click on a swatch writes the swatch's category to the channel's field in the target row. The target row is the legend's ",["$","code",null,{"className":"inline","children":"row"}]," when set, else each selected row, else the only row of a one-row table."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1f",".1",{"code":"const chart = Elicit({\n  width: 320,\n  height: 170,\n  margins: {\n    top: 20,\n    right: 16,\n    bottom: 20,\n    left: 20,\n  },\n  data: [{ group: \"A\" }],\n  schema: {\n    group: {\n      type: \"categorical\",\n      domain: [\"A\", \"B\", \"C\", \"D\"],\n    },\n  },\n  axes: false,\n  marks: [\n    // The dataset holds one row, and the dot's fill\n    // shows the row's current group.\n    point({\n      size: 26,\n      channels: {\n        x: { value: 90 },\n        y: { value: 65 },\n        fill: { field: \"group\" },\n      },\n    }),\n    // `edit.legend.category()` makes each swatch set\n    // `group` when you click the swatch.\n    legendColor({\n      anchor: \"right\",\n      edit: edit.legend.category(),\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A legend that sets the category of a one-row dataset","blurb":"The dataset holds one row, so a click on a swatch writes group in that row.","try":[["$","b",null,{"children":"Click"}]," a swatch. The legend writes the swatch's category to group, and the dot takes the swatch's colour."]}]]}]]}]
+22:T5e3,const chart = Elicit({
+  width: 340,
+  height: 190,
+  margins: {
+    top: 20,
+    right: 16,
+    bottom: 20,
+    left: 20,
+  },
+  data: [{ now: "low", goal: "mid" }],
+  schema: {
+    now: {
+      type: "categorical",
+      domain: ["low", "mid", "high"],
+    },
+    goal: {
+      type: "categorical",
+      domain: ["low", "mid", "high"],
+    },
+  },
+  axes: false,
+  marks: [
+    // The two marks encode different fields on `fill`,
+    // so Elicit.js builds two scales in two colour
+    // families.
+    point({
+      size: 22,
+      channels: {
+        x: { value: 60 },
+        y: { value: 70 },
+        fill: { field: "now" },
+      },
+    }),
+    point({
+      size: 22,
+      channels: {
+        x: { value: 60 },
+        y: { value: 115 },
+        fill: { field: "goal" },
+      },
+    }),
+    text({
+      text: "now",
+      channels: {
+        x: { value: 95 },
+        y: { value: 74 },
+      },
+      textAnchor: "start",
+      fontSize: 12,
+    }),
+    text({
+      text: "goal",
+      channels: {
+        x: { value: 95 },
+        y: { value: 119 },
+      },
+      textAnchor: "start",
+      fontSize: 12,
+    }),
+    // `fill` carries two encodings, so each legend
+    // names its encoding with `field`. The title
+    // defaults to the field's name.
+    legendColor({
+      anchor: "right",
+      field: "now",
+      edit: edit.legend.category(),
+    }),
+    legendColor({
+      anchor: "right",
+      field: "goal",
+      edit: edit.legend.category(),
+    }),
+  ],
+});
+mount(chart.dom());
+16:["$","section",null,{"id":"two-encodings","children":[["$","h2",null,{"className":"section","children":"Two encodings on one channel"}],[["$","p",".0",{"children":"Elicit.js builds one scale per encoding, so two marks that colour by different fields get two scales. Each scale has its own domain, colour family and legend. Each legend's picker writes the field of the legend's own encoding.","className":"intro"}],["$","p",".2",{"children":["When you compose a legend for a channel that carries two encodings, name the encoding's field with ",["$","code",null,{"className":"inline","children":"field"}],":"],"className":"intro"}],["$","$L20",".3",{"children":["$","code",null,{"className":"language-js","children":"legendColor({ field: \"goal\" });\n"}]}],["$","p",".4",{"children":["With one encoding on the channel, leave ",["$","code",null,{"className":"inline","children":"field"}]," out. When the channel carries two encodings and the legend sets no ",["$","code",null,{"className":"inline","children":"field"}],", the legend draws the first encoding and warns, naming both fields."],"className":"intro"}],["$","p",".5",{"children":["In a multi-table schema, ",["$","code",null,{"className":"inline","children":"table"}]," names the table that holds the field. A composed legend without ",["$","code",null,{"className":"inline","children":"field"}]," takes the field and the table from the channel's encoding. A composed legend with ",["$","code",null,{"className":"inline","children":"field"}]," reads the primary table, so set ",["$","code",null,{"className":"inline","children":"table"}]," when the field lives in another table."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1f",".1",{"code":"$22","title":"Pickers for two fields encoded on fill","blurb":"now and goal both encode fill, so the chart builds two scales in two colour families and draws two legends. Each legend's picker writes its own field.","try":[["$","b",null,{"children":"Click"}]," a swatch in either legend. The now legend writes only now, and the goal legend writes only goal."]}]]}]]}]
+23:T428,const chart = Elicit({
+  width: 380,
+  height: 220,
+  margins: {
+    top: 20,
+    right: 16,
+    bottom: 30,
+    left: 40,
+  },
+  data: [
+    { name: "A", value: 12, group: "North" },
+    { name: "B", value: 8, group: "South" },
+    { name: "C", value: 15, group: "East" },
+    { name: "D", value: 6, group: "West" },
+  ],
+  schema: {
+    name: {
+      type: "categorical",
+      domain: ["A", "B", "C", "D"],
+    },
+    group: {
+      type: "categorical",
+      domain: ["North", "South", "East", "West"],
+    },
+    value: {
+      type: "quantitative",
+      domain: [0, 16],
+    },
+  },
+  marks: [
+    barY({
+      channels: {
+        x: { field: "name" },
+        y: { field: "value" },
+        // The legend edit goes on the channel whose
+        // field the edit writes. Elicit.js builds the
+        // `fill` legend from this channel, so the spec
+        // composes no `legendColor()`.
+        fill: {
+          field: "group",
+          edit: edit.legend.category(),
+        },
+      },
+      edits: [edit.select()],
+    }),
+  ],
+});
+mount(chart.dom());
+17:["$","section",null,{"id":"declare-on-the-mark","children":[["$","h2",null,{"className":"section","children":"Declaring the legend on the channel"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"legend"}]," on a channel requests a legend with the least code. The channel names the field and the mark names the table, so the legend repeats neither."],"className":"intro"}],["$","$L20",".1",{"children":["$","code",null,{"className":"language-js","children":"fill: { field: \"group\", legend: true }\nfill: { field: \"group\", legend: { anchor: \"bottom\", title: \"region\" } }\nfill: { field: \"group\", legend: false }   // no legend, even under legends: true\n"}]}],["$","p",".2",{"children":["Put a picker on the channel too, as ",["$","code",null,{"className":"inline","children":"legend: { edit }"}]," or as the channel's own ",["$","code",null,{"className":"inline","children":"edit"}],". Elicit.js moves a legend edit from the channel onto the legend, so only a click on a swatch fires the picker."],"className":"intro"}],["$","$L20",".3",{"children":["$","code",null,{"className":"language-js","children":"fill: {\n  field: \"group\",\n  legend: { edit: edit.legend.category() },\n},\n"}]}],["$","p",".5",{"children":["When you also compose a ",["$","code",null,{"className":"inline","children":"legendColor()"}]," for the same encoding, the composed element draws that legend and takes the channel's edit. The channel sets the field that the edit writes, and the element sets how the legend looks:"],"className":"intro"}],["$","$L20",".6",{"children":["$","code",null,{"className":"language-js","children":"barY({ channels: { fill: { field: \"group\", legend: { edit: edit.legend.category() } } } }),\nlegendColor({ anchor: \"bottom\" }),\n"}]}]],["$","div",null,{"className":"grid","children":[["$","$L1f",".4",{"code":"$23","title":"A picker declared on the fill channel","blurb":"The spec composes no legendColor(). Elicit.js builds the legend from the fill encoding, and edit.legend.category() on the channel makes the legend a picker.","try":[["$","b",null,{"children":"Click"}]," a bar to select it, then ",["$","b",null,{"children":"click"}]," a swatch to change the bar's group."]}]]}]]}]
+25:T47f,const chart = Elicit({
+  width: 380,
+  height: 220,
+  margins: {
+    top: 20,
+    right: 16,
+    bottom: 30,
+    left: 40,
+  },
+  data: [
+    { name: "A", value: 12, group: "North" },
+    { name: "B", value: 8, group: "South" },
+    { name: "C", value: 15, group: "East" },
+    { name: "D", value: 6, group: "West" },
+  ],
+  schema: {
+    name: {
+      type: "categorical",
+      domain: ["A", "B", "C", "D"],
+    },
+    group: {
+      type: "categorical",
+      domain: ["North", "South", "East", "West"],
+    },
+    value: {
+      type: "quantitative",
+      domain: [0, 16],
+    },
+  },
+  marks: [
+    // `edit.select()` selects a bar on a click and
+    // outlines the selected bar. The selection is kept
+    // outside the data, so no field records it.
+    barY({
+      channels: {
+        x: { field: "name" },
+        y: { field: "value" },
+        fill: { field: "group" },
+      },
+      edits: [edit.select()],
+    }),
+
+    // The legend's `row` defaults to the chart's
+    // selection, so the picker writes the selected bar.
+    legendColor({
+      anchor: "right",
+      edit: edit.legend.category(),
+    }),
+  ],
+});
+mount(chart.dom());
+18:["$","section",null,{"id":"dynamic-target","children":[["$","h2",null,{"className":"section","children":"Editing a selected item"}],[["$","p",".0",{"children":["Elicit.js keeps the selection outside the data, so selecting a row writes no field. With ",["$","code",null,{"className":"inline","children":"edit.select()"}]," on the bars, a click selects a bar and draws a highlight outline around the bar. The legend's ",["$","code",null,{"className":"inline","children":"row"}]," defaults to the selection, so a swatch click edits the selected bar. See ",["$","$L24",null,{"href":"/editing/selection","children":"Selection"}],"."],"className":"intro"}],["$","p",".1",{"children":"The legend draws a ring around the swatch of the target row's current value, the value that a click would replace. With no row selected, the picker has no target row, so the swatches take no click and the legend draws no ring. In a one-row table, the one row is the target when nothing is selected.","className":"intro"}],["$","p",".2",{"children":["To choose the target row yourself, set ",["$","code",null,{"className":"inline","children":"row"}]," to a row index, an array of indices, or a function ",["$","code",null,{"className":"inline","children":"(data, { selection }) => index"}],"."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1f",".3",{"code":"$25","title":"A legend that edits the selected bar","blurb":"edit.select() on the bars selects a bar on a click, and the legend's picker writes group in the selected bar. Selecting a bar changes no field in the data.","try":[["$","b",null,{"children":"Click"}]," a bar to select it, then ",["$","b",null,{"children":"click"}]," a legend swatch to change the bar's group."]}]]}]]}]
+19:["$","section",null,{"id":"multi-select","children":[["$","h2",null,{"className":"section","children":"Editing several rows at once"}],[["$","p",".0",{"children":["With ",["$","code",null,{"className":"inline","children":"edit.select({ multi: true })"}],", a shift-click or a meta-click adds a row to the selection. A shift-click on a selected row removes the row from the selection. A plain click replaces the selection."],"className":"intro"}],["$","p",".1",{"children":"A picker writes every selected row, so one swatch click sets the category of every selected row. When the selected rows hold different values, the legend rings the swatch of each of those values.","className":"intro"}],["$","p",".3",{"children":["From your page code, ",["$","code",null,{"className":"inline","children":"chart.select([0, 2])"}]," replaces the selection with those rows, ",["$","code",null,{"className":"inline","children":"chart.toggleSelection(i)"}]," adds or removes one row, ",["$","code",null,{"className":"inline","children":"chart.selectAll()"}]," selects every row, and ",["$","code",null,{"className":"inline","children":"chart.selectWhere('group', 'North', { all: true })"}]," selects every row of a category. ",["$","code",null,{"className":"inline","children":"chart.getSelectionAll()"}]," returns the selected rows."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1f",".2",{"code":"const chart = Elicit({\n  width: 380,\n  height: 220,\n  margins: {\n    top: 20,\n    right: 16,\n    bottom: 30,\n    left: 40,\n  },\n  data: [\n    { name: \"A\", value: 12, group: \"North\" },\n    { name: \"B\", value: 8, group: \"South\" },\n    { name: \"C\", value: 15, group: \"East\" },\n    { name: \"D\", value: 6, group: \"West\" },\n  ],\n  schema: {\n    name: {\n      type: \"categorical\",\n      domain: [\"A\", \"B\", \"C\", \"D\"],\n    },\n    group: {\n      type: \"categorical\",\n      domain: [\"North\", \"South\", \"East\", \"West\"],\n    },\n    value: {\n      type: \"quantitative\",\n      domain: [0, 16],\n    },\n  },\n  marks: [\n    barY({\n      channels: {\n        x: { field: \"name\" },\n        y: { field: \"value\" },\n        // With `multi: true`, a shift-click adds a bar\n        // to the selection and a plain click replaces\n        // the selection.\n        fill: {\n          field: \"group\",\n          edit: edit.legend.category(),\n        },\n      },\n      edits: [edit.select({ multi: true })],\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A picker that writes several selected bars","blurb":"edit.select({ multi: true }) lets a shift-click add a bar to the selection. One swatch click then sets group on every selected bar.","try":[["$","b",null,{"children":"Click"}]," a bar, ",["$","b",null,{"children":"shift-click"}]," another, then ",["$","b",null,{"children":"click"}]," a swatch."]}]]}]]}]
+26:T715,const chart = Elicit({
+  width: 420,
+  height: 260,
+  margins: {
+    top: 20,
+    right: 20,
+    bottom: 20,
+    left: 20,
+  },
+  axes: false,
+  schema: {
+    structure: "network",
+    tables: {
+      people: {
+        role: "nodes",
+        fields: {
+          id: {
+            type: "categorical",
+            key: true,
+            open: true,
+          },
+          x: {
+            type: "quantitative",
+            domain: [0, 100],
+          },
+          y: {
+            type: "quantitative",
+            domain: [0, 100],
+          },
+          // Both tables declare `team` with the same
+          // domain.
+          team: {
+            type: "categorical",
+            domain: ["#EE7B5E", "#50AEB7"],
+          },
+        },
+      },
+      ties: {
+        role: "links",
+        fields: {
+          source: { type: "source" },
+          target: { type: "target" },
+          team: {
+            type: "categorical",
+            domain: ["#EE7B5E", "#50AEB7"],
+          },
+        },
+      },
+    },
+  },
+  data: {
+    people: [
+      { id: "a", x: 20, y: 75, team: "#EE7B5E" },
+      { id: "b", x: 75, y: 78, team: "#50AEB7" },
+      { id: "c", x: 48, y: 22, team: "#EE7B5E" },
+    ],
+    ties: [
+      { source: "a", target: "c", team: "#EE7B5E" },
+      { source: "b", target: "c", team: "#50AEB7" },
+    ],
+  },
+  marks: [
+    // One `stroke` scale spans the `team` field of both
+    // tables.
+    link({
+      strokeWidth: 3,
+      channels: { stroke: { field: "team" } },
+    }),
+    point({
+      size: 12,
+      fill: "#fff",
+      channels: {
+        x: { field: "x" },
+        y: { field: "y" },
+        stroke: { field: "team" },
+      },
+    }),
+    legendColor({
+      channel: "stroke",
+      anchor: "right",
+      edit: edit.scale.categories(),
+    }),
+  ],
+});
+mount(chart.dom());
+1a:["$","section",null,{"id":"categories","children":[["$","h2",null,{"className":"section","children":"Editing the category list"}],[["$","p",".0",{"children":[["$","code",null,{"className":"inline","children":"edit.legend.category()"}]," and ",["$","code",null,{"className":"inline","children":"edit.legend.value()"}]," write a row. ",["$","code",null,{"className":"inline","children":"edit.scale.categories()"}]," writes the ",["$","strong",null,{"children":"domain"}],", the list of categories on the scale that the legend draws, so the edit needs no target row."],"className":"intro"}],["$","p",".1",{"children":"Double-click a swatch to rename the swatch's category. Click a × to remove a category, and double-click the + to add a category. A rename relabels every row that holds the old category. A removal deletes every row that holds the category, so the schema's domain and the rows always agree.","className":"intro"}],["$","p",".3",{"children":["An axis takes the same edit, ",["$","code",null,{"className":"inline","children":"axisX({ edit: edit.scale.categories() })"}],", because an axis also draws a scale."],"className":"intro"}],["$","p",".4",{"children":"When one scale spans several fields, the edit writes every one of those fields, in every table. A rename relabels the category in each of the fields.","className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1f",".2",{"code":"const chart = Elicit({\n  width: 380,\n  height: 220,\n  margins: {\n    top: 20,\n    right: 16,\n    bottom: 30,\n    left: 40,\n  },\n  data: [\n    { name: \"A\", value: 12, group: \"North\" },\n    { name: \"B\", value: 8, group: \"South\" },\n    { name: \"C\", value: 15, group: \"North\" },\n    { name: \"D\", value: 6, group: \"South\" },\n  ],\n  schema: {\n    name: {\n      type: \"categorical\",\n      domain: [\"A\", \"B\", \"C\", \"D\"],\n    },\n    group: {\n      type: \"categorical\",\n      domain: [\"North\", \"South\"],\n    },\n    value: {\n      type: \"quantitative\",\n      domain: [0, 16],\n    },\n  },\n  marks: [\n    barY({\n      channels: {\n        x: { field: \"name\" },\n        y: { field: \"value\" },\n        fill: { field: \"group\" },\n      },\n    }),\n    // `edit.scale.categories()` writes the scale's\n    // domain, so the edit goes on the legend that draws\n    // the scale.\n    legendColor({\n      anchor: \"right\",\n      edit: edit.scale.categories(),\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"Renaming, removing and adding categories in the legend","blurb":"edit.scale.categories() on the legend writes the group domain. A rename relabels the bars of the category, and a removal deletes the bars of the category.","try":[["$","b",null,{"children":"Double-click"}]," a swatch to rename the category, ",["$","b",null,{"children":"click"}]," a × to remove the category, or ",["$","b",null,{"children":"double-click"}]," the ＋ to add a category."]}],["$","$L1f",".5",{"code":"$26","title":"A category list shared by two tables","blurb":"The schema declares team on both the people table and the ties table, and one stroke scale spans both fields. A rename writes both domains and the rows of both tables.","try":"$L27"}]]}]]}]
+1b:["$","section",null,{"id":"value","children":[["$","h2",null,{"className":"section","children":"A continuous value picker"}],[["$","p",".0",{"children":["With ",["$","code",null,{"className":"inline","children":"edit: edit.legend.value()"}],", the ramp draws a handle at the target row's value. Dragging the handle converts the handle's position along the ramp into a value in the field's domain, and the edit writes that value to the target row."],"className":"intro"}]],["$","div",null,{"className":"grid","children":[["$","$L1f",".1",{"code":"const chart = Elicit({\n  width: 320,\n  height: 210,\n  margins: {\n    top: 20,\n    right: 16,\n    bottom: 20,\n    left: 20,\n  },\n  data: [{ temp: 15 }],\n  schema: {\n    temp: {\n      type: \"quantitative\",\n      domain: [0, 30],\n    },\n  },\n  axes: false,\n  marks: [\n    // The dot's fill shows `temp`, so the colour\n    // changes as you drag the ramp handle.\n    point({\n      size: 30,\n      channels: {\n        x: { value: 80 },\n        y: { value: 95 },\n        fill: { field: \"temp\" },\n      },\n    }),\n    // `edit.legend.value()` adds a handle to the ramp.\n    // The edit converts the handle's position along the\n    // ramp into a value of `temp` from 0 to 30.\n    legendColor({\n      anchor: \"right\",\n      edit: edit.legend.value(),\n    }),\n  ],\n});\nmount(chart.dom());\n","title":"A colour ramp with a handle that sets temp","blurb":"Dragging the handle sets temp in the one row, and the dot's fill follows the new value.","try":[["$","b",null,{"children":"Drag"}]," the handle up and down the ramp to set the value."]}]]}]]}]
+1c:["$","$L28",null,{"children":["$L29",["$","$L2a",null,{"promise":"$@2b"}]]}]
+1d:["$","$1","h",{"children":[null,[["$","$L2c",null,{"children":"$L2d"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$L2e",null,{"children":["$","div",null,{"hidden":true,"children":["$","$2f",null,{"fallback":null,"children":"$L30"}]}]}]]}]
+27:[["$","b",null,{"children":"Double-click"}]," a swatch and type a new name. The nodes and the links both take the new category."]
+2d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#ffffff"}],["$","meta","3",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0e1a28"}]]
+29:null
+31:I[60214,[],"IconMark"]
+2b:{"metadata":[["$","title","0",{"children":"Elicit.js Docs"}],["$","meta","1",{"name":"description","content":"Declarative visual elicitation — documentation"}],["$","link","2",{"rel":"icon","href":"/icon.svg?3411b2c2e19bdb9b","type":"image/svg+xml","sizes":"any"}],["$","$L31","3",{}]],"error":null,"digest":"$undefined"}
+30:"$2b:metadata"
